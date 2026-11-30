@@ -4,7 +4,7 @@ description: "Die kulturelle Bedeutung des Jassens in der Schweiz"
 module_type: "knowledge_fragment"
 parent: "https://jasswiki.ch/llms.txt"
 entries_count: 23
-last_updated: 2026-11-24
+last_updated: 2026-11-30
 format: "markdown"
 encoding: "utf-8"
 ---
@@ -458,119 +458,96 @@ In der Umsetzung auf jassguru.ch wird das Rating durch symbolische Tiers ergänz
 
 **Kategorie:** Grundlagen & Kultur > Jass-KI
 
-Eine Jass-KI ist eine künstliche Intelligenz, die Schieber jasst: Sie sagt Trumpf an, schiebt, sticht und verwirft wie ein Mitspieler am Tisch. Die Jass-KI des Jassverbands Schweiz entsteht im Forschungsprojekt AlphaJass mit der Fachhochschule Nordwestschweiz (FHNW).
+Eine Jass-KI ist eine künstliche Intelligenz, die Schieber jasst. Sie sagt Trumpf an, schiebt, sticht und verwirft wie ein Mitspieler am Tisch. Die Jass-KI des Jassverbands Schweiz heisst Albis 001. Sie stammt aus dem Forschungsprojekt AlphaJass mit der Fachhochschule Nordwestschweiz (FHNW) und jasst in der Arena von [JassGuru](/jassapps/online-jass/jassguru/) als Partner jedes Jassers, auch für Gäste.
 
-Ihr neuestes Modell heisst Albis 001. Es jasst in der Arena von [JassGuru](/jassapps/online-jass/jassguru/), als Partner oder als Gegner.
+## Was kann Albis 001?
+
+Albis 001 jasst Schieber mit allen vier Farben als [Trumpf](/ansagen/trumpffarbe/), dazu [Obenabe](/ansagen/obenabe/) und [Undenufe](/ansagen/undenufe/). Albis 001 ist die erste Generation der Jass-KI. Jede Generation trägt den Namen eines Bergs: Auf Albis folgen Uetliberg, Rigi und Pilatus.
+
+Tippt man am Tisch auf die Glühbirne, erklärt die App den Zug von Albis 001. Das klingt etwa so: «Ich trumpfe weiter mit dem Schilten Ober und ziehe ihnen die Trümpfe ab.»
+
+Bei [Slalom](/ansagen/slalom-zickzack/) und [Quer](/ansagen/quer/) jasst noch der Prototyp, die Generation vor Albis 001.
+
+## Wie hat Albis 001 jassen gelernt?
+
+Die FHNW hat Albis 001 in zwei Stufen trainiert. Zuerst lernte das Modell aus Partien echter Jasser in der Arena von JassGuru. Danach spielte es rund acht Millionen Kartengaben gegen sich selbst.
+
+Die Animation der FHNW zeigt die erste Stufe. Jeder Kreis steht für eine Art Zug in einer bestimmten Lage, etwa Bock ausspielen oder Schmieren. Der Ring zeigt, wie oft Jasser diesen Zug wählen, die Scheibe, wie oft die KI es tut. Zu Beginn wählt die KI in 35 Prozent der Lagen dieselbe Karte wie der Jasser. Nach 10'000 Trainingsschritten sind es 71 Prozent. Ein Programm mit festen Regeln kommt auf rund 52 Prozent. Verglichen wird mit Partien starker Jasser, die sie für die Forschung freigegeben haben.
+
+Am 26. Oktober 2026 hat die FHNW Albis 001 an den Verband geliefert. Am Tisch jasst seither immer dasselbe Modell. Dazugelernt wird allein im Training an der FHNW.
+
+## Wie gut jasst die Jass-KI?
+
+In der Arena wird Albis 001 mit [Jass-Elo](/grundlagen-kultur/jass-elo/) gewertet, wie jeder Jasser. Vom 3. bis 14. November 2026 spielte es 1000 gewertete Partien mit und gegen Jasser. Sein Jass-Elo lag dabei zwischen 122 und 214, im Mittel bei 167. Wer neu auf JassGuru jasst, beginnt bei 100.
+
+Gewertet wird jede Schieber-Partie mit einem Punktziel ab 600, in der mindestens ein Jasser seine Karten selbst legt. Wie stark die KI gegen die besten Jasser jasst, ist noch offen, für den Verband wie für die Forschung.
+
+Schon der Prototyp schlug einen einfachen Bot des Verbands. In der Messung vom 11. August 2026 holte er 56,7 Punkte mehr pro Kartengabe. Gespielt wurden 1000 Kartengaben, jede zweimal mit vertauschten Seiten, damit sich das Kartenglück ausgleicht.
+
+## Wo jasst man gegen die Jass-KI?
+
+Gegen die Jass-KI jasst man in der Arena von JassGuru, im Browser auf [jassguru.ch](https://jassguru.ch/online-jassen/?utm_source=jasswiki-ch&utm_medium=artikel) oder in der App für iPhone und Android.
+
+- **Sofort jassen:** Man jasst mit Albis 001 als Partner gegen zwei KI, auch als Gast.
+- **AlphaJass:** In der Lobby jasst Albis 001 an einem eigenen Tisch. Mit Profil setzt man sich dazu.
+- **Privater Tisch:** Die eigenen Jassfreunde sitzen mit am Tisch, freie Plätze besetzt die KI.
+- **[Jass des Tages](/jass-des-tages/):** Alle bekommen dieselben neun Karten, mit einem Ziel und einem Versuch pro Tag. Die übrigen Plätze besetzt die KI.
+
+Als Gegner jasst Albis 001 zurzeit in JassWars, Stand 30. November 2026.
 
 ## Warum ist Jassen für eine KI schwer?
 
-Im Schach sieht jeder das ganze Brett. Beim Jassen sieht man die eigenen neun Karten, die übrigen 27 liegen verdeckt in drei Händen. Die KI sieht dabei genau so viel wie ein Mensch am Tisch: die eigene Hand, den Stich und die gespielten Karten. Eine Jass-KI muss darum schätzen, wer welche Karte hält. Nach jeder gespielten Karte führt sie diese Schätzung nach.
+Im Schach sieht jeder das ganze Brett. Beim Jassen sieht man die eigenen neun Karten, die übrigen 27 liegen verdeckt in drei Händen. Die KI sieht genau so viel wie ein Mensch am Tisch: die eigene Hand, den Stich und die gespielten Karten. Sie muss darum schätzen, wer welche Karte hält. Diese Schätzung passt sie nach jeder gespielten Karte an.
 
-Dazu kommt der Partner. Beim [Schieber](/schieber/) gewinnt das Team. Verständigen dürfen sich die Partner allein über die Karten. Worte, Blicke und Gesten zum Spiel gelten als [Spielverrat](/regeln/sonderregeln/spielverrat/). Wer [verwirft](/taktiken-und-strategien/kommunikation-signale/verwerfen/), gibt die Farbe her, in der er am schwächsten ist. Wer im ersten Stich mit dem Nell eröffnet, hält auch den Puur: Das ist [Nell vor Puur](/taktiken-und-strategien/kommunikation-signale/nell-vor-puur/). Solche festen Zeichen heissen Konventionen. Eine gute Jass-KI liest sie beim Partner und hält sie selbst ein.
+Dazu kommt der Partner. Beim [Schieber](/schieber/) gewinnt das Team. Verständigen dürfen sich die Partner allein über die Karten, Worte und Blicke gelten als [Spielverrat](/regeln/sonderregeln/spielverrat/). Wer im ersten Stich mit dem Nell eröffnet, hält auch den Puur: Das ist [Nell vor Puur](/taktiken-und-strategien/kommunikation-signale/nell-vor-puur/). Solche festen Zeichen heissen Konventionen. Eine gute Jass-KI liest sie beim Partner und hält sie selbst ein.
 
 Und jeder Tisch jasst nach seiner eigenen Schule. Beim [Querverwerfen](/taktiken-und-strategien/kommunikation-signale/querverwerfen/) zeigt die verworfene Farbe auf eine andere Farbe. Dieselbe Karte heisst also je nach Tisch etwas anderes.
 
 ## Wie denkt AlphaJass?
 
-AlphaJass denkt in Bildern statt in einem starren Wenn-dann-Baum. Die KI hält vier Bilder vom Spiel stets aktuell, schickt jeden Entscheid durch vier Siebe und benennt für jeden Zug den Grund. So beschreibt es der Jassverband Schweiz in seinem Bauplan [Wie AlphaJass denkt](https://jassverband.ch/de/research/wie-alphajass-denkt).
+Der Verband hat für AlphaJass einen Bauplan geschrieben: [Wie AlphaJass denkt](https://jassverband.ch/de/research/wie-alphajass-denkt). Nach diesem Bauplan jasst der Prototyp. Er führt vier Bilder vom Spiel laufend nach: die Lage am Tisch, die Karten der anderen, die Stärke der vier Farben und die Schule jedes Mitspielers. Jeden Zug prüft er in vier Schritten: Ist die Karte erlaubt? Was will ich erreichen? Welche Karte passt dazu? Hält sie der Schlussprobe stand?
 
-### Vier Bilder: was die KI weiss
+Albis 001 hat sein Spiel selbst gelernt. Vom Bauplan übernimmt es die Konventionen und die Absichten, mit denen die App seine Züge erklärt: etwa stechen, [schmieren](/begriffe/spielaktionen/schmieren/), [anziehen](/taktiken-und-strategien/kommunikation-signale/anziehen/) oder [verwerfen](/taktiken-und-strategien/kommunikation-signale/verwerfen/). Ein Beispiel aus dem Bauplan: Der Partner hat den Puur ausgespielt. Damit wird das eigene [Nell](/begriffe/kartenbezeichnungen/nell/) zum [Bock](/begriffe/kartenbezeichnungen/bock/). Also hebt die KI das Nell auf und spielt einen anderen Trumpf.
 
-- **Situationsbild:** die Lage am Tisch: wer gerade den [Stich](/begriffe/grundbegriffe/stich/) macht, ob ein [Matsch](/begriffe/punktebegriffe/matsch/) droht, wie viele Trümpfe noch draussen sind und wie viele Punkte noch im Spiel liegen.
-- **Kartenbild der anderen:** Für jede der 36 Karten und jeden Sitz steht eine von fünf Stufen, von «nein» über «vielleicht» bis «ja». Gespielte Karten streicht die KI aus dem Bild. Wer verwirft, hat die ausgespielte Farbe nicht mehr. Einzig den [Puur](/begriffe/kartenbezeichnungen/trumpf-bauer/) darf man bei Trumpf zurückhalten.
-- **Farbenbild:** die vier Farben, jede mit ihrer Stärke und ihrer Rolle. So überlegt auch ein Jasser: in vier Farben statt in 144 Feldern.
-- **Spielerbild:** für jeden Mitspieler die Schule, der er folgt, etwa Nell vor Puur oder eine Art zu verwerfen. Es geht dem Kartenbild voraus, denn dieselbe verworfene Karte heisst je nach Schule das Gegenteil.
+## Hält sich die KI an Abmachung und Konventionen?
 
-### Vier Siebe: wie die KI entscheidet
+Die Abmachung legt der Tisch fest, wie bei jedem Jass: Ansagen, Faktoren und Punktziel. Die KI jasst danach.
 
-1. **Spielregeln:** Durch dieses Sieb kommen allein die erlaubten Karten. Die KI bedient die Farbe und hält die Regel zum [Untertrumpfen](/regeln/spielablauf/untertrumpfen/) ein.
-2. **Absicht:** Die KI prüft die Lage gleichzeitig mit allen Regeln, die zu einer Absicht führen. Zuoberst steht die Konvention, denn ein festes Zeichen unter Partnern schlägt jede Berechnung. Heraus kommt eine einzige Absicht, etwa stechen, [schmieren](/begriffe/spielaktionen/schmieren/), [anziehen](/taktiken-und-strategien/kommunikation-signale/anziehen/) oder verwerfen.
-3. **Kartenwahl:** Die Absicht trifft auf das Farbenbild und auf die Rangfolge der Karten. Wo sie sich kreuzen, liegt die Karte.
-4. **Schlussprobe:** Ein letzter Riegel prüft die Karte noch einmal gegen die Spielregeln. Er bleibt immer eingeschaltet.
-
-### Ein Satz: warum jeder Zug erklärbar ist
-
-Bevor die KI eine Karte legt, benennt sie den Grund. Der Verband führt dafür einen Kanon von 18 Absichten, von Stechen über Schmieren bis [Nachschmeissen](/taktiken-und-strategien/kommunikation-signale/nachschmeissen/). Selbst ein Zwangsabwurf trägt sein ehrliches Etikett.
-
-Ein Beispiel aus dem Bauplan: Der Partner hat den Puur ausgespielt. Damit wird das eigene [Nell](/begriffe/kartenbezeichnungen/nell/) zum [Bock](/begriffe/kartenbezeichnungen/bock/). Also hebt die KI das Nell auf und spielt einen anderen Trumpf. In der App klingt eine solche Erklärung so: «Ich trumpfe weiter mit dem Schilten Ober und ziehe ihnen die Trümpfe ab.»
-
-## Was kann Albis 001?
-
-Albis 001 ist das neueste Modell der Jass-KI, Generation 001. Die FHNW hat es in der Jass-Umgebung des Verbands trainiert, in zwei Stufen: zuerst an Partien echter Jasser aus der Arena, dann im Spiel gegen sich selbst, rund acht Millionen Kartengaben lang. Seit dem 26. Oktober 2026 liegt das Modell beim Verband. Während der Partie bleibt Albis 001 dasselbe Modell, gelernt wird im Training an der FHNW.
-
-Albis 001 jasst die vier Farben als [Trumpf](/ansagen/trumpffarbe/), dazu [Obenabe](/ansagen/obenabe/) und [Undenufe](/ansagen/undenufe/). Bei [Slalom](/ansagen/slalom-zickzack/) und [Quer](/ansagen/quer/) jasst der Prototyp, die Generation vor Albis 001. Sitzt ein Mensch als Partner am Tisch, folgt Albis 001 beim ersten Ausspiel und bei den Partnerzeichen den Konventionen. Diese Zeichen bringt der Bauplan an den Tisch, das übrige Spiel hat Albis 001 selbst gelernt.
-
-Auf Wunsch erklärt die App die Züge von Albis 001 mit den Absichten des Bauplans: warum diese Karte, warum jetzt schieben, warum austrumpfen.
-
-## Wo jasst man gegen die Jass-KI?
-
-Die Jass-KI jasst in der Arena von JassGuru, im Browser auf [jassguru.ch](https://jassguru.ch/online-jassen/?utm_source=jasswiki-ch&utm_medium=artikel) und in der App für iPhone und Android.
-
-- **Sofort jassen:** Man jasst mit einer KI gegen zwei KI, auch als Gast. Gäste haben Albis 001 als Partner und als Gegner.
-- **AlphaJass:** In der Lobby jasst Albis 001 an einem eigenen Tisch. Mit Profil setzt man sich dazu.
-- **Privater Tisch:** Die eigenen Jassfreunde sitzen mit am Tisch, freie Plätze besetzt die KI.
-- **[Jass des Tages](/jass-des-tages/):** Für alle liegen dieselben neun Karten auf, mit einem Ziel und einem Versuch pro Tag. Die übrigen Plätze besetzt die KI.
-
-Mit Profil jasst Albis 001 als Partner und der Prototyp als Gegner. In den Einstellungen wählt man Albis 001 auch als Gegner.
-
-Am echten Tisch hilft JassGuru auf andere Art: Dort schreibt die App Punkte, Striche, Berg und Sieg.
-
-## Jasst die KI nach Abmachung und Konventionen?
-
-Die Abmachung bestimmt der Tisch wie am echten Jasstisch: Ansagen, Faktoren und Punktziel. Die KI jasst mit dieser Abmachung.
-
-Für die Konventionen gilt bei AlphaJass: Konvention schlägt Kalkül. Gemeint sind feste Zeichen wie Nell vor Puur, [Austrumpfen hoch oder tief](/taktiken-und-strategien/kommunikation-signale/austrumpfen-hoch-oder-tief/), das Verwerfen und das Nachschmeissen. Sie lassen sich für jeden Sitz einzeln ein- und ausschalten. Bricht ein Mitspieler eine Konvention erkennbar, streicht die KI diese Deutung ab dann für ihn.
-
-Welche Zeichen Partner sich am Tisch geben, erklärt der Artikel [Kommunikation & Signale](/taktiken-und-strategien/kommunikation-signale/).
-
-## Wie gut jasst die Jass-KI?
-
-Der Verband misst in Kartengaben: neun Stiche, 157 Punkte. Jede Kartengabe wird zweimal gespielt, mit vertauschten Seiten und denselben Blättern. So gleicht sich das Kartenglück aus. Gegner ist ein einfacher Bot des Verbands, der während der Messung unverändert bleibt.
-
-Die Messung vom 11. August 2026 gilt dem Prototyp, der nach dem Bauplan von AlphaJass jasst, im Stand jenes Tages:
-
-| Messgrösse | Prototyp, 11. August 2026 |
-|---|---|
-| Vorsprung pro Kartengabe | +56,7 Punkte |
-| Siegquote | 77,8 Prozent |
-| 95-Prozent-Intervall | +51,9 bis +61,8 Punkte |
-| Kartengaben | 1000, gepaart |
-| Vor dem Umbau auf den Bauplan | −6,8 Punkte |
-
-Vor dem Umbau verlor dieselbe Anlage also gegen den einfachen Bot. Nach dem Umbau schlägt sie ihn um rund 57 Punkte pro Kartengabe. Gemessen ist Maschine gegen Maschine im Schieber ohne Wys. Wys heisst der [Weis](/weis-regeln/) am Tisch und in der App.
-
-Wie stark die KI gegen die besten Menschen jasst, ist noch offen, für den Verband wie für die Forschung. In der Arena wird Albis 001 laufend mit [Jass-Elo](/grundlagen-kultur/jass-elo/) gewertet. Vom 3. bis 14. November 2026 spielte Albis 001 dort 1000 gewertete Partien mit und gegen Jasser. Gewertet wird jede Schieber-Partie mit einem Punktziel ab 600, in der mindestens ein Jasser seine Karten selbst legt. Das Jass-Elo von Albis 001 lag dabei zwischen 122 und 214, im Mittel bei 167. Jeder Jasser beginnt bei 100.
+Bei den Konventionen gilt für AlphaJass: Konvention schlägt Kalkül. Gemeint sind feste Zeichen wie Nell vor Puur, [Austrumpfen hoch oder tief](/taktiken-und-strategien/kommunikation-signale/austrumpfen-hoch-oder-tief/), das Verwerfen und das [Nachschmeissen](/taktiken-und-strategien/kommunikation-signale/nachschmeissen/). Sitzt ein Mensch als Partner am Tisch, folgt Albis 001 beim ersten Ausspiel und bei den Partnerzeichen diesen Konventionen. Das übrige Spiel hat es selbst gelernt. Bricht ein Mitspieler erkennbar eine Konvention, streicht die KI bei ihm ab dann diese Deutung.
 
 ## Wer baut die Jass-KI?
 
-AlphaJass ist ein Forschungsprojekt der [FHNW](https://www.fhnw.ch/) und des [Jassverbands Schweiz](https://jassverband.ch). An der FHNW forscht das Institut für Data Science der School of Engineering in Windisch, gefördert von der Hasler Stiftung. AlphaJass läuft von Juli 2026 bis Juni 2027. Der Jassverband Schweiz gibt auch dieses Wiki heraus. Das Bundesamt für Kultur unterstützt den Verband bei seinem Projekt «Zeitgemässe Vermittlung der Jasskultur 2026».
+AlphaJass ist ein Forschungsprojekt der [FHNW](https://www.fhnw.ch/) und des [Jassverbands Schweiz](https://jassverband.ch). Die FHNW führt AlphaJass in ihrem [Forschungsverzeichnis](https://irf.fhnw.ch/handle/11645/58405). Partner ist der Jassverband Schweiz. An der FHNW forscht das Institut für Data Science (I4DS) der Hochschule für Informatik in Windisch. Die Hasler Stiftung fördert diese Forschung. AlphaJass dauert von Juli 2026 bis Juni 2027. Der Jassverband Schweiz gibt auch dieses Wiki heraus. Das Bundesamt für Kultur unterstützt den Verband bei seinem Projekt «Zeitgemässe Vermittlung der Jasskultur 2026».
 
-Die KI lernt von echten Jassern. Wer mit Profil jasst, kann dort «Projekt AlphaJass» einschalten und gibt damit seine Partien gegen die KI für die Forschung frei. Die FHNW erhält sie unter einem Forschungs-Kürzel statt unter dem Jassnamen. Den Schalter stellt man jederzeit wieder aus. Alles Weitere steht im [Studien-Infoblatt](https://jassguru.ch/forschung/alphajass/).
+Die KI lernt von echten Jassern. Wer mit Profil jasst, kann im Profil «Projekt AlphaJass» einschalten und gibt damit seine Partien gegen die KI für die Forschung frei. Die FHNW erhält sie unter einem Forschungs-Kürzel statt unter dem Jassnamen. Den Schalter stellt man jederzeit wieder aus. Alles Weitere steht im [Studien-Infoblatt](https://jassguru.ch/forschung/alphajass/).
 
 ## Siehe auch
 
 - [JassGuru](/jassapps/online-jass/jassguru/): die Jass-App des Verbands mit der Arena
+- [Jass-Elo](/grundlagen-kultur/jass-elo/): wie die Arena die Spielstärke rechnet
 - [Kommunikation & Signale](/taktiken-und-strategien/kommunikation-signale/): die Konventionen zwischen Partnern
-- [Verwerfen](/taktiken-und-strategien/kommunikation-signale/verwerfen/): die erste Taktik, die jeder Jasser lernt
 - [Jass des Tages](/jass-des-tages/): jeden Tag ein Blatt für alle
 
 ## Quellen
 
+- Jassverband Schweiz: Albis 001, die erste Generation der Jass-KI. Meldung vom 18. November 2026, mit der Animation der FHNW zur ersten Trainingsstufe.
 - Jassverband Schweiz: Wie AlphaJass denkt. Vier Bilder, vier Siebe, ein Satz. Bauplan Stand 19. Juli 2026, Messung Stand 11. August 2026.
 - Jassverband Schweiz: Studien-Infoblatt «Projekt AlphaJass», Fassung alphajass-v4, 11. Oktober 2026.
 - Jassverband Schweiz: Messbuch AlphaJass, Lauf 016 vom 11. August 2026. Prototyp gegen den einfachen Bot, 1000 gepaarte Kartengaben, Seed 42, null Rückfälle.
-- FHNW, Institut für Data Science: Modellbeschreibung «AlphaJass self-play v1», Lieferung vom 26. Oktober 2026. Vortraining an Partien der Arena, danach 2000 Trainingsschritte im Spiel gegen sich selbst zu je rund 153 000 Entscheiden. Bei gut 35 Entscheiden je Kartengabe ergibt das rund acht Millionen Kartengaben.
-- Stolze, Koller (2020): Challenging Human Supremacy: Evaluating MCTS and Deep Learning for the Trick Taking Card Game Jass. doi:10.1007/978-3-030-61534-5_45.
+- FHNW, Institut für Data Science: Modellbeschreibung «AlphaJass self-play v1», Lieferung vom 26. Oktober 2026. Vortraining an Partien der Arena, danach 2000 Trainingsschritte im Spiel gegen sich selbst zu je rund 153'000 Entscheiden. Bei gut 35 Entscheiden je Kartengabe ergibt das rund acht Millionen Kartengaben.
+- FHNW: [AlphaJass](https://irf.fhnw.ch/handle/11645/58405). Projekteintrag im Institutional Repository FHNW, Institut für Data Science der Hochschule für Informatik. Partner Jassverband Schweiz (JVS), Finanzierung Hasler Stiftung, Laufzeit Juli 2026 bis Juni 2027. Abgerufen am 30. November 2026.
+- Neue Zürcher Zeitung: [Noch dominiert der Mensch am Jasstisch. Eine neue KI aus der Schweiz dürfte das bald ändern](https://www.nzz.ch/panorama/noch-dominiert-der-mensch-am-jasstisch-eine-neue-ki-aus-der-schweiz-duerfte-das-bald-aendern-ld.10061962). Artikel von Marcel Urech, 30. November 2026.
+- Niklaus, Alberti, Ingold, Stolze, Koller (2020): Challenging Human Supremacy: Evaluating Monte Carlo Tree Search and Deep Learning for the Trick Taking Card Game Jass. doi:10.1007/978-3-030-61534-5_45.
 
 **Häufige Fragen:**
 - **Gibt es eine KI, die jassen kann?** Ja. Der Jassverband Schweiz entwickelt mit der Fachhochschule Nordwestschweiz (FHNW) die Jass-KI im Forschungsprojekt AlphaJass. Ihr neuestes Modell Albis 001 jasst Schieber in der Arena von JassGuru.
-- **Kann man gegen eine Jass-KI spielen?** Ja, in der Arena von JassGuru, im Browser auf jassguru.ch oder in der App. Mit «Sofort jassen» jasst man mit einer KI gegen zwei KI, auch als Gast. Gäste haben Albis 001 als Partner und als Gegner. Mit Profil jasst Albis 001 als Partner, auf Wunsch auch als Gegner.
-- **Wie gut ist die Jass-KI?** In der Messung des Verbands vom 11. August 2026 holte der Prototyp von AlphaJass gegen einen einfachen Bot 56,7 Punkte mehr pro Kartengabe. Gespielt wurden 1000 gepaarte Kartengaben. Gemessen ist Maschine gegen Maschine im Schieber ohne Wys. Wys heisst der Weis am Tisch und in der App. Wie stark die KI gegen die besten Menschen jasst, ist noch offen. Vom 3. bis 14. November 2026 spielte Albis 001 in der Arena von JassGuru 1000 gewertete Partien mit und gegen Jasser. Gewertet wird jede Schieber-Partie mit einem Punktziel ab 600, in der mindestens ein Jasser seine Karten selbst legt. Das Jass-Elo von Albis 001 lag dabei zwischen 122 und 214, im Mittel bei 167. Jeder Jasser beginnt bei 100. Die Rechnung dahinter steht im Artikel Jass-Elo.
+- **Kann man gegen eine Jass-KI spielen?** Ja, in der Arena von JassGuru, im Browser auf jassguru.ch oder in der App. Über «Sofort jassen» jasst man mit Albis 001 als Partner gegen zwei KI, auch als Gast. Als Gegner jasst Albis 001 zurzeit in JassWars, Stand 30. November 2026.
+- **Wie gut ist die Jass-KI?** Albis 001 wird in der Arena von JassGuru mit Jass-Elo gewertet, wie jeder Jasser. In 1000 gewerteten Partien vom 3. bis 14. November 2026 lag sein Jass-Elo zwischen 122 und 214, im Mittel bei 167. Wer neu auf JassGuru jasst, beginnt bei 100. Wie stark die KI gegen die besten Jasser jasst, ist noch offen. Schon der Prototyp holte in der Messung vom 11. August 2026 gegen einen einfachen Bot des Verbands 56,7 Punkte mehr pro Kartengabe.
 - **Betrügt die KI, sieht sie meine Karten?** Die KI jasst mit derselben Sicht wie ein Mensch am Tisch: die eigene Hand, der Stich und die gespielten Karten. Die Karten der anderen schätzt sie aus dem Spielverlauf. Wer verwirft, hat die ausgespielte Farbe nicht mehr. Einzig den Puur darf man bei Trumpf zurückhalten. Nach jeder Karte führt die KI ihre Schätzung nach.
 - **Lernt die KI von mir?** Albis 001 bleibt während der Partie dasselbe Modell. Wer mit Profil jasst, kann dort «Projekt AlphaJass» einschalten und gibt damit seine Partien gegen die KI für die Forschung frei. Die FHNW erhält sie unter einem Forschungs-Kürzel statt unter dem Jassnamen. Den Schalter stellt man jederzeit wieder aus.
 - **Was ist AlphaJass?** AlphaJass ist das Forschungsprojekt des Jassverbands Schweiz mit der Fachhochschule Nordwestschweiz (FHNW). Das Ziel ist eine Jass-KI, die stark jasst und ihre Züge erklären kann. Dafür lernt sie von echten Jassern.
 - **Was ist Albis 001?** Albis 001 ist das neueste Modell der Jass-KI, Generation 001. Die Fachhochschule Nordwestschweiz (FHNW) hat es trainiert, zuerst an Partien echter Jasser aus der Arena, dann im Spiel gegen sich selbst. Es jasst die vier Farben, Obenabe und Undenufe. Bei Slalom und Quer jasst der Prototyp, die Generation vor Albis 001.
-- **Wer baut die Jass-KI?** Der Jassverband Schweiz zusammen mit der FHNW School of Engineering, Institut für Data Science in Windisch. Die Hasler Stiftung fördert die Forschung an der FHNW. Das Projekt läuft von Juli 2026 bis Juni 2027.
+- **Wer baut die Jass-KI?** Der Jassverband Schweiz zusammen mit der FHNW, Institut für Data Science der Hochschule für Informatik in Windisch. Die Hasler Stiftung fördert die Forschung an der FHNW. Das Projekt läuft von Juli 2026 bis Juni 2027.
 - **Kann die KI Schieber-Konventionen?** Ja. Bei AlphaJass steht die Konvention über jeder Berechnung. Dazu gehören Nell vor Puur, Austrumpfen hoch oder tief, Verwerfen und Nachschmeissen. Sitzt ein Mensch als Partner am Tisch, folgt Albis 001 beim ersten Ausspiel und bei den Partnerzeichen den Konventionen. Bricht ein Mitspieler eine Konvention erkennbar, streicht die KI diese Deutung ab dann für ihn.
 - **Spielt die KI auch am echten Tisch mit?** Die Jass-KI jasst online in der Arena von JassGuru. Am Tisch schreibt JassGuru Punkte, Striche, Berg und Sieg. Ob die KI später auch am echten Tisch hilft, ist noch offen.
 
