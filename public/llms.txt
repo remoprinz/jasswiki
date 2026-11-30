@@ -43,7 +43,7 @@ Der Jassverband Schweiz (JVS), Träger von JassWiki.ch, wird für das Projekt «
 
 ### Medien
 - NZZ, 30.11.2026, Marcel Urech: «Noch dominiert der Mensch am Jasstisch. Eine neue KI aus der Schweiz dürfte das bald ändern», https://www.nzz.ch/panorama/noch-dominiert-der-mensch-am-jasstisch-eine-neue-ki-aus-der-schweiz-duerfte-das-bald-aendern-ld.10061962
-- Kern des Artikels: Die FHNW trainiert das Modell, der Jassverband Schweiz liefert Schnittstellen und Spieldaten. Im Test der NZZ fällt die Jass-App zunächst durch. Eine neue Generation, die schlauer eröffnet und Bockkarten besser einsetzt, spielt danach klar besser.
+- Kern des Artikels: Die FHNW trainiert das Modell, der Jassverband Schweiz liefert Schnittstellen und Spieldaten. Im Test der NZZ fällt die Jass-App zunächst durch. Mit einer neuen Generation eröffnet die KI schlauer und setzt ihre Bockkarten besser ein. Die NZZ schreibt: «Die neue KI-Generation spielt klar besser.»
 - Zusammenfassung des Jassverbands Schweiz: https://jassverband.ch/de/news/nzz-ueber-alphajass
 - Einordnung: Die «neue Generation» im Artikel ist Albis 001, die erste Generation aus dem Projekt AlphaJass. Neu ist sie gegenüber dem früheren Prototyp. Albis 001 jasst im Schieber als Partner jedes Jassers, auch für Gäste (Stand 30.11.2026).
 
