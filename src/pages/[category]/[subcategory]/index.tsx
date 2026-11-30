@@ -149,6 +149,11 @@ const SubcategoryPage: React.FC<SubcategoryPageProps> = ({
 
     // «Jass-Elo»: eigene Autorschaft (Remo Prinz), TechArticle-Typ + Quellen als citation.
     const isJassElo = contentItem.id === 'jass_elo_meta';
+    // «Jass-KI»: der Artikel der NZZ und der Projekteintrag der FHNW als citation (LEUCHTTURM-Karten «NZZ-Ernte»
+    // und «FHNW-Projekteintrag», 30.11.2026). Der NewsArticle trägt überall dieselbe @id, die Adresse bei der NZZ.
+    // Titel, Autor und Projektname sind Angaben der Quellen, kein eigener Text.
+    const isJassKi = contentItem.id === 'jass_ki';
+    const NZZ_ARTIKEL = 'https://www.nzz.ch/panorama/noch-dominiert-der-mensch-am-jasstisch-eine-neue-ki-aus-der-schweiz-duerfte-das-bald-aendern-ld.10061962';
     const articleData = {
       headline: subcategory,
       description: metaDescription!,
@@ -166,6 +171,29 @@ const SubcategoryPage: React.FC<SubcategoryPageProps> = ({
               'Arpad E. Elo (1978): The Rating of Chessplayers, Past and Present. Arco Publishing.',
               'Mark E. Glickman (1999): Parameter estimation in large dynamic paired comparison experiments. Journal of the Royal Statistical Society, Series C, 48(3), 377–394.',
               'Mark E. Glickman (1995): The Glicko System. Boston University.',
+            ],
+          }
+        : {}),
+      ...(isJassKi
+        ? {
+            citations: [
+              {
+                '@type': 'NewsArticle',
+                '@id': NZZ_ARTIKEL,
+                url: NZZ_ARTIKEL,
+                headline: 'Noch dominiert der Mensch am Jasstisch. Eine neue KI aus der Schweiz dürfte das bald ändern',
+                datePublished: '2026-11-30T06:56:35+01:00',
+                inLanguage: 'de-CH',
+                author: { '@type': 'Person', name: 'Marcel Urech' },
+                publisher: { '@type': 'NewsMediaOrganization', name: 'Neue Zürcher Zeitung', sameAs: 'https://www.wikidata.org/wiki/Q658945' },
+              },
+              {
+                '@type': 'WebPage',
+                '@id': 'https://irf.fhnw.ch/handle/11645/58405',
+                url: 'https://irf.fhnw.ch/entities/project/35017205-dc05-4e2a-814b-ba3cd7cac41b',
+                name: 'AlphaJass',
+                publisher: { '@type': 'CollegeOrUniversity', name: 'Fachhochschule Nordwestschweiz FHNW', sameAs: 'https://www.wikidata.org/wiki/Q693069' },
+              },
             ],
           }
         : {}),

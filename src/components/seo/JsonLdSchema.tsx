@@ -14,7 +14,8 @@ interface ArticleData {
   datePublished: string;
   dateModified: string;
   articleType?: string;   // z.B. 'TechArticle'; Default 'Article'
-  citations?: string[];   // Quellenangaben als schema.org citation
+  // Quellenangaben als schema.org citation: ein Satz oder ein ganzer Knoten (etwa ein NewsArticle mit @id).
+  citations?: Array<string | Record<string, unknown>>;
 }
 
 interface JsonLdSchemaProps {
