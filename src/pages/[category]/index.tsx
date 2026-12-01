@@ -315,6 +315,14 @@ const CategoryPage: React.FC<CategoryPageProps> = ({ category, categorySlug, sub
             /arena/solo/. utm_medium=jassapps zeigt, ob der Weg wirkt. */}
         {categorySlug === 'jassapps' && <JassenKarte ort="jassapps" abstand="mt-[24px]" />}
 
+        {/* Unter der Karte die sachliche Übersicht «Welche Jass-App passt zu mir?» (rubriken.json nachKarte). Die
+            Eigenwerbung steht oben unter ihrer eigenen Frage «Wo kann ich online jassen?» (Remo 01.12.2026). */}
+        {rubrik.nachKarte && (
+          <div className="content-formatting text-black mt-[24px]" data-rubrik-nach-karte>
+            <InternalLinker text={rubrik.nachKarte} />
+          </div>
+        )}
+
         {/* /jassapps/: je App eine Karte, geordnet nach Unterrubrik */}
         {mitAppKarten && appGruppenListe && <JassAppKarten gruppen={appGruppenListe} />}
 

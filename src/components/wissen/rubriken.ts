@@ -17,6 +17,8 @@ export interface RubrikSeite {
   seoDescription?: string;
   h1?: string;
   einleitung?: string;
+  /** Text unter der Karte «Jetzt online jassen.» (allein /jassapps/, Remo 01.12.2026). */
+  nachKarte?: string;
   faqs?: RubrikFrage[];
 }
 
@@ -38,6 +40,7 @@ export function rubrikSeite(pfad: string): RubrikSeite {
   const roh = datei.seiten?.[pfad];
   if (!roh) return {};
   const einleitung = text(roh.einleitung);
+  const nachKarte = text(roh.nachKarte);
   const faqs = Array.isArray(roh.faqs)
     ? (roh.faqs as unknown[]).filter(
         (f): f is RubrikFrage =>
@@ -52,6 +55,7 @@ export function rubrikSeite(pfad: string): RubrikSeite {
   if (seoDescription) seite.seoDescription = seoDescription;
   if (h1) seite.h1 = h1;
   if (einleitung && !/^\s*ENTWURF/.test(einleitung)) seite.einleitung = einleitung;
+  if (nachKarte && !/^\s*ENTWURF/.test(nachKarte)) seite.nachKarte = nachKarte;
   if (faqs && faqs.length > 0) seite.faqs = faqs;
   return seite;
 }
