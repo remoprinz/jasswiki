@@ -13,6 +13,7 @@ import { InternalLinker } from '@/components/layout/InternalLinker';
 import { RubrikFragen } from '@/components/wissen/RubrikFragen';
 import { rubrikSeite } from '@/components/wissen/rubriken';
 import { JassAppKarten, type AppGruppe } from '@/components/wissen/JassAppKarten';
+import { JassenKarte } from '@/components/wissen/JassenKarte';
 import { GliederungsBloecke, LeserFrage, gliederungsSeite, zahlZeile, type GSeite } from '@/components/wissen/GliederungsSeite';
 import { gliederungsSeiten, stelleVon } from '@/lib/gliederung';
 import { adressSegmente } from '@/lib/url-utils';
@@ -308,6 +309,11 @@ const CategoryPage: React.FC<CategoryPageProps> = ({ category, categorySlug, sub
             <InternalLinker text={rubrik.einleitung} />
           </div>
         )}
+
+        {/* /jassapps/: DIE KARTE «JETZT ONLINE JASSEN.» IM ERSTEN BILDSCHIRM (Remo 01.12.2026: «wer danach sucht
+            und hier landet, soll mit uns jassen»). Dasselbe Bauteil wie am Artikelende, Knopf «Jass starten» auf
+            /arena/solo/. utm_medium=jassapps zeigt, ob der Weg wirkt. */}
+        {categorySlug === 'jassapps' && <JassenKarte ort="jassapps" abstand="mt-[24px]" />}
 
         {/* /jassapps/: je App eine Karte, geordnet nach Unterrubrik */}
         {mitAppKarten && appGruppenListe && <JassAppKarten gruppen={appGruppenListe} />}
