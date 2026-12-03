@@ -90,3 +90,11 @@ Grundlage: Glossar der App (`abnahme/glossar-i18n.md`). Die App-Zeile «Nachschm
 | übergeben (Slalom) | passer la main | cedere la mano | Vorschlag | IT «passare» ist durch Schieben besetzt |
 | Verwerfen beim Slalom | Défausse au Slalom | Scarto nello Slalom | gesetzt | App |
 | Farbzwang | l'obligation de fournir la couleur | l'obbligo di rispondere al seme | Vorschlag | |
+
+## Liga (angelegt 03.12.26, Lesung oj_liga_text, POLIER bestätigt)
+
+| DE | FR | IT | Status | Quelle, Begründung |
+|---|---|---|---|---|
+| Stufe (der Liga) | niveau | livello | gesetzt | POLIER 03.12.26 |
+| Nationalliga Under / Nationalliga Puur | Nationalliga Under / Nationalliga Puur | Nationalliga Under / Nationalliga Puur | gesetzt | Eigennamen, bleiben in FR und IT (Remo 07.11.26) |
+| Puur als Liganame | Puur | Puur | gesetzt | Liganame, nie «bour». «bour» gilt nur für die Trumpfkarte |
