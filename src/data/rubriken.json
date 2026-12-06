@@ -33,16 +33,16 @@
         },
         {
           "question": "Gibt es Jass-Apps ohne Konto?",
-          "answer": "Ja. Auf JassGuru jasst man als Gast sofort. Auch wyys.ch und die App Jass von Sensetrails laufen nach eigenen Angaben ohne Konto."
+          "answer": "Ja. Auf JassGuru jasst man als Gast sofort. Auch wyys.ch, jassstube.ch und die App Jass von Sensetrails laufen nach eigenen Angaben ohne Konto."
         }
       ],
-      "nachKarte": "## Welche Jass-App passt zu mir?\n\n- **Online jassen mit Freunden oder an offenen Tischen:** [JassGuru](https://jassguru.ch/?utm_source=jasswiki-ch&utm_medium=jassapps-liste), JassPro (siehe Begriff \"jassapps_jasspro\"), «SwissJass+» (siehe Begriff \"jassapps_swissjass\") und «Jass.ch» (siehe Begriff \"jassapps_jassch\") von Swisslos. Im Browser jasst man auch auf wyys.ch und jassli.ch. Alle Angebote stehen unter [Online-Jass](/jassapps/online-jass/).\n- **Gegen den Computer üben:** JassGuru mit der Jass-KI (siehe Begriff \"jass_ki\") Albis 001, dazu Jass.ch, SwissJass+ und JassPro.\n- **Am Tisch die Punkte schreiben:** die Jasstafel von JassGuru und mehrere Apps mit dem Namen «Jasstafel» (siehe Begriff \"jassapps_jasstafel\")."
+      "nachKarte": "## Welche Jass-App passt zu mir?\n\n- **Online jassen mit Freunden oder an offenen Tischen:** [JassGuru](https://jassguru.ch/?utm_source=jasswiki-ch&utm_medium=jassapps-liste), JassPro (siehe Begriff \"jassapps_jasspro\"), «SwissJass+» (siehe Begriff \"jassapps_swissjass\") und «Jass.ch» (siehe Begriff \"jassapps_jassch\") von Swisslos. Im Browser jasst man auch auf wyys.ch und jassli.ch. Alle Angebote stehen unter [Online-Jass](/jassapps/online-jass/).\n- **Gegen den Computer üben:** JassGuru mit der Jass-KI (siehe Begriff \"jass_ki\") Albis 001, dazu Jass.ch, SwissJass+ und JassPro. Im Browser übt man Schieber und Coiffeur auch auf jassstube.ch.\n- **Am Tisch die Punkte schreiben:** die Jasstafel von JassGuru und mehrere Apps mit dem Namen «Jasstafel» (siehe Begriff \"jassapps_jasstafel\")."
     },
     "jassapps/online-jass": {
       "h1": "Online-Jass",
       "seoTitle": "Online-Jass: alle Wege, im Netz zu jassen | Jass-Wiki",
       "seoDescription": "Wo man online jassen kann: die Angebote im Überblick, sachlich beschrieben vom Jassverband Schweiz. Mit Freunden, gegen den Computer und als Gast.",
-      "einleitung": "Online jassen kann man im Browser und in Apps: mit Freunden, an offenen Tischen und gegen den Computer. Der Jassverband Schweiz nennt hier die Angebote und was sie nach eigenen Angaben bieten. Stand: November 2026.\n\nDie App des Verbands ist JassGuru (siehe Begriff \"jassapps_jassguru\"). Dort jasst man Schieber online, auch als Gast, mit der Jass-KI (siehe Begriff \"jass_ki\") Albis 001 als Partner und als Gegner. Alle Wege zeigt die Seite [Online jassen](https://jassguru.ch/online-jassen/?utm_source=jasswiki-ch&utm_medium=artikel) auf jassguru.ch.\n\n## Angebote im Überblick\n\n| Angebot | Wo | Jassarten | Mit wem |\n|---|---|---|---|\n| JassGuru | Browser, iPhone, Android | Schieber | Jassfreunde am privaten Tisch, offene Tische, Jass-KI Albis 001 |\n| «Jass.ch» (siehe Begriff \"jassapps_jassch\") von Swisslos | iPhone, iPad, Browser | Differenzler, Schieber, Coiffeur | Computer in der App, Menschen auf der Website |\n| «SwissJass+» (siehe Begriff \"jassapps_swissjass\") | iPhone, iPad, Android | Schieber, Coiffeur, Differenzler | Computer, Mitspieler über WLAN und Bluetooth, online |\n| JassPro (siehe Begriff \"jassapps_jasspro\") | iPhone, iPad, Android, Browser | Einfach, Schaufel doppelt, Obenabe/Undenufe, Slalom | Freunde, andere Spieler, virtuelle Gegner |\n| wyys.ch | Browser | Schieber, Coiffeur, Differenzler, Molotow | Bots oder Freunde per Code, mit einem Namen statt eines Kontos |\n| jassli.ch | Browser | Schieber | Bots oder Freunde |\n| jassfreunde.ch | Website | Schieber, Differenzler, Guggitaler | Mitspieler online |\n| jasse.ch | Browser | Schieber, Molotow | Computerspieler, auch als Gast |\n| Jass von Sensetrails | iPhone, iPad, Android | Schieber, Pomme | Drei virtuelle Gegner, läuft ohne Internet und ohne Konto |\n| Jassen Online von DonkeyCat | iPhone, Android | Schieber | Freunde, Computer, online |\n\nDie Angaben stammen von den Anbietern und aus den App Stores.",
+      "einleitung": "Online jassen kann man im Browser und in Apps: mit Freunden, an offenen Tischen und gegen den Computer. Der Jassverband Schweiz nennt hier die Angebote und was sie nach eigenen Angaben bieten. Stand: November 2026.\n\nDie App des Verbands ist JassGuru (siehe Begriff \"jassapps_jassguru\"). Dort jasst man Schieber online, auch als Gast, mit der Jass-KI (siehe Begriff \"jass_ki\") Albis 001 als Partner und als Gegner. Alle Wege zeigt die Seite [Online jassen](https://jassguru.ch/online-jassen/?utm_source=jasswiki-ch&utm_medium=artikel) auf jassguru.ch.\n\n## Angebote im Überblick\n\n| Angebot | Wo | Jassarten | Mit wem |\n|---|---|---|---|\n| JassGuru | Browser, iPhone, Android | Schieber | Jassfreunde am privaten Tisch, offene Tische, Jass-KI Albis 001 |\n| «Jass.ch» (siehe Begriff \"jassapps_jassch\") von Swisslos | iPhone, iPad, Browser | Differenzler, Schieber, Coiffeur | Computer in der App, Menschen auf der Website |\n| «SwissJass+» (siehe Begriff \"jassapps_swissjass\") | iPhone, iPad, Android | Schieber, Coiffeur, Differenzler | Computer, Mitspieler über WLAN und Bluetooth, online |\n| JassPro (siehe Begriff \"jassapps_jasspro\") | iPhone, iPad, Android, Browser | Einfach, Schaufel doppelt, Obenabe/Undenufe, Slalom | Freunde, andere Spieler, virtuelle Gegner |\n| wyys.ch | Browser | Schieber, Coiffeur, Differenzler, Molotow | Bots oder Freunde per Code, mit einem Namen statt eines Kontos |\n| jassli.ch | Browser | Schieber | Bots oder Freunde |\n| jassstube.ch | Browser | Schieber, Coiffeur | Drei Computergegner, ohne Konto |\n| jassfreunde.ch | Website | Schieber, Differenzler, Guggitaler | Mitspieler online |\n| jasse.ch | Browser | Schieber, Molotow | Computerspieler, auch als Gast |\n| Jass von Sensetrails | iPhone, iPad, Android | Schieber, Pomme | Drei virtuelle Gegner, läuft ohne Internet und ohne Konto |\n| Jassen Online von DonkeyCat | iPhone, Android | Schieber | Freunde, Computer, online |\n\nDie Angaben stammen von den Anbietern und aus den App Stores.",
       "faqs": [
         {
           "question": "Wo kann man online jassen?",
@@ -54,7 +54,7 @@
         },
         {
           "question": "Kann man gegen den Computer jassen?",
-          "answer": "Ja. Auf JassGuru jasst man mit und gegen Albis 001, die Jass-KI des Jassverbands Schweiz. Auch Jass.ch, SwissJass+ und JassPro bieten Partien gegen Computer-Gegner."
+          "answer": "Ja. Auf JassGuru jasst man mit und gegen Albis 001, die Jass-KI des Jassverbands Schweiz. Auch Jass.ch, SwissJass+, JassPro und jassstube.ch bieten Partien gegen Computergegner."
         },
         {
           "question": "Kann man online mit Freunden jassen?",
@@ -66,7 +66,7 @@
         },
         {
           "question": "Wo kann man Coiffeur online spielen?",
-          "answer": "Coiffeur bieten nach eigenen Angaben Jass.ch von Swisslos, SwissJass+ und wyys.ch an."
+          "answer": "Coiffeur bieten nach eigenen Angaben Jass.ch von Swisslos, SwissJass+, wyys.ch und jassstube.ch an."
         }
       ]
     },
