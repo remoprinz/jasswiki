@@ -11767,5 +11767,63 @@
       "jassapps_jassguru",
       "history_social_significance"
     ]
+  },
+  "jassapps_jassstube": {
+    "id": "jassapps_jassstube",
+    "text": "Die Jassstube ist eine Website zum Jassen. Man jasst Schieber und Coiffeur im Browser gegen drei Computergegner. Konto und Installation entfallen. Stand: Dezember 2026.\n\n## Jassarten\n\nDer Schieber kennt Wys, Stöck und Matsch, Multiplikatoren je Farbe und den Slalom. Der Coiffeur hat eine Tafel mit 8 oder 10 Spielarten. Gespielt wird mit Deutschschweizer oder französischen Karten, wahlweise mit den Originalkarten von AG Müller.\n\n## Funktionen\n\n- Drei Computergegner, die vor jedem Zug mögliche Kartenverteilungen durchspielen\n- «Partie exportieren»: Wer einen fragwürdigen Zug sieht, schickt die Partie an den Entwickler\n- Läuft auf Computer, Laptop und Tablet\n\nLaut Fahrplan folgen der Differenzler, Jassen zu viert mit Freunden und Apps.\n\n## Auf einen Blick\n\n| Merkmal | Angabe |\n|---|---|\n| Plattformen | Browser |\n| Jassarten | Schieber, Coiffeur |\n| Gegner | Drei Computergegner |\n| Konto | entfällt |\n| Adresse | jassstube.ch |\n\nAlle Angebote zum Online-Jassen stehen in der Übersicht [Online-Jass](/jassapps/online-jass/).",
+    "metadata": {
+      "id": "jassapps_jassstube_meta",
+      "category": {
+        "main": "Jassapps",
+        "sub": "Online-Jass",
+        "topic": "Jassstube"
+      },
+      "adresse": "/jassapps/online-jass/jassstube/",
+      "keywords": [
+        "jassstube",
+        "online-jass",
+        "browser",
+        "computergegner",
+        "schieber",
+        "coiffeur"
+      ],
+      "situations": [
+        "LEARNING"
+      ],
+      "importance": 0.6,
+      "difficulty": 1,
+      "taxonomy_tier": 3,
+      "datePublished": "2026-12-06",
+      "dateModified": "2026-12-06",
+      "seoTitle": "Jassstube: Schieber und Coiffeur im Browser | Jass-Wiki",
+      "seoDescription": "Die Jassstube im Browser: Schieber und Coiffeur gegen drei Computergegner, mit Deutschschweizer oder französischen Karten.",
+      "app": {
+        "name": "Jassstube",
+        "plattformen": [
+          "Browser"
+        ],
+        "zweck": "Schieber und Coiffeur im Browser gegen drei Computergegner",
+        "url": "https://jassstube.ch/"
+      }
+    },
+    "faqs": [
+      {
+        "question": "Was ist die Jassstube?",
+        "answer": "Eine Website zum Jassen im Browser. Man jasst Schieber und Coiffeur gegen drei Computergegner."
+      },
+      {
+        "question": "Braucht man für die Jassstube ein Konto?",
+        "answer": "Nein. Die Jassstube läuft direkt im Browser, Konto und Installation entfallen."
+      },
+      {
+        "question": "Mit welchen Karten jasst man in der Jassstube?",
+        "answer": "Mit Deutschschweizer oder französischen Karten, wahlweise mit den Originalkarten von AG Müller."
+      }
+    ],
+    "see_also": [
+      "jassapps_jassguru",
+      "jass_ki",
+      "jassapps_jasspro"
+    ]
   }
 }
