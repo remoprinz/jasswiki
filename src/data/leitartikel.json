@@ -1,7 +1,7 @@
 {
   "_zweck": "Leitartikel mit Schlusssatz zu den Jassfreunden und je einem fest gewählten Jass des Tages (Karte LEUCHTTURM P2, Remos Entscheid 25.10.2026). Redaktion: SCHIRI. jdt = null heisst: kein Blatt trifft das Thema, der Artikel bleibt ohne Video. Den Video-Baustein baut KELLE (JdtVideo), er liest jdt.datum und jdt.satz von hier.",
   "_stand": "2026-11-22",
-  "tuer": "https://jassguru.ch/online-jassen/?utm_source=jasswiki-ch",
+  "tuer": "https://jassguru.ch/online-jassen/",
   "artikel": {
     "schieber_hub": {
       "pfad": "/schieber/",

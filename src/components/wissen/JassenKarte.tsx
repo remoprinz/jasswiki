@@ -5,7 +5,7 @@ import leitartikel from '@/data/leitartikel.json';
 // Die Sätze stammen wörtlich von jassguru.ch (Startseite und /online-jassen,
 // beide von FEILE gefeilt und live), damit Wiki und Tafel dasselbe sagen.
 // Design: die grüne Karte der Startseite («Hast du eine spezifische Frage?»),
-// kein neues Bauteil. utm_medium sagt, welcher Weg wirkt.
+// kein neues Bauteil. Die Links führen seit 06.12.2026 ohne UTM-Anhängsel auf jassguru.ch.
 //
 // FR/IT: jasswiki ist heute einsprachig. Sobald Sprachen kommen, übersetzt
 // DOLMETSCHER die drei Sätze (Platzhalter DE).
@@ -18,8 +18,7 @@ const JASSGURU = 'https://jassguru.ch';
 // Wer gerade eine Regel gelesen hat, entscheidet in einer Sekunde.
 export const KARTE_TITEL = 'Jetzt online jassen.';
 
-export const jassguruLink = (pfad: string, ort: string): string =>
-  `${JASSGURU}${pfad}?utm_source=jasswiki-ch&utm_medium=${ort}`;
+export const jassguruLink = (pfad: string): string => `${JASSGURU}${pfad}`;
 
 // Die Jass-Apps sind ein neutrales Verzeichnis: dort steht keine Karte.
 const OHNE_KARTE = new Set(['jassapps']);
@@ -28,6 +27,7 @@ interface Props {
   /** Eintrags-Key; Leitartikel tragen schon den Jassfreunde-Satz. */
   schluessel?: string;
   kategorie?: string;
+  /** Stelle der Karte. Bis 06.12.2026 trug der Link sie als UTM-Anhängsel. */
   ort: string;
   abstand?: string;
   /** Wortlaut und Ziel aus src/data/tueren.json (Karte als Tür nach dem Einstieg). */
@@ -76,7 +76,7 @@ export const JassenZeile: React.FC<{ schluessel: string; kategorie: string }> = 
   if (!satz) return null;
   return (
     <div className="not-prose mt-[4px]" data-jassen-zeile>
-      <a href={jassguruLink('/arena/', 'zeile')} className="jw-jassen-zeile">
+      <a href={jassguruLink('/arena/')} className="jw-jassen-zeile">
         <span aria-hidden className="jw-jassen-zeile-punkt" />
         {satz} ↗
       </a>
@@ -84,7 +84,7 @@ export const JassenZeile: React.FC<{ schluessel: string; kategorie: string }> = 
   );
 };
 
-export const JassenKarte: React.FC<Props> = ({ schluessel, kategorie, ort, abstand = 'mt-[32px]', titel = KARTE_TITEL, knopf = 'Jass starten', pfad = '/arena/solo/' }) => {
+export const JassenKarte: React.FC<Props> = ({ schluessel, kategorie, abstand = 'mt-[32px]', titel = KARTE_TITEL, knopf = 'Jass starten', pfad = '/arena/solo/' }) => {
   // Ausnahme: der Artikel über JassGuru selbst endet mit dem Weg an den Tisch.
   if (kategorie && OHNE_KARTE.has(kategorie) && schluessel !== 'jassapps_jassguru') return null;
   const daten = leitartikel as { artikel: Record<string, unknown> };
@@ -112,7 +112,7 @@ export const JassenKarte: React.FC<Props> = ({ schluessel, kategorie, ort, absta
         {titel}
       </p>
       <a
-        href={jassguruLink(pfad, ort)}
+        href={jassguruLink(pfad)}
         className="inline-flex items-center justify-center px-[20px] py-[8px] bg-[#ff0101] !text-white !no-underline rounded-[999px] hover:brightness-110 transition-all font-inter font-bold text-[15px] sm:text-[16px] text-center"
       >
         {knopf}

@@ -156,7 +156,7 @@ export const LexikonLayout: React.FC<LexikonLayoutProps> = ({ children, breadcru
               (WELLE 07.11.2026). */}
           <div className="jw-menue-online">
             <a
-              href="https://jassguru.ch/arena/?utm_source=jasswiki-ch&utm_medium=menue"
+              href="https://jassguru.ch/arena/"
               className="jw-jassen-zeile"
             >
               Online jassen ↗

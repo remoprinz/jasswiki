@@ -4,7 +4,7 @@ description: "Die wichtigsten Grundlagen zum Jassen in 5 Minuten lernen"
 module_type: "knowledge_fragment"
 parent: "https://jasswiki.ch/llms.txt"
 entries_count: 6
-last_updated: 2026-11-30
+last_updated: 2026-12-06
 format: "markdown"
 encoding: "utf-8"
 ---
@@ -389,7 +389,7 @@ Beim Schieber spielen zwei Teams gegeneinander, die Partner sitzen sich gegenüb
 ## Üben
 
 - **Jass des Tages:** Jeden Tag liegt auf jassguru.ch ein Blatt mit neun Karten und einem Ziel. Um 19 Uhr löst ein Jasscoach das Blatt im Video. Mehr dazu auf der Seite [Jass des Tages](/jass-des-tages/).
-- **Online jassen:** In der Arena von JassGuru jasst man Schieber mit der Jass-KI Albis 001 als Partner und als Gegner, auch als Gast. Alle Wege zeigt die Seite [Online jassen](https://jassguru.ch/online-jassen/?utm_source=jasswiki-ch&utm_medium=artikel) auf jassguru.ch.
+- **Online jassen:** In der Arena von JassGuru jasst man Schieber mit der Jass-KI Albis 001 als Partner und als Gegner, auch als Gast. Alle Wege zeigt die Seite [Online jassen](https://jassguru.ch/online-jassen/) auf jassguru.ch.
 
 ## Wie es weitergeht
 

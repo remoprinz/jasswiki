@@ -84,6 +84,15 @@ const ThemenWahl: React.FC<{ aktiv: boolean; thema: string; pfad: string }> = ({
   );
 };
 
+/** Der Weg an den Tisch: ein Knopf, ein Ziel, im Kopf Desktop und im Kopf Telefon. */
+const ONLINE_JASSEN = 'https://jassguru.ch/online-jassen/';
+
+const KnopfOnline: React.FC = () => (
+  <a href={ONLINE_JASSEN} target="_blank" rel="noopener noreferrer" className="jw-kopf-online">
+    Online jassen ↗
+  </a>
+);
+
 /** Kopf Desktop, Figma 2280:1955 und Varianten: 72 hoch, Inhalt 1200 ab x 120. */
 export const KopfDesktop: React.FC = () => {
   const router = useRouter();
@@ -114,14 +123,17 @@ export const KopfDesktop: React.FC = () => {
       <div className="jw-kopf-suche">
         <SearchBar variante="kopf" />
       </div>
-      <a href="https://jassguru.ch/online-jassen/?utm_source=jasswiki-ch&utm_medium=kopf" target="_blank" rel="noopener noreferrer" className="jw-kopf-online">
-        Online jassen ↗
-      </a>
+      <KnopfOnline />
     </header>
   );
 };
 
-/** Kopf Telefon, Figma 2299:3341: Zeile 60 mit Knöpfen 44, darunter Suche 44. */
+/** Kopf Telefon, Figma 2299:3341: Zeile 60 mit Knöpfen 44, darunter Suche 44.
+ *  Seit 06.12.2026 trägt er den Knopf «Online jassen ↗» (Remo: am Handy fehlte
+ *  der Weg zu JassGuru). Unter 480 steht er in eigener Zeile unter der Suche:
+ *  Die Logo-Zeile fasst ihn bei 360 neben Lupe und Menü nicht, frei sind 74, der
+ *  Knopf misst 144. Ab 480 steht er in der Logo-Zeile. Welcher der beiden zeigt,
+ *  entscheidet globals.css (.jw-kopf-telefon-online). */
 export const KopfTelefon = React.forwardRef<
   HTMLButtonElement,
   { menueOffen: boolean; onMenue: () => void }
@@ -132,6 +144,7 @@ export const KopfTelefon = React.forwardRef<
       <div className="jw-kopf jw-kopf-zeile">
         <JassWikiMarke />
         <div className="jw-kopf-platz" />
+        <KnopfOnline />
         <button
           type="button"
           className="jw-kopf-knopf"
@@ -153,6 +166,9 @@ export const KopfTelefon = React.forwardRef<
       </div>
       <div className="jw-kopf-telefon-suche">
         <SearchBar variante="telefon" eingabeRef={suchfeld} />
+      </div>
+      <div className="jw-kopf jw-kopf-telefon-online">
+        <KnopfOnline />
       </div>
     </header>
   );

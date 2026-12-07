@@ -601,6 +601,46 @@ body.lexikon-page div[id="__next"] {
   background: #0b5420;
   color: #ffffff;
 }
+/* Telefon: derselbe Knopf in eigener Zeile unter der Suche, über die ganze Breite
+   (06.12.2026). Sichtbar 36 hoch wie am Desktop, die Tippfläche misst 44. Ab 480
+   fasst ihn die Logo-Zeile vor Lupe und Menü, die eigene Zeile entfällt dort. */
+.jw-kopf-telefon-online {
+  padding: 10px 16px 0;
+}
+.jw-kopf-zeile .jw-kopf-online {
+  display: none;
+  margin-right: 8px;
+}
+@media (min-width: 480px) {
+  .jw-kopf-zeile .jw-kopf-online {
+    display: inline-flex;
+  }
+  .jw-kopf-telefon-online {
+    display: none;
+  }
+}
+.jw-kopf-telefon-online .jw-kopf-online {
+  position: relative;
+  flex: 1 1 auto;
+  width: auto;
+}
+.jw-kopf-telefon-online .jw-kopf-online::after {
+  content: '';
+  position: absolute;
+  inset: -5.5px 0;
+}
+/* Ohne Maus bliebe der Knopf nach dem Antippen gefüllt stehen: dort füllt er allein
+   während des Tippens. */
+@media (hover: none) {
+  .jw-kopf-telefon .jw-kopf-online:hover {
+    background: transparent;
+    color: #0b5420;
+  }
+  .jw-kopf-telefon .jw-kopf-online:active {
+    background: #0b5420;
+    color: #ffffff;
+  }
+}
 /* Zeile unter dem Artikeltitel und oben im Telefon-Menü (WELLE 07.11.2026):
    dieselbe Sprache wie der Kopf-Knopf «Online jassen ↗», gefüllt, damit sie im
    ersten Bildschirm als Weg auffällt. */

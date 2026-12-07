@@ -312,7 +312,7 @@ const CategoryPage: React.FC<CategoryPageProps> = ({ category, categorySlug, sub
 
         {/* /jassapps/: DIE KARTE «JETZT ONLINE JASSEN.» IM ERSTEN BILDSCHIRM (Remo 01.12.2026: «wer danach sucht
             und hier landet, soll mit uns jassen»). Dasselbe Bauteil wie am Artikelende, Knopf «Jass starten» auf
-            /arena/solo/. utm_medium=jassapps zeigt, ob der Weg wirkt. */}
+            /arena/solo/. */}
         {categorySlug === 'jassapps' && <JassenKarte ort="jassapps" abstand="mt-[24px]" />}
 
         {/* Unter der Karte die sachliche Übersicht «Welche Jass-App passt zu mir?» (rubriken.json nachKarte). Die

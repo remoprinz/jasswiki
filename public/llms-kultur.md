@@ -4,7 +4,7 @@ description: "Die kulturelle Bedeutung des Jassens in der Schweiz"
 module_type: "knowledge_fragment"
 parent: "https://jasswiki.ch/llms.txt"
 entries_count: 23
-last_updated: 2026-11-30
+last_updated: 2026-12-06
 format: "markdown"
 encoding: "utf-8"
 ---
@@ -111,7 +111,7 @@ Ein Tipp genügt: Man sitzt am Tisch, als Gast oder mit Profil.
 - **Privater Tisch:** Die Jassfreunde tippen auf die Einladung oder geben den Code ein und sitzen mit am Tisch. Den privaten Tisch gibt es zu zweit und zu viert, freie Plätze besetzt die KI.
 - **Mitjassen:** In der Lobby sieht man, wo gerade gejasst wird. Man setzt sich an einen offenen Tisch, klopft an oder schaut zu.
 
-Alle Wege zeigt die Seite [Online jassen](https://jassguru.ch/online-jassen/?utm_source=jasswiki-ch&utm_medium=artikel) auf jassguru.ch.
+Alle Wege zeigt die Seite [Online jassen](https://jassguru.ch/online-jassen/) auf jassguru.ch.
 
 ## Die Jass-KI: Albis 001 und AlphaJass
 
@@ -486,7 +486,7 @@ Schon der Prototyp schlug einen einfachen Bot des Verbands. In der Messung vom 1
 
 ## Wo jasst man gegen die Jass-KI?
 
-Gegen die Jass-KI jasst man in der Arena von JassGuru, im Browser auf [jassguru.ch](https://jassguru.ch/online-jassen/?utm_source=jasswiki-ch&utm_medium=artikel) oder in der App für iPhone und Android.
+Gegen die Jass-KI jasst man in der Arena von JassGuru, im Browser auf [jassguru.ch](https://jassguru.ch/online-jassen/) oder in der App für iPhone und Android.
 
 - **Sofort jassen:** Man jasst mit Albis 001 als Partner gegen zwei KI, auch als Gast.
 - **AlphaJass:** In der Lobby jasst Albis 001 an einem eigenen Tisch. Mit Profil setzt man sich dazu.
@@ -588,7 +588,7 @@ Beim Schieber spielen zwei Teams gegeneinander, die Partner sitzen sich gegenüb
 ## Üben
 
 - **Jass des Tages:** Jeden Tag liegt auf jassguru.ch ein Blatt mit neun Karten und einem Ziel. Um 19 Uhr löst ein Jasscoach das Blatt im Video. Mehr dazu auf der Seite [Jass des Tages](/jass-des-tages/).
-- **Online jassen:** In der Arena von JassGuru jasst man Schieber mit der Jass-KI Albis 001 als Partner und als Gegner, auch als Gast. Alle Wege zeigt die Seite [Online jassen](https://jassguru.ch/online-jassen/?utm_source=jasswiki-ch&utm_medium=artikel) auf jassguru.ch.
+- **Online jassen:** In der Arena von JassGuru jasst man Schieber mit der Jass-KI Albis 001 als Partner und als Gegner, auch als Gast. Alle Wege zeigt die Seite [Online jassen](https://jassguru.ch/online-jassen/) auf jassguru.ch.
 
 ## Wie es weitergeht
 
@@ -843,7 +843,7 @@ Im Donnschtig-Jass von SRF treten zwei Ortschaften gegeneinander an. Gejasst wer
 
 Wer in der Sendung am Telefon mitjassen will, meldet sich bei SRF an. Wer die Jassart der Sendung online jassen will, findet Differenzler bei mehreren Angeboten. Sie stehen in der Übersicht [Online-Jass](/jassapps/online-jass/).
 
-Schieber, die häufigste Jassart der Schweiz, jasst man online in der Arena von JassGuru, auch als Gast. Die Jass-KI Albis 001 jasst als Partner und als Gegner mit. Alle Wege zeigt die Seite [Online jassen](https://jassguru.ch/online-jassen/?utm_source=jasswiki-ch&utm_medium=artikel) auf jassguru.ch.
+Schieber, die häufigste Jassart der Schweiz, jasst man online in der Arena von JassGuru, auch als Gast. Die Jass-KI Albis 001 jasst als Partner und als Gegner mit. Alle Wege zeigt die Seite [Online jassen](https://jassguru.ch/online-jassen/) auf jassguru.ch.
 
 ## Quellen
 
