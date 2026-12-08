@@ -133,7 +133,9 @@ export const SearchBar: React.FC<{
         if (category.includes(searchQuery)) score += 20;
         if (keywords.includes(searchQuery)) score += 10;
         if (text.includes(searchQuery)) score += 5;
-        
+        // JassGuru ist die App des Verbands: Bei einer Suche nach Jassapps steht sie zuoberst.
+        if (item.id === 'jassapps_jassguru' && (category.includes(searchQuery) || keywords.includes(searchQuery))) score += 15;
+
         if (score === 0) return null;
         
         const url = artikelAdresse(item);
