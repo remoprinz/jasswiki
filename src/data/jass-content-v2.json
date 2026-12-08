@@ -11888,19 +11888,20 @@
   },
   "jassapps_jass_fuer_windows": {
     "id": "jassapps_jass_fuer_windows",
-    "text": "Jass für Windows ist eine App für Windows 11. Man jasst Schieber und Coiffeur mit einer Computerspielerin als Partnerin und zwei Computergegnern. Das Deutschschweizer Kartenblatt ist handgemalt. Die App richtet sich an Jasserinnen und Jasser, die die Regeln schon kennen. Stand: Dezember 2026.\n\n## Jassarten\n\nDer Schieber kennt die vier Trümpfe, Obenabe und Undenufe, wahlweise auch Guschti (siehe Begriff \"expressions_guschti\"), Slalom (siehe Begriff \"expressions_slalom\") und Misère (siehe Begriff \"expressions_misere\"). Das Punkteziel liegt zwischen 500 und 3000 Punkten. Dazu kommt der Coiffeur (siehe Begriff \"variants_family_coiffeur_schieber\").\n\n## Funktionen\n\n- Beim Verwerfen wählt man zwischen dem klassischen Verwerfen und dem Querverwerfen (siehe Begriff \"schieber_taktiken_querverwerfen\")\n- Einen fragwürdigen Spielzug meldet man direkt an den Entwickler\n- Die App gibt es auch auf Französisch und Englisch\n\n## Tischjass im Browser\n\nAuf jass-app.ch läuft auch Tischjass im Browser, auf dem Computer und auf dem Handy. Das Angebot ist kostenlos, die Anmeldung entfällt. Tischjass ist eine Variante für zwei. Man spielt gegen die Computergegnerin Olga. Wer das höchste Gebot abgibt, bestimmt den Trumpf und versucht, die gebotene Punktzahl zu erreichen.\n\n## Auf einen Blick\n\n| Merkmal | Angabe |\n|---|---|\n| Plattformen | Windows 11, Microsoft Store |\n| Jassarten | Schieber, Coiffeur |\n| Mitspieler | Eine Computerspielerin als Partnerin, zwei Computergegner |\n| Karten | Handgemaltes Deutschschweizer Blatt |\n| Adresse | jass-app.ch |\n\nAlle Angebote zum Online-Jassen stehen in der Übersicht [Online-Jass](/jassapps/online-jass/).",
+    "text": "jass-app.ch ist eine Jass-App für Windows 11. Man jasst Schieber und Coiffeur mit einer Computerspielerin als Partnerin und zwei Computergegnern. Das Deutschschweizer Kartenblatt ist handgemalt. Die App richtet sich an Jasserinnen und Jasser, die die Regeln schon kennen. Stand: Dezember 2026.\n\n## Jassarten\n\nDer Schieber kennt die vier Trümpfe, Obenabe und Undenufe, wahlweise auch Guschti (siehe Begriff \"expressions_guschti\"), Slalom (siehe Begriff \"expressions_slalom\") und Misère (siehe Begriff \"expressions_misere\"). Das Punkteziel liegt zwischen 500 und 3000 Punkten. Dazu kommt der Coiffeur (siehe Begriff \"variants_family_coiffeur_schieber\").\n\n## Funktionen\n\n- Beim Verwerfen wählt man zwischen dem klassischen Verwerfen und dem Querverwerfen (siehe Begriff \"schieber_taktiken_querverwerfen\")\n- Einen fragwürdigen Spielzug meldet man direkt an den Entwickler\n- Die App gibt es auch auf Französisch und Englisch\n\n## Tischjass im Browser\n\nAuf der Website jass-app.ch läuft auch Tischjass im Browser, auf dem Computer und auf dem Handy. Das Angebot ist kostenlos, die Anmeldung entfällt. Tischjass ist eine Variante für zwei. Man spielt gegen die Computergegnerin Olga. Wer das höchste Gebot abgibt, bestimmt den Trumpf und versucht, die gebotene Punktzahl zu erreichen.\n\n## Auf einen Blick\n\n| Merkmal | Angabe |\n|---|---|\n| Plattformen | Windows 11, Microsoft Store |\n| Jassarten | Schieber, Coiffeur |\n| Mitspieler | Eine Computerspielerin als Partnerin, zwei Computergegner |\n| Karten | Handgemaltes Deutschschweizer Blatt |\n| Adresse | jass-app.ch |\n\nAlle Angebote zum Online-Jassen stehen in der Übersicht [Online-Jass](/jassapps/online-jass/).",
     "metadata": {
       "id": "jassapps_jass_fuer_windows_meta",
       "category": {
         "main": "Jassapps",
         "sub": "Online-Jass",
-        "topic": "Jass für Windows"
+        "topic": "jass-app.ch"
       },
-      "adresse": "/jassapps/online-jass/jass-fuer-windows/",
+      "adresse": "/jassapps/online-jass/jass-app-ch/",
       "keywords": [
-        "jass für windows",
         "jass-app.ch",
+        "jass-app",
         "windows",
+        "jass für windows",
         "computergegner",
         "schieber",
         "coiffeur",
@@ -11914,10 +11915,10 @@
       "taxonomy_tier": 3,
       "datePublished": "2026-12-08",
       "dateModified": "2026-12-08",
-      "seoTitle": "Jass für Windows: Schieber und Coiffeur am Computer | Jass-Wiki",
-      "seoDescription": "Jass für Windows 11: Schieber und Coiffeur mit einer Computerspielerin als Partnerin, handgemaltes Deutschschweizer Blatt. Dazu Tischjass im Browser.",
+      "seoTitle": "jass-app.ch: Schieber und Coiffeur unter Windows | Jass-Wiki",
+      "seoDescription": "jass-app.ch: Schieber und Coiffeur unter Windows 11 mit einer Computerspielerin als Partnerin, handgemaltes Deutschschweizer Blatt. Dazu Tischjass im Browser.",
       "app": {
-        "name": "Jass für Windows",
+        "name": "jass-app.ch",
         "plattformen": [
           "Windows"
         ],
@@ -11927,11 +11928,11 @@
     },
     "faqs": [
       {
-        "question": "Was ist Jass für Windows?",
-        "answer": "Eine App für Windows 11. Man jasst Schieber und Coiffeur mit einer Computerspielerin als Partnerin und zwei Computergegnern."
+        "question": "Was ist jass-app.ch?",
+        "answer": "Eine Jass-App für Windows 11. Man jasst Schieber und Coiffeur mit einer Computerspielerin als Partnerin und zwei Computergegnern."
       },
       {
-        "question": "Für wen ist Jass für Windows gedacht?",
+        "question": "Für wen ist jass-app.ch gedacht?",
         "answer": "Für Jasserinnen und Jasser, die die Regeln schon kennen."
       },
       {

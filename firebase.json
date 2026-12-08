@@ -3129,6 +3129,11 @@
           "source": "/grundlagen-kultur/",
           "destination": "/jassen-lernen/",
           "type": 301
+        },
+        {
+          "source": "/jassapps/online-jass/jass-fuer-windows/",
+          "destination": "/jassapps/online-jass/jass-app-ch/",
+          "type": 301
         }
       ]
     }
