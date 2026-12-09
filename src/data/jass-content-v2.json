@@ -4421,7 +4421,7 @@
   },
   "history_medieval": {
     "id": "history_medieval",
-    "text": "Historische Einordnung:\nDie Wurzeln des Jass lassen sich möglicherweise bis ins Mittelalter zurückverfolgen.\n\nEntwicklung der Kartenspiele:\n• **Früheste Kartenspiele:** Kartenspiele tauchten erstmals im 14. Jahrhundert in Europa auf\n• **Vorläufer:** Es wird vermutet, dass frühe europäische Kartenspiele die Grundlage für das heutige Jassen bildeten\n• **Regionale Entwicklung:** Im Alpenraum entwickelten sich eigenständige Spieltraditionen\n\nUnsicherheit:\nDie genaue Verbindung zwischen mittelalterlichen Kartenspielen und dem modernen Jass bleibt jedoch spekulativ, da es an eindeutigen historischen Belegen fehlt.",
+    "text": "Spielkarten kamen im 14. Jahrhundert nach Europa. 1377 beschreibt der Dominikaner Johannes von Rheinfelden in Freiburg im Breisgau ein neues Spiel, den «ludus cartularum». Aus derselben Zeit stammen die ersten Erwähnungen von Kartenspielen in der Schweiz. Der Jass selbst ist erst 1796 belegt (siehe Begriff \"history_first_mention\"). Seine Karten sind älter: Die vier Farben des Deutschschweizer Blatts lagen schon im 16. Jahrhundert in der Innerschweiz auf dem Tisch.\n\n## Der Fund von Stans\n\n2011 fand eine Restauratorin im Staatsarchiv Nidwalden ein fast vollständiges Kartenspiel aus dem 16. Jahrhundert. Die Karten steckten in den Buchdeckeln eines Protokollbands des Nidwaldner Elfergerichts mit Urteilen von 1528 bis 1535. Papier war teuer, darum verstärkten Buchbinder ihre Einbände mit altem Papier. Hier waren es ausgediente Spielkarten. Wahrscheinlich kamen sie schon beim Binden in der ersten Hälfte des 16. Jahrhunderts in den Deckel, vielleicht auch bei einer Neubindung bis ins frühe 17. Jahrhundert.\n\nAuf einen Blick:\n• Fundort: Staatsarchiv Nidwalden in Stans, im ältesten Protokoll einer Nidwaldner Kantonsbehörde\n• Alter: 16. Jahrhundert\n• Typ: «Basler Typ». Basel druckte damals Spielkarten in grosser Zahl und verkaufte sie in den deutschen Sprachraum.\n• Farben: Schilten, Rosen, Eichel und Schellen, die Farben des heutigen Deutschschweizer Blatts (siehe Begriff \"expressions_kartenfarben\")\n• Bilder: Auf den Fotos des Staatsarchivs erkennt man den thronenden König, stehende Figuren und das Banner.\n• Besonderheit: Auf einigen Schilten-Karten ist das Basler Wappen zu sehen.\n\nDas Staatsarchiv nennt die Karten Jasskarten. Gejasst wurde damit noch nicht, doch es sind die Farben, mit denen die Deutschschweiz bis heute jasst.\n\n## Erlaubte Spiele in Nidwalden\n\n1572 erlaubte die Nidwaldner Landsgemeinde ausdrücklich drei Kartenspiele: «Trogen, Muntern und Keyssern». Das «Troggen» ist ein Tarockspiel. Laut Staatsarchiv ist das die älteste Erwähnung des Tarocks in der Schweiz. Das «Keyssern» lebt im Kaiserjass weiter (siehe Begriff \"variants_traditional_kaiserjass\"). In Nidwalden wird er bis heute an jährlichen Meisterschaften gespielt.\n\nAlle übrigen Kartenspiele blieben verboten. Die Obrigkeit versuchte jahrhundertelang, das Kartenspiel einzudämmen. Das Staatsarchiv sieht darin eine Ironie der Geschichte: Die ältesten erhaltenen Spielkarten der Innerschweiz verstärkten ausgerechnet ein Gerichtsprotokoll.\n\n## Quelle\n\nStaatsarchiv Nidwalden: [Seltener Fund im Staatsarchiv: Jasskarten aus dem 16. Jahrhundert](https://www.nw.ch/archiv/6478), Medieninformation vom 10. Mai 2011, mit drei Fotos der Karten.",
     "metadata": {
       "id": "history_medieval_meta",
       "category": {
@@ -4431,18 +4431,20 @@
       },
       "adresse": "/geschichte/fruehe-spielkarten-in-europa/",
       "keywords": [
+        "frühe spielkarten",
+        "alte jasskarten",
+        "jasskarten 16. jahrhundert",
+        "staatsarchiv nidwalden",
+        "stans",
+        "basler typ",
+        "elfergericht",
         "johannes von rheinfelden",
         "ludus cartularum",
-        "mittelalter",
-        "florenz",
-        "hofkarten",
-        "symbolik",
-        "gestaltung",
-        "handarbeit",
-        "moral",
-        "gesellschaft",
-        "religion",
-        "tradition"
+        "troggen",
+        "tarock",
+        "kaiserjass",
+        "landsgemeinde 1572",
+        "deutschschweizer blatt"
       ],
       "situations": [
         "LEARNING"
@@ -4451,29 +4453,33 @@
       "difficulty": 2,
       "taxonomy_tier": 3,
       "datePublished": "2025-11-22",
-      "dateModified": "2026-02-02"
+      "dateModified": "2026-12-10",
+      "seoTitle": "Frühe Spielkarten: Der Fund von Stans | Jass-Wiki",
+      "seoDescription": "Im Staatsarchiv Nidwalden steckte ein Kartenspiel aus dem 16. Jahrhundert im Einband eines Gerichtsprotokolls, mit Schilten, Rosen, Eichel und Schellen."
     },
     "faqs": [
       {
         "question": "Wann kamen die ersten Spielkarten nach Europa?",
-        "answer": "Die Wurzeln des Jass lassen sich möglicherweise bis ins Mittelalter zurückverfolgen."
+        "answer": "Im 14. Jahrhundert. 1377 beschreibt Johannes von Rheinfelden in Freiburg im Breisgau ein neues Kartenspiel, den «ludus cartularum»."
       },
       {
-        "question": "Gibt es mittelalterliche Wurzeln des Jass?",
-        "answer": "Die Wurzeln lassen sich möglicherweise bis ins Mittelalter zurückverfolgen, aber die genaue Verbindung bleibt spekulativ."
+        "question": "Wie alt sind die ältesten Jasskarten der Innerschweiz?",
+        "answer": "Sie stammen aus dem 16. Jahrhundert. 2011 fand das Staatsarchiv Nidwalden ein fast vollständiges Spiel im Einband eines Gerichtsprotokolls von 1528 bis 1535."
       },
       {
-        "question": "Wann tauchten Kartenspiele erstmals in Europa auf?",
-        "answer": "Kartenspiele tauchten erstmals im 14. Jahrhundert in Europa auf."
+        "question": "Hatten Spielkarten im 16. Jahrhundert schon die Farben des Deutschschweizer Blatts?",
+        "answer": "Ja. Die Karten aus Stans zeigen Schilten, Rosen, Eichel und Schellen. Sie sind vom «Basler Typ» und wurden in Basel gedruckt."
       },
       {
-        "question": "Wie entwickelte sich der Jass aus mittelalterlichen Spielen?",
-        "answer": "Es wird vermutet, dass frühe europäische Kartenspiele die Grundlage bildeten und sich im Alpenraum eigenständige Spieltraditionen entwickelten, aber eindeutige historische Belege fehlen."
+        "question": "Seit wann gibt es den Jass?",
+        "answer": "Der Jass ist erst 1796 schriftlich belegt. Die Karten, mit denen er gespielt wird, sind älter."
       }
     ],
     "see_also": [
-      "history_origin",
       "history_first_mention",
+      "history_origin",
+      "expressions_kartenfarben",
+      "variants_traditional_kaiserjass",
       "history_industrialization"
     ]
   },
