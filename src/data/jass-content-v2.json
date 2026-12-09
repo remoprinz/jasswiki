@@ -11600,7 +11600,7 @@
   },
   "variants_strategic_differenzler": {
     "id": "variants_strategic_differenzler",
-    "text": "Der Differenzler ist ein Jass, bei dem jede Person für sich spielt. Vor dem Spiel schätzt sie nach ihrem Blatt, wie viele Kartenpunkte sie machen wird. Gewertet wird die Differenz zwischen Ansage und Ergebnis. Wer am Ende das kleinste Differenz-Total hat, gewinnt.\n\nAuf einen Blick:\n• Spieler: 4, jede Person für sich, auch zu dritt möglich\n• Karten: 36 Jasskarten, 9 je Person\n• Punkte je Spiel: 157, davon 5 für den letzten Stich\n• Ansage: die geschätzten eigenen Kartenpunkte\n• Wertung: die Differenz zwischen Ansage und Ergebnis\n• Ziel: das kleinste Differenz-Total\n\n## So läuft ein Spiel\n\n• Jede Person schätzt nach ihrem Blatt (siehe Begriff \"expressions_handkarten\"), wie viele Kartenpunkte sie am Ende macht\n• Die Ansage ist offen oder verdeckt, je nach Fassung\n• Gespielt wird mit einer Trumpffarbe (siehe Begriff \"expressions_trumpffarbe\")\n• Nach dem Spiel zählt jede Person ihre Kartenpunkte\n• Geschrieben wird die Differenz zwischen Ansage und Ergebnis\n\n## Die Fassungen\n\n| Fassung | Was sie ausmacht |\n|---|---|\n| «Differenzler mit offener Ansage» (siehe Begriff \"variants_strategic_differenzler_offen\") | Alle hören, was die anderen ansagen. Der Artikel dazu enthält die Grundregeln: Trumpf, Ansage, Wertung, Spielende |\n| «Differenzler mit verdeckter Ansage» (siehe Begriff \"variants_strategic_differenzler_verdeckt\") | Jede Person schreibt ihre Zahl auf einen Zettel, der bis zum Spielende verdeckt liegt |\n| «Differenzler zu dritt» (siehe Begriff \"variants_strategic_differenzler_drei\") | Jede Person erhält zwölf Karten, dem Kartengeber als letztem Ansager werden Punkte gutgeschrieben |\n| «Stich-Differenzler» (siehe Begriff \"variants_specialty_stich_differenzler\") | Angesagt und gezählt werden die Stiche statt der Kartenpunkte |\n\n## Differenzler online\n\nNach eigenen Angaben bieten «Jass.ch» (siehe Begriff \"jassapps_jassch\") von Swisslos, «SwissJass+» (siehe Begriff \"jassapps_swissjass\"), wyys.ch und jassfreunde.ch den Differenzler online an. Alle Angebote stehen in der Übersicht [Online-Jass](/jassapps/online-jass/). Der Differenzler ist auch die Jassart der Fernsehsendung «Samschtig-Jass» (siehe Begriff \"samschtig_jass\").",
+    "text": "Der Differenzler ist ein Jass, bei dem jede Person für sich spielt. Vor dem Spiel schätzt sie nach ihrem Blatt, wie viele Kartenpunkte sie machen wird. Gewertet wird die Differenz zwischen Ansage und Ergebnis. Wer am Ende das kleinste Differenz-Total hat, gewinnt.\n\nAuf einen Blick:\n• Spieler: 4, jede Person für sich, auch zu dritt möglich\n• Karten: 36 Jasskarten, 9 je Person\n• Punkte je Spiel: 157, davon 5 für den letzten Stich\n• Ansage: die geschätzten eigenen Kartenpunkte\n• Wertung: die Differenz zwischen Ansage und Ergebnis\n• Ziel: das kleinste Differenz-Total\n\n## So läuft ein Spiel\n\n• Jede Person schätzt nach ihrem Blatt (siehe Begriff \"expressions_handkarten\"), wie viele Kartenpunkte sie am Ende macht\n• Die Ansage ist offen oder verdeckt, je nach Fassung\n• Gespielt wird mit einer Trumpffarbe (siehe Begriff \"expressions_trumpffarbe\")\n• Nach dem Spiel zählt jede Person ihre Kartenpunkte\n• Geschrieben wird die Differenz zwischen Ansage und Ergebnis\n\n## Die Fassungen\n\n| Fassung | Was sie ausmacht |\n|---|---|\n| «Differenzler mit offener Ansage» (siehe Begriff \"variants_strategic_differenzler_offen\") | Alle hören, was die anderen ansagen. Der Artikel dazu enthält die Grundregeln: Trumpf, Ansage, Wertung, Spielende |\n| «Differenzler mit verdeckter Ansage» (siehe Begriff \"variants_strategic_differenzler_verdeckt\") | Jede Person schreibt ihre Zahl auf einen Zettel, der bis zum Spielende verdeckt liegt |\n| «Differenzler zu dritt» (siehe Begriff \"variants_strategic_differenzler_drei\") | Jede Person erhält zwölf Karten, dem Kartengeber als letztem Ansager werden Punkte gutgeschrieben |\n| «Stich-Differenzler» (siehe Begriff \"variants_specialty_stich_differenzler\") | Angesagt und gezählt werden die Stiche statt der Kartenpunkte |\n\n## Schätzen und spielen\n\nZwei Faustregeln zum Schätzen, vom EDJV und von Jürg von Burg, stehen mit Hinweisen fürs Spiel im Artikel «Differenzler-Taktik» (siehe Begriff \"differenzler_taktik\").\n\n## Differenzler online\n\nNach eigenen Angaben bieten «Jass.ch» (siehe Begriff \"jassapps_jassch\") von Swisslos, «SwissJass+» (siehe Begriff \"jassapps_swissjass\"), wyys.ch und jassfreunde.ch den Differenzler online an. Alle Angebote stehen in der Übersicht [Online-Jass](/jassapps/online-jass/). Der Differenzler ist auch die Jassart der Fernsehsendung «Samschtig-Jass» (siehe Begriff \"samschtig_jass\").",
     "metadata": {
       "id": "variants_strategic_differenzler_meta",
       "category": {
@@ -11627,7 +11627,7 @@
       "difficulty": 2,
       "taxonomy_tier": 1,
       "datePublished": "2026-11-22",
-      "dateModified": "2026-11-22",
+      "dateModified": "2026-12-09",
       "seoTitle": "Differenzler: Regeln, Ansage und Wertung | Jass-Wiki",
       "seoDescription": "Beim Differenzler schätzt jede Person ihre Kartenpunkte, gewertet wird die Differenz zur Ansage. Ablauf und Fassungen: offen, verdeckt, zu dritt und nach Stichen."
     },
@@ -11650,6 +11650,7 @@
       }
     ],
     "see_also": [
+      "differenzler_taktik",
       "variants_strategic_differenzler_offen",
       "variants_strategic_differenzler_verdeckt",
       "variants_strategic_differenzler_drei",
@@ -11944,6 +11945,61 @@
       "jassapps_jassstube",
       "jassapps_jassguru",
       "schieber_taktiken_querverwerfen"
+    ]
+  },
+  "differenzler_taktik": {
+    "id": "differenzler_taktik",
+    "text": "Beim Differenzler entscheidet die Ansage. Zwei Faustregeln helfen beim Schätzen: die des Eidgenössischen Differenzler Jass Verbands (EDJV) und die von Jürg von Burg. Beide gehen über alle 36 Karten genau auf 157 Punkte auf. Der Jassverband Schweiz gibt sie hier mit Quelle wieder. Es sind Erfahrungswerte ihrer Verfasser. Die Spielregeln stehen im Artikel «Differenzler» (siehe Begriff \"variants_strategic_differenzler\").\n\nAuf einen Blick:\n• EDJV: Trumpfpunkte mal zwei, dazu 11 für jedes Ass einer anderen Farbe\n• Jürg von Burg: 15 Punkte je erwarteten Stich, dazu 13 für den Puur, 6 für das Nell und 3 für das Trumpf-Ass\n• Beide raten: Trumpf spielt man nur aus Not aus\n• Von Burg: Die ersten drei Stiche gehören den Farben\n\n## Die Faustregel des EDJV\n\nQuelle: [Faustregel zum Schätzen der Punktzahl](https://www.edjv.ch/mitgliedschaft/faustregel-zum-schaetzen-der-punktzahl/), Eidgenössischer Differenzler Jass Verband (EDJV). Der EDJV fördert den Differenzler und trägt jedes Jahr den Final im Differenzler mit verdeckter Ansage aus.\n\nSo rechnet man:\n• Die Punkte der eigenen Trümpfe zählen doppelt\n• Jedes Ass einer anderen Farbe zählt 11\n• Über alle Karten geht die Regel auf: Die neun Trümpfe zählen 62 Punkte, doppelt sind das 124. Die drei übrigen Asse geben 33. Zusammen sind das 157.\n\nDie Regel trifft oft, aber nicht immer. Mit König, Ober, 8, 7 und 6 im Trumpf ergibt sie 14 Punkte. Der EDJV setzt für dieses Blatt rund 40 an.\n\nWeitere Hinweise des EDJV:\n• Das Nell oder das Trumpf-Ass gleich zu Beginn abzustechen, gilt als unfein. Das ist Ehrensache. Wer das Nell hält, rechnet damit mit rund 28 Punkten, beim Trumpf-Ass mit rund 25.\n• Trumpf auszuspielen nimmt den anderen ihre Stiche und führt meist zu grossen Differenzen. Ausnahme: Wer null angesagt hat und zwei Trümpfe hält, spielt früh Trumpf. So bleibt am Schluss kein Trumpf in der Hand.\n• Man spielt auf die eigene Ansage. Wer zu tief schätzt, muss ständig «tauchen» und hält am Ende nur noch Stechkarten.\n• Wer offensiv spielt, hat es leichter. Am Schluss hält ein Mitspieler vielleicht nur noch Trümpfe.\n• Gelaufene Punkte und gespielte Trümpfe zählt man mit. Die eigenen Punkte darf man jederzeit nachzählen.\n• Stechen zu Beginn alle frisch, wurde eher zu viel angesagt. Tauchen alle, wurde zu wenig angesagt.\n\n## Die Faustregel von Jürg von Burg\n\nQuelle: Jürg von Burg, «Jassen, Schieber und Sidi Barrani», Handbuch zu seinem Jassprogramm auf jass.e-act.ch, Kapitel 9 «Der Samschtig-Jass (Differenzler)», Stand 17. November 2020. Von Burg hat die Regeln beim Bau seines Computerspielers aus tausenden Runden gewonnen.\n\nZuerst zählt man die Stiche:\n• Jeder Trumpf von der Zehn aufwärts ist ein Trumpfstich. Wer fünf oder mehr Trümpfe hält, rechnet mit mindestens vier. Die Trumpf-Zehn ist unsicher.\n• In einer Farbe ist ein Ass oder ein König allein oder zu zweit ein Stich. Ass und König zu zweit sind zwei Stiche, ebenso König und Ober.\n• Ass und König in einer Farbe mit vier Karten zählen null Stiche.\n\nSolche Wunschstiche ergeben zusammen schnell mehr als neun. Darum verrechnet man sie mit den Trümpfen: Jeder Trumpf kann einen Farbstich abstechen. Von Burgs Beispiel: Ober und König im Trumpf, Ass zu zweit und König zu zweit in zwei Farben, die vierte Farbe leer. Er bietet drei Stiche.\n\nDann rechnet man die Stiche in Punkte um:\n• Jeder Stich zählt 15 Punkte. Neun Stiche sind 135.\n• Dazu kommen 13 für den Puur (siehe Begriff \"expressions_trumpf_bauer\"), 6 für das Nell (siehe Begriff \"expressions_nell\") und 3 für das Trumpf-Ass. Mit diesen 22 Punkten geht auch diese Rechnung auf 157 auf.\n• Drei Stiche ohne diese Trümpfe ergeben 45 Punkte.\n\nVon Burg schreibt selbst, dass er die Zuschläge noch statistisch prüfen will. Wichtig ist ihm, dass alle am Tisch gleich rechnen.\n\n## Im Spiel nach Jürg von Burg\n\n• Die ersten drei Stiche gehören den Farben. Sticht dort jemand mit einem kleinen Trumpf unter der Zehn ab, gilt das für einen Stich mehr, höchstens einmal. In dieser Zeit lässt man die höchste und die zweithöchste Karte einer Farbe laufen. Danach respektiert man nur noch echte Böcke (siehe Begriff \"expressions_bock\").\n• Die Verantwortung wächst mit dem Platz im Stich. An dritter Stelle sieht man einen leeren Stich kommen, an vierter weiss man es. Wer noch Trumpfstiche braucht, sticht hier ein.\n• Eingestochen wird mit dem kleinsten Trumpfstich. Wer 8, Zehn und Nell hält, nimmt zuerst die Zehn. Der höchste Trumpf bleibt für den letzten Stich, der zweithöchste für den zweitletzten. Frei ist allein, wer an vierter Stelle sitzt.\n• Stiche bleiben schlank. Wer auf ein ausgespieltes Ass ein zweites Ass legt, macht den Stich dick. Dann will der Ausspieler plötzlich einen Stich weniger.\n• Hat es noch so viele Trümpfe über der Zehn wie Stiche, macht ein Farb-Ass sicher keinen Stich mehr.\n• Einen leeren Stich mit einem kleinen Trumpf zu nehmen, kostet wenig, auch bei einer Ansage von null. Von Burg nennt das «Winkelried spielen».\n• Trumpf spielt man nur aus Not aus. Hier sind sich der EDJV und von Burg einig.\n• Wer sieht, dass er die eigene Ansage sonst verfehlt, spielt für sich.",
+    "metadata": {
+      "id": "differenzler_taktik_meta",
+      "category": {
+        "main": "Taktiken und Strategien",
+        "sub": "Differenzler",
+        "topic": "Differenzler-Taktik"
+      },
+      "adresse": "/taktiken-und-strategien/differenzler/",
+      "keywords": [
+        "differenzler taktik",
+        "differenzler schätzen",
+        "differenzler ansage",
+        "faustregel differenzler",
+        "punktzahl schätzen",
+        "edjv",
+        "jürg von burg",
+        "samschtig-jass",
+        "differenzler"
+      ],
+      "situations": [
+        "LEARNING"
+      ],
+      "importance": 0.6,
+      "difficulty": 2,
+      "taxonomy_tier": 3,
+      "datePublished": "2026-12-09",
+      "dateModified": "2026-12-09",
+      "seoTitle": "Differenzler-Taktik: Ansage schätzen und spielen | Jass-Wiki",
+      "seoDescription": "Zwei Faustregeln zum Schätzen beim Differenzler, vom EDJV und von Jürg von Burg, mit Quellen. Dazu Hinweise fürs Spiel: Farbstiche, Trumpffolge, Ausspielen."
+    },
+    "faqs": [
+      {
+        "question": "Wie schätzt man beim Differenzler die Punktzahl?",
+        "answer": "Nach der Faustregel des Eidgenössischen Differenzler Jass Verbands (EDJV) zählt man die Punkte der eigenen Trümpfe doppelt und jedes Ass einer anderen Farbe mit 11. Über alle Karten ergibt das genau 157."
+      },
+      {
+        "question": "Was ist die Faustregel von Jürg von Burg?",
+        "answer": "Man zählt die erwarteten Stiche und rechnet jeden mit 15 Punkten. Dazu kommen 13 für den Puur, 6 für das Nell und 3 für das Trumpf-Ass."
+      },
+      {
+        "question": "Soll man beim Differenzler Trumpf ausspielen?",
+        "answer": "Der EDJV und Jürg von Burg raten, Trumpf nur aus Not auszuspielen. Der EDJV nennt eine Ausnahme: Wer null angesagt hat und zwei Trümpfe hält, spielt früh Trumpf."
+      }
+    ],
+    "see_also": [
+      "variants_strategic_differenzler",
+      "variants_strategic_differenzler_verdeckt",
+      "variants_strategic_differenzler_offen",
+      "samschtig_jass",
+      "expressions_bock"
     ]
   }
 }
