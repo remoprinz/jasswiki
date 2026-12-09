@@ -8606,6 +8606,7 @@
     ],
     "see_also": [
       "ausmachregel",
+      "differenzler_taktik",
       "expressions_handkarten",
       "expressions_vorhand",
       "variants_strategic_differenzler",
@@ -8681,14 +8682,15 @@
     ],
     "see_also": [
       "ausmachregel",
-      "expressions_trumpffarbe",
+      "differenzler_taktik",
       "expressions_handkarten",
+      "expressions_matsch",
       "expressions_rauben",
       "expressions_stapel",
+      "expressions_trumpffarbe",
       "expressions_vorhand",
       "expressions_weis",
       "general_scoring_rules",
-      "expressions_matsch",
       "untertrumpfen",
       "variants_strategic_differenzler",
       "weis_rules_stock"
@@ -8752,9 +8754,10 @@
     ],
     "see_also": [
       "ausmachregel",
-      "expressions_trumpffarbe",
+      "differenzler_taktik",
       "expressions_handkarten",
       "expressions_trumpf_bauer",
+      "expressions_trumpffarbe",
       "variants_strategic_differenzler"
     ]
   },
@@ -11779,10 +11782,11 @@
       }
     ],
     "see_also": [
-      "variants_strategic_differenzler",
-      "variants_strategic_differenzler_verdeckt",
+      "differenzler_taktik",
+      "history_social_significance",
       "jassapps_jassguru",
-      "history_social_significance"
+      "variants_strategic_differenzler",
+      "variants_strategic_differenzler_verdeckt"
     ]
   },
   "jassapps_jassstube": {
@@ -11949,7 +11953,7 @@
   },
   "differenzler_taktik": {
     "id": "differenzler_taktik",
-    "text": "Beim Differenzler entscheidet die Ansage. Zwei Faustregeln helfen beim Schätzen: die des Eidgenössischen Differenzler Jass Verbands (EDJV) und die von Jürg von Burg. Beide gehen über alle 36 Karten genau auf 157 Punkte auf. Der Jassverband Schweiz gibt sie hier mit Quelle wieder. Es sind Erfahrungswerte ihrer Verfasser. Die Spielregeln stehen im Artikel «Differenzler» (siehe Begriff \"variants_strategic_differenzler\").\n\nAuf einen Blick:\n• EDJV: Trumpfpunkte mal zwei, dazu 11 für jedes Ass einer anderen Farbe\n• Jürg von Burg: 15 Punkte je erwarteten Stich, dazu 13 für den Puur, 6 für das Nell und 3 für das Trumpf-Ass\n• Beide raten: Trumpf spielt man nur aus Not aus\n• Von Burg: Die ersten drei Stiche gehören den Farben\n\n## Die Faustregel des EDJV\n\nQuelle: [Faustregel zum Schätzen der Punktzahl](https://www.edjv.ch/mitgliedschaft/faustregel-zum-schaetzen-der-punktzahl/), Eidgenössischer Differenzler Jass Verband (EDJV). Der EDJV fördert den Differenzler und trägt jedes Jahr den Final im Differenzler mit verdeckter Ansage aus.\n\nSo rechnet man:\n• Die Punkte der eigenen Trümpfe zählen doppelt\n• Jedes Ass einer anderen Farbe zählt 11\n• Über alle Karten geht die Regel auf: Die neun Trümpfe zählen 62 Punkte, doppelt sind das 124. Die drei übrigen Asse geben 33. Zusammen sind das 157.\n\nDie Regel trifft oft, aber nicht immer. Mit König, Ober, 8, 7 und 6 im Trumpf ergibt sie 14 Punkte. Der EDJV setzt für dieses Blatt rund 40 an.\n\nWeitere Hinweise des EDJV:\n• Das Nell oder das Trumpf-Ass gleich zu Beginn abzustechen, gilt als verpönt. Man lässt sie aus Ehrensache laufen. Wer das Nell hält, rechnet darum mit rund 28 Punkten, wer das Trumpf-Ass hält, mit rund 25.\n• Trumpf auszuspielen nimmt den anderen ihre Stiche und führt meist zu grossen Differenzen. Ausnahme: Wer null angesagt hat und zwei Trümpfe hält, spielt früh Trumpf. So ist er seine Trümpfe vor dem Schluss los.\n• Man spielt auf die eigene Ansage. Wer zu tief schätzt, muss ständig «tauchen» und hält am Ende nur noch Stechkarten.\n• Wer offensiv spielt, hat es leichter. Man holt die eigenen Punkte früh: Am Schluss hält ein Mitspieler vielleicht nur noch Trümpfe. Dann bleibt man ohne Stich.\n• Gelaufene Punkte und gespielte Trümpfe zählt man mit. Die eigenen Punkte darf man jederzeit nachzählen.\n• Stechen zu Beginn alle frisch, wurde eher zu viel angesagt. Tauchen alle, wurde zu wenig angesagt.\n\n## Die Faustregel von Jürg von Burg\n\nQuelle: Jürg von Burg, «Jassen, Schieber und Sidi Barrani», Handbuch zu seinem Jassprogramm auf jass.e-act.ch, Kapitel 9 «Der Samschtig-Jass (Differenzler)», Stand 17. November 2020. Von Burg hat die Regeln beim Bau seines Computerspielers aus Tausenden Runden gewonnen.\n\nZuerst zählt man die Stiche:\n• Jeder Trumpf von der Zehn aufwärts ist ein Trumpfstich. Wer fünf oder mehr Trümpfe hält, rechnet mit mindestens vier. Die Trumpf-Zehn ist unsicher.\n• In einer Farbe ist ein Ass oder ein König allein oder zu zweit ein Stich. Ass und König zu zweit sind zwei Stiche, ebenso König und Ober.\n• Ass und König in einer Farbe mit vier Karten zählen null Stiche.\n\nSolche Wunschstiche ergeben zusammen schnell mehr als neun. Darum verrechnet man sie mit den Trümpfen: Jeder Trumpf kann einen Farbstich abstechen. Von Burgs Beispiel: Ober und König im Trumpf, Ass zu zweit und König zu zweit in zwei Farben, die vierte Farbe leer. Er rechnet mit drei Stichen.\n\nDann rechnet man die Stiche in Punkte um:\n• Jeder Stich zählt 15 Punkte. Neun Stiche sind 135.\n• Dazu kommen 13 für den Puur (siehe Begriff \"expressions_trumpf_bauer\"), 6 für das Nell (siehe Begriff \"expressions_nell\") und 3 für das Trumpf-Ass. Mit diesen 22 Punkten geht auch diese Rechnung auf 157 auf.\n• Drei Stiche ohne diese Trümpfe ergeben 45 Punkte.\n\nVon Burg schreibt selbst, dass er die Zuschläge noch statistisch prüfen will. Wichtig ist ihm, dass alle am Tisch gleich rechnen.\n\n## Im Spiel nach Jürg von Burg\n\n• Die ersten drei Stiche gehören den Farben. Sticht dort jemand mit einem kleinen Trumpf unter der Zehn ab, gehört auch der nächste Stich noch den Farben. Das gilt höchstens einmal. In dieser Zeit lässt man die höchste und die zweithöchste Karte einer Farbe laufen. Danach respektiert man nur noch echte Böcke (siehe Begriff \"expressions_bock\").\n• Die Verantwortung wächst mit dem Platz im Stich. An dritter Stelle sieht man einen leeren Stich kommen, an vierter weiss man es. Wer noch Trumpfstiche braucht, sticht hier ein.\n• Eingestochen wird mit dem kleinsten Trumpfstich. Wer 8, Zehn und Nell hält, nimmt zuerst die Zehn. Der höchste Trumpf bleibt für den letzten Stich, der zweithöchste für den zweitletzten. Frei in der Wahl ist allein, wer an vierter Stelle sitzt.\n• Man hält die Stiche schlank. Wer auf ein ausgespieltes Ass ein zweites Ass legt, macht den Stich dick. Dann will der Ausspieler plötzlich einen Stich weniger.\n• Sind noch so viele Trümpfe über der Zehn im Spiel, wie Stiche übrig sind, macht ein Farb-Ass sicher keinen Stich mehr.\n• Einen leeren Stich mit einem kleinen Trumpf zu nehmen, kostet wenig, auch bei einer Ansage von null. Von Burg nennt das «Winkelried spielen».\n• Trumpf spielt man nur aus Not aus. Hier sind sich der EDJV und von Burg einig.\n• Wer sieht, dass er die eigene Ansage sonst verfehlt, spielt für sich.",
+    "text": "Beim Differenzler entscheidet die Ansage. Zwei Faustregeln helfen beim Schätzen: die des Eidgenössischen Differenzler Jass Verbands (EDJV) und die von Jürg von Burg. Beide gehen über alle 36 Karten genau auf 157 Punkte auf. Der Jassverband Schweiz gibt sie hier mit Quelle wieder. Es sind Erfahrungswerte ihrer Verfasser. Die Spielregeln stehen im Artikel «Differenzler» (siehe Begriff \"variants_strategic_differenzler\").\n\nAuf einen Blick:\n• EDJV: Trumpfpunkte mal zwei, dazu 11 für jedes Ass einer anderen Farbe\n• Jürg von Burg: 15 Punkte je erwarteten Stich, dazu 13 für den Puur, 6 für das Nell und 3 für das Trumpf-Ass\n• Beide raten: Trumpf spielt man nur aus Not aus\n• Von Burg: Die ersten drei Stiche gehören den Farben\n\n## Die Faustregel des EDJV\n\nQuelle: [Faustregel zum Schätzen der Punktzahl](https://www.edjv.ch/mitgliedschaft/faustregel-zum-schaetzen-der-punktzahl/), Eidgenössischer Differenzler Jass Verband (EDJV). Der EDJV fördert den Differenzler und trägt jedes Jahr den Final im Differenzler mit verdeckter Ansage aus.\n\nSo rechnet man:\n• Die Punkte der eigenen Trümpfe zählen doppelt\n• Jedes Ass einer anderen Farbe zählt 11\n• Über alle Karten geht die Regel auf: Die neun Trümpfe zählen 62 Punkte, doppelt sind das 124. Die drei übrigen Asse geben 33. Zusammen sind das 157.\n\nDie Regel trifft oft, aber nicht immer. Mit König, Ober, 8, 7 und 6 im Trumpf ergibt sie 14 Punkte. Der EDJV setzt für dieses Blatt rund 40 an.\n\nWeitere Hinweise des EDJV:\n• Das Nell oder das Trumpf-Ass gleich zu Beginn abzustechen, gilt als verpönt. Man lässt sie aus Ehrensache laufen. Wer das Nell hält, rechnet darum mit rund 28 Punkten, wer das Trumpf-Ass hält, mit rund 25.\n• Wer Trumpf ausspielt, zwingt die anderen, Trümpfe zu geben, mit denen sie später stechen wollten. Das endet meist mit grossen Differenzen. Ausnahme: Wer null angesagt hat und zwei Trümpfe hält, spielt früh Trumpf. So ist er seine Trümpfe vor dem Schluss los.\n• Gespielt wird auf die eigene Ansage hin. Eine zu tiefe Schätzung zwingt zum ständigen «Tauchen». Am Ende bleiben allein Karten in der Hand, die stechen.\n• Wer offensiv spielt, hat es leichter. Man holt die eigenen Punkte früh: Am Schluss hält ein Mitspieler vielleicht nur noch Trümpfe. Dann bleibt man ohne Stich.\n• Gelaufene Punkte und gespielte Trümpfe zählt man mit. Die eigenen Punkte darf man jederzeit nachzählen.\n• Stechen zu Beginn alle frisch, wurde eher zu viel angesagt. Tauchen alle, wurde zu wenig angesagt.\n\n## Die Faustregel von Jürg von Burg\n\nQuelle: Jürg von Burg, «Jassen, Schieber und Sidi Barrani», Handbuch zu seinem Jassprogramm auf jass.e-act.ch, Kapitel 9 «Der Samschtig-Jass (Differenzler)», Stand 17. November 2020. Von Burg hat die Regeln beim Bau seines Computerspielers aus Tausenden Runden gewonnen.\n\nZuerst zählt man die Stiche:\n• Jeder Trumpf von der Zehn aufwärts ist ein Trumpfstich. Wer fünf oder mehr Trümpfe hält, rechnet mit mindestens vier. Die Trumpf-Zehn ist unsicher.\n• In einer Farbe ist ein Ass oder ein König allein oder zu zweit ein Stich. Ass und König zu zweit sind zwei Stiche, ebenso König und Ober.\n• Ass und König in einer Farbe mit vier Karten zählen null Stiche.\n\nSolche Wunschstiche ergeben zusammen schnell mehr als neun. Darum verrechnet man sie mit den Trümpfen: Jeder Trumpf kann einen Farbstich abstechen. Von Burgs Beispiel: Ober und König im Trumpf, Ass zu zweit und König zu zweit in zwei Farben, die vierte Farbe leer. Er rechnet mit drei Stichen.\n\nDann rechnet man die Stiche in Punkte um:\n• Jeder Stich zählt 15 Punkte. Neun Stiche sind 135.\n• Dazu kommen 13 für den Puur (siehe Begriff \"expressions_trumpf_bauer\"), 6 für das Nell (siehe Begriff \"expressions_nell\") und 3 für das Trumpf-Ass. Mit diesen 22 Punkten geht auch diese Rechnung auf 157 auf.\n• Drei Stiche ohne diese Trümpfe ergeben 45 Punkte.\n\nVon Burg schreibt selbst, dass er die Zuschläge noch statistisch prüfen will. Wichtig ist ihm, dass alle am Tisch gleich rechnen.\n\n## Im Spiel nach Jürg von Burg\n\n• Die ersten drei Stiche gehören den Farben. Sticht dort jemand mit einem kleinen Trumpf unter der Zehn ab, gehört auch der nächste Stich noch den Farben. Das gilt höchstens einmal. In dieser Zeit lässt man die höchste und die zweithöchste Karte einer Farbe laufen. Danach respektiert man nur noch echte Böcke (siehe Begriff \"expressions_bock\").\n• Die Verantwortung wächst mit dem Platz im Stich. An dritter Stelle sieht man einen leeren Stich kommen, an vierter weiss man es. Wer noch Trumpfstiche braucht, sticht hier ein.\n• Eingestochen wird mit dem kleinsten Trumpfstich. Wer 8, Zehn und Nell hält, nimmt zuerst die Zehn. Der höchste Trumpf bleibt für den letzten Stich, der zweithöchste für den zweitletzten. Frei in der Wahl ist allein, wer an vierter Stelle sitzt.\n• Man hält die Stiche schlank. Wer auf ein ausgespieltes Ass ein zweites Ass legt, macht den Stich dick. Dann will der Ausspieler plötzlich einen Stich weniger.\n• Sind noch so viele Trümpfe über der Zehn im Spiel, wie Stiche übrig sind, macht ein Farb-Ass sicher keinen Stich mehr.\n• Einen leeren Stich mit einem kleinen Trumpf zu nehmen, kostet wenig, auch bei einer Ansage von null. Von Burg nennt das «Winkelried spielen».\n• Trumpf spielt man nur aus Not aus. Hier sind sich der EDJV und von Burg einig.\n• Wer sieht, dass er die eigene Ansage sonst verfehlt, spielt für sich.",
     "metadata": {
       "id": "differenzler_taktik_meta",
       "category": {
