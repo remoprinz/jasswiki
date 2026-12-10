@@ -12005,5 +12005,75 @@
       "samschtig_jass",
       "expressions_bock"
     ]
+  },
+  "jassapps_chasch_jasse": {
+    "id": "jassapps_chasch_jasse",
+    "text": "«Chasch Jasse?» ist eine Jass-App von Michael Zihlmann für iPhone, iPad und den Browser. Man jasst gegen Computerfiguren, in einem Abenteuer quer durch die Schweiz oder online mit Freunden. Die App braucht kein Konto und zeigt keine Werbung. Stand: Dezember 2026.\n\n## Jassarten und Spiele\n\nNach Angaben des Anbieters umfasst die App 19 Spiele:\n• 11 Jassarten: Schieber, Schieber zu zweit, Entlebucher, Coiffeur (siehe Begriff \"variants_family_coiffeur_schieber\"), Differenzler (siehe Begriff \"variants_strategic_differenzler\"), Bieter (siehe Begriff \"variants_strategic_bieder\"), Sidi Barrani (siehe Begriff \"variants_strategic_sidi_barrani\"), Molotow (siehe Begriff \"variants_molotow\"), Sackjass, Schellenjass (siehe Begriff \"variants_strategic_schellenjass\") und Chräbele\n• 2 Turnierformen: Einzel- und Partnerschieber mit Rangliste\n• 4 Kartenspiele ohne Stiche: Hose abe (siehe Begriff \"variants_family_hose_abe\"), Tschau Sepp (siehe Begriff \"variants_learning_tschau_sepp\"), Arschlöchle (siehe Begriff \"variants_multi_player_arschloechle\") und Quartett\n• 2 Spiele zum Zeitvertreib: Solitaire und Nani-Jass\n\nWys, Stöck, Slalom (siehe Begriff \"expressions_slalom\"), Misère (siehe Begriff \"expressions_misere\"), Multiplikatoren und Zielpunkte stellt man selbst ein.\n\n## Abenteuer «Das grosse Grau»\n\nMit Heidi, dem Alpöhi oder dem Geissenpeter reist man von Maienfeld aus quer durch die Schweiz. Jede Region bringt einen eigenen Jass und neue Figuren aus der Gegend.\n\n## Computerfiguren und Jass-Schule\n\nIm freien Spiel hat jede Figur ihre Eigenheiten. Eine Figur schiebt bei jedem schwachen Blatt, eine andere spielt auf Risiko. Auf Höchstniveau merken sich die Figuren jede gespielte Karte. In Alpöhis Jass-Schule lernen Anfänger jede Variante Schritt für Schritt.\n\n## Online mit Freunden\n\nOnline setzt man sich an den öffentlichen Stammtisch oder eröffnet einen privaten Tisch. Den Raumcode schickt man den Freunden. Freie Plätze übernimmt die KI auf Höchstniveau.\n\n## Android im Betatest\n\nDie Android-App ist im geschlossenen Betatest. Wer mittesten möchte, meldet sich über den Hinweis auf chaschjasse.ch an.\n\n## Auf einen Blick\n\n| Merkmal | Angabe |\n|---|---|\n| Anbieter | Michael Zihlmann |\n| Plattformen | iPhone und iPad im App Store, Browser, Android im Betatest |\n| Spiele | 11 Jassarten, 2 Turnierformen, 4 Kartenspiele ohne Stiche, 2 Spiele zum Zeitvertreib |\n| Gegner | Computerfiguren auf normalem Niveau oder Höchstniveau, online Freunde |\n| Konto und Werbung | ohne Konto, ohne Werbung |\n| Adresse | chaschjasse.ch |\n\nAlle Angebote zum Online-Jassen stehen in der Übersicht [Online-Jass](/jassapps/online-jass/).",
+    "metadata": {
+      "id": "jassapps_chasch_jasse_meta",
+      "category": {
+        "main": "Jassapps",
+        "sub": "Online-Jass",
+        "topic": "Chasch Jasse?"
+      },
+      "adresse": "/jassapps/online-jass/chasch-jasse/",
+      "keywords": [
+        "chasch jasse",
+        "chaschjasse",
+        "chaschjasse.ch",
+        "heidi jass",
+        "alpöhi",
+        "jass app iphone",
+        "sidi barrani app",
+        "differenzler app",
+        "molotow",
+        "computerfiguren",
+        "stammtisch"
+      ],
+      "situations": [
+        "LEARNING"
+      ],
+      "importance": 0.6,
+      "difficulty": 1,
+      "taxonomy_tier": 3,
+      "datePublished": "2026-12-11",
+      "dateModified": "2026-12-11",
+      "seoTitle": "Chasch Jasse?: 19 Jass- und Kartenspiele als App | Jass-Wiki",
+      "seoDescription": "Chasch Jasse?: 19 Schweizer Jass- und Kartenspiele gegen Computerfiguren, im Abenteuer quer durch die Schweiz oder online mit Freunden. Ohne Konto.",
+      "app": {
+        "name": "Chasch Jasse?",
+        "anbieter": "Michael Zihlmann",
+        "plattformen": [
+          "iPhone",
+          "iPad",
+          "Browser"
+        ],
+        "zweck": "19 Jass- und Kartenspiele gegen Computerfiguren, Abenteuer durch die Schweiz, online mit Freunden",
+        "url": "https://chaschjasse.ch/",
+        "sameAs": [
+          "https://apps.apple.com/ch/app/chasch-jasse/id6822740667"
+        ]
+      }
+    },
+    "faqs": [
+      {
+        "question": "Was ist Chasch Jasse?",
+        "answer": "Eine Jass-App von Michael Zihlmann für iPhone, iPad und den Browser. Man jasst 19 Jass- und Kartenspiele gegen Computerfiguren, in einem Abenteuer quer durch die Schweiz oder online mit Freunden."
+      },
+      {
+        "question": "Welche Jassarten bietet Chasch Jasse?",
+        "answer": "Schieber, Schieber zu zweit, Entlebucher, Coiffeur, Differenzler, Bieter, Sidi Barrani, Molotow, Sackjass, Schellenjass und Chräbele, dazu zwei Turnierformen und vier Kartenspiele ohne Stiche."
+      },
+      {
+        "question": "Gibt es Chasch Jasse für Android?",
+        "answer": "Die Android-App ist im geschlossenen Betatest. Wer mittesten möchte, meldet sich über den Hinweis auf chaschjasse.ch an."
+      }
+    ],
+    "see_also": [
+      "jassapps_jassguru",
+      "jassapps_jassstube",
+      "jassapps_jass_fuer_windows",
+      "variants_strategic_sidi_barrani"
+    ]
   }
 }
