@@ -48,6 +48,7 @@ function videoDaten(jdt: VideoEintrag['jdt']): Stueck['video'] {
       poster: jdt.poster ?? null,
       dauer: jdt.dauer ?? null,
       youtube: jdt.youtube ?? null,
+      lehrfilm: jdt.lehrfilm ?? null,
     },
     satz: jdt.satz,
   };

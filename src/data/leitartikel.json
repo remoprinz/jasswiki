@@ -60,39 +60,19 @@
       "jdt": null,
       "videos": [
         {
-          "nach": "4. Den Trumpf verstehen",
-          "jdt": {
-            "datum": "2026-10-11",
-            "satz": "Im dritten Stich sticht der Rosen-König das Schellen-Ass ab, obwohl noch drei Schellen auf der Hand sind. Das ist erlaubt: Mit Trumpf darf man jederzeit abstechen.",
-            "aufgabe": "108 Punkte sind gefragt.",
-            "mp4": "https://firebasestorage.googleapis.com/v0/b/jassguru-bilder/o/sendungen%2F2026-10-11_1.mp4?alt=media",
-            "poster": "/bilder/jdt/2026-10-11.jpg",
-            "dauer": "PT59S",
-            "youtube": "https://www.youtube.com/shorts/dl9OjNow0QY"
-          }
-        },
-        {
           "nach": "5. Punkte zählen",
           "jdt": {
-            "datum": "2026-10-18",
-            "satz": "Im ersten Stich spielt der Partner den Schellen-Puur aus, darauf kommt das Schellen-Ass. Der Puur sticht als höchste Karte. So bringt das Ass 11 Punkte in den eigenen Stich.",
-            "aufgabe": "Jasse einen sauberen Schellen-Trumpf",
-            "mp4": "https://firebasestorage.googleapis.com/v0/b/jassguru-bilder/o/sendungen%2F2026-10-18_1.mp4?alt=media",
-            "poster": "/bilder/jdt/2026-10-18.jpg",
-            "dauer": "PT54S",
-            "youtube": "https://www.youtube.com/shorts/6_rsqPoYllQ"
-          }
-        },
-        {
-          "nach": "6. Zu viert spielen: der Schieber",
-          "jdt": {
-            "datum": "2026-10-12",
-            "satz": "Im Schieber spielen zwei Partner zusammen. Dieses Blatt zeigt, wie man mit Trumpf herausfindet, was der Partner verwirft, und daraus den Matsch macht.",
-            "aufgabe": "Erziele einen lockeren Matsch.",
-            "mp4": "https://firebasestorage.googleapis.com/v0/b/jassguru-bilder/o/sendungen%2F2026-10-12_1.mp4?alt=media",
-            "poster": "/bilder/jdt/2026-10-12.jpg",
-            "dauer": "PT59S",
-            "youtube": "https://www.youtube.com/shorts/KxtVNuS1wRU"
+            "datum": "2026-11-25",
+            "satz": "Der Film zählt ein ganzes Spiel mit Trumpf Schellen, Stich um Stich. Gelbe Zahlen zeigen, was die Karten wert sind. Am Schluss steht es 143 zu 14, zusammen sind das 157 Punkte.",
+            "aufgabe": "Zähle mit: Trumpf Schellen bis 157.",
+            "mp4": "https://firebasestorage.googleapis.com/v0/b/jassguru-bilder/o/sendungen%2Flehrblatt-zaehlen-trumpf.mp4?alt=media",
+            "poster": "https://firebasestorage.googleapis.com/v0/b/jassguru-bilder/o/sendungen%2Flehrblatt-zaehlen-trumpf.jpg?alt=media",
+            "dauer": "PT81S",
+            "youtube": null,
+            "lehrfilm": {
+              "kennung": "zaehlen-trumpf",
+              "satz": "Der Film zählt ein ganzes Spiel mit Trumpf Schellen, Stich um Stich. Gelbe Zahlen zeigen, was die Karten wert sind. Am Schluss steht es 143 zu 14, zusammen sind das 157 Punkte."
+            }
           }
         }
       ]
