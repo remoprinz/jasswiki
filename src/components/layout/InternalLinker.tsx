@@ -131,6 +131,16 @@ const MarkdownStueck: React.FC<MarkdownStueckProps> = ({ text }) => {
               {children}
             </h3>
           ),
+          // Bild im Artikel: ![Bildbeschreibung](/bilder/…  "Legende"). Steht als eigener
+          // Absatz; die Legende kommt aus dem Titel (SCHIRI, 13.12.2026, Jassbuch von 1891).
+          // span statt figure, weil Markdown das Bild in einen Absatz setzt.
+          img: ({ src, alt, title }) => (
+            <span className="not-prose my-6 block" data-artikelbild="">
+              {/* eslint-disable-next-line @next/next/no-img-element */}
+              <img src={typeof src === 'string' ? src : undefined} alt={alt ?? ''} loading="lazy" decoding="async" className="mx-auto block h-auto w-full max-w-[640px] rounded-[12px]" />
+              {title && <span className="mx-auto mt-2 block max-w-[640px] text-center font-inter text-[14px] leading-[1.5] text-black">{title}</span>}
+            </span>
+          ),
           // Tabellen: eigener Rahmen, der auf schmalen Geräten waagrecht rollt.
           table: ({ node, children }) => (
             <ArtikelTabelle spalten={spaltenZaehlen(node)}>{children}</ArtikelTabelle>

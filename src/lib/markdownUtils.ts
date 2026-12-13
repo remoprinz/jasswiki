@@ -12,6 +12,7 @@ export const stripMarkdown = (markdown: string): string => {
     // Remove horizontal rules
     .replace(/^-{3,}|^\*{3,}|^_{3,}/gm, '')
     // Remove links, keeping the text
+    .replace(/!\[[^\]]*\]\([^)]*\)/g, '') // Bild zuerst, sonst bleibt «!» stehen
     .replace(/\[([^\]]+)\]\([^)]+\)/g, '$1')
     // Remove images
     .replace(/!\[[^\]]*\]\([^)]+\)/g, '')

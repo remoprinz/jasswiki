@@ -15,6 +15,7 @@ export interface Frage {
 
 const reinerSatz = (s: string): string =>
   verweiseZuText(ohneKartenMarken(s))
+    .replace(/!\[[^\]]*\]\([^)]*\)/g, '') // Bild im Artikel
     .replace(/\[([^\]]+)\]\([^)]*\)/g, '$1')
     .replace(/\*\*([^*]+)\*\*/g, '$1');
 

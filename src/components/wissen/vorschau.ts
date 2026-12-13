@@ -20,6 +20,7 @@ export function vorschauText(text: string, laenge = 150): string {
       zeile
         .replace(/^[ \t]*#{1,6}[ \t]+/, '') // Überschrift
         .replace(/^[ \t]*(?:[-*+•]|\d+[.)])[ \t]+/, '') // Listenzeichen
+        .replace(/!\[[^\]]*\]\([^)]*\)/g, '') // Bild im Artikel
         .replace(/\[([^\]\n]+)\]\([^)\n]+\)/g, '$1') // Markdown-Link
         .replace(/\*\*|__/g, '') // fett
         .replace(/(^|[\s(«])[*_]([^*_\n]+)[*_](?=[\s).,;:!?»]|$)/g, '$1$2') // kursiv

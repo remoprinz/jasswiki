@@ -4248,7 +4248,7 @@
   },
   "history_first_mention": {
     "id": "history_first_mention",
-    "text": "Ausgerechnet die Kirche hat dem Jass sein ältestes Zeugnis ausgestellt: eine Klage. 1796 müssen sich Bauern aus Siblingen im Kanton Schaffhausen vor dem Rat verantworten. Der Vorwurf: Spielsucht. Sie geben zu, «damals bey Nachtzeit, als sie beysamen um ein Glas Wein ein Spiel welches man das Jassen nenne, zur kurzweil gemacht zu haben». Nacht, Wein und Karten: So sieht ein Jassabend bis heute aus.\n\nAuf den Nebensatz kommt es an. «Welches man das Jassen nenne»: So erklärt man dem Rat ein Wort, das im Dorf schon die Runde macht. Einen älteren Beleg dafür kennt man bis heute nicht.\n\n## Mit den Söldnern aus Holland\n\nLaut dem Historiker Peter F. Kopp stammt der Jass aus Holland und kam durch Söldner in die Schweiz. Im Namen steckt laut Kopp «Jos», der Bauer. In Siblingen standen also Bauern vor dem Rat wegen eines Spiels, das den Bauern im Namen trägt. Am Jasstisch heisst er Puur (siehe Begriff \"expressions_trumpf_bauer\") und ist der höchste Trumpf.\n\n## Verbote seit 1367\n\nDie erste Erwähnung des Kartenspiels in Europa ist laut Kopp ein Verbot: Bern, 1367. Zehn Jahre später beschrieb der Dominikaner Johannes von Rheinfelden ein neues Kartenspiel (siehe Begriff \"history_medieval\"). Verbote folgten viele. Durchsetzen liessen sie sich nur in den reformierten Ständen, zeitweise und einigermassen. Im 18. Jahrhundert gerieten sie ausser Gebrauch. In Siblingen sprach sich das offenbar langsam herum.\n\n## Über 50 Regeln und ein frommer Wunsch\n\nIm 19. Jahrhundert wurde der Jass laut Kopp das beliebteste Kartenspiel der Schweiz, mit über 50 verschiedenen Regeln. Das älteste bekannte Jassreglement (siehe Begriff \"history_ramstein_reglement\") erschien im März 1895 in Freiburg. Darin steht, der Jass solle «unter Freunden gespielt werden ohne jeden Streit». Bei über 50 verschiedenen Regeln ein frommer Wunsch.\n\nWie die Klage von Siblingen ausging, ist uns nicht bekannt. Wer das Glas Wein gewann, leider auch nicht.\n\n## Quellen\n\n- Ratsprotokoll der Stadt Schaffhausen, 1796. Wortlaut nach dem Museum zu Allerheiligen Schaffhausen, Ausstellung «Lust auf ein Spiel?».\n- Die Klage eines Pfarrers: [schweizerjass.ch](https://schweizerjass.ch/geschichte-der-spielkarten/).\n- Peter F. Kopp: [Kartenspiele](https://hls-dhs-dss.ch/de/articles/027460/), Historisches Lexikon der Schweiz.",
+    "text": "Ausgerechnet die Kirche hat dem Jass sein ältestes Zeugnis ausgestellt: eine Klage. 1796 müssen sich Bauern aus Siblingen im Kanton Schaffhausen vor dem Rat verantworten. Der Vorwurf: Spielsucht. Sie geben zu, «damals bey Nachtzeit, als sie beysamen um ein Glas Wein ein Spiel welches man das Jassen nenne, zur kurzweil gemacht zu haben». Nacht, Wein und Karten: So sieht ein Jassabend bis heute aus.\n\nAuf den Nebensatz kommt es an. «Welches man das Jassen nenne»: So erklärt man dem Rat ein Wort, das im Dorf schon die Runde macht. Einen älteren Beleg dafür kennt man bis heute nicht.\n\n## Mit den Söldnern aus Holland\n\nLaut dem Historiker Peter F. Kopp stammt der Jass aus Holland und kam durch Söldner in die Schweiz. Im Namen steckt das niederländische «jas», der Bauer im Kartenspiel. In Siblingen standen also Bauern vor dem Rat wegen eines Spiels, das den Bauern im Namen trägt. Am Jasstisch heisst er Puur (siehe Begriff \"expressions_trumpf_bauer\") und ist der höchste Trumpf.\n\n## Verbote seit 1367\n\nDie erste Erwähnung des Kartenspiels in Europa ist laut Kopp ein Verbot: Bern, 1367. Zehn Jahre später beschrieb der Dominikaner Johannes von Rheinfelden ein neues Kartenspiel (siehe Begriff \"history_medieval\"). Verbote folgten viele. Durchsetzen liessen sie sich nur in den reformierten Ständen, zeitweise und einigermassen. Im 18. Jahrhundert gerieten sie ausser Gebrauch. In Siblingen sprach sich das offenbar langsam herum.\n\n## Über 50 Regeln und ein frommer Wunsch\n\nIm 19. Jahrhundert wurde der Jass laut Kopp das beliebteste Kartenspiel der Schweiz, mit über 50 verschiedenen Regeln. 1891 erschien in St. Gallen ein ganzes Buch (siehe Begriff \"history_koch_1891\") über ihn. Heinrich Koch schreibt darin, es wäre «eine unverzeihliche Beleidigung für den Leser», ihm zu erklären, dass zum Jassen 36 Karten gehören. Fünfundneunzig Jahre vorher musste man dem Rat noch das Wort erklären. Alle Regeln will Koch in einem Handbuch sammeln, «kirchlich und staatlich approbirt». Ein frommer Wunsch.\n\nWie die Klage von Siblingen ausging, ist uns nicht bekannt. Wer das Glas Wein gewann, leider auch nicht.\n\n## Quellen\n\n- Ratsprotokoll der Stadt Schaffhausen, 1796. Wortlaut nach dem Museum zu Allerheiligen Schaffhausen, Ausstellung «Lust auf ein Spiel?».\n- Die Klage eines Pfarrers: [schweizerjass.ch](https://schweizerjass.ch/geschichte-der-spielkarten/).\n- Zum Wort «jas»: Schweizerisches Idiotikon, Band III, Artikel «Jass».\n- Peter F. Kopp: [Kartenspiele](https://hls-dhs-dss.ch/de/articles/027460/), Historisches Lexikon der Schweiz.\n- Heinrich Koch: [Der Jass. Freunden und Feinden des edeln Spiels gewidmet](https://doi.org/10.3931/e-rara-84819), St. Gallen 1891, Seiten 2 und 51.",
     "metadata": {
       "id": "history_first_mention_meta",
       "category": {
@@ -4287,9 +4287,9 @@
       }
     ],
     "see_also": [
-      "history_origin",
+      "history_koch_1891",
       "history_medieval",
-      "history_ramstein_reglement"
+      "history_origin"
     ]
   },
   "history_industrialization": {
@@ -12072,6 +12072,56 @@
       "jassapps_jassstube",
       "jassapps_jass_fuer_windows",
       "variants_strategic_sidi_barrani"
+    ]
+  },
+  "history_koch_1891": {
+    "id": "history_koch_1891",
+    "text": "Rekruten legen eine Prüfung im Jassen ab. Wer durchfällt, darf ein Jahr lang nicht abstimmen. So will es Heinrich Koch 1891, in einer Petition an den Bundesrat mit zwölf Punkten. Er fordert darin auch einen Bundesjassmeister mit Sitz in Basel und alle zwei Jahre ein eidgenössisches Jassfest. Dem Jasskönig überreicht der Bundespräsident «die goldene Verdienstmedaille». Vereine, die den Jass nicht in den Statuten haben, werden «sofort» aufgelöst.\n\nDie Petition steht am Schluss eines Buchs: «Der Jass. Freunden und Feinden des edeln Spiels gewidmet», 53 Seiten mit 47 Illustrationen, gezeichnet und verlegt von J. Stauffacher in St. Gallen. Ernst gemeint ist davon wenig. Am Jasstisch stimmt vieles bis heute.\n\n## Streit mit Krügen und Literflaschen\n\nDer Jass einige das Schweizervolk immer mehr, schreibt Koch. Trotzdem gebe es häufig Streit, in dem sogar «mit Krügen, Gläsern und Literflaschen bewiesen wurde». Das liege einzig an der «Unsicherheit der Jaßgesetze». Hier gelte «Stöck, Stich, Wise», dort «Stich, Stöck, Wise». Dazu komme: «im Adler ist das Untertrumpfen erlaubt, im Bären ist es verboten». Koch fragt besorgt: «Soll es etwa deswegen noch zum blutigen Bürgerkrieg kommen?»\n\nWas heute gilt, steht unter Untertrumpfen (siehe Begriff \"untertrumpfen\"). Der Bundesrat hat sich noch nicht gemeldet.\n\n## Schachspieler unter Verdacht\n\nIm Jass ist der Bauer «die letzte und höchste Instanz». Koch findet das «echt republikanisch, echt volkstümlich, gut schweizerisch». Das Schach dagegen stelle «unreife Laufburschen, Haustiere und Gebäude über den Bauer». Alle müssten sich für einen schwerfälligen König opfern. Den Sicherheitsbehörden rät er darum, «ein wachsames Auge zu haben auf Schachvereine und Schachfreunde».\n\nDie französischen Karten soll der Bund beschlagnahmen. Auch sei es «anstößig, wenn Jünglinge schon mit Herzen spielen».\n\n## Zwei Jasser, die man heute noch kennt\n\nDer Choleriker haut seine Trümpfe auf den Tisch: «Wie die Gläser hüpfen und die Flaschen wackeln!» Der Phlegmatiker sitzt daneben. «Er ißt nicht und trinkt nicht, er pfeift nicht und singt nicht, er flucht nicht und schwatzt nicht, er raucht nur.» Laut Koch gewinnt er weit mehr, als er verliert. Kommt er spät in der Nacht heim, erklärt er seiner Frau: «Du, Alti, sie hend mi weder emol müese verhalte do im Sterne hine.»\n\n## Das Nell macht Karriere\n\nIst seine Farbe nicht Trumpf, zählt der Neuner nichts. Wird sie Trumpf, macht er «riesig schnell Carriere und rückt an die zweithöchste Stelle». Bekannt sei von ihm einzig, «daß er sehr reich sei». Weil er im Amt «die gleiche geistige ‹Null› bleibt wie zuvor», heisse er jetzt Nell (siehe Begriff \"expressions_nell\").\n\n## Jassen gegen Zahnweh\n\nDer Steffenhannes ist mit Zahnweh auf dem Weg zum Zahnarzt. Im Hirschen trinkt er noch einen halben Liter, damit er «Guraschi» bekommt. Da lädt man ihn zu einem Jass ein. Er verliert und die Schmerzen wachsen. Vor dem letzten Spiel fehlen den anderen noch zehn Punkte, ihm 179. Da nimmt er vier Bauern auf. Er springt vom Stuhl, der Kopfverband fliegt auf den Boden und das Zahnweh ist weg. Er geht heim «und läßt den Doktor Doktor sein».\n\n![Zwei Holzstiche: links Steffenhannes mit verbundener Backe, rechts derselbe Mann lachend mit vier Undern](/bilder/geschichte/koch-1891-steffenhannes.webp \"Steffenhannes im Pech und im Glück, gezeichnet von J. Stauffacher\")\n\n## Jasserinnen von 1891\n\nFrauen sitzen «hie und da» zu dritt oder zu viert beim Jass, schreibt Koch. Mutige Wirtinnen setzen sich zu den Männern. Er spottet auch hier, dann ruft er: «Hut ab vor solchen Schweizerinnen!» Wenig später empfiehlt er der Tochter für den Ball das «Schellenunderkleid».\n\n## Kochs Forderungen und der Stand heute\n\nSchweizer Meisterschaften im Jassen gibt es laut dem Historischen Lexikon der Schweiz seit 1969.\n\n| Koch fordert 1891 | Heute |\n|---|---|\n| Ein Handbuch mit allen Jassarten, Gesetzen und Redensarten, «kirchlich und staatlich approbirt» | Das JassWiki mit über 200 Artikeln. Die kirchliche Genehmigung fehlt. |\n| Ein eidgenössisches Jassfest, alle zwei Jahre | Das erste JassMasters fand am 31. Oktober 2026 in Zürich statt. |\n| An den Universitäten «jassologische Seminare» | Die Fachhochschule Nordwestschweiz forscht an der Jass-KI (siehe Begriff \"jass_ki\"). |\n| Den Jass im Rechenunterricht | Der Jassverband Schweiz baut eine Jassschule auf. |\n| Einen Bundesjassmeister in Basel | Die Stelle ist offen. |\n\n## Quelle\n\nHeinrich Koch: [Der Jass. Freunden und Feinden des edeln Spiels gewidmet](https://doi.org/10.3931/e-rara-84819), St. Gallen 1891. Zentralbibliothek Zürich, frei zugänglich auf e-rara.",
+    "metadata": {
+      "id": "history_koch_1891_meta",
+      "category": {
+        "main": "Geschichte",
+        "sub": "Heinrich Kochs Jassbuch von 1891",
+        "topic": "Heinrich Kochs Jassbuch von 1891"
+      },
+      "adresse": "/geschichte/jassbuch-heinrich-koch-1891/",
+      "keywords": [
+        "heinrich koch",
+        "der jass 1891",
+        "jassbuch",
+        "altes jassbuch",
+        "st. gallen",
+        "stauffacher",
+        "bundesjassmeister",
+        "jassfest",
+        "jasskönig",
+        "geschichte des jassens"
+      ],
+      "situations": [
+        "LEARNING"
+      ],
+      "importance": 0.8,
+      "difficulty": 1,
+      "taxonomy_tier": 3,
+      "datePublished": "2026-12-13",
+      "dateModified": "2026-12-13",
+      "seoTitle": "Heinrich Kochs Jassbuch von 1891 | Jass-Wiki",
+      "seoDescription": "1891 fordert Heinrich Koch vom Bundesrat einen Bundesjassmeister, ein Jassfest und eine Jassprüfung für Rekruten: das Spottbuch «Der Jass» aus St. Gallen."
+    },
+    "faqs": [
+      {
+        "question": "Was ist «Der Jass» von Heinrich Koch?",
+        "answer": "Ein satirisches Buch über das Jassen, 1891 in St. Gallen erschienen, 53 Seiten mit 47 Illustrationen. Auf e-rara ist es frei zugänglich."
+      },
+      {
+        "question": "Was forderte Heinrich Koch vom Bundesrat?",
+        "answer": "Unter anderem ein Handbuch der Jasskunst, eine Jassprüfung für Rekruten, alle zwei Jahre ein eidgenössisches Jassfest und einen Bundesjassmeister in Basel. Ernst gemeint war davon wenig."
+      }
+    ],
+    "see_also": [
+      "history_first_mention",
+      "expressions_nell",
+      "untertrumpfen"
     ]
   }
 }

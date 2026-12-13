@@ -336,6 +336,7 @@
             "history_origin",
             "history_first_mention",
             "history_industrialization",
+            "history_koch_1891",
             "history_swiss_production",
             "history_ramstein_reglement"
           ]
