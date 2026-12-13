@@ -269,7 +269,7 @@
   },
   "bedanken": {
     "id": "bedanken",
-    "text": "Mit dem Bedanken beendet ein Team die Partie. Gewonnen hat, wer sich zuerst bedankt und das vereinbarte Punktziel erreicht hat.\n\nFormulierungen:\nBindend ist jeder Satz, den die anderen als Bedanken verstehen: «Wir bedanken uns», «Wir sind draussen», «Wir haben genug», «Mir sind dusse».\n\nZeitpunkt:\nJeder kann sich jederzeit bedanken, ob er an der Reihe ist oder nicht und unabhängig davon, wer gerade schreibt. Spielt ein Spieler mitten im Stich eine Bockkarte (siehe Begriff \"expressions_bock\"), darf er sich bedanken, sofern die Stechwerte aller in diesem Stich bereits gelegten Karten zum Sieg reichen. Noch nicht ausgespielte Karten zählen nicht mehr mit.\n\nVerbindlichkeit:\nBedankt sich ein Spieler, gilt das auch für seinen Partner. Wer sich bedankt, obwohl das Ziel noch nicht erreicht ist, verliert die Partie automatisch.\n\nBedanken und Matsch:\nWer schon genug Punkte hat, muss sich nicht bedanken, sondern darf auf einen Matsch (siehe Begriff \"expressions_matsch\") spielen. Das Team riskiert damit, die Partie zu verlieren, falls sich der Gegner zuerst bedankt. Umgekehrt darf man sich nicht zu früh bedanken, nur um dem Gegner die Chance auf den Matsch zu nehmen. Der Gegner darf die Runde zu Ende spielen, sofern er sich noch nicht bedankt hat, und sich anschliessend bedanken.\n\nZählen während des Spiels:\nWer während des Spiels die Punkte zusammenzählt und sich dann bedankt, verliert die Partie, falls ihm noch Punkte zum Ziel fehlten. Die Regel verhindert, dass mitgezählt und nach weiteren Bockkarten gesucht wird.\n\nFalsch gespielte Karte des Gegners:\nZählt ein Team beim Bedanken die Punkte einer Karte mit, die der Gegner versehentlich falsch gespielt hat, ist das Bedanken ungültig, wenn nach der Korrektur Punkte zum Ziel fehlen.",
+    "text": "Beim Jassen gewinnt nicht, wer genug Punkte hat. Es gewinnt, wer genug Punkte hat und es zuerst sagt. Das heisst Bedanken.\n\n## Was man sagt\n\n«Wir bedanken uns», «Wir haben genug», «Mir sind dusse»: Es gilt jeder Satz, den alle als Bedanken verstehen. Er gilt sofort und auch für den Partner. Zurücknehmen lässt er sich nicht.\n\n## Wann man es darf\n\nJederzeit, auch wenn man nicht an der Reihe ist und egal, wer gerade schreibt. Mitten im Stich geht es ebenfalls. Wer einen Bock (siehe Begriff \"expressions_bock\") spielt, darf sich bedanken, wenn die Karten reichen, die in diesem Stich schon liegen. Was die anderen noch spielen werden, zählt nicht mit.\n\n## Wer zu früh dran ist\n\nFehlt auch nur ein Punkt, ist die Partie verloren. Ein Rechenfehler ist keine Entschuldigung.\n\nEin Sonderfall: Die Punkte reichten nur dank einer Karte, die der Gegner aus Versehen falsch gespielt hat. Fehlen nach der Korrektur Punkte, ist das Bedanken ungültig.\n\n## Bedanken oder Matsch?\n\nWer genug hat, darf schweigen und auf einen Matsch (siehe Begriff \"expressions_matsch\") spielen. Das ist mutig. Bedankt sich der Gegner in der Zwischenzeit zuerst, ist die Partie weg.\n\nUmgekehrt darf man dem Gegner einen Matsch nicht mit einem schnellen Bedanken verderben. Er darf die Runde zu Ende spielen und sich danach bedanken.",
     "metadata": {
       "id": "bedanken_meta",
       "category": {
@@ -292,32 +292,26 @@
       "difficulty": 2,
       "taxonomy_tier": 3,
       "datePublished": "2025-11-22",
-      "dateModified": "2026-11-23"
+      "dateModified": "2026-12-13",
+      "seoTitle": "Bedanken beim Jassen: wann, wie, was gilt | Jass-Wiki",
+      "seoDescription": "Wer das Ziel erreicht hat, muss sich bedanken, erst dann ist die Partie gewonnen. Wer es zu früh tut, verliert. Die Regeln im Einzelnen."
     },
     "faqs": [
       {
         "question": "Was bedeutet Bedanken beim Jassen?",
-        "answer": "Eine verbindliche Aussage, mit der ein Team die Partie beendet. Wer sich zuerst bedankt und das Ziel erreicht hat, gewinnt."
+        "answer": "Mit dem Bedanken erklärt ein Team, dass es das Ziel erreicht hat. Wer das zuerst tut und genug Punkte hat, gewinnt die Partie."
       },
       {
-        "question": "Welche Formulierungen zählen als Bedanken?",
-        "answer": "Jeder Satz, der als Sieg gemeint ist, etwa «Wir sind draussen», «Wir haben genug» oder «Mir sind dusse»."
+        "question": "Was passiert, wenn man sich zu früh bedankt?",
+        "answer": "Fehlt auch nur ein Punkt, ist die Partie verloren."
       },
       {
-        "question": "Kann man sich während eines laufenden Stichs bedanken?",
-        "answer": "Ja, wenn die bereits gelegten Karten dieses Stichs zum Sieg reichen."
+        "question": "Kann man sich mitten im Stich bedanken?",
+        "answer": "Ja, wenn die Karten reichen, die in diesem Stich schon liegen."
       },
       {
-        "question": "Ist Bedanken für den Partner verbindlich?",
-        "answer": "Ja, es gilt automatisch auch für den Partner."
-      },
-      {
-        "question": "Kann man das Bedanken zurücknehmen?",
-        "answer": "Nein, es ist verbindlich."
-      },
-      {
-        "question": "Darf man während des Spiels die Punkte zusammenzählen?",
-        "answer": "Wer während des Spiels die Punkte zusammenzählt und sich dann bedankt, verliert die Partie, falls ihm noch Punkte zum Ziel fehlten."
+        "question": "Gilt das Bedanken auch für den Partner?",
+        "answer": "Ja. Es gilt sofort für beide und lässt sich nicht zurücknehmen."
       }
     ],
     "see_also": [
@@ -562,7 +556,7 @@
   },
   "expressions_bauernpartei": {
     "id": "expressions_bauernpartei",
-    "text": "Definition:\nDie Bauernpartei ist das gegnerische Team (siehe Begriff \"expressions_team\") des Meistbietenden bei der Jassart Bieter (auch Steiger genannt).\n\nBedeutung:\nDie beiden Bauern spielen zusammen gegen den König und müssen ihn daran hindern, seine gebotene Punktzahl zu erreichen.",
+    "text": "Beim Bieter (siehe Begriff \"variants_strategic_bieder\") wird König, wer am meisten bietet. Alle anderen sind Bauern. Zusammen bilden sie die Bauernpartei.\n\nDer König hat sein Ziel selbst gewählt, zu dritt und zu fünft mindestens 600 Punkte, zu viert mindestens 350. In der Innerschweiz beginnt man zu dritt schon bei 500. Die Bauern wurden nicht gefragt: Sie spielen immer auf 1000. Dafür sind sie in der Überzahl. Zu dritt stehen zwei Bauern gegen den König, zu viert drei. Zu fünft holt sich der König einen Partner. Dann steht es drei gegen zwei. Gewonnen hat, wer sein Ziel zuerst erreicht.",
     "metadata": {
       "id": "expressions_bauernpartei_meta",
       "category": {
@@ -583,24 +577,18 @@
       "difficulty": 2,
       "taxonomy_tier": 3,
       "datePublished": "2025-11-22",
-      "dateModified": "2026-02-02"
+      "dateModified": "2026-12-13",
+      "seoTitle": "Bauernpartei beim Bieter: zwei gegen den König | Jass-Wiki",
+      "seoDescription": "Die Bauernpartei sind beim Bieter alle, die gegen den König spielen. Sie spielt in jeder Partie auf 1000 Punkte."
     },
     "faqs": [
       {
-        "question": "Was bedeutet Bauernpartei beim Jassen?",
-        "answer": "Die Bauernpartei ist das gegnerische Team (siehe Begriff \"expressions_team\") des Meistbietenden bei der Jassart Bieter (auch Steiger genannt)."
+        "question": "Was ist die Bauernpartei beim Jassen?",
+        "answer": "Beim Bieter alle Spieler, die gegen den König spielen, also gegen den Meistbietenden."
       },
       {
-        "question": "Was ist die Bauernpartei?",
-        "answer": "Die Bauernpartei ist das gegnerische Team des Meistbietenden bei der Jassart Bieter."
-      },
-      {
-        "question": "Welche Rolle hat die Bauernpartei?",
-        "answer": "Die Bauernpartei spielt gegen die Königspartei, die das Gebot gewonnen hat."
-      },
-      {
-        "question": "Bei welcher Jassvariante gibt es die Bauernpartei?",
-        "answer": "Die Bauernpartei gibt es bei der Jassart Bieter (auch Steiger genannt)."
+        "question": "Auf wie viele Punkte spielt die Bauernpartei?",
+        "answer": "In jeder Partie auf 1000."
       }
     ],
     "see_also": [
@@ -609,7 +597,7 @@
   },
   "expressions_belli": {
     "id": "expressions_belli",
-    "text": "Definition:\n• Belli bezeichnet den Schellen-Siebner oder Kreuz-Siebner als zweithöchste Stechkarte (siehe Begriff \"expressions_stechkarten\") bei Ramset (siehe Begriff \"variants_multi_player_ramset\")\n• Beim Zwick-Jass (siehe Begriff \"variants_multi_player_zwick_jass\") stehen alle vier Siebner gleich hinter dem Trumpf-Ass, auf den Rängen zwei bis fünf",
+    "text": "Der Siebner ist im Jass eine Karte, um die sich niemand streitet. Es sei denn, er heisst Belli.\n\n| Jassart | Wer ist Belli? | Rang |\n|---|---|---|\n| Ramset (siehe Begriff \"variants_multi_player_ramset\") | der Schellen-Siebner, im französischen Blatt der Kreuz-Siebner | an zweiter Stelle, egal was Trumpf ist |\n| Zwick-Jass (siehe Begriff \"variants_multi_player_zwick_jass\") | alle vier Siebner | gleich nach dem Trumpf-Ass |\n\nÜber den Bellis steht in beiden Jassarten nur das Trumpf-Ass.",
     "metadata": {
       "id": "expressions_belli_meta",
       "category": {
@@ -631,20 +619,14 @@
       "difficulty": 2,
       "taxonomy_tier": 3,
       "datePublished": "2025-11-22",
-      "dateModified": "2025-11-22"
+      "dateModified": "2026-12-13",
+      "seoTitle": "Belli: wenn der Siebner fast alles sticht | Jass-Wiki",
+      "seoDescription": "Der Belli ist ein Siebner mit Sonderrechten. Beim Ramset ist er die zweithöchste Karte, beim Zwick-Jass gibt es gleich vier davon."
     },
     "faqs": [
       {
         "question": "Was ist der Belli beim Jassen?",
-        "answer": "Belli ist der Schellen-Siebner oder Kreuz-Siebner, der bei Ramset die zweithöchste Stechkarte ist."
-      },
-      {
-        "question": "Bei welchen Jassvarianten ist der Belli wichtig?",
-        "answer": "Der Belli ist vor allem bei Ramset und Zwick-Jass von Bedeutung."
-      },
-      {
-        "question": "Wie stark ist der Belli?",
-        "answer": "Bei Ramset ist der Belli die zweithöchste Stechkarte. Bei Zwick-Jass sind alle Siebner zweit- bis fünft-höchste Stechkarten."
+        "answer": "Beim Ramset der Schellen-Siebner oder Kreuz-Siebner, beim Zwick-Jass jeder der vier Siebner. Über ihnen steht nur das Trumpf-Ass."
       }
     ],
     "see_also": [
@@ -655,7 +637,7 @@
   },
   "expressions_bessern": {
     "id": "expressions_bessern",
-    "text": "Definition:\nBessern heisst: Man gibt schlechte Karten ab und zieht neue.\n\nCharakteristik:\n• Diese taktische Spielaktion ist ein wichtiges Element in bestimmten Spielvarianten\n• Erfordert eine gute Einschätzung der eigenen Chancen",
+    "text": "Bessern heisst: Man legt schlechte Karten weg und nimmt neue. Ob sie besser sind, ist damit noch nicht gesagt. Das Wort ist eine Hoffnung.\n\nBeim «Handjass zu dritt» (siehe Begriff \"variants_strategic_handjass_bessern_drei\") liegen für jeden drei verdeckte Karten bereit. Man nimmt alle drei oder keine. Zuerst legt man drei eigene ab, dann schaut man die neuen an. Sind auch sie schlecht, darf man immer noch passen.\n\nWer sich beim Ablegen verzählt, bekommt einen Sack (siehe Begriff \"expressions_sack\"). Die Gegner schreiben je einen Strich. Auch beim «Handjass zu zweit» (siehe Begriff \"variants_two_player_handjass_bessern\") wird gebessert.",
     "metadata": {
       "id": "expressions_bessern_meta",
       "category": {
@@ -674,20 +656,18 @@
       "difficulty": 2,
       "taxonomy_tier": 3,
       "datePublished": "2025-11-22",
-      "dateModified": "2025-11-22"
+      "dateModified": "2026-12-13",
+      "seoTitle": "Bessern beim Handjass: drei Karten tauschen | Jass-Wiki",
+      "seoDescription": "Bessern heisst: schlechte Karten weglegen und neue nehmen. Beim Handjass zu dritt tauscht man immer alle drei auf einmal."
     },
     "faqs": [
       {
         "question": "Was bedeutet Bessern beim Jassen?",
-        "answer": "Bessern heisst: Man gibt schlechte Karten ab und zieht neue."
+        "answer": "Schlechte Karten ablegen und dafür neue nehmen, zum Beispiel beim Handjass zu zweit oder zu dritt."
       },
       {
-        "question": "In welchen Jassvarianten kann man bessern?",
-        "answer": "Das Bessern ist ein Element in bestimmten Spielvarianten, wie zum Beispiel beim Handjass."
-      },
-      {
-        "question": "Wann sollte man bessern?",
-        "answer": "Das Bessern erfordert eine gute Einschätzung der eigenen Chancen - man sollte bessern, wenn man glaubt, dass die neuen Karten besser sein werden als die alten."
+        "question": "Wie viele Karten tauscht man beim Bessern?",
+        "answer": "Beim Handjass zu dritt immer alle drei oder keine."
       }
     ],
     "see_also": [
@@ -697,7 +677,7 @@
   },
   "expressions_blatt": {
     "id": "expressions_blatt",
-    "text": "Definition:\n• Als Blatt werden die Spielkarten bezeichnet\n• Karten sind mit französischen oder deutschschweizerischen Motiven gestaltet\n\nVerwendung des Begriffs:\n• Das Wort steckt in den Weisnamen: Dreiblatt, Vierblatt, Fünfblatt\n• Beispiel: Dreiblatt (spezielle Kartenkombination)\n\nIm Spiel:\n• Das Blatt umfasst alle Karten, die ein Spieler in der Hand (siehe Begriff \"expressions_handkarten\") hält",
+    "text": "«Ich hatte kein Blatt» heisst am Jasstisch: Ich hatte neun Karten, aber die falschen. Das Wort hat drei Bedeutungen.\n\n- **Das Kartenspiel:** Das Deutschschweizer und das französische Blatt haben je 36 Karten (siehe Begriff \"expressions_kartenfarben\").\n- **Die Karten in der Hand:** So redet man von einem guten oder einem schlechten Blatt.\n- **Die Folge beim Weisen:** Dreiblatt, Vierblatt, Fünfblatt und weiter bis zum Neunblatt (siehe Begriff \"expressions_weis\"). Die Zahl nennt die Länge der Folge.",
     "metadata": {
       "id": "expressions_blatt_meta",
       "category": {
@@ -718,20 +698,14 @@
       "difficulty": 2,
       "taxonomy_tier": 3,
       "datePublished": "2025-11-22",
-      "dateModified": "2025-11-22"
+      "dateModified": "2026-12-13",
+      "seoTitle": "Blatt beim Jassen: drei Bedeutungen | Jass-Wiki",
+      "seoDescription": "Blatt heisst beim Jassen dreierlei: das ganze Kartenspiel, die Karten in der Hand und die Länge einer Folge beim Weisen."
     },
     "faqs": [
       {
-        "question": "Was bedeutet «Blatt» beim Jassen?",
-        "answer": "Als Blatt werden die Spielkarten bezeichnet. Es kann auch die Karten in der Hand eines Spielers meinen."
-      },
-      {
-        "question": "Wo wird der Begriff «Blatt» verwendet?",
-        "answer": "Das Wort steckt in den Weisnamen: Dreiblatt, Vierblatt, Fünfblatt."
-      },
-      {
-        "question": "Welche Kartensysteme gibt es?",
-        "answer": "Es gibt französische und deutschschweizerische Spielkarten mit unterschiedlichen Motiven."
+        "question": "Was bedeutet Blatt beim Jassen?",
+        "answer": "Das ganze Kartenspiel, die Karten in der eigenen Hand oder beim Weisen die Länge einer Folge, zum Beispiel Dreiblatt."
       }
     ],
     "see_also": [
@@ -740,7 +714,7 @@
   },
   "expressions_blinder": {
     "id": "expressions_blinder",
-    "text": "Definition:\n• Ein Blinder ist ein zusätzliches Blatt, das beim Austeilen auf den Tisch gelegt wird\n\nBei der Jassart Schnüffler:\n• Diese Karten erhalten eine besondere Bedeutung\n• Sie müssen nicht getauscht werden, müssen aber von den Spielern erraten werden\n• Dies macht das Spiel zusätzlich spannend",
+    "text": "Der Blinde ist ein Blatt, das niemandem gehört. Es wird mit ausgeteilt und bleibt auf dem Tisch liegen. Wer mit seinen eigenen Karten unglücklich ist, darf sie dagegen tauschen.\n\nBeim Ramset (siehe Begriff \"variants_multi_player_ramset\") darf Vorhand (siehe Begriff \"expressions_vorhand\") als Erste tauschen. Beim «Handjass zu dritt» (siehe Begriff \"variants_strategic_handjass_blinder\") liegen neun Karten im Blinden. Will Vorhand nicht, kommt der Zweite an die Reihe, dann der Dritte. Wer ihn nimmt, muss mitspielen. Zurücktauschen geht nicht.",
     "metadata": {
       "id": "expressions_blinder_meta",
       "category": {
@@ -761,20 +735,18 @@
       "difficulty": 2,
       "taxonomy_tier": 3,
       "datePublished": "2025-11-22",
-      "dateModified": "2025-11-22"
+      "dateModified": "2026-12-13",
+      "seoTitle": "Der Blinde beim Jassen: Ramset und Handjass | Jass-Wiki",
+      "seoDescription": "Der Blinde ist ein Blatt, das niemandem gehört. Beim Ramset und beim Handjass zu dritt darf man das eigene dagegen tauschen."
     },
     "faqs": [
       {
-        "question": "Was ist ein Blinder beim Jassen?",
-        "answer": "Ein Blinder ist ein zusätzliches Blatt, das beim Austeilen auf den Tisch gelegt wird."
+        "question": "Was ist der Blinde beim Jassen?",
+        "answer": "Ein zusätzliches Blatt, das auf dem Tisch liegt. In einigen Jassarten darf man seine Karten dagegen tauschen."
       },
       {
-        "question": "Bei welcher Jassart sind Blinde wichtig?",
-        "answer": "Blinde gibt es beim Schnüffler."
-      },
-      {
-        "question": "Was macht man mit dem Blinden beim Schnüffler?",
-        "answer": "Beim Schnüffler müssen die Spieler die Karten des Blinden erraten, ohne sie zu sehen."
+        "question": "In welchen Jassarten gibt es den Blinden?",
+        "answer": "Beim Ramset und beim Handjass zu dritt mit Blindem."
       }
     ],
     "see_also": [
@@ -866,7 +838,7 @@
   },
   "expressions_erben": {
     "id": "expressions_erben",
-    "text": "Definition:\nWenn ein Kartengeber nicht mitspielt, erhält er die vereinbarten Schreibpunkte. Dies wird als Erben bezeichnet.\n\nZweck:\nSo bekommt auch der Geber seine Punkte, wenn er einmal aussetzt.",
+    "text": "Beim Jassen kann man erben, ohne dass jemand stirbt. Beim Aucho (siehe Begriff \"variants_strategic_aucho_vier\") zu viert gibt der Geber alle Karten weg und schaut dem Spiel zu. Gewinnt der Spieler, der das Spiel übernommen hat, bekommen beide je zwei Striche: der eine für die Arbeit, der andere für das Geben. Das heisst Erben.\n\nZu dritt (siehe Begriff \"variants_strategic_aucho_drei\") spielt der Geber selbst mit. Dann gibt es nichts zu erben.",
     "metadata": {
       "id": "expressions_erben_meta",
       "category": {
@@ -885,20 +857,14 @@
       "difficulty": 2,
       "taxonomy_tier": 3,
       "datePublished": "2025-11-22",
-      "dateModified": "2025-11-22"
+      "dateModified": "2026-12-13",
+      "seoTitle": "Erben beim Aucho: Striche fürs Zuschauen | Jass-Wiki",
+      "seoDescription": "Beim Aucho zu viert spielt der Geber nicht mit. Gewinnt der Spieler, der Trumpf gemacht hat, erbt der Geber zwei Striche."
     },
     "faqs": [
       {
         "question": "Was bedeutet Erben beim Jassen?",
-        "answer": "Erben bedeutet, dass ein Kartengeber, der nicht mitspielt, trotzdem die vereinbarten Schreibpunkte erhält."
-      },
-      {
-        "question": "Warum gibt es die Erben-Regelung?",
-        "answer": "Diese Regelung sorgt für eine faire Beteiligung, auch bei Spielern, die gerade nicht aktiv am Spiel teilnehmen."
-      },
-      {
-        "question": "Wer erbt beim Jassen?",
-        "answer": "Der Kartengeber, also derjenige, der die Karten verteilt hat, erbt die vereinbarten Punkte, wenn er selbst nicht mitspielt."
+        "answer": "Beim Aucho zu viert bekommt der Geber zwei Striche, wenn der Spieler gewinnt, der das Spiel übernommen hat. Selber spielt er nicht mit."
       }
     ],
     "see_also": [
@@ -909,7 +875,7 @@
   },
   "expressions_fort": {
     "id": "expressions_fort",
-    "text": "Fort ist die Ansage, mit der ein Spieler beim Bieten aussteigt: Er macht kein Gebot mehr. «Ich passe» heisst dasselbe.\n\nDie Ansage gibt es in allen Bietspielen (siehe Begriff \"bietrunde\"): Sidi-Barrani (siehe Begriff \"variants_strategic_sidi_barrani\"), Pandur (siehe Begriff \"variants_strategic_pandur\"), Bieter (siehe Begriff \"variants_strategic_bieder\") und weitere. Was ein «fort» bewirkt, regelt jede Jassart selbst. Beim Pandur und beim Sidi-Barrani gilt es endgültig: Wer draussen ist, bleibt draussen. So empfiehlt es der Verband für das ganze Bieten. Beim Bieter bindet ein «fort» erst, wenn schon ein Gebot gefallen ist. Wer vorher passt, darf einsteigen, sobald jemand bietet.",
+    "text": "«Fort» sagt man beim Bieten (siehe Begriff \"bietrunde\"), wenn es einem zu teuer wird. «Ich passe» heisst dasselbe.\n\nWie endgültig das ist, hängt von der Jassart ab.\n\n| Jassart | Was «fort» bewirkt |\n|---|---|\n| Pandur (siehe Begriff \"variants_strategic_pandur\") | Wer draussen ist, bleibt draussen |\n| Sidi-Barrani (siehe Begriff \"variants_strategic_sidi_barrani\") | Ebenso. So empfiehlt es der Verband |\n| Bieter (siehe Begriff \"variants_strategic_bieder\") | Vor dem ersten Gebot bindet es nicht. Man darf noch einsteigen, sobald jemand bietet. In der Innerschweiz gilt jedes «fort» endgültig |",
     "metadata": {
       "id": "expressions_fort_meta",
       "category": {
@@ -930,20 +896,18 @@
       "difficulty": 2,
       "taxonomy_tier": 3,
       "datePublished": "2025-11-22",
-      "dateModified": "2026-08-18"
+      "dateModified": "2026-12-13",
+      "seoTitle": "Fort beim Jassen: so passt man beim Bieten | Jass-Wiki",
+      "seoDescription": "Mit «fort» steigt man beim Bieten aus. Beim Pandur und beim Sidi-Barrani endgültig, beim Bieter erst, wenn schon ein Gebot da ist."
     },
     "faqs": [
       {
-        "question": "Was bedeutet Fort beim Jassen?",
-        "answer": "Fort ist die Ansage, mit der ein Spieler beim Bieten aussteigt. «Ich passe» heisst dasselbe."
+        "question": "Was bedeutet «fort» beim Jassen?",
+        "answer": "Man steigt beim Bieten aus. «Ich passe» heisst dasselbe."
       },
       {
-        "question": "Wann sagt man Fort?",
-        "answer": "Beim Bieten, sobald ein Spieler das laufende Gebot stehen lässt. Beim Pandur und nach Empfehlung des Verbands auch beim Sidi-Barrani gilt es für dieses Bieten endgültig, beim Bieter bindet es erst nach dem ersten Gebot."
-      },
-      {
-        "question": "Ist Fort das gleiche wie Passen?",
-        "answer": "Ja, Fort und Passen bedeuten dasselbe beim Jassen."
+        "question": "Darf man nach «fort» noch einmal bieten?",
+        "answer": "Beim Pandur nicht, beim Sidi-Barrani nach Empfehlung des Verbands auch nicht. Beim Bieter schon, wenn vorher noch niemand geboten hat."
       }
     ],
     "see_also": [
@@ -1044,7 +1008,7 @@
   },
   "expressions_handkarten": {
     "id": "expressions_handkarten",
-    "text": "Grundkonzept:\n• Handkarten sind das Blatt oder die Karten, die ein Spieler gefächert in der Hand hält\n• Jeder Spieler sieht nur seine eigenen Handkarten\n• Sie entscheiden, was in dieser Partie (siehe Begriff \"expressions_partie\") möglich ist",
+    "text": "Handkarten sind die Karten, die man in der Hand hält. Beim Schieber (siehe Begriff \"general_schieber\") sind es neun. Man fächert sie auf, sortiert sie und macht dazu ein Gesicht, das nichts verrät. Das Gesicht ist der schwierige Teil.\n\nDie eigenen Karten gehen die anderen nichts an, auch den Partner nicht. Wer sie zeigt oder über sie redet, begeht Spielverrat (siehe Begriff \"spielverrat\").",
     "metadata": {
       "id": "expressions_handkarten_meta",
       "category": {
@@ -1063,20 +1027,18 @@
       "difficulty": 2,
       "taxonomy_tier": 3,
       "datePublished": "2025-11-22",
-      "dateModified": "2026-01-08"
+      "dateModified": "2026-12-13",
+      "seoTitle": "Handkarten beim Jassen: was man darf | Jass-Wiki",
+      "seoDescription": "Handkarten sind die Karten, die ein Spieler in der Hand hält. Beim Schieber sind es neun. Sehen darf sie nur er selbst."
     },
     "faqs": [
       {
-        "question": "Was sind Handkarten beim Jassen?",
-        "answer": "Handkarten sind das Blatt oder die Karten, die ein Spieler gefächert in der Hand hält."
+        "question": "Wie viele Handkarten hat man beim Jassen?",
+        "answer": "Beim Schieber neun. Andere Jassarten geben mehr oder weniger."
       },
       {
-        "question": "Wie viele Handkarten hat man normalerweise?",
-        "answer": "Bei den meisten Jassvarianten erhält jeder Spieler 9 Handkarten."
-      },
-      {
-        "question": "Darf man die Handkarten anderen zeigen?",
-        "answer": "Nein, die Handkarten müssen geheim gehalten werden und dürfen nicht anderen Spielern gezeigt werden."
+        "question": "Darf der Partner die Handkarten sehen?",
+        "answer": "Nein. Sie zu zeigen oder darüber zu reden ist Spielverrat."
       }
     ],
     "see_also": [
@@ -1126,7 +1088,7 @@
   },
   "expressions_joker": {
     "id": "expressions_joker",
-    "text": "Definition:\nDer Joker (oder Knecht) ist der fünfte Spieler bei der Jassart Schieber zu fünft.\n\nCharakteristik:\n• Diese spezielle Position hat eigene Regeln und bringt eine interessante Dynamik in das sonst vierköpfige Spiel\n• Der Joker kann flexibel eingesetzt werden und muss sich taktisch anpassen",
+    "text": "Im Jassblatt gibt es keinen Joker. Am Jasstisch gibt es ihn trotzdem.\n\n**Im Coiffeur** (siehe Begriff \"variants_family_coiffeur_schieber\") heissen so die zwei letzten Varianten der Tafel. Sie zählen sieben- und achtfach. Das Team wählt frei: eine Trumpffarbe, Obenabe oder Undenufe. Jedes Team hat beide genau einmal.\n\n**Beim Schieber zu fünft** heisst so der fünfte Spieler, auch Knecht genannt. Eine einheitliche Regel dafür gibt es nicht. Wann er einspringt und für wen, macht die Runde vor der Partie ab.\n\n**Beim Arschlöchle** (siehe Begriff \"variants_multi_player_arschloechle\") ist er eine Karte, die alles überbietet, sogar vier Asse. Mit Jasskarten bestimmt man dafür eine, zum Beispiel den Rosen-Sechser.",
     "metadata": {
       "id": "expressions_joker_meta",
       "category": {
@@ -1146,24 +1108,18 @@
       "difficulty": 2,
       "taxonomy_tier": 3,
       "datePublished": "2025-11-22",
-      "dateModified": "2026-02-02"
+      "dateModified": "2026-12-13",
+      "seoTitle": "Joker und Knecht beim Jassen: drei Bedeutungen | Jass-Wiki",
+      "seoDescription": "Im Coiffeur sind die Joker die zwei freien Varianten, sieben- und achtfach. Beim Schieber zu fünft heisst so der fünfte Spieler."
     },
     "faqs": [
       {
-        "question": "Was bedeutet Joker/Knecht beim Jassen?",
-        "answer": "Der Joker (oder Knecht) ist der fünfte Spieler bei der Jassart Schieber zu fünft."
+        "question": "Was ist der Joker beim Coiffeur?",
+        "answer": "Eine der zwei freien Varianten. Sie zählen sieben- und achtfach. Das Team wählt selbst: eine Trumpffarbe, Obenabe oder Undenufe."
       },
       {
-        "question": "Was ist der Joker beim Jassen?",
-        "answer": "Der Joker ist der fünfte Spieler bei der Jassart Schieber zu fünft."
-      },
-      {
-        "question": "Welche Besonderheiten hat der Joker?",
-        "answer": "Der Joker hat eigene Regeln, kann flexibel eingesetzt werden und muss sich taktisch an die Spielsituation anpassen."
-      },
-      {
-        "question": "Wie nennt man den Joker noch?",
-        "answer": "Der Joker wird auch Knecht genannt."
+        "question": "Wer ist der Knecht beim Jassen?",
+        "answer": "So heisst beim Schieber zu fünft der fünfte Spieler. Wie er eingesetzt wird, macht die Runde ab."
       }
     ],
     "see_also": [
@@ -1278,7 +1234,7 @@
   },
   "expressions_kehr": {
     "id": "expressions_kehr",
-    "text": "Definition:\nDer Kehr ist eine Spielübernahme bei der Jassart Aucho (oder Augen).\n\nAblauf:\n• Die Karten werden einzeln vom Lukas (siehe Begriff \"expressions_lukas\") (Stock) aufgedeckt, bis die Trumpffarbe (siehe Begriff \"bodentrumpf\") feststeht",
+    "text": "Wer beim Aucho (siehe Begriff \"variants_strategic_aucho_vier\") keinen Trumpf machen will, kann einen Kehr verlangen. Der Geber deckt dann den Lukas (siehe Begriff \"expressions_lukas\") auf, Karte um Karte. Passt jemandem die Farbe, ruft er «Halt» und übernimmt das Spiel mit dieser Farbe als Trumpf.\n\nJede aufgedeckte Karte ausser der letzten darf man mit dem Sechser derselben Farbe rauben (siehe Begriff \"expressions_rauben\").\n\nRuft niemand, wird es für den teuer, der den Kehr verlangt hat: Er schreibt einen Härdöpfel (siehe Begriff \"expressions_haerdoepfel\"), seine Gegner je einen Strich.",
     "metadata": {
       "id": "expressions_kehr_meta",
       "category": {
@@ -1297,20 +1253,18 @@
       "difficulty": 2,
       "taxonomy_tier": 3,
       "datePublished": "2025-11-22",
-      "dateModified": "2025-11-22"
+      "dateModified": "2026-12-13",
+      "seoTitle": "Kehr beim Aucho: Karte um Karte zum Trumpf | Jass-Wiki",
+      "seoDescription": "Beim Aucho kann man einen Kehr verlangen. Der Geber deckt Karte um Karte auf, bis jemand Halt ruft. Was passiert, wenn niemand ruft."
     },
     "faqs": [
       {
-        "question": "Was ist ein Kehr beim Jassen?",
-        "answer": "Der Kehr ist eine Spielübernahme bei der Jassart Aucho, bei der Karten einzeln aufgedeckt werden, bis die Trumpffarbe bestimmt ist."
+        "question": "Was ist ein Kehr beim Aucho?",
+        "answer": "Der Geber deckt die Karten des Lukas einzeln auf, bis jemand «Halt» ruft. Diese Farbe ist dann Trumpf."
       },
       {
-        "question": "Bei welcher Jassvariante gibt es den Kehr?",
-        "answer": "Der Kehr kommt bei der Jassart Aucho (oder Augen) zum Einsatz."
-      },
-      {
-        "question": "Was macht den Kehr besonders?",
-        "answer": "Beim Kehr werden die Karten einzeln vom Lukas aufgedeckt, was zusätzliche Spannung ins Spiel bringt."
+        "question": "Was passiert, wenn beim Kehr niemand übernimmt?",
+        "answer": "Wer den Kehr verlangt hat, schreibt einen Härdöpfel, seine Gegner schreiben je einen Strich."
       }
     ],
     "see_also": [
@@ -1364,7 +1318,7 @@
   },
   "expressions_koenigspartei": {
     "id": "expressions_koenigspartei",
-    "text": "Definition:\nDie Königspartei besteht aus dem Meistbietenden und seinem Partner bei der Jassart Bieter (auch Steiger genannt), wenn mit fünf Spielern gespielt wird.\n\nBedeutung:\nDie Königspartei spielt gegen die drei übrigen Spieler, die Bauernpartei (siehe Begriff \"expressions_bauernpartei\").",
+    "text": "Beim Bieter (siehe Begriff \"variants_strategic_bieder\") regiert der König allein. Erst zu fünft bekommt er Hilfe. Die beiden heissen dann Königspartei, die anderen drei sind die Bauernpartei (siehe Begriff \"expressions_bauernpartei\").\n\nSeinen Partner sucht der König nicht nach Sympathie aus. Er nennt eine Karte, die ihm fehlt. Wer sie hält, gehört für die ganze Partie zu ihm, ob er will oder nicht.",
     "metadata": {
       "id": "expressions_koenigspartei_meta",
       "category": {
@@ -1385,24 +1339,18 @@
       "difficulty": 2,
       "taxonomy_tier": 3,
       "datePublished": "2025-11-22",
-      "dateModified": "2026-02-02"
+      "dateModified": "2026-12-13",
+      "seoTitle": "Königspartei beim Bieter zu fünft | Jass-Wiki",
+      "seoDescription": "Beim Bieter zu fünft spielt der Meistbietende mit einem Partner. Den bestimmt er, indem er eine Karte nennt. Zusammen sind sie die Königspartei."
     },
     "faqs": [
       {
-        "question": "Was bedeutet Königspartei beim Jassen?",
-        "answer": "Die Königspartei besteht aus dem Meistbietenden und seinem Partner bei der Jassart Bieter (auch Steiger genannt), wenn mit fünf Spielern gespielt wird."
+        "question": "Was ist die Königspartei beim Jassen?",
+        "answer": "Beim Bieter zu fünft der Meistbietende und sein Partner. Sie spielen gegen die drei übrigen Spieler."
       },
       {
-        "question": "Was ist die Königspartei?",
-        "answer": "Die Königspartei besteht aus dem Meistbietenden und seinem Partner bei der Jassart Bieter mit fünf Spielern."
-      },
-      {
-        "question": "Gegen wen spielt die Königspartei?",
-        "answer": "Die Königspartei spielt gegen die Bauernpartei."
-      },
-      {
-        "question": "Spielen die beiden Spieler der Königspartei zusammen?",
-        "answer": "Ja. Die beiden Spieler der Königspartei spielen als Team gegen die drei Spieler der Bauernpartei."
+        "question": "Wie findet der König seinen Partner?",
+        "answer": "Er nennt eine Karte. Wer sie hält, ist für die ganze Partie sein Partner."
       }
     ],
     "see_also": [
@@ -1411,7 +1359,7 @@
   },
   "expressions_leih_halten": {
     "id": "expressions_leih_halten",
-    "text": "Definition:\nLeih halten bedeutet, die ausgespielte Farbe (siehe Begriff \"expressions_kartenfarben\") zu bedienen, also eine Karte dieser Farbe zu spielen.\n\nRegel:\nWer von der ausgespielten Farbe eine Karte hat, muss sie spielen. Das ist eine Grundregel des Jassens.\n\nFunktion:\nSie hält den Stich lesbar: Wer eine Farbe nicht bedient, hat sie wirklich nicht.",
+    "text": "Leih halten ist ein anderes Wort für farben: Wer die ausgespielte Farbe hat, spielt sie.\n\nBeim Schieber (siehe Begriff \"general_schieber\") und in den meisten Jassarten gibt es dazu zwei Freiheiten. Man darf auch dann trumpfen, wenn man die Farbe hat. Und wird Trumpf ausgespielt, darf der Puur (siehe Begriff \"expressions_trumpf_bauer\") in der Hand bleiben. Er ist der Einzige, der sich diese Regel nicht gefallen lässt.\n\nStrenger ist der Ramset (siehe Begriff \"variants_multi_player_ramset\"): Dort darf man erst trumpfen, wenn man die Farbe nicht mehr hat.\n\nWer Leih halten müsste und es nicht tut, begeht ein Nichtfarben (siehe Begriff \"nichtfarben\").",
     "metadata": {
       "id": "expressions_leih_halten_meta",
       "category": {
@@ -1431,20 +1379,18 @@
       "difficulty": 2,
       "taxonomy_tier": 3,
       "datePublished": "2025-11-22",
-      "dateModified": "2026-02-02"
+      "dateModified": "2026-12-13",
+      "seoTitle": "Leih halten: Farbe bedienen beim Jassen | Jass-Wiki",
+      "seoDescription": "Leih halten heisst: Wer die ausgespielte Farbe hat, spielt sie. Trumpfen darf man trotzdem. Und der Puur darf in der Hand bleiben."
     },
     "faqs": [
       {
         "question": "Was bedeutet Leih halten beim Jassen?",
-        "answer": "Leih halten bedeutet, dass man eine Karte der ausgespielten Farbe spielen muss, sofern man eine besitzt."
+        "answer": "Wer die ausgespielte Farbe hat, spielt sie. Man sagt auch farben oder Farbe angeben."
       },
       {
-        "question": "Muss man immer die ausgespielte Farbe bedienen?",
-        "answer": "Ja, wer eine Karte der angespielten Farbe besitzt, muss diese spielen. Nur wenn man keine Karte dieser Farbe hat, darf man trumpfen oder verwerfen."
-      },
-      {
-        "question": "Was ist der Unterschied zwischen Leih halten und Farben halten?",
-        "answer": "Die Begriffe bedeuten dasselbe: Man muss die angespielte Farbe bedienen, wenn man kann."
+        "question": "Darf man trumpfen, obwohl man die Farbe hat?",
+        "answer": "Beim Schieber und in den meisten Jassarten ja. Beim Ramset erst, wenn man die Farbe nicht mehr hat."
       }
     ],
     "see_also": [
@@ -1495,7 +1441,7 @@
   },
   "expressions_matsch": {
     "id": "expressions_matsch",
-    "text": "Matsch heisst: Ein Team (siehe Begriff \"expressions_team\") macht alle neun Stiche eines Spiels.\n\n## Matschprämie\n\nWer einen Matsch macht, schreibt 100 Punkte zusätzlich. Diese 100 Punkte heissen am Tisch Matschprämie oder Matchbonus. Ein Matsch zählt damit 257 Punkte: 157 Punkte samt letztem Stich und 100 Prämie. Eine Runde kann vor der Partie eine andere Höhe abmachen. In anderen Jassarten fällt die Prämie unterschiedlich hoch aus.\n\nSpielt die Runde mit einem Multiplikator, gilt er auch für die Prämie. Ein vierfacher Matsch bringt darum 157 Punkte plus 100 Prämie, mal vier gerechnet: 1028 Punkte.\n\n## Striche\n\nEin Matsch gibt 1 Strich. Macht das Team, das den Trumpf nicht angesagt hat, alle Stiche, ist das ein Kontermatsch (siehe Begriff \"kontermatsch\"). Er zählt 2 Striche.",
+    "text": "Matsch heisst: Ein Team (siehe Begriff \"expressions_team\") macht alle neun Stiche. Den Gegnern bleibt nichts, nicht einmal eine Ausrede.\n\n## Was er zählt\n\n| | Punkte |\n|---|---|\n| Karten und letzter Stich | 157 |\n| Matschprämie | 100 |\n| Zusammen | 257 |\n\nDie Prämie heisst am Tisch auch Matchbonus. Eine Runde kann vor der Partie eine andere Höhe abmachen. Andere Jassarten haben eigene Prämien.\n\nWird mit einem Multiplikator gespielt, gilt er auch für die Prämie. Ein vierfacher Matsch bringt also viermal 257 Punkte, das sind 1028.\n\n## In Strichen\n\nEin Matsch gibt 1 Strich. Macht ihn das Team, das den Trumpf gar nicht angesagt hat, heisst er Kontermatsch (siehe Begriff \"kontermatsch\") und gibt 2 Striche.",
     "metadata": {
       "id": "expressions_matsch_meta",
       "category": {
@@ -1515,32 +1461,30 @@
       "difficulty": 2,
       "taxonomy_tier": 3,
       "datePublished": "2025-11-22",
-      "dateModified": "2026-11-23"
+      "dateModified": "2026-12-13",
+      "seoTitle": "Matsch beim Jassen: alle neun Stiche, 257 Punkte | Jass-Wiki",
+      "seoDescription": "Ein Matsch sind alle neun Stiche. Er zählt 157 Punkte plus 100 Prämie, also 257. Was der Kontermatsch bringt und wie mit Strichen gezählt wird."
     },
     "faqs": [
       {
         "question": "Was ist ein Matsch beim Jassen?",
-        "answer": "Ein Matsch heisst: Ein Team macht alle neun Stiche eines Spiels."
+        "answer": "Ein Team macht alle neun Stiche eines Spiels."
       },
       {
         "question": "Wie viele Punkte gibt ein Matsch?",
-        "answer": "Ein Matsch gibt 257 Punkte (alle Kartenpunkte + 5 für letzten Stich + Matschprämie von 100 Punkten)."
+        "answer": "257 Punkte. Das sind 157 aus Karten und letztem Stich, dazu 100 Matschprämie."
       },
       {
         "question": "Wie viele Striche gibt ein Matsch?",
-        "answer": "Ein Matsch gibt 1 Strich."
+        "answer": "Ein Matsch gibt 1 Strich, ein Kontermatsch 2."
       },
       {
         "question": "Was ist der Unterschied zwischen Matsch und Kontermatsch?",
-        "answer": "Matsch: Das trumpfansagende Team macht alle Stiche (1 Strich). Kontermatsch: Das nicht-trumpfansagende Team macht alle Stiche (2 Striche)."
+        "answer": "Beim Kontermatsch macht das Team alle Stiche, das den Trumpf nicht angesagt hat."
       },
       {
-        "question": "Was ist die Matschprämie?",
-        "answer": "Die Matschprämie, am Tisch auch Matchbonus genannt, sind 100 Punkte zusätzlich für das Team, das einen Matsch macht. Eine Runde kann vor der Partie eine andere Höhe abmachen."
-      },
-      {
-        "question": "Wie viele Punkte gibt ein vierfacher Matsch mit Matschprämie?",
-        "answer": "Ein vierfacher Matsch gibt 157 Punkte plus 100 Matschprämie, mal vier gerechnet: zusammen 1028 Punkte."
+        "question": "Wie viele Punkte gibt ein vierfacher Matsch?",
+        "answer": "Viermal 257 Punkte, also 1028. Der Multiplikator gilt auch für die Prämie."
       }
     ],
     "see_also": [
@@ -1551,7 +1495,7 @@
   },
   "expressions_minuspunkte": {
     "id": "expressions_minuspunkte",
-    "text": "Definition:\n• Minuspunkte entstehen bei Differenz-Jassarten, wenn die angesagten Karten- und Weispunkte (siehe Begriff \"expressions_weis\") nicht erreicht werden\n\nSynonyme:\n• Auch als Nuller (siehe Begriff \"expressions_nuller\"), Sack (siehe Begriff \"expressions_sack\") oder Härdöpfel (siehe Begriff \"expressions_haerdoepfel\") bezeichnet\n\nAusgleich:\n• Wer Minuspunkte hat, muss sie in den nächsten Spielen wieder aufholen",
+    "text": "Die meisten Jassarten kennen Punkte, die man will. Ein paar kennen auch die anderen.\n\n| Jassart | Wofür es Minuspunkte gibt |\n|---|---|\n| Zuger (siehe Begriff \"variants_specialty_zuger_drei\") | Wer unter 21 Punkten bleibt, erhält 10 |\n| Schaufel-Dame (siehe Begriff \"variants_specialty_schaufel_dame\") | Wer die Schaufel-Dame im Stich hat, erhält 100 |\n| Schellenjass (siehe Begriff \"variants_strategic_schellenjass\") | Hier sind sie erfreulich: Wer alle neun Schellen macht, darf sich 9 abziehen |\n\nBeim Differenzler (siehe Begriff \"variants_strategic_differenzler\") schreibt man stattdessen auf, wie weit man neben der eigenen Ansage lag. Zu viel ist dort genauso falsch wie zu wenig.\n\nWer nach Strichen zählt, kennt statt der Minuspunkte den Nuller (siehe Begriff \"expressions_nuller\").",
     "metadata": {
       "id": "expressions_minuspunkte_meta",
       "category": {
@@ -1573,20 +1517,18 @@
       "difficulty": 2,
       "taxonomy_tier": 3,
       "datePublished": "2025-11-22",
-      "dateModified": "2026-06-16"
+      "dateModified": "2026-12-13",
+      "seoTitle": "Minuspunkte beim Jassen: wo es sie gibt | Jass-Wiki",
+      "seoDescription": "Minuspunkte werden vom eigenen Stand abgezogen. Es gibt sie beim Zuger, beim Schaufel-Dame-Jass und beim Schellenjass. Was ein Nuller ist."
     },
     "faqs": [
       {
         "question": "Was sind Minuspunkte beim Jassen?",
-        "answer": "Minuspunkte entstehen bei Differenz-Jassarten, wenn die angesagten Karten- und Weispunkte nicht erreicht werden."
+        "answer": "Punkte, die vom eigenen Stand abgezogen werden, zum Beispiel beim Zuger oder für die Schaufel-Dame."
       },
       {
-        "question": "Welche anderen Begriffe gibt es für Minuspunkte?",
-        "answer": "Minuspunkte werden auch als Nuller, Sack oder Härdöpfel bezeichnet."
-      },
-      {
-        "question": "Wie gleicht man Minuspunkte aus?",
-        "answer": "Wer Minuspunkte hat, muss sie in den nächsten Spielen wieder aufholen."
+        "question": "Was ist der Unterschied zwischen Minuspunkten und einem Nuller?",
+        "answer": "Der Nuller ist das Gegenstück beim Zählen nach Strichen. Wer einen bekommt, verliert einen Strich."
       }
     ],
     "see_also": [
@@ -1835,7 +1777,7 @@
   },
   "expressions_offene_ansage": {
     "id": "expressions_offene_ansage",
-    "text": "Definition:\n• Die offene Ansage ist die geschätzte Kartenpunktzahl bei der Jassart Differenzler (siehe Begriff \"variants_strategic_differenzler_offen\")\n\nWer was ansagt:\n• Angesagt wird offen, sodass jeder die Ansagen der anderen kennt\n\nWas das bringt:\n• Jeder hört die Ansagen der anderen und kann sich danach richten",
+    "text": "Beim Differenzler mit offener Ansage (siehe Begriff \"variants_strategic_differenzler_offen\") sagt jeder laut, wie viele Punkte er machen wird. Danach wissen alle drei Gegner genau, womit sie einem die Rechnung verderben können.\n\nVorhand (siehe Begriff \"expressions_vorhand\") beginnt, der Geber sagt als Letzter an. Er hat es am bequemsten: Er kennt die drei anderen Zahlen und weiss, dass in jedem Spiel 157 Punkte zu haben sind.",
     "metadata": {
       "id": "expressions_offene_ansage_meta",
       "category": {
@@ -1855,20 +1797,18 @@
       "difficulty": 2,
       "taxonomy_tier": 3,
       "datePublished": "2025-11-22",
-      "dateModified": "2025-11-22"
+      "dateModified": "2026-12-13",
+      "seoTitle": "Offene Ansage beim Differenzler | Jass-Wiki",
+      "seoDescription": "Beim Differenzler mit offener Ansage sagt jeder laut, wie viele Punkte er machen will. Vorhand beginnt, der Geber sagt zuletzt an."
     },
     "faqs": [
       {
         "question": "Was ist die offene Ansage beim Jassen?",
-        "answer": "Die offene Ansage ist die geschätzte Kartenpunktzahl beim Differenzler, die für alle Spieler sichtbar ist."
+        "answer": "Beim Differenzler sagt jeder laut, wie viele Punkte er machen will. Alle kennen die Zahlen der anderen."
       },
       {
-        "question": "Was ist der Unterschied zur verdeckten Ansage?",
-        "answer": "Bei der offenen Ansage kennen alle Spieler die Ansagen der anderen, bei der verdeckten Ansage bleiben sie geheim."
-      },
-      {
-        "question": "Welche Strategie ermöglicht die offene Ansage?",
-        "answer": "Bei der offenen Ansage hört jeder die Ansagen der anderen und kann sich danach richten."
+        "question": "Wer sagt beim offenen Differenzler zuerst an?",
+        "answer": "Vorhand. Der Geber sagt als Letzter an."
       }
     ],
     "see_also": [
@@ -1913,7 +1853,7 @@
   },
   "expressions_passe": {
     "id": "expressions_passe",
-    "text": "Definition:\n• Eine Passe bezeichnet einen Durchgang aus mehreren Spielen innerhalb eines Turniers\n• Dieselben Spieler bleiben dabei am Tisch\n• Erst danach wird neu gemischt, wer mit wem spielt",
+    "text": "Eine Passe ist ein Durchgang an einem Jassturnier. Sie umfasst mehrere Spiele. Solange sie dauert, bleiben alle am selben Tisch, auch wenn man den Partner nach dem zweiten Spiel am liebsten eintauschen würde.\n\nDanach wird neu eingeteilt. Wie viele Spiele oder Minuten eine Passe dauert, steht in der Ausschreibung des Turniers.",
     "metadata": {
       "id": "expressions_passe_meta",
       "category": {
@@ -1932,20 +1872,18 @@
       "difficulty": 2,
       "taxonomy_tier": 3,
       "datePublished": "2025-11-22",
-      "dateModified": "2025-11-22"
+      "dateModified": "2026-12-13",
+      "seoTitle": "Passe beim Jassturnier: was ist das? | Jass-Wiki",
+      "seoDescription": "Eine Passe ist ein Durchgang an einem Jassturnier. Solange sie dauert, bleiben alle am selben Tisch. Danach wird neu eingeteilt."
     },
     "faqs": [
       {
         "question": "Was ist eine Passe beim Jassen?",
-        "answer": "Eine Passe ist ein Durchgang aus mehreren Spielen innerhalb eines Turniers mit unveränderter Spielerzusammensetzung."
+        "answer": "Ein Durchgang aus mehreren Spielen an einem Turnier. Am Tisch bleiben dabei dieselben Spieler."
       },
       {
         "question": "Wie lange dauert eine Passe?",
-        "answer": "Das sagt die Turnierausschreibung: entweder eine feste Zahl Spiele oder eine feste Zeit."
-      },
-      {
-        "question": "Was ist eine Streichpasse?",
-        "answer": "Eine Streichpasse ist die schlechteste Passe eines Teilnehmers, die bei der Turnierwertung nicht gezählt wird."
+        "answer": "Das steht in der Ausschreibung: eine feste Zahl Spiele oder eine feste Zeit."
       }
     ],
     "see_also": [
@@ -1956,7 +1894,7 @@
   },
   "expressions_rampo": {
     "id": "expressions_rampo",
-    "text": "Definition:\n• Rampo ist ein Strich, der beim Schellenjass (auch Herzjass genannt) notiert wird\n\nBedingung:\n• Dieser wird notiert, wenn mindestens zwei Spieler gleich viele Schellenkarten stechen müssen\n\nBedeutung:\n• Der Rampo gehört zur Abrechnung des Spiels",
+    "text": "Beim Schellenjass (siehe Begriff \"variants_strategic_schellenjass\") verliert, wer am meisten Schellen hat. Haben zwei oder mehr Spieler gleich viele und zugleich am meisten, zieht der Schreiber einen Querstrich auf der Tafel. Das ist der Rampo.\n\nEntschieden ist damit noch nichts. Der Rampo bleibt stehen, bis ihn einer der Beteiligten im nächsten Spiel löst.",
     "metadata": {
       "id": "expressions_rampo_meta",
       "category": {
@@ -1977,20 +1915,14 @@
       "difficulty": 2,
       "taxonomy_tier": 3,
       "datePublished": "2025-11-22",
-      "dateModified": "2026-02-02"
+      "dateModified": "2026-12-13",
+      "seoTitle": "Rampo beim Schellenjass: der Querstrich | Jass-Wiki",
+      "seoDescription": "Rampo heisst beim Schellenjass der Querstrich für einen Gleichstand: Zwei oder mehr Spieler liegen mit gleich vielen Schellen zuoberst."
     },
     "faqs": [
       {
         "question": "Was ist ein Rampo beim Jassen?",
-        "answer": "Rampo ist ein Strich, der beim Schellenjass (Herzjass) notiert wird, wenn mindestens zwei Spieler gleich viele Schellenkarten stechen."
-      },
-      {
-        "question": "Wie funktioniert die Rampo-Regel?",
-        "answer": "Wenn mindestens zwei Spieler gleich viele Schellenkarten stechen müssen, wird ein Rampo (Querstrich) notiert, der die Spielabrechnung beeinflusst."
-      },
-      {
-        "question": "Bei welcher Jassart gibt es Rampo?",
-        "answer": "Rampo gibt es beim Schellenjass, auch Herzjass genannt. Er gehört dort zur Abrechnung des Spiels."
+        "answer": "Ein Querstrich auf der Tafel beim Schellenjass. Er steht für einen Gleichstand unter den Spielern mit den meisten Schellen."
       }
     ],
     "see_also": [
@@ -2001,7 +1933,7 @@
   },
   "expressions_rauben": {
     "id": "expressions_rauben",
-    "text": "Definition:\nRauben heisst: Ein Spieler tauscht eine bestimmte eigene Karte gegen die aufgedeckte Trumpfkarte (siehe Begriff \"bodentrumpf\").\n\nWichtig:\n• Die genaue Regelung dieser Spielaktion variiert je nach gespielter Jassart\n• Sollte daher vor dem Spiel genau geklärt werden, um Missverständnisse zu vermeiden",
+    "text": "Beim Jassen ist Rauben erlaubt, sogar vor Zeugen. Man nimmt die offene Trumpfkarte vom Tisch und legt dafür eine eigene hin. Meist ist das der Trumpf-Sechser, die tiefste Karte der Farbe.\n\n| Jassart | Wer raubt? |\n|---|---|\n| Schnüffler (siehe Begriff \"variants_two_player_schnueffler\") | Wer den Trumpf-Sechser hat, solange noch Karten im Stock sind |\n| «Handjass mit Blindem» (siehe Begriff \"variants_strategic_handjass_blinder\") | Wer den Trumpf-Sechser hat und mitspielt |\n| Aucho (siehe Begriff \"variants_strategic_aucho_vier\") | Beim Kehr (siehe Begriff \"expressions_kehr\") der Sechser derselben Farbe, zu zweit der Trumpf-Sechser |\n| Ramset (siehe Begriff \"variants_multi_player_ramset\") | Der Geber |\n| «Handjass zu viert» (siehe Begriff \"variants_strategic_handjass\"), Differenzler (siehe Begriff \"variants_strategic_differenzler_offen\"), Hindersi (siehe Begriff \"variants_specialty_hindersi_vier\") | Niemand |\n\nIn den anderen Jassarten klärt man es vor dem ersten Spiel.",
     "metadata": {
       "id": "expressions_rauben_meta",
       "category": {
@@ -2020,20 +1952,18 @@
       "difficulty": 2,
       "taxonomy_tier": 3,
       "datePublished": "2025-11-22",
-      "dateModified": "2025-11-22"
+      "dateModified": "2026-12-13",
+      "seoTitle": "Rauben beim Jassen: der Trumpf-Sechser tauscht | Jass-Wiki",
+      "seoDescription": "Rauben heisst: Man tauscht eine eigene Karte gegen die offene Trumpfkarte, meist den Trumpf-Sechser. In welcher Jassart das geht."
     },
     "faqs": [
       {
         "question": "Was bedeutet Rauben beim Jassen?",
-        "answer": "Rauben heisst: Ein Spieler tauscht eine bestimmte eigene Karte gegen die aufgedeckte Trumpfkarte."
+        "answer": "Man tauscht eine eigene Karte, meist den Trumpf-Sechser, gegen die offene Trumpfkarte auf dem Tisch."
       },
       {
-        "question": "Ist das Rauben bei allen Jassvarianten gleich?",
-        "answer": "Nein, die genaue Regelung des Raubens variiert je nach gespielter Jassart."
-      },
-      {
-        "question": "Was sollte man vor dem Spiel klären?",
-        "answer": "Man sollte vor dem Spiel genau klären, wie das Rauben gehandhabt wird, um Missverständnisse zu vermeiden."
+        "question": "Darf man in jeder Jassart rauben?",
+        "answer": "Nein. Beim Handjass zu viert, beim Differenzler und beim Hindersi geht es nicht."
       }
     ],
     "see_also": [
@@ -2316,7 +2246,7 @@
   },
   "expressions_solokarte": {
     "id": "expressions_solokarte",
-    "text": "Eine Solokarte ist die einzige Karte einer Farbe im Blatt. Am Tisch heisst sie auch blutte Karte: «Er hat den Sechser blutt.»\n\nWer sie spielt, ist die Farbe los und kann von da an in dieser Farbe verwerfen (siehe Begriff \"schieber_taktiken_verwerfen\"). Solange sie in der Hand bleibt, muss er sie bedienen, sobald die Farbe kommt, und sie fällt dann oft ohne Nutzen. Reicht sie für einen Stich, lohnt sich das Warten, sonst geht sie besser früh weg.",
+    "text": "Eine Solokarte ist die einzige Karte einer Farbe in der Hand. Am Tisch sagt man, sie sei blutt, also nackt: Es ist keine zweite da, die sie schützt.\n\nWird ihre Farbe ausgespielt, muss sie auf den Tisch oder man sticht mit Trumpf. So geht ein bluttes Banner (siehe Begriff \"expressions_banner\") oft mit seinen 10 Punkten an den Gegner.\n\nEin bluttes Ass behält man gern, es macht selbst einen Stich. Einen blutten Sechser ist man besser früh los. Danach darf man in dieser Farbe verwerfen (siehe Begriff \"schieber_taktiken_verwerfen\") oder abstechen.",
     "metadata": {
       "id": "expressions_solokarte_meta",
       "category": {
@@ -2336,20 +2266,18 @@
       "difficulty": 2,
       "taxonomy_tier": 3,
       "datePublished": "2025-11-22",
-      "dateModified": "2026-01-08"
+      "dateModified": "2026-12-13",
+      "seoTitle": "Solokarte oder blutte Karte beim Jassen | Jass-Wiki",
+      "seoDescription": "Eine Solokarte ist die einzige Karte einer Farbe in der Hand. Am Tisch heisst sie blutt. Wann man sie spielt und wann man wartet."
     },
     "faqs": [
       {
         "question": "Was ist eine Solokarte beim Jassen?",
-        "answer": "Eine Solokarte ist die einzige Karte einer Farbe im Blatt. Am Tisch heisst sie auch blutte Karte."
+        "answer": "Die einzige Karte einer Farbe in der Hand. Am Tisch heisst sie blutt."
       },
       {
-        "question": "Ist eine Solokarte gut oder schlecht?",
-        "answer": "Beides. Wer sie spielt, ist die Farbe los und kann darin verwerfen. Solange sie in der Hand bleibt, muss er sie bedienen, sobald die Farbe kommt."
-      },
-      {
-        "question": "Wann spielt man eine Solokarte?",
-        "answer": "Reicht sie für einen Stich, lohnt sich das Warten. Sonst geht sie besser früh weg, damit er in dieser Farbe verwerfen kann."
+        "question": "Wann spielt man eine blutte Karte?",
+        "answer": "Eine tiefe möglichst früh, damit man danach in dieser Farbe verwerfen oder abstechen kann. Eine, die selbst einen Stich macht, behält man."
       }
     ],
     "see_also": [
@@ -2363,7 +2291,7 @@
   },
   "expressions_stapel": {
     "id": "expressions_stapel",
-    "text": "Grundkonzept:\n• Der Stapel ist der Haufen, von dem gegeben wird. Bei manchen Jassarten werden daraus im Spiel noch Karten aufgenommen\n\nWichtiger Unterschied:\n• Der Stapel unterscheidet sich vom Stock: So heissen Karten, die aus dem Spiel bleiben, etwa die acht Karten beim Pandur zu zweit (siehe Begriff \"variants_strategic_pandur\")\n• Beide Begriffe werden manchmal ähnlich verwendet, sind aber nicht identisch",
+    "text": "Der Stapel sind die gemischten Karten, bevor gegeben wird. Von ihm wird abgehoben (siehe Begriff \"abheben\"). In einigen Jassarten zeigt seine unterste Karte den Trumpf (siehe Begriff \"bodentrumpf\") an.\n\nDer Stock ist, was nach dem Geben übrig bleibt. Beim Schieber (siehe Begriff \"general_schieber\") gibt es keinen, denn alle 36 Karten sind verteilt. Beim Schnüffler (siehe Begriff \"variants_two_player_schnueffler\") liegen zwölf Karten im Stock und werden nach und nach aufgenommen.\n\nDie Stöck (siehe Begriff \"weis_rules_stock\") haben mit beiden nichts zu tun. Das sind König und Ober der Trumpffarbe in einer Hand.",
     "metadata": {
       "id": "expressions_stapel_meta",
       "category": {
@@ -2382,20 +2310,18 @@
       "difficulty": 2,
       "taxonomy_tier": 3,
       "datePublished": "2025-11-22",
-      "dateModified": "2026-08-18"
+      "dateModified": "2026-12-13",
+      "seoTitle": "Stapel und Stock beim Jassen: der Unterschied | Jass-Wiki",
+      "seoDescription": "Der Stapel sind alle Karten vor dem Geben. Der Stock ist, was nach dem Geben übrig bleibt. Und die Stöck sind noch einmal etwas anderes."
     },
     "faqs": [
       {
-        "question": "Was ist der Stapel beim Jassen?",
-        "answer": "Der Stapel ist der Haufen, von dem gegeben wird. Bei manchen Jassarten werden daraus im Spiel noch Karten aufgenommen."
-      },
-      {
         "question": "Was ist der Unterschied zwischen Stapel und Stock?",
-        "answer": "Der Stapel ist der Haufen, von dem gegeben wird. Der Stock sind Karten, die aus dem Spiel bleiben, etwa die acht Karten beim Pandur zu zweit. Die Stöck sind etwas anderes: König und Ober der Trumpffarbe, ein Weis."
+        "answer": "Der Stapel sind alle Karten vor dem Geben. Der Stock ist, was nach dem Geben übrig bleibt."
       },
       {
-        "question": "Wer nimmt Karten vom Stapel?",
-        "answer": "Der Spieler links vom Geber nimmt die Karten beim Abheben (Ablupf) vom Stapel."
+        "question": "Was sind dann die Stöck?",
+        "answer": "König und Ober der Trumpffarbe in einer Hand."
       }
     ],
     "see_also": [
@@ -2479,7 +2405,7 @@
   },
   "expressions_streichpasse": {
     "id": "expressions_streichpasse",
-    "text": "Definition:\n• Als Streichpasse wird jene Passe (siehe Begriff \"expressions_passe\") bezeichnet, die bei einem Turnier gestrichen wird\n• Gestrichen wird in der Regel die schlechteste Passe eines Spielers\n• Diese Passe geht nicht in die Wertung ein\n• So wirft eine einzelne misslungene Passe niemanden aus dem Rennen",
+    "text": "Die Streichpasse ist die freundlichste Erfindung des Turnierjassens. Eine Passe (siehe Begriff \"expressions_passe\") wird aus der Wertung gestrichen, in der Regel die schlechteste. Eine einzige verkorkste Stunde wirft so niemanden aus dem Rennen.\n\nOb es sie gibt, steht in der Ausschreibung.",
     "metadata": {
       "id": "expressions_streichpasse_meta",
       "category": {
@@ -2498,20 +2424,14 @@
       "difficulty": 2,
       "taxonomy_tier": 3,
       "datePublished": "2025-11-22",
-      "dateModified": "2025-11-22"
+      "dateModified": "2026-12-13",
+      "seoTitle": "Streichpasse: das schlechteste Resultat zählt nicht | Jass-Wiki",
+      "seoDescription": "Die Streichpasse ist jene Passe eines Turniers, die aus der Wertung gestrichen wird. Meist ist es die schlechteste."
     },
     "faqs": [
       {
         "question": "Was ist eine Streichpasse?",
-        "answer": "Eine Streichpasse ist die Passe, die bei einem Turnier gestrichen wird und nicht in die Wertung eingeht."
-      },
-      {
-        "question": "Welche Passe wird gestrichen?",
-        "answer": "In der Regel wird die schlechteste Passe eines Teilnehmers gestrichen."
-      },
-      {
-        "question": "Warum gibt es Streichpassen?",
-        "answer": "So wirft eine einzelne misslungene Passe niemanden aus dem Rennen."
+        "answer": "Eine Passe, die am Turnier aus der Wertung gestrichen wird, in der Regel die schlechteste."
       }
     ],
     "see_also": [
@@ -2520,7 +2440,7 @@
   },
   "expressions_striche": {
     "id": "expressions_striche",
-    "text": "Definition:\n• Beim Schieber (siehe Begriff \"general_schieber\") wird meist mit Strichen geschrieben\n• Wer bei einer Partie über mehrere Spiele hinweg mehr Striche erzielt, gewinnt die Partie (vgl. auch Zählweise Striche (siehe Begriff \"zaehlweise_striche\"))\n\nVerbreitung:\n• In privaten Runden wird meist mit Strichen gejasst\n• Bei Turnieren wird meistens auf Punkte gejasst",
+    "text": "Ein Strich ist beim Jassen zweierlei: ein Preis und ein Zeichen auf der Tafel.\n\n## Der Strich als Preis\n\nGespielt wird beim Schieber (siehe Begriff \"general_schieber\") auf Punkte, abgerechnet wird in Strichen.\n\n| Wofür | Striche |\n|---|---|\n| Sieg | 2 |\n| Berg (siehe Begriff \"bergpreis\") | 1 |\n| Matsch (siehe Begriff \"expressions_matsch\") | 1 |\n| Schneider (siehe Begriff \"schneider\") | 2 |\n| Kontermatsch (siehe Begriff \"kontermatsch\") | 2 |\n\nÄltere Regeln geben für Schneider und Kontermatsch nur 1 Strich. Mehr dazu steht unter «Zählweise Striche» (siehe Begriff \"zaehlweise_striche\").\n\n## Der Strich auf der Tafel\n\nAuch die Punkte schreibt (siehe Begriff \"weis_rules_notation_basics\") man mit Strichen. Da kommt es auf den Platz an: Oben steht ein Strich für 100 Punkte, in der Mitte für 50 und unten für 20.",
     "metadata": {
       "id": "expressions_striche_meta",
       "category": {
@@ -2545,32 +2465,18 @@
       "difficulty": 2,
       "taxonomy_tier": 3,
       "datePublished": "2025-11-22",
-      "dateModified": "2026-02-02"
+      "dateModified": "2026-12-13",
+      "seoTitle": "Striche beim Jassen: wofür es wie viele gibt | Jass-Wiki",
+      "seoDescription": "Sieg 2, Berg 1, Matsch 1, Schneider 2, Kontermatsch 2: So zählt der Schieber in Strichen. Und was ein Strich auf der Jasstafel sonst noch heisst."
     },
     "faqs": [
       {
-        "question": "Wie funktioniert die Strich-Wertung beim Jass?",
-        "answer": "Beim Schieber wird mit Strichen geschrieben. Wer am Ende einer Partie mehr Striche hat, gewinnt."
+        "question": "Wie viele Striche gibt es beim Schieber?",
+        "answer": "Für den Sieg 2, für den Berg 1, für einen Matsch 1, für Schneider und Kontermatsch je 2."
       },
       {
-        "question": "Wie viele Striche gibt ein Matsch?",
-        "answer": "Ein Matsch gibt 1 Strich."
-      },
-      {
-        "question": "Wie viele Striche gibt ein Kontermatsch?",
-        "answer": "Ein Kontermatsch gibt 2 Striche."
-      },
-      {
-        "question": "Wie viele Striche gibt der Berg?",
-        "answer": "Der Bergpreis gibt 1 Strich."
-      },
-      {
-        "question": "Wie viele Striche gibt der Sieg?",
-        "answer": "Der Sieg einer Partie gibt 2 Striche."
-      },
-      {
-        "question": "Wie viele Striche gibt Schneider?",
-        "answer": "Schneider gibt 2 Striche."
+        "question": "Was bedeutet ein Strich auf der Jasstafel?",
+        "answer": "Das hängt vom Platz ab: oben 100 Punkte, in der Mitte 50, unten 20."
       }
     ],
     "see_also": [
@@ -2802,7 +2708,7 @@
   },
   "expressions_unterzug": {
     "id": "expressions_unterzug",
-    "text": "Definition:\nBeim Unterzug spielt man absichtlich eine tiefe Karte aus einer starken und langen Farbe, mit dem Ziel, den Stich nicht zu gewinnen.\n\nTaktischer Zweck:\n• Man zieht unter, wenn man den Stich lieber dem Partner oder einem Gegner lässt\n• Hohe Karten werden für spätere entscheidende Stiche aufgehoben",
+    "text": "Beim Unterzug gibt man einen Stich her, obwohl man ihn haben könnte. Man hält eine starke, lange Farbe und spielt daraus eine tiefe Karte.\n\nDas ist kein Versehen. Der Stich soll an den Partner gehen oder der Gegner soll seine hohe Karte dieser Farbe hergeben. Danach macht man mit den eigenen hohen Karten die Stiche.\n\nErklären darf man es dem Partner erst nach dem Spiel.",
     "metadata": {
       "id": "expressions_unterzug_meta",
       "category": {
@@ -2821,20 +2727,18 @@
       "difficulty": 2,
       "taxonomy_tier": 3,
       "datePublished": "2025-11-22",
-      "dateModified": "2026-01-08"
+      "dateModified": "2026-12-13",
+      "seoTitle": "Unterzug beim Jassen: tief spielen trotz starker Farbe | Jass-Wiki",
+      "seoDescription": "Beim Unterzug spielt man aus einer starken Farbe absichtlich eine tiefe Karte und gibt den Stich ab. Wann sich das lohnt."
     },
     "faqs": [
       {
         "question": "Was ist ein Unterzug beim Jassen?",
-        "answer": "Beim Unterzug spielt man absichtlich eine niedrige Karte aus einer starken Farbe, um den Stich nicht zu gewinnen."
+        "answer": "Man spielt aus einer starken, langen Farbe absichtlich eine tiefe Karte und gibt den Stich ab."
       },
       {
-        "question": "Warum macht man einen Unterzug?",
-        "answer": "Man macht einen Unterzug, wenn man den Stich lieber dem Partner oder einem Gegner überlassen möchte und hohe Karten für später aufheben will."
-      },
-      {
-        "question": "Wann ist ein Unterzug sinnvoll?",
-        "answer": "Ein Unterzug ist sinnvoll, wenn man eine starke, lange Farbe hat, aber den Stich absichtlich abgeben will."
+        "question": "Wozu dient ein Unterzug?",
+        "answer": "Der Partner kommt zum Stich oder der Gegner gibt seine hohe Karte dieser Farbe her. Die eigenen hohen Karten bleiben für später."
       }
     ],
     "see_also": [
@@ -2843,7 +2747,7 @@
   },
   "expressions_verdeckte_ansage": {
     "id": "expressions_verdeckte_ansage",
-    "text": "Definition:\n• Die verdeckte Ansage ist die geschätzte Kartenpunktzahl bei der Jassart Differenzler (siehe Begriff \"variants_strategic_differenzler_verdeckt\")\n\nGeheimhaltung:\n• Sie wird für alle Spieler verdeckt angesagt, sodass kein Spieler die Ansagen der anderen kennt\n\nStrategie:\n• Wer verdeckt ansagt, muss seine Punkte einschätzen, ohne zu wissen, was die anderen angesagt haben",
+    "text": "Beim Differenzler mit verdeckter Ansage (siehe Begriff \"variants_strategic_differenzler_verdeckt\") schreibt jeder auf einen Zettel, wie viele Punkte er machen will. Der Zettel kommt unter den Jassteppich und bleibt dort, bis das Spiel fertig ist.\n\nWas die anderen vorhaben, muss man an ihren Karten ablesen. Wer ein Ass herschenkt, hat vermutlich schon genug. Oder er will, dass man das glaubt.",
     "metadata": {
       "id": "expressions_verdeckte_ansage_meta",
       "category": {
@@ -2864,20 +2768,18 @@
       "difficulty": 2,
       "taxonomy_tier": 3,
       "datePublished": "2025-11-22",
-      "dateModified": "2025-11-22"
+      "dateModified": "2026-12-13",
+      "seoTitle": "Verdeckte Ansage beim Differenzler | Jass-Wiki",
+      "seoDescription": "Beim Differenzler mit verdeckter Ansage schreibt jeder seine Punktzahl auf einen Zettel. Der bleibt bis zum Schluss unter dem Jassteppich."
     },
     "faqs": [
       {
         "question": "Was ist die verdeckte Ansage beim Jassen?",
-        "answer": "Die verdeckte Ansage ist die geschätzte Kartenpunktzahl beim Differenzler, die für alle Spieler geheim bleibt."
+        "answer": "Beim Differenzler schreibt jeder seine Punktzahl auf einen Zettel. Aufgedeckt wird erst nach dem Spiel."
       },
       {
         "question": "Was ist der Unterschied zur offenen Ansage?",
-        "answer": "Bei der verdeckten Ansage kennen die Spieler die Ansagen der anderen nicht, bei der offenen Ansage sind sie für alle sichtbar."
-      },
-      {
-        "question": "Welche Strategie erfordert die verdeckte Ansage?",
-        "answer": "Wer verdeckt ansagt, muss seine Punkte einschätzen, ohne zu wissen, was die anderen angesagt haben."
+        "answer": "Bei der offenen Ansage hört jeder die Zahlen der anderen. Bei der verdeckten erfährt man sie erst am Schluss."
       }
     ],
     "see_also": [
@@ -2886,7 +2788,7 @@
   },
   "expressions_vogel": {
     "id": "expressions_vogel",
-    "text": "Ein Vogel ist ein «V» auf der Tafel. Was er zählt, hängt von der Jassart ab.\n\nBeim Zwick-Jass (siehe Begriff \"variants_multi_player_zwick_jass\") steht ein Vogel für fünf Nuller (siehe Begriff \"expressions_nuller\"), die abverdient werden müssen. Beim Schieber zählt er 500 Schreibpunkte.",
+    "text": "Ein Vogel ist ein «V» auf der Jasstafel. Er sieht aus wie ein Vogel, den ein Kind gezeichnet hat. Ob man sich über ihn freut, hängt von der Jassart ab.\n\n- **Beim Schieber** (siehe Begriff \"general_schieber\") steht er für 500 Punkte.\n- **Beim Zwick-Jass** (siehe Begriff \"variants_multi_player_zwick_jass\") steht er für fünf Nuller (siehe Begriff \"expressions_nuller\"). Man bekommt ihn, wenn man mitspielt und keinen einzigen Stich macht. Dann muss man ihn abverdienen.",
     "metadata": {
       "id": "expressions_vogel_meta",
       "category": {
@@ -2907,20 +2809,14 @@
       "difficulty": 2,
       "taxonomy_tier": 3,
       "datePublished": "2025-11-22",
-      "dateModified": "2025-11-22"
+      "dateModified": "2026-12-13",
+      "seoTitle": "Vogel beim Jassen: das V auf der Tafel | Jass-Wiki",
+      "seoDescription": "Ein Vogel ist ein V auf der Jasstafel. Beim Schieber steht er für 500 Punkte, beim Zwick-Jass für fünf Nuller."
     },
     "faqs": [
       {
         "question": "Was ist ein Vogel beim Jassen?",
-        "answer": "Ein Vogel ist ein «V» auf der Tafel. Was er zählt, hängt von der Jassart ab."
-      },
-      {
-        "question": "Was bedeutet ein Vogel beim Schieber?",
-        "answer": "Beim Schieber bedeutet ein Vogel 500 Schreibpunkte."
-      },
-      {
-        "question": "Was bedeutet ein Vogel beim Zwick-Jass?",
-        "answer": "Beim Zwick-Jass entspricht ein Vogel fünf Nullern, die abverdient werden müssen."
+        "answer": "Ein «V» auf der Tafel. Beim Schieber steht es für 500 Punkte, beim Zwick-Jass für fünf Nuller."
       }
     ],
     "see_also": [
@@ -10240,7 +10136,7 @@
   },
   "expressions_wand": {
     "id": "expressions_wand",
-    "text": "Eine Wand bezeichnet beim Jassen mehrere Karten derselben Farbe auf einer Hand. Sind es hohe Karten, lassen sie sich nacheinander durchspielen, weil die Mitspieler die Farbe bedienen müssen und mit einer tieferen Karte nicht stechen können.",
+    "text": "Eine Wand sind viele Karten derselben Farbe in einer Hand. Sind die hohen dabei, spielt man sie eine nach der anderen durch. Die Gegner schauen zu.\n\nBeim Obenabe (siehe Begriff \"expressions_obenabe\") steht eine Wand ab dem Ass sofort. Wird mit Trumpf gespielt, muss man zuerst austrumpfen (siehe Begriff \"schieber_taktiken_austrumpfen\"). Sonst genügt ein einziger Trumpf, um ein Loch hineinzuschlagen.",
     "metadata": {
       "id": "expressions_wand_meta",
       "category": {
@@ -10263,12 +10159,14 @@
       "difficulty": 1,
       "taxonomy_tier": 3,
       "datePublished": "2026-06-28",
-      "dateModified": "2026-06-28"
+      "dateModified": "2026-12-13",
+      "seoTitle": "Wand beim Jassen: eine lange Farbe | Jass-Wiki",
+      "seoDescription": "Eine Wand sind viele Karten derselben Farbe in einer Hand. Sind sie hoch und haben die Gegner keinen Trumpf mehr, macht sie Stich um Stich."
     },
     "faqs": [
       {
         "question": "Was ist eine Wand beim Jassen?",
-        "answer": "Eine Wand bezeichnet mehrere Karten derselben Farbe auf einer Hand. Hohe Karten einer Wand lassen sich nacheinander durchspielen."
+        "answer": "Viele Karten derselben Farbe in einer Hand. Mit den hohen Karten dabei macht man damit Stich um Stich."
       }
     ],
     "see_also": [
@@ -10386,19 +10284,15 @@
   },
   "color_eichel": {
     "id": "color_eichel",
-    "text": "Eichel ist eine der vier Farben des Deutschschweizer Blatts, ihr Zeichen ist die Eichel. Der Eichel-Under hält auf dem Kartenbild zwei Eichelzweige in den Händen. Im französischen Blatt heisst dieselbe Farbe [Ecke](/begriffe/kartenbezeichnungen/ecke/) (♦, französisch Carreau, in Deutschland Karo). Der Eichel-König und der Ecke-König sind dieselbe Karte in zwei Blättern. Ist Eichel Trumpf, wird der Eichel-Under zum [Puur](/begriffe/kartenbezeichnungen/trumpf-bauer/) mit 20 Punkten und die Eichel-Neun zum [Nell](/begriffe/kartenbezeichnungen/nell/) mit 14. Alle Karten beider Blätter zeigt der Artikel zu den [Jasskarten](/grundlagen-kultur/jasskarten/).",
+    "text": "Der Eichel-Under trägt in jeder Hand einen Eichelzweig, als müsste er beweisen, zu wem er gehört. Eichel ist eine der vier Farben des Deutschschweizer Blatts.\n\n[[karten: eichel-6, eichel-7, eichel-8, eichel-9, eichel-banner, eichel-under, eichel-ober, eichel-koenig, eichel-ass | Die neun Eichel-Karten, rechts die höchste. So gilt es, wenn Eichel nicht Trumpf ist | Eichel]]\n\n**Als Trumpf:** Der Under wird zum Puur (siehe Begriff \"expressions_trumpf_bauer\") und zählt 20 Punkte, der Neuner wird zum Nell (siehe Begriff \"expressions_nell\") und zählt 14.\n\n**Im französischen Blatt** heisst dieselbe Farbe Ecke (siehe Begriff \"color_ecke\"), ihr Zeichen ist ♦.\n\n**Im Coiffeur** (siehe Begriff \"variants_family_coiffeur_schieber\") ist Eichel nach Dani Müller die bescheidenste Variante: Sie zählt einfach.",
     "faqs": [
       {
-        "question": "Wie heisst Eichel im französischen Blatt?",
-        "answer": "Ecke, mit dem Zeichen ♦, französisch Carreau. In Deutschland heisst die Farbe Karo."
+        "question": "Welche Farbe ist Eichel im französischen Blatt?",
+        "answer": "Ecke, mit dem Zeichen ♦."
       },
       {
-        "question": "Was zeigt die Farbe Eichel?",
-        "answer": "Eine Eichel. Das Ass zeigt zwei, die Sechs bis Neun so viele, wie ihre Zahl sagt, das Banner eine Fahne mit dem Zeichen."
-      },
-      {
-        "question": "Was gilt, wenn Eichel Trumpf ist?",
-        "answer": "Der Eichel-Under ist der Puur mit 20 Punkten und die Eichel-Neun das Nell mit 14, die beiden höchsten Karten im Spiel."
+        "question": "Was zählen Under und Neuner, wenn Eichel Trumpf ist?",
+        "answer": "Der Eichel-Under ist der Puur und zählt 20 Punkte, der Eichel-Neuner ist das Nell und zählt 14."
       }
     ],
     "see_also": [
@@ -10429,26 +10323,22 @@
       ],
       "taxonomy_tier": 3,
       "datePublished": "2026-06-28",
-      "dateModified": "2026-08-18",
-      "seoTitle": "Eichel beim Jassen: die Farbe mit der Eichel | Jass-Wiki",
-      "seoDescription": "Eichel, eine der vier Farben des Deutschschweizer Blatts, im französischen Blatt Ecke. Zeichen, Zuordnung und was gilt, wenn Eichel Trumpf ist."
+      "dateModified": "2026-12-13",
+      "seoTitle": "Eichel beim Jassen: die Farbe und ihre Karten | Jass-Wiki",
+      "seoDescription": "Eichel ist eine der vier Farben des Deutschschweizer Blatts, im französischen Blatt heisst sie Ecke. Ihre Karten, ihr Trumpf, ihr Platz im Coiffeur."
     }
   },
   "color_rosen": {
     "id": "color_rosen",
-    "text": "Rosen ist eine der vier Farben des Deutschschweizer Blatts. Ihr Zeichen ist die Rose, gelb mit roter Mitte, und der Rosen-Under hält auf dem Kartenbild eine Rose in der Hand und raucht Pfeife. Im französischen Blatt heisst dieselbe Farbe [Herz](/begriffe/kartenbezeichnungen/herz/) (♥, französisch Cœur). Wird Rosen Trumpf, sind der Rosen-Under als [Puur](/begriffe/kartenbezeichnungen/trumpf-bauer/) mit 20 Punkten und die Rosen-Neun als [Nell](/begriffe/kartenbezeichnungen/nell/) mit 14 die beiden höchsten Karten. Alle Karten beider Blätter zeigt der Artikel zu den [Jasskarten](/grundlagen-kultur/jasskarten/).",
+    "text": "Die Rose auf den Jasskarten ist gelb mit roter Mitte. Sie ist das Zeichen für Rosen, eine der vier Farben des Deutschschweizer Blatts. Der Rosen-Under hält eine in der Hand und raucht dazu Pfeife.\n\n[[karten: rosen-6, rosen-7, rosen-8, rosen-9, rosen-banner, rosen-under, rosen-ober, rosen-koenig, rosen-ass | Die neun Rosen-Karten, rechts die höchste. So gilt es, wenn Rosen nicht Trumpf ist | Rosen]]\n\n**Als Trumpf:** Der Under wird zum Puur (siehe Begriff \"expressions_trumpf_bauer\") und zählt 20 Punkte, der Neuner wird zum Nell (siehe Begriff \"expressions_nell\") und zählt 14.\n\n**Im französischen Blatt** heisst dieselbe Farbe Herz (siehe Begriff \"color_herz\"), ihr Zeichen ist ♥.\n\n**Im Coiffeur** (siehe Begriff \"variants_family_coiffeur_schieber\") zählt Rosen zweifach.",
     "faqs": [
       {
-        "question": "Wie heisst Rosen im französischen Blatt?",
-        "answer": "Herz, mit dem Zeichen ♥, französisch Cœur."
+        "question": "Welche Farbe ist Rosen im französischen Blatt?",
+        "answer": "Herz, mit dem Zeichen ♥."
       },
       {
-        "question": "Wie sieht die Rose auf den Jasskarten aus?",
-        "answer": "Gelb mit roter Mitte, auf jeder Rosen-Karte des Deutschschweizer Blatts."
-      },
-      {
-        "question": "Was gilt, wenn Rosen Trumpf ist?",
-        "answer": "Dann sind der Rosen-Under und die Rosen-Neun die beiden höchsten Karten im Spiel: der Puur mit 20 Punkten, das Nell mit 14."
+        "question": "Was zählen Under und Neuner, wenn Rosen Trumpf ist?",
+        "answer": "Der Rosen-Under ist der Puur und zählt 20 Punkte, der Rosen-Neuner ist das Nell und zählt 14."
       }
     ],
     "see_also": [
@@ -10479,26 +10369,22 @@
       ],
       "taxonomy_tier": 3,
       "datePublished": "2026-06-28",
-      "dateModified": "2026-08-18",
-      "seoTitle": "Rosen beim Jassen: die Farbe mit der Rose | Jass-Wiki",
-      "seoDescription": "Rosen, eine der vier Farben des Deutschschweizer Blatts, im französischen Blatt Herz. Zeichen, Zuordnung und was gilt, wenn Rosen Trumpf ist."
+      "dateModified": "2026-12-13",
+      "seoTitle": "Rosen beim Jassen: die Farbe und ihre Karten | Jass-Wiki",
+      "seoDescription": "Rosen ist eine der vier Farben des Deutschschweizer Blatts, im französischen Blatt heisst sie Herz. Ihre Karten, ihr Trumpf, ihr Platz im Coiffeur."
     }
   },
   "color_schellen": {
     "id": "color_schellen",
-    "text": "Schellen ist eine der vier Farben des Deutschschweizer Blatts. Das Zeichen ist die Schelle, ein kleines Glöckchen, und der Schellen-Under ist der Narr des Blatts, mit Narrenkragen und Pfeife. Im französischen Blatt heisst dieselbe Farbe [Kreuz](/begriffe/kartenbezeichnungen/kreuz/) (♣, französisch Trèfle). Der Schellen-König und der Kreuz-König sind dieselbe Karte in zwei Blättern. Bei Trumpf Schellen zählt der Schellen-Under als [Puur](/begriffe/kartenbezeichnungen/trumpf-bauer/) 20 Punkte und die Schellen-Neun als [Nell](/begriffe/kartenbezeichnungen/nell/) 14. Alle Karten beider Blätter zeigt der Artikel zu den [Jasskarten](/grundlagen-kultur/jasskarten/).",
+    "text": "Schellen sind kleine Glöckchen, wie sie am Kragen eines Narren hängen. So heisst auch eine der vier Farben des Deutschschweizer Blatts. Den Narren dazu gibt es ebenfalls: Es ist der Schellen-Under. Wird Schellen Trumpf, ist der Narr die höchste Karte im Spiel.\n\n[[karten: schellen-6, schellen-7, schellen-8, schellen-9, schellen-banner, schellen-under, schellen-ober, schellen-koenig, schellen-ass | Die neun Schellen-Karten, rechts die höchste. So gilt es, wenn Schellen nicht Trumpf ist | Schellen]]\n\n**Als Trumpf:** Der Under wird zum Puur (siehe Begriff \"expressions_trumpf_bauer\") und zählt 20 Punkte, der Neuner wird zum Nell (siehe Begriff \"expressions_nell\") und zählt 14.\n\n**Im französischen Blatt** heisst dieselbe Farbe Kreuz (siehe Begriff \"color_kreuz\"), ihr Zeichen ist ♣.\n\n**Im Schellenjass** (siehe Begriff \"variants_strategic_schellenjass\") will sie niemand haben. Dort verliert, wer am meisten Schellen in seinen Stichen hat. Alle neun auf einmal sind dagegen wieder ein Volltreffer.",
     "faqs": [
       {
-        "question": "Wie heisst Schellen im französischen Blatt?",
-        "answer": "Kreuz, mit dem Zeichen ♣, französisch Trèfle."
+        "question": "Welche Farbe ist Schellen im französischen Blatt?",
+        "answer": "Kreuz, mit dem Zeichen ♣."
       },
       {
-        "question": "Ist Schellen dasselbe wie Karo?",
-        "answer": "Schellen entspricht im französischen Blatt dem Kreuz ♣. Karo ♦ heisst in der Schweiz Ecke und entspricht Eichel."
-      },
-      {
-        "question": "Was zeigt die Farbe Schellen?",
-        "answer": "Eine Schelle, also ein kleines Glöckchen."
+        "question": "Was zählen Under und Neuner, wenn Schellen Trumpf ist?",
+        "answer": "Der Schellen-Under ist der Puur und zählt 20 Punkte, der Schellen-Neuner ist das Nell und zählt 14."
       }
     ],
     "see_also": [
@@ -10529,26 +10415,22 @@
       ],
       "taxonomy_tier": 3,
       "datePublished": "2026-06-28",
-      "dateModified": "2026-08-18",
-      "seoTitle": "Schellen beim Jassen: die Farbe mit der Schelle | Jass-Wiki",
-      "seoDescription": "Schellen, eine der vier Farben des Deutschschweizer Blatts, im französischen Blatt Kreuz. Zeichen und Zuordnung."
+      "dateModified": "2026-12-13",
+      "seoTitle": "Schellen beim Jassen: die Farbe und ihre Karten | Jass-Wiki",
+      "seoDescription": "Schellen ist eine der vier Farben des Deutschschweizer Blatts, im französischen Blatt Kreuz. Ihre Karten, ihr Trumpf und ein eigener Jass."
     }
   },
   "color_schilten": {
     "id": "color_schilten",
-    "text": "Schilten ist eine der vier Farben des Deutschschweizer Blatts, ihr Zeichen ist der Schild. Der Schilten-Under trägt auf dem Kartenbild einen Brief in der Hand. Im französischen Blatt heisst dieselbe Farbe [Schaufel](/begriffe/kartenbezeichnungen/schaufel/) (♠, französisch Pique), in Deutschland Pik, der Schilten-König und der Schaufel-König sind dieselbe Karte. Ist Schilten Trumpf, wird der Schilten-Under zum [Puur](/begriffe/kartenbezeichnungen/trumpf-bauer/) mit 20 Punkten und die Schilten-Neun zum [Nell](/begriffe/kartenbezeichnungen/nell/) mit 14. Alle Karten beider Blätter zeigt der Artikel zu den [Jasskarten](/grundlagen-kultur/jasskarten/).",
+    "text": "Schilten ist die Farbe mit dem Schild, eine von vieren im Deutschschweizer Blatt. Der Schilten-Under hält einen Brief in der Hand. Was darin steht, hat in all den Jahren noch niemand erfahren.\n\n[[karten: schilten-6, schilten-7, schilten-8, schilten-9, schilten-banner, schilten-under, schilten-ober, schilten-koenig, schilten-ass | Die neun Schilten-Karten, rechts die höchste. So gilt es, wenn Schilten nicht Trumpf ist | Schilten]]\n\n**Als Trumpf:** Der Under wird zum Puur (siehe Begriff \"expressions_trumpf_bauer\") und zählt 20 Punkte, der Neuner wird zum Nell (siehe Begriff \"expressions_nell\") und zählt 14.\n\n**Im französischen Blatt** heisst dieselbe Farbe Schaufel (siehe Begriff \"color_schaufel\"), ihr Zeichen ist ♠.\n\n**Im Coiffeur** (siehe Begriff \"variants_family_coiffeur_schieber\") zählt Schilten nach Dani Müller vierfach, mehr als jede andere Farbe. Nach Göpf Egg zählt sie dreifach, dort sind die Schellen vierfach.",
     "faqs": [
       {
-        "question": "Wie heisst Schilten im französischen Blatt?",
-        "answer": "Schaufel, mit dem Zeichen ♠, französisch Pique. In Deutschland heisst die Farbe Pik."
+        "question": "Welche Farbe ist Schilten im französischen Blatt?",
+        "answer": "Schaufel, mit dem Zeichen ♠."
       },
       {
-        "question": "Ist Schilten dasselbe wie Pik?",
-        "answer": "Ja. Schilten im Deutschschweizer Blatt, Schaufel im französischen und Pik in Deutschland sind dieselbe Farbe."
-      },
-      {
-        "question": "Was zeigt die Farbe Schilten?",
-        "answer": "Einen Schild, das Ass zeigt zwei."
+        "question": "Was zählen Under und Neuner, wenn Schilten Trumpf ist?",
+        "answer": "Der Schilten-Under ist der Puur und zählt 20 Punkte, der Schilten-Neuner ist das Nell und zählt 14."
       }
     ],
     "see_also": [
@@ -10579,26 +10461,22 @@
       ],
       "taxonomy_tier": 3,
       "datePublished": "2026-06-28",
-      "dateModified": "2026-08-18",
-      "seoTitle": "Schilten beim Jassen: die Farbe mit dem Schild | Jass-Wiki",
-      "seoDescription": "Schilten, die Farbe des Deutschschweizer Blatts mit dem Schild als Zeichen, im französischen Blatt Schaufel, in Deutschland Pik. Zeichen und Zuordnung."
+      "dateModified": "2026-12-13",
+      "seoTitle": "Schilten beim Jassen: die Farbe und ihre Karten | Jass-Wiki",
+      "seoDescription": "Schilten ist eine der vier Farben des Deutschschweizer Blatts, im französischen Blatt heisst sie Schaufel. Ihre Karten, ihr Trumpf, ihr Zeichen."
     }
   },
   "color_kreuz": {
     "id": "color_kreuz",
-    "text": "Kreuz ist eine der vier Farben des französischen Blatts, das westlich der Brünig-Napf-Reuss-Linie gebräuchlich ist. Ihr Zeichen ist das schwarze Kreuz ♣, französisch Trèfle. Im Deutschschweizer Blatt heisst dieselbe Farbe [Schellen](/begriffe/kartenbezeichnungen/schellen/). Der Kreuz-König und der Schellen-König sind also dieselbe Karte. Ist Kreuz Trumpf, wird der Kreuz-Bube zum [Puur](/begriffe/kartenbezeichnungen/trumpf-bauer/) mit 20 Punkten und die Kreuz-Neun zum [Nell](/begriffe/kartenbezeichnungen/nell/) mit 14. Alle Karten beider Blätter zeigt der Artikel zu den [Jasskarten](/grundlagen-kultur/jasskarten/).",
+    "text": "Die Deutschschweizer sehen im schwarzen ♣ ein Kreuz, die Romands ein Kleeblatt: Auf Französisch heisst die Farbe Trèfle, also Klee. Sie ist eine der vier Farben des französischen Blatts.\n\nIm Deutschschweizer Blatt heisst dieselbe Farbe Schellen (siehe Begriff \"color_schellen\").\n\n**Als Trumpf:** Der Kreuz-Bube wird zum Puur (siehe Begriff \"expressions_trumpf_bauer\") und zählt 20 Punkte, die Kreuz-Neun wird zum Nell (siehe Begriff \"expressions_nell\") und zählt 14.\n\n**Beim Ramset** (siehe Begriff \"variants_multi_player_ramset\") hat der Kreuz-Siebner seinen grossen Auftritt. Er heisst Belli (siehe Begriff \"expressions_belli\") und wird nur vom Trumpf-Ass gestochen.",
     "faqs": [
       {
         "question": "Wie heisst Kreuz im Deutschschweizer Blatt?",
-        "answer": "Schellen. Der Kreuz-König und der Schellen-König sind dieselbe Karte."
+        "answer": "Schellen."
       },
       {
-        "question": "Welches Zeichen hat Kreuz?",
-        "answer": "Das schwarze Kreuz ♣, französisch Trèfle."
-      },
-      {
-        "question": "Was gilt, wenn Kreuz Trumpf ist?",
-        "answer": "Der Kreuz-Bube sticht als Puur alles und zählt 20, die Kreuz-Neun als Nell 14."
+        "question": "Was ist am Kreuz-Siebner besonders?",
+        "answer": "Beim Ramset ist er der Belli. Nur das Trumpf-Ass sticht ihn."
       }
     ],
     "see_also": [
@@ -10628,26 +10506,22 @@
       ],
       "taxonomy_tier": 3,
       "datePublished": "2026-06-28",
-      "dateModified": "2026-08-18",
-      "seoTitle": "Kreuz beim Jassen: die Farbe im französischen Blatt | Jass-Wiki",
-      "seoDescription": "Kreuz (Trèfle), die schwarze Farbe des französischen Blatts, im Deutschschweizer Blatt Schellen. Zeichen und Zuordnung."
+      "dateModified": "2026-12-13",
+      "seoTitle": "Kreuz beim Jassen: die Farbe ♣ und der Belli | Jass-Wiki",
+      "seoDescription": "Kreuz ♣ ist eine der vier Farben des französischen Jassblatts. Im Deutschschweizer Blatt heisst sie Schellen. Ihr Siebner ist beim Ramset der Belli."
     }
   },
   "color_herz": {
     "id": "color_herz",
-    "text": "Herz ist die rote Farbe mit dem Herz ♥ im französischen Blatt, französisch Cœur. Gejasst wird damit westlich der Brünig-Napf-Reuss-Linie. Im Deutschschweizer Blatt heisst dieselbe Farbe [Rosen](/begriffe/kartenbezeichnungen/rosen/). Wird Herz Trumpf, sind der Herz-Bube als [Puur](/begriffe/kartenbezeichnungen/trumpf-bauer/) mit 20 Punkten und die Herz-Neun als [Nell](/begriffe/kartenbezeichnungen/nell/) mit 14 die beiden höchsten Karten. Alle Karten beider Blätter zeigt der Artikel zu den [Jasskarten](/grundlagen-kultur/jasskarten/).",
+    "text": "Herz ist die Farbe mit dem ♥ im französischen Blatt, auf Französisch Cœur. Im Deutschschweizer Blatt heisst sie Rosen (siehe Begriff \"color_rosen\").\n\n**Als Trumpf:** Der Herz-Bube wird zum Puur (siehe Begriff \"expressions_trumpf_bauer\") und zählt 20 Punkte, die Herz-Neun wird zum Nell (siehe Begriff \"expressions_nell\") und zählt 14.\n\n**Beim Herzjass** ist es mit der Liebe vorbei. So heisst der Schellenjass (siehe Begriff \"variants_strategic_schellenjass\") mit französischen Karten: Verloren hat, wer am meisten Herz in seinen Stichen hat.",
     "faqs": [
       {
         "question": "Wie heisst Herz im Deutschschweizer Blatt?",
-        "answer": "Rosen. Der Herz-König und der Rosen-König sind dieselbe Karte."
+        "answer": "Rosen."
       },
       {
-        "question": "Was zeigt die Farbe Herz?",
-        "answer": "Das rote Herz ♥, französisch Cœur."
-      },
-      {
-        "question": "Was gilt, wenn Herz Trumpf ist?",
-        "answer": "Herz-Bube und Herz-Neun rücken an die Spitze: Puur 20 Punkte, Nell 14."
+        "question": "Was ist der Herzjass?",
+        "answer": "Der Schellenjass mit französischen Karten. Verloren hat, wer am meisten Herz in seinen Stichen hat."
       }
     ],
     "see_also": [
@@ -10677,26 +10551,22 @@
       ],
       "taxonomy_tier": 3,
       "datePublished": "2026-06-28",
-      "dateModified": "2026-08-18",
-      "seoTitle": "Herz beim Jassen: die Farbe im französischen Blatt | Jass-Wiki",
-      "seoDescription": "Herz (Cœur), die rote Farbe des französischen Blatts, im Deutschschweizer Blatt Rosen. Zeichen und Zuordnung."
+      "dateModified": "2026-12-13",
+      "seoTitle": "Herz beim Jassen: die Farbe ♥ und ihr eigener Jass | Jass-Wiki",
+      "seoDescription": "Herz ♥ ist eine der vier Farben des französischen Jassblatts, im Deutschschweizer Blatt heisst sie Rosen. Beim Herzjass will sie niemand haben."
     }
   },
   "color_ecke": {
     "id": "color_ecke",
-    "text": "Ecke heisst in der Schweiz die Farbe mit der roten Raute ♦ im französischen Blatt, französisch Carreau, in Deutschland Karo. Sie liegt überall dort auf dem Tisch, wo mit französischen Karten gejasst wird, westlich der Brünig-Napf-Reuss-Linie. Im Deutschschweizer Blatt heisst dieselbe Farbe [Eichel](/begriffe/kartenbezeichnungen/eichel/). Bei Trumpf Ecke zählt der Ecke-Bube als [Puur](/begriffe/kartenbezeichnungen/trumpf-bauer/) 20 Punkte und die Ecke-Neun als [Nell](/begriffe/kartenbezeichnungen/nell/) 14. Alle Karten beider Blätter zeigt der Artikel zu den [Jasskarten](/grundlagen-kultur/jasskarten/).",
+    "text": "In Deutschland heisst sie Karo, auf Französisch Carreau, am Schweizer Jasstisch Ecke: die Farbe mit der roten Raute ♦ im französischen Blatt.\n\nIm Deutschschweizer Blatt heisst dieselbe Farbe Eichel (siehe Begriff \"color_eichel\"). Der Ecke-König und der Eichel-König sind also dieselbe Karte, nur anders angezogen.\n\n**Als Trumpf:** Der Ecke-Bube wird zum Puur (siehe Begriff \"expressions_trumpf_bauer\") und zählt 20 Punkte, die Ecke-Neun wird zum Nell (siehe Begriff \"expressions_nell\") und zählt 14.",
     "faqs": [
       {
-        "question": "Heisst Ecke auch Karo?",
-        "answer": "Ja. Ecke ist das Schweizer Wort, in Deutschland heisst die Farbe Karo, auf Französisch Carreau."
-      },
-      {
         "question": "Wie heisst Ecke im Deutschschweizer Blatt?",
-        "answer": "Eichel. Der Ecke-König und der Eichel-König sind dieselbe Karte."
+        "answer": "Eichel."
       },
       {
-        "question": "Was gilt, wenn Ecke Trumpf ist?",
-        "answer": "Der Ecke-Bube zählt als Puur 20 Punkte, die Ecke-Neun als Nell 14. Der Puur sticht alles, das Nell alles ausser dem Puur."
+        "question": "Ist Ecke dasselbe wie Karo?",
+        "answer": "Ja. In Deutschland sagt man Karo, auf Französisch Carreau, am Schweizer Jasstisch Ecke."
       }
     ],
     "see_also": [
@@ -10726,26 +10596,22 @@
       ],
       "taxonomy_tier": 3,
       "datePublished": "2026-06-28",
-      "dateModified": "2026-08-18",
-      "seoTitle": "Ecke beim Jassen: die Farbe im französischen Blatt | Jass-Wiki",
-      "seoDescription": "Ecke (Carreau), die rote Raute des französischen Blatts, in Deutschland Karo, im Deutschschweizer Blatt Eichel. Zeichen und Zuordnung."
+      "dateModified": "2026-12-13",
+      "seoTitle": "Ecke beim Jassen: die rote Raute ♦ | Jass-Wiki",
+      "seoDescription": "Ecke ist die rote Raute ♦ im französischen Jassblatt. Im Deutschschweizer Blatt heisst sie Eichel, in Deutschland Karo."
     }
   },
   "color_schaufel": {
     "id": "color_schaufel",
-    "text": "Schaufel heisst in der Schweiz die schwarze Farbe mit dem Zeichen ♠ im französischen Blatt, französisch Pique, in Deutschland Pik. Im Deutschschweizer Blatt heisst dieselbe Farbe [Schilten](/begriffe/kartenbezeichnungen/schilten/), der Schaufel-König und der Schilten-König sind dieselbe Karte. Westlich der Brünig-Napf-Reuss-Linie liegt statt Schilten die Schaufel auf dem Tisch. Ist Schaufel Trumpf, wird der Schaufel-Bube zum [Puur](/begriffe/kartenbezeichnungen/trumpf-bauer/) mit 20 Punkten und die Schaufel-Neun zum [Nell](/begriffe/kartenbezeichnungen/nell/) mit 14. Alle Karten beider Blätter zeigt der Artikel zu den [Jasskarten](/grundlagen-kultur/jasskarten/).",
+    "text": "Das schwarze ♠ im französischen Blatt heisst in Deutschland Pik und auf Französisch Pique. Am Schweizer Jasstisch sieht man darin eine Schaufel und nennt es auch so.\n\nIm Deutschschweizer Blatt heisst dieselbe Farbe Schilten (siehe Begriff \"color_schilten\").\n\n**Als Trumpf:** Der Schaufel-Bube wird zum Puur (siehe Begriff \"expressions_trumpf_bauer\") und zählt 20 Punkte, die Schaufel-Neun wird zum Nell (siehe Begriff \"expressions_nell\") und zählt 14.\n\n**Die Schaufel-Dame** hat einen eigenen Jass (siehe Begriff \"variants_specialty_schaufel_dame\"). Geehrt wird sie dort nicht: Wer sie in seinen Stichen hat, kassiert 100 Minuspunkte.",
     "faqs": [
       {
-        "question": "Heisst Schaufel auch Pik?",
-        "answer": "Ja. Schaufel ist das Schweizer Wort, in Deutschland heisst die Farbe Pik, auf Französisch Pique."
-      },
-      {
         "question": "Wie heisst Schaufel im Deutschschweizer Blatt?",
-        "answer": "Schilten. Der Schaufel-König und der Schilten-König sind dieselbe Karte."
+        "answer": "Schilten."
       },
       {
-        "question": "Was gilt, wenn Schaufel Trumpf ist?",
-        "answer": "Dann ist der Schaufel-Bube der Puur mit 20 Punkten und die Schaufel-Neun das Nell mit 14."
+        "question": "Ist Schaufel dasselbe wie Pik?",
+        "answer": "Ja. In Deutschland sagt man Pik, auf Französisch Pique, am Schweizer Jasstisch Schaufel."
       }
     ],
     "see_also": [
@@ -10775,9 +10641,9 @@
       ],
       "taxonomy_tier": 3,
       "datePublished": "2026-06-28",
-      "dateModified": "2026-08-18",
-      "seoTitle": "Schaufel beim Jassen: die Farbe im französischen Blatt | Jass-Wiki",
-      "seoDescription": "Schaufel (Pique), die schwarze Farbe des französischen Blatts, in Deutschland Pik, im Deutschschweizer Blatt Schilten. Zeichen und Zuordnung."
+      "dateModified": "2026-12-13",
+      "seoTitle": "Schaufel beim Jassen: die Farbe ♠ und ihre Dame | Jass-Wiki",
+      "seoDescription": "Schaufel ♠ ist eine der vier Farben des französischen Jassblatts, in Deutschland Pik. Im Deutschschweizer Blatt heisst sie Schilten."
     }
   },
   "jass_elo_meta": {
@@ -10911,7 +10777,7 @@
   },
   "expressions_doppeln_kontern": {
     "id": "expressions_doppeln_kontern",
-    "text": "Doppeln heisst: Ein Gegner hält das Gebot des Spielübernehmers für zu hoch und verdoppelt, was am Schluss geschrieben wird. Kontern ist die Antwort des trumpfmachenden Teams, das an seinem Gebot festhält. Beides erhöht, was am Schluss geschrieben wird. Die zu holenden Kartenpunkte bleiben dieselben.\n\n## Was sich ändert\n\nGedoppelt wird, was am Schluss geschrieben wird. Das Ziel in Kartenpunkten bleibt, wie es geboten wurde. Wer 120 geboten hat und gedoppelt wird, hat weiterhin 120 Kartenpunkte zu holen. Erreicht er sie, schreibt seine Seite den erhöhten Wert. Verfehlt er sie, schreibt ihn die Gegenseite.\n\nBeim [Sidi-Barrani](/varianten/sidi-barrani/) heisst dieser Wert Zielpunkte, und jeder Schritt verdoppelt ihn: Aus 120 werden gedoppelt 240 und gekontert 480, zu holen bleiben 120 Kartenpunkte. Nach dem Kontern stehen die Zielpunkte fest.\n\n## Wann gedoppelt wird\n\nDas Doppeln beendet das Bieten. Gespielt wird das zuletzt genannte Gebot. Gedoppelt wird das Gebot, das gerade steht, von jedem der beiden Gegner, sobald es gefallen ist und bis der nächste Spieler geboten oder «fort» gesagt hat. So empfiehlt es der Jassverband Schweiz, Genaueres steht beim Sidi-Barrani. Beim [Bolschewik](/varianten/bolschewik-4-spieler/) wird die erste Karte ausgespielt, sobald alle übrigen Spieler passen oder ein Gegner doppelt. Eine verbreitete Variante des Sidi-Barrani lässt das Doppeln auch noch beim Ausspielen der ersten Karte zu.\n\nBis wann das Doppeln offensteht, macht die Runde vor der Partie ab. Diese Abmachung gilt als [Tischregel](/regeln/tischregel/) für die ganze Partie.\n\n## Was das Doppeln wert ist, regelt jede Jassart\n\nDer Sidi-Barrani verdoppelt die Zielpunkte mit jedem Schritt. Beim Bolschewik legt das Doppeln den Wert des Matschs noch einmal dazu: Der gebotene Matsch zählt 1028 Punkte, gedoppelt 1542.\n\n## Kontern und Kontermatsch\n\nKontern verdoppelt die Zielpunkte ein zweites Mal. Der [Kontermatsch](/regeln/punktezaehlung/kontermatsch/) bezeichnet etwas anderes, nämlich den Fall, dass das nicht trumpfmachende Team sämtliche Stiche holt.",
+    "text": "Doppeln ist die höfliche Art zu sagen: Das schafft ihr nie. Kontern ist die Antwort: Doch.\n\nGedoppelt wird von den Gegnern, gekontert vom Team, das geboten hat. Beides erhöht, was am Schluss geschrieben wird. Das Ziel in Kartenpunkten bleibt, wie es geboten wurde. Erreicht das bietende Team sein Ziel, schreibt es den erhöhten Wert. Verfehlt es das Ziel, schreiben ihn die Gegner.\n\n## Was es bringt\n\nBeim Sidi-Barrani (siehe Begriff \"variants_strategic_sidi_barrani\") verdoppelt jeder Schritt die Zielpunkte. Ein Gebot von 120:\n\n| | Zu holen | Geschrieben werden |\n|---|---|---|\n| Geboten | 120 | 120 |\n| Gedoppelt | 120 | 240 |\n| Gekontert | 120 | 480 |\n\nDanach ist Schluss, höher geht es nicht.\n\nBeim Bolschewik (siehe Begriff \"variants_strategic_bolschewik\") legt das Doppeln den Wert des Matschs noch einmal dazu. Ein gebotener Matsch zählt 1028 Punkte, gedoppelt 1542.\n\n## Wann man doppelt\n\nDas Doppeln beendet das Bieten (siehe Begriff \"bietrunde\"). Gespielt wird das Gebot, das gerade steht. Doppeln darf jeder der beiden Gegner, bis der nächste Spieler geboten oder «fort» (siehe Begriff \"expressions_fort\") gesagt hat. So empfiehlt es der Jassverband Schweiz. In manchen Runden darf man noch doppeln, wenn die erste Karte ausgespielt wird. Das macht man vor der Partie ab (siehe Begriff \"regeln_tischregel\").\n\nMit dem Kontermatsch (siehe Begriff \"kontermatsch\") hat das Kontern nur den Namen gemeinsam.",
     "metadata": {
       "id": "expressions_doppeln_kontern_meta",
       "category": {
@@ -10934,28 +10800,22 @@
       "difficulty": 2,
       "taxonomy_tier": 3,
       "datePublished": "2026-08-15",
-      "dateModified": "2026-08-18"
+      "dateModified": "2026-12-13",
+      "seoTitle": "Doppeln und Kontern beim Jassen: die Regeln | Jass-Wiki",
+      "seoDescription": "Doppeln und Kontern erhöhen beim Sidi-Barrani und beim Bolschewik, was geschrieben wird. Wann man es darf und was es bringt."
     },
     "faqs": [
       {
-        "question": "Was heisst doppeln beim Jassen?",
-        "answer": "Ein Gegner hält das Gebot des Spielübernehmers für zu hoch und verdoppelt, was am Schluss geschrieben wird. Das Doppeln beendet das Bieten, und was am Schluss geschrieben wird, steigt für beide Seiten."
+        "question": "Was bedeutet Doppeln beim Jassen?",
+        "answer": "Die Gegner trauen dem Gebot nicht. Was am Schluss geschrieben wird, verdoppelt sich beim Sidi-Barrani, das Ziel in Kartenpunkten bleibt."
       },
       {
-        "question": "Ändert das Doppeln das Ziel in Kartenpunkten?",
-        "answer": "Zu holen bleibt die gebotene Punktzahl. Gedoppelt wird der Wert, den eine Seite am Schluss schreibt."
+        "question": "Was ist Kontern?",
+        "answer": "Die Antwort des Teams, das geboten hat. Aus 120 Zielpunkten werden beim Sidi-Barrani gedoppelt 240 und gekontert 480."
       },
       {
-        "question": "Was heisst kontern?",
-        "answer": "Kontern ist die Antwort des trumpfmachenden Teams auf ein Doppeln: Der Spielübernehmer oder sein Partner hält am Gebot fest, und die Zielpunkte verdoppeln sich ein zweites Mal. Beim Sidi-Barrani werden aus einem Gebot von 120 auf diesem Weg 240 und schliesslich 480 Zielpunkte, zu holen bleiben 120 Kartenpunkte."
-      },
-      {
-        "question": "Ist Kontern dasselbe wie ein Kontermatsch?",
-        "answer": "Kontern ist die Antwort auf ein Doppeln und verdoppelt die Zielpunkte ein zweites Mal. Der Kontermatsch bezeichnet den Fall, dass das nicht trumpfmachende Team sämtliche Stiche holt."
-      },
-      {
-        "question": "Bis wann darf gedoppelt werden?",
-        "answer": "Solange das Gebot steht, also bis der nächste Spieler bietet oder «fort» sagt. So empfiehlt es der Jassverband Schweiz. Eine verbreitete Variante des Sidi-Barrani lässt das Doppeln zusätzlich beim Ausspielen der ersten Karte zu."
+        "question": "Wann darf man doppeln?",
+        "answer": "Sobald ein Gebot steht und bis der nächste Spieler geboten oder «fort» gesagt hat. So empfiehlt es der Jassverband Schweiz."
       }
     ],
     "see_also": [
