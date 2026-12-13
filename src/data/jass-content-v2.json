@@ -818,7 +818,7 @@
   },
   "expressions_bock": {
     "id": "expressions_bock",
-    "text": "Definition:\n• Bock oder Bockkarte heisst die höchste Karte, die in einer Farbe noch im Spiel ist\n• In ihrer Farbe schlägt sie jede andere Karte, stechen kann sie nur ein Trumpf (siehe Begriff \"expressions_trumpffarbe\")",
+    "text": "Der Bock, auch Bockkarte genannt, ist die höchste Karte, die in einer Farbe noch im Spiel ist. In seiner Farbe schlägt er jede andere Karte. Stechen kann ihn nur ein Trumpf (siehe Begriff \"expressions_trumpffarbe\").\n\n## Vom Ass bis zum Sechser\n\nDer Titel wird vererbt. Am Anfang ist das Ass der Bock. Ist es gespielt, übernimmt der König. Sind Ass, König und Ober gespielt, ist der Under an der Reihe. Die Erbfolge reicht bis zum Sechser: Sind die acht anderen Karten einer Farbe gespielt, ist sogar er ein Bock. Beim Undenufe (siehe Begriff \"expressions_undenufe\") läuft die Reihe umgekehrt: Dort ist der Sechser von Anfang an der Bock.\n\n[[karten: rosen-ober!, rosen-koenig, rosen-ass | Ass und König sind gespielt. Jetzt ist der Rosen-Ober der Bock | Rosen-Ober als Bock]]\n\nIn der Trumpffarbe stehen zwei andere zuoberst: der Puur (siehe Begriff \"expressions_trumpf_bauer\") und das Nell (siehe Begriff \"expressions_nell\"). Das Ass muss dort hinten anstehen.\n\n## Mitzählen\n\nOb die eigene Karte ein Bock ist, verrät einem niemand, denn Absprachen und Zeichen sind am Tisch verboten. Es bleibt das Mitzählen. Jede Farbe hat neun Karten. Wer weiss, welche gespielt sind, kennt den Bock.\n\n## Zuerst austrumpfen\n\nSolange ein Gegner noch Trumpf hält, ist der Bock einer anderen Farbe ein Versprechen. Der Trumpf-Sechser genügt, um es zu brechen. Darum beginnt das Team des Ansagers mit Austrumpfen (siehe Begriff \"schieber_taktiken_austrumpfen\"). Halten die Gegner keinen Trumpf mehr, wird aus dem Versprechen ein Stich.",
     "metadata": {
       "id": "expressions_bock_meta",
       "category": {
@@ -839,24 +839,17 @@
       "difficulty": 2,
       "taxonomy_tier": 3,
       "datePublished": "2025-11-22",
-      "dateModified": "2026-11-23"
+      "dateModified": "2026-12-13",
+      "seoDescription": "Der Bock ist die höchste Karte, die in einer Farbe noch im Spiel ist. Wie der Titel vom Ass zum König wandert und warum zuerst der Trumpf weg muss."
     },
     "faqs": [
       {
         "question": "Was ist ein Bock beim Jassen?",
-        "answer": "Ein Bock ist die höchste Karte, die in einer Farbe noch im Spiel ist. Nur ein Trumpf sticht sie."
+        "answer": "Die höchste Karte, die in einer Farbe noch im Spiel ist. Stechen kann sie nur ein Trumpf."
       },
       {
-        "question": "Wie kann ein Bock geschlagen werden?",
-        "answer": "Ein Bock kann nur durch Trumpfkarten oder durch eine höhere Karte der gleichen Farbe geschlagen werden."
-      },
-      {
-        "question": "Wann hat man einen Bock?",
-        "answer": "Man hat einen Bock, wenn man die höchste Karte einer bestimmten Farbe hält, die im Spiel noch nicht gefallen ist."
-      },
-      {
-        "question": "Was ist eine Bockkarte?",
-        "answer": "Die Bockkarte, kurz der Bock, ist die höchste Karte, die in einer Farbe noch im Spiel ist."
+        "question": "Kann auch ein Sechser ein Bock sein?",
+        "answer": "Ja, sobald die acht anderen Karten seiner Farbe gespielt sind."
       }
     ],
     "see_also": [
@@ -4255,7 +4248,7 @@
   },
   "history_first_mention": {
     "id": "history_first_mention",
-    "text": "Historischer Kontext:\nDie erste bekannte schriftliche Erwähnung des Jass stammt aus dem Jahr 1796 in der Schweiz.\n\nBedeutung für die Jassgeschichte:\nUm 1796 war der Jass in der Schweiz also schon so verbreitet, dass man ihn im Wirtshaus antraf, und beim Namen nannte.\n\nDokumentation:\nDer älteste Beleg stammt aus Schaffhausen: 1796 verklagten zwei Pfarrer zwei Bauern, die «um ein Glas Wein» spielten, mit einem Spiel, «welches man das Jassen nenne».",
+    "text": "Ausgerechnet die Kirche hat dem Jass sein ältestes Zeugnis ausgestellt: eine Klage. 1796 müssen sich Bauern aus Siblingen im Kanton Schaffhausen vor dem Rat verantworten. Der Vorwurf: Spielsucht. Sie geben zu, «damals bey Nachtzeit, als sie beysamen um ein Glas Wein ein Spiel welches man das Jassen nenne, zur kurzweil gemacht zu haben». Nacht, Wein und Karten: So sieht ein Jassabend bis heute aus.\n\nAuf den Nebensatz kommt es an. «Welches man das Jassen nenne»: So erklärt man dem Rat ein Wort, das im Dorf schon die Runde macht. Einen älteren Beleg dafür kennt man bis heute nicht.\n\n## Mit den Söldnern aus Holland\n\nLaut dem Historiker Peter F. Kopp stammt der Jass aus Holland und kam durch Söldner in die Schweiz. Im Namen steckt laut Kopp «Jos», der Bauer. In Siblingen standen also Bauern vor dem Rat wegen eines Spiels, das den Bauern im Namen trägt. Am Jasstisch heisst er Puur (siehe Begriff \"expressions_trumpf_bauer\") und ist der höchste Trumpf.\n\n## Verbote seit 1367\n\nDie erste Erwähnung des Kartenspiels in Europa ist laut Kopp ein Verbot: Bern, 1367. Zehn Jahre später beschrieb der Dominikaner Johannes von Rheinfelden ein neues Kartenspiel (siehe Begriff \"history_medieval\"). Verbote folgten viele. Durchsetzen liessen sie sich nur in den reformierten Ständen, zeitweise und einigermassen. Im 18. Jahrhundert gerieten sie ausser Gebrauch. In Siblingen sprach sich das offenbar langsam herum.\n\n## Über 50 Regeln und ein frommer Wunsch\n\nIm 19. Jahrhundert wurde der Jass laut Kopp das beliebteste Kartenspiel der Schweiz, mit über 50 verschiedenen Regeln. Das älteste bekannte Jassreglement (siehe Begriff \"history_ramstein_reglement\") erschien im März 1895 in Freiburg. Darin steht, der Jass solle «unter Freunden gespielt werden ohne jeden Streit». Bei über 50 verschiedenen Regeln ein frommer Wunsch.\n\nWie die Klage von Siblingen ausging, ist uns nicht bekannt. Wer das Glas Wein gewann, leider auch nicht.\n\n## Quellen\n\n- Ratsprotokoll der Stadt Schaffhausen, 1796. Wortlaut nach dem Museum zu Allerheiligen Schaffhausen, Ausstellung «Lust auf ein Spiel?».\n- Die Klage eines Pfarrers: [schweizerjass.ch](https://schweizerjass.ch/geschichte-der-spielkarten/).\n- Peter F. Kopp: [Kartenspiele](https://hls-dhs-dss.ch/de/articles/027460/), Historisches Lexikon der Schweiz.",
     "metadata": {
       "id": "history_first_mention_meta",
       "category": {
@@ -4266,10 +4259,12 @@
       "adresse": "/geschichte/die-erste-urkundliche-erwaehnung/",
       "keywords": [
         "1796",
+        "siblingen",
         "schaffhausen",
         "ratsprotokoll",
         "erste erwähnung",
-        "verbot"
+        "älteste erwähnung jass",
+        "geschichte des jassens"
       ],
       "situations": [
         "LEARNING"
@@ -4278,24 +4273,17 @@
       "difficulty": 2,
       "taxonomy_tier": 3,
       "datePublished": "2025-11-22",
-      "dateModified": "2026-02-02"
+      "dateModified": "2026-12-13",
+      "seoDescription": "1796 stehen Bauern aus Siblingen vor dem Rat wegen eines Spiels, «welches man das Jassen nenne». Es ist der älteste bekannte Beleg für den Jass."
     },
     "faqs": [
       {
-        "question": "Wo steht die erste Erwähnung des Jassens?",
-        "answer": "Die erste bekannte schriftliche Erwähnung des Jass stammt aus dem Jahr 1796 in der Schweiz."
+        "question": "Wann wurde das Jassen zum ersten Mal erwähnt?",
+        "answer": "1796 in Siblingen im Kanton Schaffhausen. Bauern mussten sich wegen Spielsucht vor dem Rat verantworten. Ihr Spiel hiess schon damals «das Jassen»."
       },
       {
-        "question": "Wann wurde der Jass erstmals schriftlich erwähnt?",
-        "answer": "Die erste bekannte schriftliche Erwähnung stammt aus dem Jahr 1796 in der Schweiz."
-      },
-      {
-        "question": "Was bedeutet diese frühe Erwähnung?",
-        "answer": "Sie zeigt, dass das Jassen 1796 in der Schweiz schon so verbreitet war, dass man es im Wirtshaus antraf und beim Namen nannte."
-      },
-      {
-        "question": "Warum ist das Jahr 1796 wichtig für die Jassgeschichte?",
-        "answer": "Es markiert den ersten dokumentierten Beleg für das Jassen in der Schweiz und ist somit ein wichtiger Meilenstein in der Geschichte des Spiels."
+        "question": "Woher kommt der Jass?",
+        "answer": "Laut dem Historischen Lexikon der Schweiz aus Holland. Söldner brachten ihn in die Schweiz."
       }
     ],
     "see_also": [
