@@ -1,4 +1,9 @@
 import React from 'react';
+import ogManifest from '../../data/og-manifest.json'; // slug → Banner (generate-og.mjs), gleiche Quelle wie SeoHead
+
+/** Abbildungen im Artikeltext: ![Beschreibung](/bilder/… "Legende") als volle Adressen. */
+export const bilderAusText = (text: string, siteUrl: string): string[] =>
+  Array.from(text.matchAll(/!\[[^\]]*\]\((\/[^)\s]+)/g), (m) => `${siteUrl}${m[1]}`);
 
 interface BreadcrumbItem {
   name: string;
@@ -16,6 +21,8 @@ interface ArticleData {
   articleType?: string;   // z.B. 'TechArticle'; Default 'Article'
   // Quellenangaben als schema.org citation: ein Satz oder ein ganzer Knoten (etwa ein NewsArticle mit @id).
   citations?: Array<string | Record<string, unknown>>;
+  // Abbildungen im Artikel, volle Adressen. Das Banner der Seite kommt von selbst dazu.
+  images?: string[];
 }
 
 interface JsonLdSchemaProps {
@@ -26,6 +33,10 @@ interface JsonLdSchemaProps {
 }
 
 export const JsonLdSchema: React.FC<JsonLdSchemaProps> = ({ articleData, breadcrumbItems, canonicalUrl, siteUrl }) => {
+  const slug = canonicalUrl.replace(/\/+$/, '').split('/').pop() || '';
+  const banner = (ogManifest as Record<string, string>)[slug];
+  const images = [...(articleData.images ?? []), ...(banner ? [`${siteUrl}/og/${banner}`] : [])];
+
   const articleSchema = {
     '@context': 'https://schema.org',
     '@type': articleData.articleType || 'Article',
@@ -50,6 +61,7 @@ export const JsonLdSchema: React.FC<JsonLdSchemaProps> = ({ articleData, breadcr
         "height": 1080
       },
     },
+    ...(images.length > 0 ? { image: images } : {}),
     "datePublished": articleData.datePublished,
     "dateModified": articleData.dateModified,
     ...(articleData.citations && articleData.citations.length > 0

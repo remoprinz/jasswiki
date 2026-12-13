@@ -9,7 +9,7 @@ import { artikelAdresse, adressSegmente, artikelAnAdresse } from '@/lib/url-util
 import { etikettenVon, krumenFuerArtikel, type Krume } from '@/lib/gliederung';
 import { InternalLinker } from '@/components/layout/InternalLinker';
 import { SeoHead } from '@/components/layout/SeoHead';
-import { JsonLdSchema } from '@/components/seo/JsonLdSchema';
+import { JsonLdSchema, bilderAusText } from '@/components/seo/JsonLdSchema';
 import { GameSchema } from '@/components/seo/GameSchema';
 import { useRouter } from 'next/router';
 import Head from 'next/head';
@@ -85,6 +85,7 @@ const VariantenPage: NextPage<VariantenPageProps> = ({
     authorName: 'Jasswiki Redaktion',
     publisherName: 'Jasswiki.ch',
     publisherLogoUrl: 'https://jasswiki.ch/jasswiki-logo-hero-v2.png',
+    images: bilderAusText(contentItem.text, siteUrl),
     datePublished: contentItem.metadata.datePublished,
     dateModified: contentItem.metadata.dateModified,
   };

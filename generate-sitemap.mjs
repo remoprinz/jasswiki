@@ -142,6 +142,8 @@ async function generateSitemap() {
         changefreq: 'weekly',
         priority: '0.8',
         ...(GEWICHT_FEST[articlePath] ?? {}),
+        // Abbildungen im Artikeltext: ![Beschreibung](/bilder/… "Legende")
+        bilder: [...String(article.text ?? '').matchAll(/!\[[^\]]*\]\((\/[^)\s]+)/g)].map((m) => `${BASE_URL}${m[1]}`),
       });
     });
     
@@ -251,14 +253,15 @@ async function generateSitemap() {
 
     // XML generieren
     const xml = `<?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
 ${urls
   .map(
     (url) => `  <url>
     <loc>${url.loc}</loc>
     <lastmod>${url.lastmod}</lastmod>
     <changefreq>${url.changefreq}</changefreq>
-    <priority>${url.priority}</priority>
+    <priority>${url.priority}</priority>${(url.bilder ?? []).map((b) => `
+    <image:image><image:loc>${b}</image:loc></image:image>`).join('')}
   </url>`
   )
   .join('\n')}

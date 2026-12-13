@@ -10,7 +10,7 @@ import { toSlug } from '@/lib/utils';
 import { BookOpen } from 'lucide-react';
 import { InternalLinker } from '@/components/layout/InternalLinker';
 import { JassCardGrid } from '@/components/wissen/JassCardGrid';
-import { JsonLdSchema } from '@/components/seo/JsonLdSchema';
+import { JsonLdSchema, bilderAusText } from '@/components/seo/JsonLdSchema';
 import Head from 'next/head';
 import { RelatedTopics } from '@/components/wissen/RelatedTopics';
 import { FaqJsonLdSchema } from '@/components/seo/FaqJsonLdSchema';
@@ -160,6 +160,7 @@ const SubcategoryPage: React.FC<SubcategoryPageProps> = ({
       authorName: isJassElo ? 'Remo Prinz' : 'Jasswiki Redaktion',
       publisherName: 'Jasswiki.ch',
       publisherLogoUrl: 'https://jasswiki.ch/jasswiki-logo-hero-v2.png',
+      images: bilderAusText(contentItem.text, siteUrl),
       datePublished: contentItem.metadata.datePublished,
       dateModified: contentItem.metadata.dateModified,
       ...(isJassElo

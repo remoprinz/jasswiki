@@ -217,6 +217,19 @@ body.lexikon-page div[id="__next"] {
   text-decoration-color: #2bb752;
 }
 
+.content-formatting blockquote {
+  margin: 0 0 24px;
+  padding: 4px 0 4px 20px;
+  border-left: 4px solid #274823;
+}
+
+.content-formatting blockquote p {
+  font-family: 'Capita', Georgia, serif;
+  font-size: 20px;
+  line-height: 1.4;
+  margin-bottom: 0;
+}
+
 .content-formatting h1 {
   font-family: 'Capita', Georgia, serif;
   font-size: 42px;
