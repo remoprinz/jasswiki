@@ -1235,7 +1235,7 @@
   },
   "expressions_kartenfarben": {
     "id": "expressions_kartenfarben",
-    "text": "Beim Schweizer Jass sind zwei Blätter im Gebrauch, das Deutschschweizer und das französische. Beide haben vier Farben mit je neun Karten, zusammen also 36 Karten. Gespielt wird mit beiden nach denselben Regeln, allein die Bilder auf den Karten unterscheiden sich. Wer «deutsche Jasskarten» sagt, meint das Deutschschweizer Blatt.\n\nDas Deutschschweizer Blatt hat Eichel, Rosen, Schellen und Schilten, das französische Ecke, Herz, Kreuz und Schaufel (französisch Carreau, Cœur, Trèfle und Pique). Der Jassverband Schweiz setzt Eichel und Ecke, Rosen und Herz, Schellen und Kreuz, Schilten und Schaufel gleich.\n\n## Beide Blätter, alle Karten\n\nZuerst das Deutschschweizer, darunter das französische Blatt, je Farbe eine Spalte. Gezeigt ist die Stichfolge ausserhalb der Trumpffarbe, oben die höchste Karte, unten die tiefste.\n\nDas abgebildete Kartenbild stammt von [schweizerjass.ch](https://schweizerjass.ch): Der Schweizer Grafiker Jens Riedweg hat das klassische Deutschschweizer Blatt und das französische Blatt als Vektorgrafik neu gezeichnet. Nach Angaben des Anbieters werden die Karten in der Schweiz gedruckt. Auf jassverband.ch ist schweizerjass.ch als Bezugsquelle für Jasskarten aufgeführt.\n\n## Die neun Karten einer Farbe\n\nAusserhalb der Trumpffarbe stechen die neun Karten einer Farbe in dieser Reihenfolge, von der höchsten zur tiefsten: Ass, König, Ober, Under, Banner, Neun, Acht, Sieben, Sechs. Im französischen Blatt heissen Ober, Under und Banner Dame, Bube und Zehn, die übrigen Karten heissen gleich. In der Mundart sagt man auch Neuner, Achter, Siebner und Sechser.\n\nZwei dieser Karten wechseln den Namen, sobald ihre Farbe Trumpf wird: Der Under heisst dann Puur (siehe Begriff \"expressions_trumpf_bauer\") und zählt 20 Punkte, die Neun heisst Nell (siehe Begriff \"expressions_nell\") und zählt 14. Im Trumpf sind die beiden die höchsten Karten: Puur, Nell, Ass, König, Ober, Banner, Acht, Sieben, Sechs (siehe Begriff \"expressions_trumpffarbe\"). Was jede Karte zählt, steht weiter unten.\n\nZwei Namen erklären sich aus dem Bild: Das Banner ist die Zehn und zeigt eine Fahne mit dem Farbzeichen, daher der Name. Das Ass des Deutschschweizer Blatts zeigt zwei Zeichen statt eines. Es war ursprünglich die Zwei, der «Daus», der gegen Ende des 15. Jahrhunderts über den König gestellt und zum Ass wurde.\n\n## Was die vier Symbole zeigen\n\nDas Deutschschweizer Blatt zeigt eine Eichel (siehe Begriff \"color_eichel\"), eine gelbe Rose mit roter Mitte (siehe Begriff \"color_rosen\"), eine Schelle (siehe Begriff \"color_schellen\"), also ein kleines Glöckchen, und einen Schild (siehe Begriff \"color_schilten\").\n\nDas französische Blatt zeigt die vier Zeichen, die auch international gelten:\n\n| Deutschschweizer Symbol | Französisches Symbol | International |\n|---|---|---|\n| Eichel | Ecke, französisch Carreau | ♦, in Deutschland Karo |\n| Rosen | Herz, französisch Cœur | ♥ |\n| Schellen | Kreuz, französisch Trèfle | ♣ |\n| Schilten | Schaufel, französisch Pique | ♠, in Deutschland Pik |\n\n## Was jede Karte zählt\n\nZwei Karten wechseln mit dem Trumpf den Wert, alle anderen zählen in allen Farben gleich viel:\n\n| Karte | In der Trumpffarbe | In den anderen Farben |\n|---|---|---|\n| Under, der Puur (siehe Begriff \"expressions_trumpf_bauer\") | 20 | 2 |\n| Nell (siehe Begriff \"expressions_nell\"), die Neun | 14 | 0 |\n| Ass | 11 | 11 |\n| Banner (siehe Begriff \"expressions_banner\"), die Zehn | 10 | 10 |\n| König | 4 | 4 |\n| Ober | 3 | 3 |\n| Acht, Sieben, Sechs | 0 | 0 |\n\nJedes Spiel zählt 157 Punkte, 152 aus den Karten und 5 für den letzten Stich (siehe Begriff \"general_scoring_rules\"). In Obenabe (siehe Begriff \"expressions_obenabe\") und Undenufe (siehe Begriff \"expressions_undenufe\") fallen Puur und Nell weg. Dort zählt die Acht 8 Punkte, und in Undenufe zählt der Sechser 11 und das Ass null. Die Summe bleibt bei jeder Ansage gleich, ob Trumpf, Obenabe oder Undenufe. Alles dazu steht bei den Kartenwerten (siehe Begriff \"general_card_values\").\n\nDiese Werte gelten für das Jassen. Kartenspiele, die nur dasselbe Blatt benutzen, rechnen anders: Beim Hose abe (siehe Begriff \"variants_family_hose_abe\") etwa zählen König, Ober und Under je zehn.\n\n## Welches Blatt wo?\n\nWelches Blatt auf den Tisch kommt, hängt von der Region ab. Die Grenze verläuft mitten durch die Deutschschweiz, entlang der Brünig-Napf-Reuss-Linie: Westlich davon, in der Romandie, in Bern, Solothurn, beiden Basel, im Wallis und im westlichen Aargau, liegen französische Karten auf dem Tisch, östlich davon, in der Zentralschweiz, in Zürich und in der Ostschweiz, Deutschschweizer Karten. Der Aargau ist entlang der Reuss geteilt. Französische Karten liegen zudem im Tessin, in Teilen Graubündens und nach Walter Haas auch im Thurgau auf dem Tisch. Die Sprachgrenze zwischen Deutsch und Französisch, der Röstigraben, liegt 50 bis 100 Kilometer weiter westlich. Mehr dazu im Artikel «Jass-Regionen» (siehe Begriff \"general_geography_regions\").\n\n## Wie sich das Schweizer Kartenbild entwickelt hat\n\nDas heutige Deutschschweizer Kartenbild stammt aus dem 19. Jahrhundert. Die Figuren mit ihren Gesichtern und Gewändern gehen auf Jakob Peyer und den Kartenhersteller A. Bühlmann in Hasle zurück, das heutige doppelköpfige Bild druckte J. Müller in Schaffhausen ab den 1920er-Jahren. Das heutige französische Kartenbild kam vermutlich um 1860 in die Schweiz und setzte sich um und nach 1900 als Jasskarten durch. Auch die Kartengrenze ist jung: Sie bildete sich im 19. Jahrhundert und festigte sich um und nach 1900. Zum französischen Bild und zur Kartengrenze: Walter Haas, «Die ‹französischen Jasskarten›. Über den Wandel von Objekten der Alltagskultur», Schweizerisches Archiv für Volkskunde 109 (2013), S. 133–148.\n\nMehr zur Herkunft der Spielkarten steht unter «Woher kommen Spielkarten?» (siehe Begriff \"history_origin\"), mehr zur Herstellung unter «Schweizer Kartenmacher» (siehe Begriff \"history_swiss_production\").\n",
+    "text": "Beim Schweizer Jass sind zwei Blätter im Gebrauch, das Deutschschweizer und das französische. Beide haben vier Farben mit je neun Karten, zusammen also 36 Karten. Gespielt wird mit beiden nach denselben Regeln, allein die Bilder auf den Karten unterscheiden sich. Wer «deutsche Jasskarten» sagt, meint das Deutschschweizer Blatt.\n\nDas Deutschschweizer Blatt hat Eichel, Rosen, Schellen und Schilten, das französische Ecke, Herz, Kreuz und Schaufel (französisch Carreau, Cœur, Trèfle und Pique). Der Jassverband Schweiz setzt Eichel und Ecke, Rosen und Herz, Schellen und Kreuz, Schilten und Schaufel gleich.\n\n## Beide Blätter, alle Karten\n\nZuerst das Deutschschweizer, darunter das französische Blatt, je Farbe eine Spalte. Gezeigt ist die Stichfolge ausserhalb der Trumpffarbe, oben die höchste Karte, unten die tiefste.\n\nDas abgebildete Kartenbild stammt von [schweizerjass.ch](https://schweizerjass.ch): Der Schweizer Grafiker Jens Riedweg hat das klassische Deutschschweizer Blatt und das französische Blatt als Vektorgrafik neu gezeichnet. Nach Angaben des Anbieters werden die Karten in der Schweiz gedruckt. Auf jassverband.ch ist schweizerjass.ch als Bezugsquelle für Jasskarten aufgeführt.\n\n## Die neun Karten einer Farbe\n\nAusserhalb der Trumpffarbe stechen die neun Karten einer Farbe in dieser Reihenfolge, von der höchsten zur tiefsten: Ass, König, Ober, Under, Banner, Neun, Acht, Sieben, Sechs. Im französischen Blatt heissen Ober, Under und Banner Dame, Bube und Zehn, die übrigen Karten heissen gleich. In der Mundart sagt man auch Neuner, Achter, Siebner und Sechser.\n\nZwei dieser Karten wechseln den Namen, sobald ihre Farbe Trumpf wird: Der Under heisst dann Puur (siehe Begriff \"expressions_trumpf_bauer\") und zählt 20 Punkte, die Neun heisst Nell (siehe Begriff \"expressions_nell\") und zählt 14. Im Trumpf sind die beiden die höchsten Karten: Puur, Nell, Ass, König, Ober, Banner, Acht, Sieben, Sechs (siehe Begriff \"expressions_trumpffarbe\"). Was jede Karte zählt, steht weiter unten.\n\nZwei Namen erklären sich aus dem Bild: Das Banner ist die Zehn und zeigt eine Fahne mit dem Farbzeichen, daher der Name. Das Ass des Deutschschweizer Blatts zeigt zwei Zeichen statt eines. Es war ursprünglich die Zwei, der «Daus», der gegen Ende des 15. Jahrhunderts über den König gestellt und zum Ass wurde.\n\n## Was die vier Symbole zeigen\n\nDas Deutschschweizer Blatt zeigt eine Eichel (siehe Begriff \"color_eichel\"), eine gelbe Rose mit roter Mitte (siehe Begriff \"color_rosen\"), eine Schelle (siehe Begriff \"color_schellen\"), also ein kleines Glöckchen, und einen Schild (siehe Begriff \"color_schilten\").\n\nDas französische Blatt zeigt die vier Zeichen, die auch international gelten:\n\n| Deutschschweizer Symbol | Französisches Symbol | International |\n|---|---|---|\n| Eichel | Ecke, französisch Carreau | ♦, in Deutschland Karo |\n| Rosen | Herz, französisch Cœur | ♥ |\n| Schellen | Kreuz, französisch Trèfle | ♣ |\n| Schilten | Schaufel, französisch Pique | ♠, in Deutschland Pik |\n\n## Was jede Karte zählt\n\nZwei Karten wechseln mit dem Trumpf den Wert, alle anderen zählen in allen Farben gleich viel:\n\n| Karte | In der Trumpffarbe | In den anderen Farben |\n|---|---|---|\n| Under, der Puur (siehe Begriff \"expressions_trumpf_bauer\") | 20 | 2 |\n| Nell (siehe Begriff \"expressions_nell\"), die Neun | 14 | 0 |\n| Ass | 11 | 11 |\n| Banner (siehe Begriff \"expressions_banner\"), die Zehn | 10 | 10 |\n| König | 4 | 4 |\n| Ober | 3 | 3 |\n| Acht, Sieben, Sechs | 0 | 0 |\n\nJedes Spiel zählt 157 Punkte, 152 aus den Karten und 5 für den letzten Stich (siehe Begriff \"general_scoring_rules\"). In Obenabe (siehe Begriff \"expressions_obenabe\") und Undenufe (siehe Begriff \"expressions_undenufe\") fallen Puur und Nell weg. Dort zählt die Acht 8 Punkte, und in Undenufe zählt der Sechser 11 und das Ass null. Die Summe bleibt bei jeder Ansage gleich, ob Trumpf, Obenabe oder Undenufe. Alles dazu steht bei den Kartenwerten (siehe Begriff \"general_card_values\").\n\nDiese Werte gelten für das Jassen. Kartenspiele, die nur dasselbe Blatt benutzen, rechnen anders: Beim Hose abe (siehe Begriff \"variants_family_hose_abe\") etwa zählen König, Ober und Under je zehn.\n\n## Welches Blatt wo?\n\nWelches Blatt auf den Tisch kommt, hängt von der Region ab. Die Grenze verläuft mitten durch die Deutschschweiz, entlang der Brünig-Napf-Reuss-Linie: Westlich davon, in der Romandie, in Bern, Solothurn, beiden Basel, im Wallis und im westlichen Aargau, liegen französische Karten auf dem Tisch, östlich davon, in der Zentralschweiz, in Zürich und in der Ostschweiz, Deutschschweizer Karten. Der Aargau ist entlang der Reuss geteilt. Französische Karten liegen zudem im Tessin, in Teilen Graubündens und nach Walter Haas auch im Thurgau auf dem Tisch. Die Sprachgrenze zwischen Deutsch und Französisch, der Röstigraben, liegt 50 bis 100 Kilometer weiter westlich. Mehr dazu steht unter «Kartengrenze der Schweiz» (siehe Begriff \"general_geography_regions\").\n\n## Wie sich das Schweizer Kartenbild entwickelt hat\n\nDas heutige Deutschschweizer Kartenbild stammt aus dem 19. Jahrhundert. Die Figuren mit ihren Gesichtern und Gewändern gehen auf Jakob Peyer und den Kartenhersteller A. Bühlmann in Hasle zurück, das heutige doppelköpfige Bild druckte J. Müller in Schaffhausen ab den 1920er-Jahren. Das heutige französische Kartenbild kam vermutlich um 1860 in die Schweiz und setzte sich um und nach 1900 als Jasskarten durch. Auch die Kartengrenze ist jung: Sie bildete sich im 19. Jahrhundert und festigte sich um und nach 1900. Zum französischen Bild und zur Kartengrenze: Walter Haas, «Die ‹französischen Jasskarten›. Über den Wandel von Objekten der Alltagskultur», Schweizerisches Archiv für Volkskunde 109 (2013), S. 133–148.\n\nMehr zur Herkunft der Spielkarten steht unter «Woher kommen Spielkarten?» (siehe Begriff \"history_origin\"), mehr zur Herstellung unter «Schweizer Kartenmacher» (siehe Begriff \"history_swiss_production\").\n",
     "metadata": {
       "id": "expressions_kartenfarben_meta",
       "category": {
@@ -1262,7 +1262,7 @@
       "difficulty": 2,
       "taxonomy_tier": 3,
       "datePublished": "2025-11-22",
-      "dateModified": "2026-08-18",
+      "dateModified": "2026-12-13",
       "seoTitle": "Jasskarten: alle 36 Karten, Symbole und Punktwerte | Jass-Wiki",
       "seoDescription": "Wie viele Karten hat ein Jassblatt, was zeigen die Symbole, was zählt jede Karte? Alle 36 Karten in beiden Blättern mit Bild, dazu die Punktwerte im Trumpf und ausserhalb."
     },
@@ -3595,24 +3595,24 @@
   },
   "general_european_context": {
     "id": "general_european_context",
-    "text": "Der Jass in Europa:\nDer Jass ist Teil einer grösseren Familie europäischer Kartenspiele.\n\nVerwandte Spiele:\n• **Belote (Frankreich):** Wird ähnlich gespielt (siehe Begriff \"ausspiel\"), auch mit Trumpf (siehe Begriff \"expressions_trumpffarbe\")\n• **Klaverjas (Niederlande):** Der nächste Verwandte des Schweizer Jass, viele Regeln sind gleich\n• **Briscola (Italien):** Verwandtes Stichspiel mit unterschiedlicher Struktur\n\nGemeinsame Wurzeln:\nAlle stammen aus derselben Familie und haben sich in ihrer Gegend eigen weiterentwickelt.\n\nSchweizer Besonderheit:\nTrotz dieser Verwandtschaft hat der Jass in der Schweiz eine einzigartige kulturelle Bedeutung und Vielfalt an Varianten entwickelt.",
+    "text": "Wer in Amsterdam Klaverjassen spielt, sticht am liebsten mit Boer und Nel. Der Boer ist der Bauer und zählt 20 Punkte, die Nel ist die Trumpfneun und zählt 14. Das kommt einem bekannt vor.\n\n## Woran man die Verwandten erkennt\n\nPuur und Nell sind das Familienzeichen. Wo der Trumpf-Bube mit 20 Punkten und die Trumpfneun mit 14 Punkten zuoberst stehen, sitzt ein Verwandter am Tisch:\n\n- **Niederlande:** Klaverjassen\n- **Frankreich:** Belote und Coinche\n- **Deutschland:** Klaberjass\n- **Ungarn:** Alsós\n- **Zypern:** Pilotta\n- **Saudi-Arabien und Kuwait:** Baloot\n- **USA:** Clabber\n\nEntstanden ist die Familie in den Niederlanden. Von dort kam auch der Jass in die Schweiz (siehe Begriff \"history_origin\"). Am weitesten gereist ist Clabber: Gespielt wird es in Evansville im Bundesstaat Indiana.\n\n## Wo anders gezählt wird\n\nDer Jass hat 36 Karten. Belote und Klaverjassen lassen die Sechser weg und kommen mit 32 aus. Der Sechser zählt beim Trumpfspiel nichts, darum liegen hier wie dort 152 Punkte in den Karten. Den Unterschied macht der letzte Stich: Beim Jass bringt er 5 Punkte, bei Belote und Klaverjassen 10. Bei uns geht die Rechnung auf 157 auf, dort auf 162.\n\nKönig und Ober der Trumpffarbe, unsere Stöck (siehe Begriff \"weis_rules_stock\"), zählen auch bei den beiden 20. In Frankreich sagt man dazu «Belote» und «Rebelote», in den Niederlanden «Stuk».\n\n## Wo man trumpfen muss\n\nWer bei der Belote die ausgespielte Farbe nicht hat, muss trumpfen, ausser der Partner liegt vorn. Beim Jass darf man. Ob man hätte sollen, erfährt man nach dem Spiel.\n\n## Gejasst wird auch nebenan\n\nDer Jass selbst hat es ebenfalls über die Grenze geschafft. Liechtenstein spielt mit Deutschschweizer Karten, Vorarlberg mit Herz, Schellen, Laub und Eichel.\n\n## Quellen\n\n- John McLeod: [Jass Group](https://www.pagat.com/jass/), [Belote](https://www.pagat.com/jass/belote.html), [Klaverjassen](https://www.pagat.com/jass/klaverjassen.html) und [Swiss Jass](https://www.pagat.com/jass/swjass.html), pagat.com.",
     "metadata": {
       "id": "general_european_context_meta",
       "category": {
         "main": "Grundlagen & Kultur",
-        "sub": "Jassen im europäischen Vergleich",
-        "topic": "Jassen im europäischen Vergleich"
+        "sub": "Verwandte des Jass",
+        "topic": "Verwandte des Jass"
       },
       "adresse": "/grundlagen-kultur/jassen-im-europaeischen-vergleich/",
       "keywords": [
-        "europa",
-        "international",
-        "vergleich",
-        "unterschiede",
-        "spielrichtung",
-        "kartenanzahl",
-        "tradition",
-        "regional"
+        "belote",
+        "klaverjassen",
+        "klaberjass",
+        "coinche",
+        "clabber",
+        "baloot",
+        "verwandte spiele",
+        "europa"
       ],
       "situations": [
         "LEARNING"
@@ -3621,31 +3621,24 @@
       "difficulty": 2,
       "taxonomy_tier": 3,
       "datePublished": "2025-11-22",
-      "dateModified": "2026-08-18",
-      "seoTitle": "Jassen im europäischen Vergleich: Belote und Klaverjas | Jass-Wiki",
-      "seoDescription": "Wo der Jass in Europa Verwandte hat: Belote in Frankreich, Klaverjas in den Niederlanden und weitere, und was sie gemeinsam haben."
+      "dateModified": "2026-12-13",
+      "seoTitle": "Belote, Klaverjassen und Jass: die Verwandten | Jass-Wiki",
+      "seoDescription": "Belote in Frankreich, Klaverjassen in den Niederlanden, Klaberjass in Deutschland: was die Verwandten des Jass gemeinsam haben und wo sie anders zählen."
     },
     "faqs": [
       {
-        "question": "Mit welchen europäischen Kartenspielen ist der Jass verwandt?",
-        "answer": "Der Jass ist Teil einer grösseren Familie europäischer Kartenspiele."
+        "question": "Mit welchen Kartenspielen ist der Jass verwandt?",
+        "answer": "Mit Klaverjassen in den Niederlanden, Belote in Frankreich, Klaberjass in Deutschland und weiteren. Überall ist der Trumpf-Bube mit 20 Punkten die höchste Karte, gefolgt von der Trumpfneun mit 14."
       },
       {
-        "question": "Gibt es ähnliche Spiele wie Jass in anderen Ländern?",
-        "answer": "Ja, verwandte Spiele sind Belote in Frankreich, Klaverjas in den Niederlanden und Briscola in Italien."
-      },
-      {
-        "question": "Was haben diese Spiele gemeinsam?",
-        "answer": "Sie teilen historische und spielmechanische Gemeinsamkeiten wie ähnliche Trumpfsysteme und Spielmechaniken."
-      },
-      {
-        "question": "Was macht den Schweizer Jass besonders?",
-        "answer": "Trotz der Verwandtschaft zu anderen europäischen Kartenspielen hat der Jass in der Schweiz eine einzigartige kulturelle Bedeutung und eine besondere Vielfalt an Varianten entwickelt."
+        "question": "Was ist der Unterschied zwischen Jass und Belote?",
+        "answer": "Der Jass hat 36 Karten und 157 Punkte, die Belote 32 Karten und 162 Punkte. Bei der Belote muss trumpfen, wer die ausgespielte Farbe nicht hat, ausser der Partner liegt vorn. Beim Jass darf man."
       }
     ],
     "see_also": [
-      "ausspiel",
-      "expressions_trumpffarbe"
+      "history_origin",
+      "weis_rules_stock",
+      "expressions_nell"
     ]
   },
   "general_game_end": {
@@ -3706,45 +3699,26 @@
   },
   "general_geography_regions": {
     "id": "general_geography_regions",
-    "text": "Übersicht:\n• Der Begriff 'Schweizer Karten' umfasst die beiden in der Schweiz gebräuchlichen Kartensysteme, die in Aufbau und Punktwertung nahezu identisch sind. Mit beiden Blättern wird eine grosse Zahl von Jassarten gespielt.\n• Jass wird auch in angrenzenden Regionen Deutschlands, Österreichs und Frankreichs gespielt.\n\nSpielarten:\n• Mit «Tschau-Sepp» und weiteren Varianten existieren rund 70 verschiedene Jassarten\n• Als Königsdisziplin gilt der Differenzler, gefolgt von Schieber (siehe Begriff \"general_schieber\") und Bieter\n• Beim Differenzler spielt jeder Spieler für sich allein\n• Beim Schieber (siehe Begriff \"general_schieber\") spielt man zu zweit gegen zwei\n• Der Bieter passt, wenn man zu dritt oder zu fünft ist\n\nRegionale Kartenverteilung (die Kartengrenze, die Sprachgrenze «Röstigraben» liegt 50 bis 100 Kilometer weiter westlich):\n• Die historisch gewachsene Grenze zwischen den Kartensystemen verläuft entlang der Brünig-Napf-Reuss-Linie:\n\nFranzösische Karten:\n• Romandie\n• Bern\n• Solothurn\n• Beide Basel\n• Wallis\n• Westlicher Aargau (westlich der Reuss)\n• Dazu, südlich und östlich der Linie: Tessin, Teile Graubündens und nach Walter Haas der Thurgau\n\nDeutschschweizer Karten:\n• Zentralschweiz mit Luzern und Zug\n• Zürich\n• Glarus\n• Ostschweiz mit St. Gallen, beiden Appenzell und Schaffhausen\n• Östlicher Aargau (Bezirk Baden östlich der Reuss, östlich der Aare gelegene Gemeinden des Zurzibiets)\n\nSonderfall Aargau und Thurgau:\n• Diese Kantone sind durch die Trennlinie geteilt\n• Die Kartenverteilung folgt geografischen Grenzen (Flüsse Reuss und Aare)\n\nKartentypen:\n• Französische Karten (siehe Begriff \"expressions_kartenfarben\"): Ecken, Herz, Schaufel, Kreuz\n• Deutschschweizer Karten (siehe Begriff \"expressions_kartenfarben\"): Eicheln, Rosen, Schilten, Schellen",
+    "text": "Wer von Bern nach Luzern fährt, wechselt unterwegs das Kartenspiel. In Bern liegen Herz und Schaufel auf dem Tisch, in Luzern Rosen und Schilten. Gejasst wird hier wie dort nach denselben Regeln.\n\n## Wo die Grenze verläuft\n\nDie Kartengrenze verläuft mitten durch die Deutschschweiz. Sie folgt der Ostgrenze des Kantons Bern, läuft zwischen Luzern und dem Aargau weiter und dann der Reuss und der Aare nach. Volkskundler nennen sie Brünig-Napf-Reuss-Linie. Der Röstigraben liegt 50 bis 100 Kilometer weiter westlich.\n\n## Wer mit welchen Karten jasst\n\n| Deutschschweizer Karten | Französische Karten |\n|---|---|\n| Zentralschweiz mit Luzern und Zug | Romandie |\n| Zürich | Bern, Solothurn und beide Basel |\n| Glarus | Wallis und Tessin |\n| Schaffhausen | Thurgau |\n| St. Gallen und beide Appenzell | grosse Teile Graubündens |\n| Aargau östlich der Reuss | Aargau westlich der Reuss |\n\nDer Aargau konnte sich nicht entscheiden. Der Thurgau dagegen weiss genau, was er will: Er liegt tief im Osten zwischen Rosen und Schilten und spielt mit Herz und Schaufel.\n\n## Warum gerade dort\n\nDas Bundesamt für Kultur sieht hier eine alte Grenze: auf der einen Seite das reformierte Bernbiet, auf der anderen die katholische Innerschweiz. Der Sprachwissenschaftler Walter Haas kommt auf ein jüngeres Datum. Das heutige französische Kartenbild kam nach ihm vermutlich um 1860 in die Schweiz und setzte sich erst um 1900 als Jasskarte durch. Als Kartengrenze wäre die alte Linie damit jünger als die Schweizer Eisenbahn.\n\nWie man von einem Blatt ins andere übersetzt, steht bei den Jasskarten (siehe Begriff \"expressions_kartenfarben\").\n\n## Quellen\n\n- [Jassen](https://www.lebendige-traditionen.ch/de/jassen), Lebendige Traditionen der Schweiz, Bundesamt für Kultur, Detailbeschreibung vom März 2024.\n- Walter Haas: «Die ‹französischen Jasskarten›. Über den Wandel von Objekten der Alltagskultur», Schweizerisches Archiv für Volkskunde 109 (2013), S. 133 bis 148.",
     "metadata": {
       "id": "general_geography_regions_meta",
       "category": {
         "main": "Regeln",
         "sub": "Kartenverteilung",
-        "topic": "Jass-Regionen"
+        "topic": "Kartengrenze der Schweiz"
       },
       "adresse": "/regeln/kartenverteilung/jass-regionen/",
       "keywords": [
-        "französisch",
-        "deutschschweizer",
-        "karten",
-        "region",
-        "röschtigraben",
-        "grenze",
-        "verteilung",
-        "gebiet",
-        "brünig",
-        "napf",
-        "reuss",
+        "kartengrenze",
+        "deutschschweizer karten",
+        "französische karten",
+        "brünig-napf-reuss-linie",
+        "röstigraben",
+        "kanton",
         "aargau",
         "thurgau",
-        "kartensysteme",
-        "differenzler",
-        "schieber",
-        "bieter",
-        "tschau-sepp",
-        "varianten",
-        "spielarten",
-        "westschweiz",
-        "innerschweiz",
-        "basel",
-        "solothurn",
-        "tessin",
         "graubünden",
-        "luzern",
-        "zürich",
-        "bodensee"
+        "jass-regionen"
       ],
       "situations": [
         "LEARNING"
@@ -3753,45 +3727,28 @@
       "difficulty": 2,
       "taxonomy_tier": 3,
       "datePublished": "2025-11-22",
-      "dateModified": "2026-11-23"
+      "dateModified": "2026-12-13",
+      "seoTitle": "Kartengrenze der Schweiz: Wer jasst womit? | Jass-Wiki",
+      "seoDescription": "In Luzern jasst man mit Rosen und Schilten, in Bern mit Herz und Schaufel. Wo die Kartengrenze verläuft und welcher Kanton mit welchen Karten spielt."
     },
     "faqs": [
       {
-        "question": "Was sind Schweizer Karten?",
-        "answer": "Der Begriff 'Schweizer Karten' umfasst die beiden in der Schweiz gebräuchlichen Kartensysteme, die in Aufbau und Punktwertung nahezu identisch sind."
+        "question": "In welchen Kantonen jasst man mit Deutschschweizer Karten?",
+        "answer": "In der Zentralschweiz mit Luzern und Zug, in Zürich, Glarus, Schaffhausen, St. Gallen, beiden Appenzell und im Aargau östlich der Reuss."
       },
       {
-        "question": "Wo verläuft die Kartengrenze?",
-        "answer": "Entlang der Brünig-Napf-Reuss-Linie mitten durch die Deutschschweiz: westlich davon französische Karten, östlich davon Deutschschweizer Karten. Der Röstigraben, die Sprachgrenze, liegt 50 bis 100 Kilometer weiter westlich."
+        "question": "In welchen Kantonen jasst man mit französischen Karten?",
+        "answer": "In der Romandie, in Bern, Solothurn, beiden Basel, im Wallis, im Tessin, im Thurgau, in grossen Teilen Graubündens und im Aargau westlich der Reuss."
       },
       {
-        "question": "Wo wird mit welchen Karten gespielt?",
-        "answer": "Französische Karten in der Romandie, in Bern, Solothurn, beiden Basel, im Wallis und im westlichen Aargau, dazu im Tessin, in Teilen Graubündens und nach Walter Haas im Thurgau. Deutschschweizer Karten in der Zentralschweiz, in Zürich und in der Ostschweiz."
-      },
-      {
-        "question": "Welche Karten werden in der Innerschweiz verwendet?",
-        "answer": "In der Zentralschweiz mit Luzern und Zug, in Zürich, Glarus und der Ostschweiz mit St. Gallen, beiden Appenzell und Schaffhausen werden Deutschschweizer Karten (Eichel, Rosen, Schellen, Schilten) verwendet."
-      },
-      {
-        "question": "Warum ist der Aargau ein Sonderfall?",
-        "answer": "Der Aargau ist entlang der Reuss geteilt: westlich davon französische Karten, östlich davon Deutschschweizer Karten. Der Thurgau liegt östlich der Linie und jasst nach Walter Haas mit französischen Karten."
-      },
-      {
-        "question": "Wie viele verschiedene Jassarten gibt es?",
-        "answer": "Rechnet man Varianten wie 'Tschau-Sepp' dazu, existieren rund 70 verschiedene Jassarten."
-      },
-      {
-        "question": "Welche Jassart gilt als Königsdisziplin?",
-        "answer": "Der Differenzler gilt als Königsdisziplin, gefolgt vom Schieber und vom Bieter."
-      },
-      {
-        "question": "Wird Jass auch ausserhalb der Schweiz gespielt?",
-        "answer": "Ja, auch in angrenzenden Regionen Deutschlands, Österreichs und Frankreichs."
+        "question": "Wo verläuft die Kartengrenze in der Schweiz?",
+        "answer": "Entlang der Brünig-Napf-Reuss-Linie mitten durch die Deutschschweiz. Der Röstigraben liegt 50 bis 100 Kilometer weiter westlich."
       }
     ],
     "see_also": [
-      "expressions_schieben",
-      "expressions_kartenfarben"
+      "expressions_kartenfarben",
+      "history_swiss_production",
+      "history_social_significance"
     ]
   },
   "general_most_important_rules": {
@@ -4703,13 +4660,13 @@
   },
   "history_unesco_convention": {
     "id": "history_unesco_convention",
-    "text": "Das UNESCO-Übereinkommen zur Bewahrung des immateriellen Kulturerbes:\nDas Übereinkommen zur Bewahrung des immateriellen Kulturerbes wurde am 17. Oktober 2003 von der UNESCO-Generalkonferenz verabschiedet und trat am 20. April 2006 in Kraft. Es bildet die Grundlage für die «Liste der lebendigen Traditionen in der Schweiz», auf der auch das Jassen aufgeführt ist.\n\nRelevanz für das Jassen:\nDas Jassen als gesellschaftliche Praxis und lebendige Tradition fällt unter den Schutzbereich des Übereinkommens. Die Aufnahme des Jassens in die Liste der lebendigen Traditionen erfolgte im Rahmen dieses internationalen Übereinkommens, das immaterielles Kulturerbe wie gesellschaftliche Praktiken, Rituale und mündlich überlieferte Ausdrucksformen schützt.\n\nZweck des Übereinkommens:\nDas Übereinkommen ergänzt das UNESCO-Übereinkommen zum Schutz des Kultur- und Naturgutes der Welt von 1972, welches materielles, unbewegliches Erbe zum Gegenstand hat. Es ist komplementär zum 2005 verabschiedeten UNESCO-Übereinkommen zum Schutz und zur Förderung der Vielfalt kultureller Ausdrucksformen, da kulturelle Vielfalt massgeblich auf dem Reichtum des immateriellen Kulturerbes gründet.\n\nWichtigste Elemente:\n• **Verpflichtung der Vertragsstaaten:** Auf nationaler Ebene und im Rahmen internationaler Zusammenarbeit günstige Rahmenbedingungen für die Praxis und Überlieferung des immateriellen Kulturerbes zu schaffen\n• **Anerkennung der Träger:** Gemeinschaften, Gruppen und Individuen, die das immaterielle Kulturerbe schaffen, pflegen und weitergeben, werden anerkannt\n• **Repräsentative Liste:** Schaffung einer «Repräsentativen Liste des immateriellen Kulturerbes der Menschheit»\n• **Liste des dringend bewahrungsbedürftigen Kulturerbes:** Eine weitere Liste für besonders gefährdete Traditionen\n• **Fonds:** Errichtung eines Fonds für die Bewahrung des immateriellen Kulturerbes, der Vertragsstaaten bei der Umsetzung der Bewahrungsmassnahmen finanziell und technisch unterstützt\n\nSchweizer Beitritt und Auswirkungen auf das Jassen:\nDie Schweiz ist dem Übereinkommen am 16. Oktober 2008 beigetreten. Mit dem Beitritt verpflichtete sie sich, ein Inventar der lebendigen Traditionen in der Schweiz zu erarbeiten und periodisch zu aktualisieren. Dies führte zur Erstellung der «Liste der lebendigen Traditionen in der Schweiz», auf der das Jassen steht. Die Aufnahme des Jassens in diese Liste unterstreicht seine Bedeutung als immaterielles Kulturerbe und trägt zu seiner Bewahrung und Weitergabe bei.\n\nInternationale Bedeutung:\nBis heute sind über 120 Staaten dem Übereinkommen beigetreten. Es schafft einen internationalen Rahmen für den Schutz und die Förderung von immateriellem Kulturerbe wie mündlichen Überlieferungen, darstellenden Künsten, gesellschaftlichen Praktiken (wie dem Jassen), Ritualen und Festen, Wissen und Praktiken in Bezug auf die Natur und das Universum sowie traditionelle Handwerkstechniken.",
+    "text": "Eine Burg steht auch, wenn niemand hinschaut. Ein Schieber braucht vier Leute, die sich hinsetzen. Für alles, was nur lebt, solange es jemand macht, hat die UNESCO 2003 ein eigenes Übereinkommen beschlossen.\n\n## Burgen hier, Bräuche dort\n\nDas Übereinkommen von 1972 gilt dem Welterbe, das man besichtigen kann. Das Übereinkommen vom 17. Oktober 2003 gilt dem immateriellen Kulturerbe: Erzählungen, Musik und Theater, Bräuche und Feste, Wissen über die Natur, altes Handwerk. In Kraft ist es seit dem 20. April 2006.\n\n## Wie das Jassen dazukam\n\nWer beitritt, führt ein Verzeichnis der Traditionen im eigenen Land und hält es aktuell. Die Schweiz trat 2008 bei. So entstand die Liste der lebendigen Traditionen (siehe Begriff \"history_unesco\") mit heute 228 Einträgen. Einer davon heisst «Jassen». Sein Text stammt in der heutigen Fassung vom März 2024.\n\nLebendig halten die Tradition ohnehin andere. Das Bundesamt für Kultur schätzt, dass in der Schweiz drei Millionen Jasserinnen und Jasser regelmässig spielen. So viele Denkmalpfleger hat keine Burg.\n\n## Quellen\n\n- [Übereinkommen zur Bewahrung des immateriellen Kulturerbes](https://ich.unesco.org/en/convention), UNESCO, Paris 2003, Artikel 2 und 12.\n- [Lebendige Traditionen der Schweiz](https://www.lebendige-traditionen.ch/de), Bundesamt für Kultur.",
     "metadata": {
       "id": "history_unesco_convention_meta",
       "category": {
         "main": "Geschichte",
         "sub": "Kulturelle Bedeutung",
-        "topic": "UNESCO-Übereinkommen"
+        "topic": "UNESCO-Übereinkommen und Jassen"
       },
       "adresse": "/geschichte/kulturelle-bedeutung/unesco-uebereinkommen/",
       "keywords": [
@@ -4728,32 +4685,19 @@
       "difficulty": 2,
       "taxonomy_tier": 3,
       "datePublished": "2025-11-22",
-      "dateModified": "2026-02-02"
+      "dateModified": "2026-12-13",
+      "seoTitle": "UNESCO-Übereinkommen und Jassen | Jass-Wiki",
+      "seoDescription": "Das UNESCO-Übereinkommen von 2003 gilt dem immateriellen Kulturerbe. Warum die Schweiz seither ihre Traditionen aufschreibt und das Jassen dazugehört."
     },
     "faqs": [
       {
-        "question": "Was ist UNESCO-Übereinkommen?",
-        "answer": "Das UNESCO-Übereinkommen zur Bewahrung des immateriellen Kulturerbes:\nDas Übereinkommen zur Bewahrung des immateriellen Kulturerbes wurde am 17."
-      },
-      {
-        "question": "Was ist das UNESCO-Übereinkommen zur Bewahrung des immateriellen Kulturerbes?",
-        "answer": "Es ist ein internationales Übereinkommen, das 2003 verabschiedet wurde und 2006 in Kraft trat. Es schafft einen Rahmen für den Schutz und die Förderung von immateriellem Kulturerbe wie Traditionen, Bräuchen, Handwerkstechniken und gesellschaftlichen Praktiken. Es bildet die Grundlage für die «Liste der lebendigen Traditionen in der Schweiz», auf der auch das Jassen aufgeführt ist."
-      },
-      {
         "question": "Was hat das UNESCO-Übereinkommen mit dem Jassen zu tun?",
-        "answer": "Das Jassen fällt als gesellschaftliche Praxis und lebendige Tradition unter den Schutzbereich des Übereinkommens. Die Aufnahme des Jassens in die Liste der lebendigen Traditionen erfolgte im Rahmen dieses Übereinkommens, das die Schweiz 2008 ratifiziert hat."
-      },
-      {
-        "question": "Wann ist die Schweiz dem UNESCO-Übereinkommen beigetreten?",
-        "answer": "Die Schweiz ist dem Übereinkommen am 16. Oktober 2008 beigetreten und verpflichtete sich damit, ein Inventar der lebendigen Traditionen zu erarbeiten. Dies führte zur Aufnahme des Jassens in die Liste."
-      },
-      {
-        "question": "Was sind die wichtigsten Elemente des UNESCO-Übereinkommens?",
-        "answer": "Die wichtigsten Elemente sind die Verpflichtung der Vertragsstaaten, günstige Rahmenbedingungen zu schaffen, die Anerkennung der Träger des Kulturerbes, die Schaffung von Listen des immateriellen Kulturerbes und die Errichtung eines Fonds zur Unterstützung der Bewahrungsmassnahmen."
+        "answer": "Wer dem Übereinkommen von 2003 beitritt, führt ein Verzeichnis seiner lebendigen Traditionen. Die Schweiz trat 2008 bei. Auf ihrer Liste steht auch das Jassen."
       }
     ],
     "see_also": [
-      "history_unesco"
+      "history_unesco",
+      "history_social_significance"
     ]
   },
   "jassapps_jassch": {
