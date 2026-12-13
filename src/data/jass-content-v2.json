@@ -1,7 +1,7 @@
 {
   "expressions_tutti": {
     "id": "expressions_tutti",
-    "text": "Definition:\nTutti ist eine Spielvariante, die vor allem beim Coiffeur gespielt wird. Es gibt zwei Varianten, die je nach Jassgruppe unterschiedlich gespielt werden. Gebräuchlicher ist die Trumpf-Variante.\n\n## Variante Trumpf (gängige Variante)\nBei der gängigen Variante wechselt der Trumpf (siehe Begriff \"expressions_trumpffarbe\") bei jedem Stich: Er wird von der Karte bestimmt, die Vorhand ausspielt.\n\nBeispiel: Spielt Vorhand im vierten Stich Schilten Ober aus, ist Schilten in diesem Stich Trumpf. Dabei gelten die normalen Trumpfregeln, der Schilten Under ist also in diesem Stich der Puur und muss nicht gespielt werden.\n\nZählwert: Puur (siehe Begriff \"expressions_trumpf_bauer\") und Nell (siehe Begriff \"expressions_nell\") zählen von jener Farbe, die im ersten Stich zuerst ausgespielt wurde.\n\nVon dieser Variante gibt es zudem eine Form, bei der alle vier Puur und alle vier Nell zählen. Dadurch sind in einer Runde 253 statt der üblichen 157 Punkte möglich.\n\nQuelle: [Club de Jass Romand Biel-Bienne](https://www.jassbielbienne.ch/dokus/cours_tutti.pdf)\n\n## Variante Obenabe\nIn der zweiten Variante wird Tutti als Obenabe (siehe Begriff \"expressions_obenabe\") gespielt, mit zwei Unterschieden zum normalen Obenabe:\n\n- **Stechwert:** Die höchste Karte ist der Puur, die zweithöchste das Nell. Erst danach folgt das Ass.\n- **Zählwert:** Anstatt der Achter zählen der Puur und das Nell.\n\nWie bei der Trumpf-Variante zählen Puur und Nell von jener Farbe, die im ersten Stich zuerst ausgespielt wurde.\n\nDiese Variante spielt zum Beispiel der [Jassclub Tödi](https://www.jctoedi.ch/clubdesk/fileservlet?type=file&id=1000176).",
+    "text": "Beim Tutti ist der Trumpf ein Wanderpokal. In jedem Stich gehört er der Farbe, die ausgespielt wird. Gespielt wird Tutti vor allem im Coiffeur (siehe Begriff \"variants_family_coiffeur_schieber\"). Zwei Spielweisen sind im Umlauf, verbreiteter ist die mit Trumpf.\n\n## Tutti mit Trumpf\n\nWer Schilten ausspielt, macht Schilten für diesen Stich zum Trumpf. Der Schilten-Under ist dann der Puur (siehe Begriff \"expressions_trumpf_bauer\"), der Schilten-Neuner das Nell (siehe Begriff \"expressions_nell\"). Abstechen fällt aus, denn die einzige Trumpffarbe liegt schon auf dem Tisch. Den Puur darf man wie sonst auch in der Hand behalten.\n\n## Was zählt\n\nPuur und Nell gibt es nun viermal, gezählt werden sie nur einmal: 20 und 14 Punkte bringen sie in der Farbe, die im ersten Stich ausgespielt wurde. Mit dem letzten Stich sind es wie üblich 157 Punkte.\n\nManche Runden zählen alle vier Puur und alle vier Nell. Dann liegen 253 Punkte im Spiel.\n\n## Tutti als Obenabe\n\nIn der zweiten Spielweise gelten die Regeln des Obenabe (siehe Begriff \"expressions_obenabe\") mit zwei Änderungen:\n\n- **Stechen:** Zuoberst steht der Puur, dann das Nell, erst danach das Ass.\n- **Zählen:** Statt der Achter zählen Puur und Nell, wieder in der Farbe des ersten Stichs.\n\n## Quellen\n\n- [Cours Tutti](https://www.jassbielbienne.ch/dokus/cours_tutti.pdf), Club de Jass Romand Biel-Bienne, für die Form mit 253 Punkten.\n- Die Zählweise mit 157 Punkten ist verbreitete Praxis.\n- [Jassclub Tödi](https://www.jctoedi.ch/clubdesk/fileservlet?type=file&id=1000176), für das Tutti als Obenabe.",
     "metadata": {
       "id": "expressions_tutti_meta",
       "category": {
@@ -28,24 +28,18 @@
       "difficulty": 3,
       "taxonomy_tier": 3,
       "datePublished": "2026-06-28",
-      "dateModified": "2026-06-28"
+      "dateModified": "2026-12-13",
+      "seoTitle": "Tutti beim Jassen: wenn der Trumpf wandert | Jass-Wiki",
+      "seoDescription": "Beim Tutti ist in jedem Stich die ausgespielte Farbe Trumpf. Die zwei Spielweisen, die Punkte und die Form mit 253 Punkten."
     },
     "faqs": [
       {
         "question": "Was ist Tutti beim Jassen?",
-        "answer": "Tutti ist eine Spielvariante, die vor allem beim Coiffeur gespielt wird. Es gibt zwei Varianten: die gängigere mit wechselndem Trumpf und eine als Obenabe."
+        "answer": "Eine Ansage, bei der in jedem Stich die ausgespielte Farbe Trumpf ist. Gespielt wird sie vor allem im Coiffeur. Daneben gibt es eine Spielweise als Obenabe."
       },
       {
-        "question": "Wie funktioniert Tutti als Obenabe?",
-        "answer": "Tutti wird als Obenabe gespielt, mit zwei Unterschieden: Die höchste Karte ist der Puur, die zweithöchste das Nell (erst danach folgt das Ass), und anstatt der Achter zählen Puur und Nell. Beide zählen von jener Farbe, die im ersten Stich zuerst ausgespielt wurde."
-      },
-      {
-        "question": "Wie funktioniert Tutti mit Trumpf?",
-        "answer": "Der Trumpf wechselt bei jedem Stich und wird von der Karte bestimmt, die Vorhand ausspielt. Dabei gelten die normalen Trumpfregeln. Puur und Nell zählen wie bei der Obenabe-Variante von der zuerst ausgespielten Farbe."
-      },
-      {
-        "question": "Welche Karte ist beim Tutti die höchste?",
-        "answer": "Der Puur (Under) ist die höchste Karte, gefolgt vom Nell. Beide zählen von jener Farbe, die im ersten Stich zuerst ausgespielt wurde."
+        "question": "Wie zählen Puur und Nell beim Tutti?",
+        "answer": "20 und 14 Punkte in der Farbe, die im ersten Stich ausgespielt wurde. Manche Runden zählen alle vier Puur und alle vier Nell, dann sind es 253 Punkte."
       }
     ],
     "see_also": [
@@ -450,7 +444,7 @@
   },
   "expressions_ablupf": {
     "id": "expressions_ablupf",
-    "text": "Definition:\n• Als Ablupf wird einerseits der Akt des Abhebens (siehe Begriff \"abheben\") bezeichnet wie auch das Resultat des Abhebens\n\nRegeln:\n• Siehe Artikel «Abheben der Karten» (siehe Begriff \"abheben\") für die Regeln beim Ablupfen\n\nBeispiel:\n• Hat ein Spieler in Vorhand gute Karten, war der Ablupf gut\n\nBemerkung:\n• Es gibt Spieler, die das Ablupfen als das Wichtigste beim Jassen überhaupt bezeichnen\n• Sie lupfen mit abergläubischem Eifer und theatralischen Ritualen ab, um das Kartenglück möglichst positiv zu beeinflussen",
+    "text": "Ablupf heisst das Abheben der Karten und zugleich, was dabei herauskommt. Hat Vorhand ein gutes Blatt, war es ein guter Ablupf. Hat sie ein schlechtes, war es auch ein guter, aber für die Gegner.\n\nAbheben (siehe Begriff \"abheben\") muss man in jeder Jassart. Das macht der Spieler links vom Geber. Er nimmt mindestens drei Karten weg.\n\nManche Jasser halten den Ablupf für das Wichtigste am ganzen Spiel. Sie lupfen mit abergläubischem Eifer und theatralischen Ritualen. Die Karten lassen sich davon nichts anmerken.",
     "metadata": {
       "id": "expressions_ablupf_meta",
       "category": {
@@ -474,24 +468,17 @@
       "difficulty": 2,
       "taxonomy_tier": 3,
       "datePublished": "2025-11-22",
-      "dateModified": "2026-01-08"
+      "dateModified": "2026-12-13",
+      "seoDescription": "Ablupf heisst das Abheben der Karten und das, was dabei herauskommt. Warum mancher Jasser ihn für den wichtigsten Moment des Spiels hält."
     },
     "faqs": [
       {
         "question": "Was ist der Ablupf beim Jassen?",
-        "answer": "Als Ablupf wird einerseits der Akt des Abhebens bezeichnet wie auch das Resultat des Abhebens."
+        "answer": "Das Abheben der Karten und das Ergebnis davon. Hat Vorhand danach ein gutes Blatt, war es ein guter Ablupf."
       },
       {
-        "question": "Was bedeutet ein guter Ablupf?",
-        "answer": "Hat ein Spieler in Vorhand gute Karten, war der Ablupf gut."
-      },
-      {
-        "question": "Warum ist der Ablupf für manche Spieler so wichtig?",
-        "answer": "Es gibt Spieler, die das Ablupfen als das Wichtigste beim Jassen überhaupt bezeichnen und mit abergläubischem Eifer und theatralischen Ritualen ablupfen, um das Kartenglück möglichst positiv zu beeinflussen."
-      },
-      {
-        "question": "Wo finde ich die Regeln zum Ablupfen?",
-        "answer": "Die Regeln beim Ablupfen finden sich im Artikel «Abheben der Karten»."
+        "question": "Wer macht den Ablupf?",
+        "answer": "Der Spieler links vom Geber. Er nimmt mindestens drei Karten weg."
       }
     ],
     "see_also": [
@@ -500,7 +487,7 @@
   },
   "expressions_am_druecker": {
     "id": "expressions_am_druecker",
-    "text": "Definition:\n• Am Drücker ist das Team (siehe Begriff \"expressions_team\") und der Spieler, der den Trumpf angesagt hat. Sein Partner spielt auf ihn: Der Ansager gibt vor, wie das Spiel läuft.\n\nBeispiel:\n• Sagt ein Spieler Vorhand Obe (siehe Begriff \"expressions_obenabe\") an und spielt als erste Karte Schellen Ass aus, kann das als Zeichen gewertet werden, dass dieser von der zuerst ausgespielten Farbe (siehe Begriff \"expressions_kartenfarben\") ein starkes Blatt hat.",
+    "text": "Am Drücker ist das Team (siehe Begriff \"expressions_team\"), das angesagt hat. Den Ton gibt der Ansager an. Sein Partner stellt die eigenen Pläne zurück und spielt ihm zu.\n\nDafür muss er lesen, was der Ansager zeigt. Sagt dieser Obenabe (siehe Begriff \"expressions_obenabe\") an und beginnt mit dem Schellen-Ass, ist er in Schellen vermutlich stark. Dann hilft jede Schelle, die man ihm später bringt.",
     "metadata": {
       "id": "expressions_am_druecker_meta",
       "category": {
@@ -524,20 +511,13 @@
       "difficulty": 2,
       "taxonomy_tier": 3,
       "datePublished": "2025-11-22",
-      "dateModified": "2026-06-16"
+      "dateModified": "2026-12-13",
+      "seoDescription": "Am Drücker ist, wer angesagt hat. Was der Partner jetzt tut und was die erste Karte verrät."
     },
     "faqs": [
       {
         "question": "Was bedeutet «am Drücker» beim Jassen?",
-        "answer": "Am Drücker ist das Team und der Spieler, der den Trumpf angesagt hat."
-      },
-      {
-        "question": "Wie sollte sich der Partner verhalten, wenn sein Team am Drücker ist?",
-        "answer": "Der Partner vom Spieler, der am Drücker ist, sollte seine eigene Taktik dem Spieler unterordnen, der am Drücker ist."
-      },
-      {
-        "question": "Was ist ein Beispiel für am Drücker sein?",
-        "answer": "Sagt ein Spieler Vorhand Obe an und spielt als erste Karte Schellen Ass aus, kann das als Zeichen gewertet werden, dass dieser von der zuerst ausgespielten Farbe ein starkes Blatt hat."
+        "answer": "Am Drücker ist das Team, das angesagt hat. Der Ansager gibt vor, wie das Spiel läuft, sein Partner spielt ihm zu."
       }
     ],
     "see_also": [
@@ -548,7 +528,7 @@
   },
   "expressions_banner": {
     "id": "expressions_banner",
-    "text": "Das Banner ist der Zehner (10) einer Farbe bei den Deutschschweizer Spielkarten. Bei den französischen Karten entspricht ihm die Zehn, die dort keinen eigenen Namen trägt.\n\nMit 10 Punkten zählt das Banner nach dem Ass am meisten in einer Farbe. Im Stechen ist es hingegen keine hohe Karte: Ass, König, Ober und Under stehen über ihm, vier Karten stehen also über ihm.\n\nDas Banner bringt also viele Punkte, zählt aber nicht zu den hohen Stechkarten.",
+    "text": "Das Banner ist der Zehner im Deutschschweizer Blatt. Es zählt 10 Punkte, mehr bringt in einer gewöhnlichen Farbe nur das Ass mit 11. Beim Stechen ist es Mittelmass: Ass, König, Ober und Under stehen über ihm.\n\n[[karten: rosen-banner, schellen-banner, eichel-banner, schilten-banner | Die vier Banner. Auf jedem weht eine Fahne | Banner]]\n\nViel wert und schlecht geschützt: Darum legt man das Banner am liebsten in einen Stich, der dem Partner schon gehört. Das heisst Schmieren (siehe Begriff \"expressions_schmieren\"). Im französischen Blatt ist es die Zehn, dort hat sie keinen eigenen Namen.",
     "metadata": {
       "id": "expressions_banner_meta",
       "category": {
@@ -568,24 +548,17 @@
       "difficulty": 2,
       "taxonomy_tier": 3,
       "datePublished": "2025-11-22",
-      "dateModified": "2026-06-16"
+      "dateModified": "2026-12-13",
+      "seoDescription": "Das Banner ist der Zehner im Deutschschweizer Blatt: 10 Punkte wert und beim Stechen trotzdem nur Mittelmass. Warum man es gern verschenkt."
     },
     "faqs": [
       {
         "question": "Was ist ein Banner beim Jassen?",
-        "answer": "Das Banner ist der Zehner (10) einer Farbe bei den Deutschschweizer Spielkarten. Bei den französischen Karten ist es die Zehn."
-      },
-      {
-        "question": "Wie viele Punkte zählt das Banner?",
-        "answer": "Das Banner zählt 10 Punkte und damit nach dem Ass am meisten in einer Farbe."
+        "answer": "Der Zehner im Deutschschweizer Blatt. Er zählt 10 Punkte."
       },
       {
         "question": "Wie stark ist das Banner im Stechen?",
-        "answer": "Im Stechen ist das Banner keine hohe Karte. Ass, König, Ober und Under sind höher, vier Karten stehen über ihm."
-      },
-      {
-        "question": "Welche Karte entspricht dem Banner bei französischen Karten?",
-        "answer": "Die Zehn. Bei den französischen Karten trägt sie keinen eigenen Namen."
+        "answer": "Mittel. Ass, König, Ober und Under stechen es, es selbst sticht Neuner, Achter, Siebner und Sechser."
       }
     ],
     "see_also": [
@@ -859,7 +832,7 @@
   },
   "expressions_braettli": {
     "id": "expressions_braettli",
-    "text": "Definition:\n• Brättli heissen die Sechser, Siebner, Achter und Neuner\n• Sie zählen wenig und werden oft für taktische Spielzüge gebraucht, um höherwertige Karten zu schonen oder dem Partner zu signalisieren",
+    "text": "Brättli sind die vier tiefen Karten einer Farbe: Sechser, Siebner, Achter und Neuner. In einer gewöhnlichen Farbe zählen sie beim Trumpfspiel 0 Punkte.\n\n[[karten: eichel-6, eichel-7, eichel-8, eichel-9 | Vier Brättli in Eichel | Brättli]]\n\nDrei von ihnen haben trotzdem ihren grossen Auftritt. Im Trumpf wird der Neuner zum Nell (siehe Begriff \"expressions_nell\") mit 14 Punkten. Beim Obenabe und beim Undenufe zählt der Achter 8 Punkte. Beim Undenufe (siehe Begriff \"expressions_undenufe\") ist der Sechser sogar die höchste Karte und zählt 11. Der Siebner wartet beim Schieber bis heute auf seinen.\n\nGebraucht werden alle vier beim Verwerfen (siehe Begriff \"schieber_taktiken_verwerfen\"): Ein Brättli zeigt dem Partner etwas und kostet meistens keine Punkte.",
     "metadata": {
       "id": "expressions_braettli_meta",
       "category": {
@@ -883,20 +856,13 @@
       "difficulty": 2,
       "taxonomy_tier": 3,
       "datePublished": "2025-11-22",
-      "dateModified": "2025-11-22"
+      "dateModified": "2026-12-13",
+      "seoDescription": "Brättli heissen beim Jassen Sechser, Siebner, Achter und Neuner. Meist zählen sie 0 Punkte. Wann Neuner, Achter und Sechser trotzdem gross herauskommen."
     },
     "faqs": [
       {
         "question": "Was sind Brättli beim Jassen?",
-        "answer": "Brättli sind die Sechser, Siebner, Achter und Neuner, die Karten mit geringem Punktwert."
-      },
-      {
-        "question": "Wofür verwendet man Brättli?",
-        "answer": "Brättli werden oft für taktische Spielzüge verwendet, um höherwertige Karten zu schonen oder dem Partner zu signalisieren."
-      },
-      {
-        "question": "Wie viele Punkte sind Brättli wert?",
-        "answer": "Brättli haben einen geringen oder gar keinen Punktwert, je nach Spielart. Bei Obenabe und Undenufe haben sie spezielle Werte."
+        "answer": "Die Sechser, Siebner, Achter und Neuner. Beim Trumpfspiel zählen sie 0 Punkte, einzig das Nell in der Trumpffarbe zählt 14."
       }
     ],
     "see_also": [
@@ -1000,7 +966,7 @@
   },
   "expressions_guschti": {
     "id": "expressions_guschti",
-    "text": "Definition:\nQuer ist eine Spielart ohne feste Trumpffarbe, bei der die neun Stiche geteilt werden: ein Teil wird nach Obenabe (siehe Begriff \"expressions_obenabe\")-Regeln gespielt, der andere nach Undenufe (siehe Begriff \"expressions_undenufe\")-Regeln. Quer wird auch Zwischendurch genannt. Am Tisch heisst Quer in Teilen der Schweiz auch Gusti oder, nach den vier und fünf Stichen der beiden Teile, 5/4 beziehungsweise 4/5.\n\nBeim klassischen Quer wählt der Ansager frei, ob er mit Obenabe oder Undenufe beginnt und ob der erste Teil vier oder fünf Stiche umfasst. Gezählt wird nach jener Spielart, mit der begonnen wird.\n\nZwei feste Formen tragen eigene Namen:\n\n## Guschti\nBeim Guschti werden zuerst vier Stiche nach Obenabe und dann die fünf letzten Stiche nach Undenufe gespielt. Die Punkte werden wie beim Obenabe gezählt.\n\n## Mary\nBei der Mary werden zuerst vier Stiche nach Undenufe und dann die fünf letzten Stiche nach Obenabe gespielt. Die Punkte werden wie beim Undenufe gezählt.",
+    "text": "Quer ist der Slalom (siehe Begriff \"expressions_slalom\") für Leute, die nur einmal umdenken wollen. Es gibt keinen Trumpf. Ein Teil der neun Stiche geht obenabe (siehe Begriff \"expressions_obenabe\"), der andere undenufe (siehe Begriff \"expressions_undenufe\").\n\n## Die drei Formen\n\n| Ansage | Zuerst | Danach | Gezählt wird wie |\n|---|---|---|---|\n| Quer | vier oder fünf Stiche, oben oder unten | der Rest in der anderen Richtung | die Richtung am Anfang |\n| Guschti | vier Stiche obenabe | fünf Stiche undenufe | Obenabe |\n| Mary | vier Stiche undenufe | fünf Stiche obenabe | Undenufe |\n\nBeim freien Quer sagt der Ansager also zwei Dinge: wo es losgeht und wann gewechselt wird. Bei Guschti und Mary steckt beides schon im Namen.\n\n## Andere Namen\n\nQuer heisst auch Zwischendurch. In Teilen der Schweiz sagt man Gusti oder nach den Stichen 5/4 und 4/5.\n\n## Nach dem Wechsel\n\nDer Ansager spielt seine starken Karten meist am Anfang durch. Sein Partner behält darum die Karten, die in der zweiten Hälfte stechen. Mehr dazu steht unter «Verwerfen bei Quer» (siehe Begriff \"schieber_taktiken_verwerfen_quer\").",
     "metadata": {
       "id": "expressions_guschti_meta",
       "category": {
@@ -1024,30 +990,18 @@
       "difficulty": 2,
       "taxonomy_tier": 3,
       "datePublished": "2025-11-22",
-      "dateModified": "2026-10-26",
-      "seoTitle": "Quer (Guschti) beim Jassen: Regeln der Ansage | Jass-Wiki",
-      "seoDescription": "Quer, auch Guschti: ohne Trumpf, ein Teil der Stiche obenabe, der andere undenufe. Wie die Ansage läuft, wo gewechselt wird, was zählt."
+      "dateModified": "2026-12-13",
+      "seoTitle": "Quer, Guschti und Mary beim Jassen: die Regeln | Jass-Wiki",
+      "seoDescription": "Quer, auch Guschti: ohne Trumpf, ein Teil der Stiche obenabe, der andere undenufe. Wo gewechselt wird, was zählt und was die Mary davon unterscheidet."
     },
     "faqs": [
       {
         "question": "Was ist Quer beim Jassen?",
-        "answer": "Quer ist eine Spielart ohne feste Trumpffarbe, bei der die neun Stiche geteilt werden: ein Teil nach Obenabe, ein Teil nach Undenufe. Quer wird auch Zwischendurch genannt."
-      },
-      {
-        "question": "Was ist Guschti beim Jassen?",
-        "answer": "Guschti ist eine Variante von Quer: Es werden zuerst vier Stiche nach Obenabe und dann die fünf letzten Stiche nach Undenufe gespielt. Die Punkte werden wie beim Obenabe gezählt."
-      },
-      {
-        "question": "Was ist Mary beim Jassen?",
-        "answer": "Mary ist eine Variante von Quer: Es werden zuerst vier Stiche nach Undenufe und dann die fünf letzten Stiche nach Obenabe gespielt. Die Punkte werden wie beim Undenufe gezählt."
+        "answer": "Eine Ansage ohne Trumpf, bei der die neun Stiche geteilt werden: ein Teil obenabe, der andere undenufe. Quer heisst auch Zwischendurch."
       },
       {
         "question": "Was ist der Unterschied zwischen Guschti und Mary?",
-        "answer": "Beim Guschti werden zuerst vier Stiche nach Obenabe und dann fünf nach Undenufe gespielt, die Punkte zählen wie beim Obenabe. Bei der Mary zuerst vier Stiche nach Undenufe und dann fünf nach Obenabe, die Punkte zählen wie beim Undenufe."
-      },
-      {
-        "question": "Wie heisst Quer sonst noch?",
-        "answer": "Quer heisst auch Zwischendurch. In Teilen der Schweiz sagt man Gusti oder 5/4 beziehungsweise 4/5, nach den vier und fünf Stichen der beiden Teile."
+        "answer": "Beim Guschti gehen vier Stiche obenabe und dann fünf undenufe, gezählt wird wie beim Obenabe. Bei der Mary ist es umgekehrt: vier undenufe, dann fünf obenabe, gezählt wie beim Undenufe."
       }
     ],
     "see_also": [
@@ -1059,7 +1013,7 @@
   },
   "expressions_haerdoepfel": {
     "id": "expressions_haerdoepfel",
-    "text": "Definition:\n• Härdöpfel ist eine weitere Bezeichnung für Nuller (siehe Begriff \"expressions_nuller\") oder Sack (siehe Begriff \"expressions_sack\")\n• Gemeint sind Minuspunkte (siehe Begriff \"expressions_minuspunkte\"), die ein Spieler bekommt, wenn er sein Ziel nicht erreicht",
+    "text": "Ein Härdöpfel ist ein Nuller (siehe Begriff \"expressions_nuller\"), also ein Strich, der wieder weg muss. Der Name gehört vor allem zum Aucho (siehe Begriff \"variants_strategic_aucho_vier\"). Dort schreibt einen Härdöpfel, wer sein Spiel verliert. Wer sogar das Spiel mit dem Lukas (siehe Begriff \"expressions_lukas\") verliert, bekommt zwei. Satt wird davon niemand.",
     "metadata": {
       "id": "expressions_haerdoepfel_meta",
       "category": {
@@ -1079,20 +1033,13 @@
       "difficulty": 2,
       "taxonomy_tier": 3,
       "datePublished": "2025-11-22",
-      "dateModified": "2025-11-22"
+      "dateModified": "2026-12-13",
+      "seoDescription": "Härdöpfel heissen beim Jassen die Nuller auf der Tafel, vor allem beim Aucho. Wer sie bekommt und wie viele es werden können."
     },
     "faqs": [
       {
         "question": "Was sind Härdöpfel beim Jassen?",
-        "answer": "Härdöpfel ist eine umgangssprachliche Bezeichnung für Minuspunkte (Nuller oder Sack)."
-      },
-      {
-        "question": "Wann bekommt man Härdöpfel?",
-        "answer": "Man bekommt Härdöpfel, wenn man bei Differenz-Jassarten sein angesagtes Ziel nicht erreicht."
-      },
-      {
-        "question": "Ist Härdöpfel ein offizieller Begriff?",
-        "answer": "Nein, Härdöpfel ist die umgangssprachliche Bezeichnung. Auf der Tafel steht ein Nuller."
+        "answer": "Nuller auf der Tafel. Beim Aucho bekommt einen, wer sein Spiel verliert. Wer das Spiel mit dem Lukas verliert, bekommt zwei."
       }
     ],
     "see_also": [
@@ -1145,7 +1092,7 @@
   },
   "expressions_hindersi": {
     "id": "expressions_hindersi",
-    "text": "Definition:\nHindersi sind Spielvarianten mit umgekehrter Punktezählung (z.B. Misère oder Molotow).\n\nSpielziel:\nDas Ziel ist es, möglichst wenige Kartenpunkte zu erreichen, Hohe Karten sind hier eine Last: Wer sticht, sammelt Punkte, die er nicht will. Wer am Schluss am wenigsten Punkte hat, gewinnt.",
+    "text": "Hindersi heisst rückwärts. So nennt man Jassarten, bei denen gewinnt, wer am wenigsten Punkte oder Stiche macht. Dazu gehören Molotow (siehe Begriff \"variants_molotow\") und Misère (siehe Begriff \"expressions_misere\").\n\nEin Ass ist hier eine Last: Es macht den Stich und bringt die Punkte gleich mit. Gefragt sind tiefe Karten und ein Nachbar, der stechen muss.\n\nEine Regel ist grosszügiger als sonst. Untertrumpfen (siehe Begriff \"untertrumpfen\") darf man bereits, wenn man die ausgespielte Farbe nicht hat.",
     "metadata": {
       "id": "expressions_hindersi_meta",
       "category": {
@@ -1164,20 +1111,17 @@
       "difficulty": 2,
       "taxonomy_tier": 3,
       "datePublished": "2025-11-22",
-      "dateModified": "2026-08-18"
+      "dateModified": "2026-12-13",
+      "seoDescription": "Hindersi heissen Jassarten, bei denen gewinnt, wer am wenigsten Punkte macht. Welche dazugehören und welche Regel dort anders ist."
     },
     "faqs": [
       {
         "question": "Was bedeutet Hindersi beim Jassen?",
-        "answer": "Hindersi bezeichnet Spielvarianten mit umgekehrter Punktezählung, bei denen das Ziel ist, möglichst wenige Kartenpunkte zu sammeln."
+        "answer": "Rückwärts: Es gewinnt, wer am wenigsten Punkte oder Stiche macht, zum Beispiel beim Molotow oder bei der Misère."
       },
       {
-        "question": "Bei welchen Jassarten muss man wenig Stiche machen?",
-        "answer": "Bei Hindersi-Varianten wie Misère oder Molotow muss man möglichst wenige Stiche bzw. Punkte machen. Hohe Karten sind hier eine Last: Wer sticht, sammelt Punkte, die er nicht will."
-      },
-      {
-        "question": "Darf man bei Hindersi-Varianten untertrumpfen?",
-        "answer": "Ja, bei Hindersi-Varianten ist Untertrumpfen auch dann erlaubt, wenn man die ausgespielte Farbe nicht bedienen kann."
+        "question": "Darf man bei Hindersi-Jassarten untertrumpfen?",
+        "answer": "Ja, sobald man die ausgespielte Farbe nicht hat."
       }
     ],
     "see_also": [
@@ -1382,7 +1326,7 @@
   },
   "expressions_klemmen": {
     "id": "expressions_klemmen",
-    "text": "**Definition:**\n• Klemmen bedeutet, dass ein Spieler einen Bock (siehe Begriff \"expressions_bock\") bewusst nicht ausspielt, obwohl er damit den Stich machen könnte\n\n**Taktischer Hintergrund:**\n• Der Spieler hält den Bock zurück («klemmt» ihn)\n• Ziel ist es, diese starke Karte zu einem späteren, günstigeren Zeitpunkt einzusetzen\n• Beispiel: Man klemmt das Eichel-Ass, um später damit einen wertvolleren Stich zu stechen oder den Partner ans Ausspiel zu bringen\n\n**Risiko:**\n• Wird der Bock zu lange geklemmt, kann er möglicherweise gar nicht mehr ausgespielt werden",
+    "text": "Klemmen heisst: Man könnte den Stich machen und tut es nicht. Die starke Karte, meist ein Bock (siehe Begriff \"expressions_bock\"), bleibt für einen besseren Moment in der Hand. Wer das Eichel-Ass klemmt, hofft auf einen Stich mit mehr Punkten oder will später den Partner ans Ausspielen bringen.\n\nDas Warten hat seinen Preis. Spielt niemand mehr Eichel, kommt das Ass nie zum Zug und landet am Ende in einem fremden Stich. Elf Punkte gehen dann an die Geduld.",
     "metadata": {
       "id": "expressions_klemmen_meta",
       "category": {
@@ -1405,20 +1349,17 @@
       "difficulty": 2,
       "taxonomy_tier": 3,
       "datePublished": "2025-11-22",
-      "dateModified": "2026-02-02"
+      "dateModified": "2026-12-13",
+      "seoDescription": "Klemmen heisst: eine starke Karte zurückhalten, obwohl sie den Stich machen würde. Wozu das gut ist und was es kosten kann."
     },
     "faqs": [
       {
         "question": "Was bedeutet Klemmen beim Jassen?",
-        "answer": "Klemmen bedeutet, dass ein Spieler einen Bock bewusst nicht ausspielt, obwohl er damit den Stich machen könnte, um ihn später besser zu brauchen."
-      },
-      {
-        "question": "Warum klemmt man einen Bock?",
-        "answer": "Man klemmt einen Bock, um ihn zu einem günstigeren Zeitpunkt einzusetzen, z.B. um einen wertvolleren Stich zu stechen oder den Partner ans Ausspiel zu bringen."
+        "answer": "Eine starke Karte zurückhalten, obwohl sie den Stich machen würde, um sie später besser zu brauchen."
       },
       {
         "question": "Was ist das Risiko beim Klemmen?",
-        "answer": "Wird der Bock zu lange geklemmt, kann es passieren, dass man ihn gar nicht mehr ausspielen kann und den Stich damit verschenkt."
+        "answer": "Dass die Farbe nicht mehr ausgespielt wird. Dann landet die starke Karte in einem Stich der Gegner."
       }
     ],
     "see_also": [
@@ -1520,7 +1461,7 @@
   },
   "expressions_lukas": {
     "id": "expressions_lukas",
-    "text": "Definition:\n• Als Lukas wird beim Jassen der Stock (siehe Begriff \"weis_rules_stock\") oder die nicht verteilten Karten bei der Jassart Aucho bezeichnet\n• Beim Kehr werden sie einzeln aufgedeckt",
+    "text": "Beim Aucho (siehe Begriff \"variants_strategic_aucho_vier\") zu viert teilt der Geber nur den drei anderen aus. Die neun übrigen Karten bleiben als Stock auf dem Tisch. Dieser Stock heisst Lukas.\n\nVerlangt ein Spieler einen Kehr (siehe Begriff \"expressions_kehr\"), deckt der Geber den Lukas Karte um Karte auf, bis jemandem die Farbe als Trumpf passt. Will niemand Trumpf machen und niemand einen Kehr, darf der Geber selbst mit dem Lukas antreten, allein gegen drei. Gewinnt er, schreibt er vier Striche. Verliert er, sind es zwei Härdöpfel (siehe Begriff \"expressions_haerdoepfel\").",
     "metadata": {
       "id": "expressions_lukas_meta",
       "category": {
@@ -1541,20 +1482,17 @@
       "difficulty": 2,
       "taxonomy_tier": 3,
       "datePublished": "2025-11-22",
-      "dateModified": "2026-06-16"
+      "dateModified": "2026-12-13",
+      "seoDescription": "Der Lukas ist der Stock beim Aucho: neun Karten, die niemand hat. Beim Kehr werden sie aufgedeckt, im Notfall spielt der Geber damit."
     },
     "faqs": [
       {
         "question": "Was ist der Lukas beim Jassen?",
-        "answer": "Der Lukas ist der Stock oder die nicht verteilten Karten bei der Jassart Aucho."
+        "answer": "Der Stock beim Aucho: neun Karten, die nach dem Geben übrig bleiben."
       },
       {
-        "question": "Bei welcher Jassart gibt es den Lukas?",
-        "answer": "Der Lukas gehört zum Aucho."
-      },
-      {
-        "question": "Was macht man mit dem Lukas?",
-        "answer": "Beim Kehr werden die Karten des Lukas einzeln aufgedeckt."
+        "question": "Was bringt ein Spiel mit dem Lukas?",
+        "answer": "Gewinnt der Geber, schreibt er vier Striche. Verliert er, bekommt er zwei Härdöpfel."
       }
     ],
     "see_also": [
@@ -1666,7 +1604,7 @@
   },
   "expressions_misere": {
     "id": "expressions_misere",
-    "text": "Definition:\nMisère ist die Spezialvariante beim Ansagen, bei der die Teams möglichst keinen Stich machen wollen. Misère wird beim Pandur gespielt. Manche Jassgruppen spielen sie als zusätzliche Variante im Coiffeur oder im Schieber (siehe Begriff \"general_schieber\").\n\nSpeziell beim Misère ist, dass Untertrumpfen (siehe Begriff \"untertrumpfen\") erlaubt ist, wenn der entsprechende Spieler die gespielte Farbe nicht auf der Hand hat.",
+    "text": "Misère ist Französisch für Elend. Am Jasstisch ist das Elend ein Plan: Wer ansagt, will keinen einzigen Stich machen.\n\n## Wo sie gespielt wird\n\nZu Hause ist die Misère beim Pandur (siehe Begriff \"variants_strategic_pandur\"). Dort gibt es sie mit und ohne Trumpf und beide bringen 4 Schreibpunkte. Manche Runden spielen sie auch im Coiffeur (siehe Begriff \"variants_family_coiffeur_schieber\") oder im Schieber (siehe Begriff \"general_schieber\"). Dort will das ganze Team ohne Stich bleiben.\n\n## Das Blatt dafür\n\nGesucht ist, worüber man sich sonst ärgert: ein Blatt ohne Ass, ohne Under und ohne lange Farbe.\n\n## Zwei Regeln sind anders\n\n- **Tiefer trumpfen:** Wer die ausgespielte Farbe nicht hat, darf untertrumpfen (siehe Begriff \"untertrumpfen\"), also einen tieferen Trumpf unter einen höheren legen.\n- **Falsche Farbe:** Sonst verliert eine falsch gespielte Karte den Stechwert. Bei der Misère wäre das ein Geschenk, darum entfällt diese Regel (siehe Begriff \"nichtfarben\").",
     "metadata": {
       "id": "expressions_misere_meta",
       "category": {
@@ -1688,20 +1626,18 @@
       "difficulty": 2,
       "taxonomy_tier": 3,
       "datePublished": "2025-11-22",
-      "dateModified": "2026-11-21"
+      "dateModified": "2026-12-13",
+      "seoTitle": "Misère beim Jassen: gewinnen ohne Stich | Jass-Wiki",
+      "seoDescription": "Bei der Misère gewinnt, wer keinen Stich macht. Wo sie gespielt wird, welches Blatt sich eignet und warum man untertrumpfen darf."
     },
     "faqs": [
       {
         "question": "Was ist Misère beim Jassen?",
-        "answer": "Misère ist eine Spezialvariante, bei der das Ziel umgekehrt ist: Man will möglichst keinen Stich machen. Gespielt wird sie beim Pandur, in manchen Jassgruppen auch als zusätzliche Variante im Coiffeur oder im Schieber."
+        "answer": "Eine Ansage mit umgekehrtem Ziel: Wer sie spielt, will keinen Stich machen. Sie gehört zum Pandur, manche Runden spielen sie auch im Coiffeur oder im Schieber."
       },
       {
         "question": "Darf man bei Misère untertrumpfen?",
-        "answer": "Ja. Beim Misère ist Untertrumpfen auch dann erlaubt, wenn man die ausgespielte Farbe nicht bedienen kann."
-      },
-      {
-        "question": "Wo wird Misère gespielt?",
-        "answer": "Beim Pandur. Manche Jassgruppen spielen sie als zusätzliche Variante im Coiffeur oder im Schieber."
+        "answer": "Ja, sobald man die ausgespielte Farbe nicht hat."
       }
     ],
     "see_also": [
@@ -1771,7 +1707,7 @@
   },
   "expressions_nell": {
     "id": "expressions_nell",
-    "text": "Das Nell ist der Neuner (9) der Trumpffarbe. Im Trumpf steigt der Neuner: Mit 14 Punkten und als zweithöchste Stechkarte ist das Nell nach dem Under (Puur) die wertvollste Trumpfkarte. Auch das Trumpf-Ass schlägt es nicht. Fallen Nell und Trumpf-Ass im selben Stich, gewinnt das Nell.\n\n[[karten: schellen-9 | Das Nell bei Trumpf Schellen: der Neuner der Trumpffarbe, 14 Punkte | Nell]]\n\nDas gilt allein in der Trumpffarbe. In einer Nebenfarbe ist die 9 eine gewöhnliche Karte ohne Punktwert und ohne Sonderrang.",
+    "text": "Das Nell ist der Neuner der Trumpffarbe (siehe Begriff \"expressions_trumpffarbe\"). Es zählt 14 Punkte und ist die zweithöchste Karte im Spiel. Stechen kann es allein der Puur (siehe Begriff \"expressions_trumpf_bauer\"). Das Trumpf-Ass verliert gegen das Nell.\n\n[[karten: schellen-9! | Das Nell bei Trumpf Schellen: der Schellen-Neuner, 14 Punkte | Nell]]\n\nDie Beförderung gilt für ein Spiel. In den anderen Farben zählt der Neuner 0 Punkte und sticht nur Achter, Siebner und Sechser.",
     "metadata": {
       "id": "expressions_nell_meta",
       "category": {
@@ -1791,7 +1727,8 @@
       "difficulty": 2,
       "taxonomy_tier": 1,
       "datePublished": "2025-11-22",
-      "dateModified": "2026-11-22"
+      "dateModified": "2026-12-13",
+      "seoDescription": "Das Nell ist der Neuner der Trumpffarbe: zweithöchste Karte, 14 Punkte. Es sticht sogar das Trumpf-Ass."
     },
     "synonyms": [
       "näll",
@@ -1801,16 +1738,16 @@
     ],
     "faqs": [
       {
-        "question": "Welche Karte ist stärker als das Nell?",
-        "answer": "Nur der Puur ist stärker als das Nell."
-      },
-      {
         "question": "Ist das Nell die 9 oder die 10?",
-        "answer": "Das Nell ist immer die 9 (Neun) der Trumpffarbe, nicht die 10."
+        "answer": "Die 9 der Trumpffarbe. Der Zehner heisst Banner."
       },
       {
-        "question": "Gibt es bei Obenabe, Undenufe, Quer oder Slalom ein Nell?",
-        "answer": "Nein. Diese Varianten werden ohne Trumpf gespielt, deshalb gibt es kein Nell. Der Neuner ist dort eine gewöhnliche Karte ohne Sonderwert."
+        "question": "Welche Karte sticht das Nell?",
+        "answer": "Nur der Puur. Das Trumpf-Ass ist tiefer als das Nell."
+      },
+      {
+        "question": "Gibt es beim Obenabe ein Nell?",
+        "answer": "Nein. Ohne Trumpf ist der Neuner eine gewöhnliche Karte und zählt 0 Punkte."
       }
     ],
     "see_also": [
@@ -1820,7 +1757,7 @@
   },
   "expressions_nuller": {
     "id": "expressions_nuller",
-    "text": "Definition:\n• Ein Nuller hebt einen Strich auf: Wer einen bekommt, streicht einen bereits geschriebenen Strich\n\nSynonyme:\n• Dieser Begriff ist auch bekannt als Sack (siehe Begriff \"expressions_sack\") oder Härdöpfel (siehe Begriff \"expressions_haerdoepfel\")\n\nEntstehung:\n• Wird verwendet, um Minuspunkte (siehe Begriff \"expressions_minuspunkte\") zu bezeichnen, die ein Spieler bei Differenz-Jassarten erhält, wenn er sein angesagtes Ziel nicht erreicht",
+    "text": "Ein Nuller ist ein Strich, den man zurückgeben muss. Wer einen bekommt, streicht einen Strich, den er schon hatte. Man bekommt ihn, wenn man ein Spiel ansagt und das Ziel verfehlt, zum Beispiel beim Aucho (siehe Begriff \"variants_strategic_aucho_vier\").\n\nAm Tisch heisst der Nuller auch Sack (siehe Begriff \"expressions_sack\") oder Härdöpfel (siehe Begriff \"expressions_haerdoepfel\").",
     "metadata": {
       "id": "expressions_nuller_meta",
       "category": {
@@ -1842,20 +1779,13 @@
       "difficulty": 2,
       "taxonomy_tier": 3,
       "datePublished": "2025-11-22",
-      "dateModified": "2025-11-22"
+      "dateModified": "2026-12-13",
+      "seoDescription": "Ein Nuller macht einen Strich auf der Tafel rückgängig. Er heisst auch Sack oder Härdöpfel. Wann man einen bekommt."
     },
     "faqs": [
       {
         "question": "Was ist ein Nuller beim Jassen?",
-        "answer": "Ein Nuller hebt einen Strich auf: Wer einen bekommt, streicht einen bereits geschriebenen Strich."
-      },
-      {
-        "question": "Wann bekommt man einen Nuller?",
-        "answer": "Man bekommt einen Nuller bei Differenz-Jassarten, wenn man sein angesagtes Ziel nicht erreicht."
-      },
-      {
-        "question": "Welche anderen Begriffe gibt es für Nuller?",
-        "answer": "Nuller wird auch als Sack oder Härdöpfel bezeichnet."
+        "answer": "Er hebt einen Strich auf der Tafel auf. Man bekommt ihn, wenn man sein angesagtes Ziel verfehlt. Andere Namen sind Sack und Härdöpfel."
       }
     ],
     "see_also": [
@@ -1866,7 +1796,7 @@
   },
   "expressions_obenabe": {
     "id": "expressions_obenabe",
-    "text": "Definition:\nObenabe ist eine Ansage ohne Trumpf. Die höchste Karte sticht: Ass, König, Ober (Dame), Under und so weiter.\n\nDa es keinen Puur (siehe Begriff \"expressions_trumpf_bauer\") und kein Nell (siehe Begriff \"expressions_nell\") gibt, zählen die Achter je acht Punkte.",
+    "text": "Beim Obenabe gibt es keinen Trumpf. Das Ass ist die höchste Karte, dahinter geht es der Grösse nach hinunter bis zum Sechser. Sogar der Puur ist für ein Spiel wieder ein gewöhnlicher Under.\n\n## Was sticht\n\nDen Stich gewinnt die höchste Karte der ausgespielten Farbe.\n\n[[karten: rosen-6, rosen-7, rosen-8, rosen-9, rosen-banner, rosen-under, rosen-ober, rosen-koenig, rosen-ass! | Die Reihenfolge beim Obenabe, rechts die höchste Karte | Obenabe]]\n\nWer die Farbe nicht hat, kann den Stich auch mit einem Ass nicht gewinnen. Er schenkt dann elf Punkte her, hoffentlich dem Partner.\n\n## Was zählt\n\n| Karte | Punkte |\n|---|---|\n| Ass | 11 |\n| Banner (siehe Begriff \"expressions_banner\") | 10 |\n| Achter | 8 |\n| König | 4 |\n| Ober | 3 |\n| Under | 2 |\n| Neuner, Siebner, Sechser | 0 |\n\nDer Achter springt für Puur (siehe Begriff \"expressions_trumpf_bauer\") und Nell (siehe Begriff \"expressions_nell\") ein. Im Trumpf bringen die beiden zusammen 32 Punkte mehr als ein gewöhnlicher Under und ein gewöhnlicher Neuner. Vier Achter zu 8 Punkten sind ebenfalls 32. So geht die Rechnung mit dem letzten Stich wieder auf 157 auf. Stöck (siehe Begriff \"weis_rules_stock\") gibt es keine, denn die brauchen einen Trumpf.\n\n## Wann man es ansagt\n\nObenabe lebt vom Ausspielen. Ein Blatt mit Ass, König und Ober in einer Farbe und einem Ass daneben macht Stiche, solange man selbst am Zug ist. Im Coiffeur (siehe Begriff \"variants_family_coiffeur_schieber\") zählt die Ansage fünffach.",
     "metadata": {
       "id": "expressions_obenabe_meta",
       "category": {
@@ -1885,20 +1815,22 @@
       "difficulty": 2,
       "taxonomy_tier": 1,
       "datePublished": "2025-11-22",
-      "dateModified": "2026-06-28"
+      "dateModified": "2026-12-13",
+      "seoTitle": "Obenabe beim Jassen: Reihenfolge, Punkte, Ansage | Jass-Wiki",
+      "seoDescription": "Beim Obenabe gibt es keinen Trumpf. Das Ass sticht am höchsten, der Achter zählt 8 Punkte. Reihenfolge, Punkte und wann sich die Ansage lohnt."
     },
     "faqs": [
       {
         "question": "Was ist Obenabe beim Jassen?",
-        "answer": "Obenabe ist eine Ansage ohne Trumpf, bei der die höchste Karte sticht: Das Ass ist am stärksten, gefolgt von König, Ober, Under und so weiter."
-      },
-      {
-        "question": "Welche Karte ist beim Obenabe die höchste?",
-        "answer": "Das Ass. Danach folgen König, Ober (Dame), Under, Banner und so weiter nach unten."
+        "answer": "Eine Ansage ohne Trumpf. Den Stich gewinnt die höchste Karte der ausgespielten Farbe: Ass, König, Ober, Under, Banner und so weiter."
       },
       {
         "question": "Wie zählen die Karten beim Obenabe?",
-        "answer": "Wie im normalen Spiel, aber ohne Puur und Nell. Dafür zählen die Achter je acht Punkte."
+        "answer": "Ass 11, Banner 10, Achter 8, König 4, Ober 3, Under 2. Neuner, Siebner und Sechser zählen 0."
+      },
+      {
+        "question": "Warum zählt der Achter beim Obenabe 8 Punkte?",
+        "answer": "Weil Puur und Nell wegfallen. Vier Achter bringen die 32 Punkte zurück, die sonst fehlen. So bleibt es bei 157 Punkten."
       }
     ],
     "see_also": [
@@ -1951,7 +1883,7 @@
   },
   "expressions_partie": {
     "id": "expressions_partie",
-    "text": "Grundkonzept:\n• Eine Partie setzt sich aus mehreren zusammengehörenden Spielen zusammen\n• Erst am Ende der Partie steht fest, welche Partei gewonnen hat\n• Über Sieg und Niederlage entscheidet die ganze Partie",
+    "text": "Ein Spiel dauert neun Stiche. Eine Partie besteht aus mehreren Spielen und läuft, bis ein Team das abgemachte Ziel erreicht hat. Beim Schieber sind das oft 1000 oder 2500 Punkte.\n\nGewonnen wird allein die Partie. Wer drei Spiele verliert und danach einen Matsch (siehe Begriff \"expressions_matsch\") macht, ist wieder dabei. Wer das Ziel erreicht hat, muss sich noch bedanken (siehe Begriff \"bedanken\"). Erst dann ist Schluss.",
     "metadata": {
       "id": "expressions_partie_meta",
       "category": {
@@ -1970,20 +1902,13 @@
       "difficulty": 2,
       "taxonomy_tier": 3,
       "datePublished": "2025-11-22",
-      "dateModified": "2025-11-22"
+      "dateModified": "2026-12-13",
+      "seoDescription": "Ein Spiel ist nach neun Stichen vorbei, eine Partie erst, wenn ein Team das Ziel erreicht und sich bedankt hat. Der Unterschied kurz erklärt."
     },
     "faqs": [
       {
-        "question": "Was ist eine Partie beim Jassen?",
-        "answer": "Eine Partie ist eine Spielserie aus mehreren zusammengehörenden Spielen."
-      },
-      {
-        "question": "Wann ist eine Partie zu Ende?",
-        "answer": "Eine Partie ist zu Ende, wenn ein Team das Spielziel erreicht hat, meist 1000 oder 2500 Punkte beim Schieber."
-      },
-      {
         "question": "Was ist der Unterschied zwischen Spiel und Partie?",
-        "answer": "Ein Spiel ist ein einzelner Durchgang, eine Partie besteht aus mehreren Spielen bis zum Erreichen des Spielziels."
+        "answer": "Ein Spiel dauert neun Stiche. Eine Partie läuft über mehrere Spiele, bis ein Team das Ziel erreicht hat, beim Schieber oft 1000 oder 2500 Punkte."
       }
     ],
     "see_also": [
@@ -2164,7 +2089,7 @@
   },
   "expressions_sack": {
     "id": "expressions_sack",
-    "text": "Definition:\n• Sack ist ein anderes Wort für einen Nuller (siehe Begriff \"expressions_nuller\")\n\nSynonym:\n• Am selben Tisch heisst der Sack auch Härdöpfel (siehe Begriff \"expressions_haerdoepfel\")\n\nEntstehung:\n• Bezeichnet Minuspunkte (siehe Begriff \"expressions_minuspunkte\"), die ein Spieler erhält, wenn er bei Differenz-Jassarten sein angesagtes Ziel nicht erreicht\n\nAusgleich:\n• Wer einen Sack hat, muss ihn mit Punkten in den nächsten Spielen wieder aufholen",
+    "text": "Sack ist ein anderes Wort für den Nuller (siehe Begriff \"expressions_nuller\"). Man bekommt ihn, wenn man sein angesagtes Ziel verfehlt. Getragen wird er, bis man ihn in einem der nächsten Spiele wieder aufholt. Wer zwei davon hat, weiss, woher das Wort kommt.",
     "metadata": {
       "id": "expressions_sack_meta",
       "category": {
@@ -2186,20 +2111,13 @@
       "difficulty": 2,
       "taxonomy_tier": 3,
       "datePublished": "2025-11-22",
-      "dateModified": "2025-11-22"
+      "dateModified": "2026-12-13",
+      "seoDescription": "Einen Sack bekommt beim Jassen, wer sein Ziel verfehlt. Er ist dasselbe wie ein Nuller oder ein Härdöpfel."
     },
     "faqs": [
       {
         "question": "Was ist ein Sack beim Jassen?",
-        "answer": "Ein Sack ist ein anderes Wort für einen Nuller bei Differenz-Jassarten."
-      },
-      {
-        "question": "Wann bekommt man einen Sack?",
-        "answer": "Man bekommt einen Sack, wenn man bei Differenz-Jassarten sein angesagtes Ziel nicht erreicht."
-      },
-      {
-        "question": "Wie gleicht man einen Sack aus?",
-        "answer": "Wer einen Sack hat, muss ihn mit Punkten in den nächsten Spielen wieder aufholen."
+        "answer": "Ein anderes Wort für einen Nuller. Man bekommt ihn, wenn man sein angesagtes Ziel verfehlt."
       }
     ],
     "see_also": [
@@ -2210,7 +2128,7 @@
   },
   "expressions_schieben": {
     "id": "expressions_schieben",
-    "text": "Definition:\nDas Schieben bedeutet, dass Vorhand (siehe Begriff \"expressions_vorhand\") die Entscheidung über den Trumpf (siehe Begriff \"expressions_trumpffarbe\") einem anderen Spieler überlässt.\n\nBeim Schieber:\n• Vorhand schiebt, der Partner sagt an\n• Vom Schieben hat der Schieber seinen Namen",
+    "text": "Schieben heisst: Wer ansagen dürfte, überlässt es einem anderen. Beim Schieber (siehe Begriff \"general_schieber\") ist das der Partner. Er muss dann ansagen, zurückschieben geht nicht. Das Spiel hat seinen Namen von diesem höflichen Moment.\n\nGesagt wird dazu «geschoben» und sonst nichts. Wer anfügt, er habe halt gar nichts, begeht bereits Spielverrat (siehe Begriff \"spielverrat\").\n\nBeim Coiffeur (siehe Begriff \"variants_family_coiffeur_schieber\") nach den Regeln von Dani Müller wird im Kreis geschoben, also zuerst an einen Gegner. Schieben alle vier, ist Vorhand (siehe Begriff \"expressions_vorhand\") wieder dran und muss wählen.\n\nWann sich das Schieben lohnt, zeigt unsere Studie (siehe Begriff \"schieber_studie_schieben_ansagen_austrumpfen\") zum Schieber.",
     "metadata": {
       "id": "expressions_schieben_meta",
       "category": {
@@ -2229,20 +2147,17 @@
       "difficulty": 2,
       "taxonomy_tier": 3,
       "datePublished": "2025-11-22",
-      "dateModified": "2025-11-22"
+      "dateModified": "2026-12-13",
+      "seoDescription": "Schieben heisst: Vorhand überlässt die Ansage dem Partner. Beim Coiffeur geht die Wahl im Kreis, auch an die Gegner."
     },
     "faqs": [
       {
         "question": "Was bedeutet Schieben beim Jassen?",
-        "answer": "Schieben bedeutet, dass Vorhand die Entscheidung über den Trumpf einem anderen Spieler überlässt."
+        "answer": "Vorhand überlässt die Ansage einem anderen. Beim Schieber ist das der Partner, beim Coiffeur der nächste Spieler im Kreis."
       },
       {
-        "question": "Wer entscheidet beim Schieber über den Trumpf?",
-        "answer": "Beim Schieber überträgt Vorhand die Trumpf-Entscheidung ihrem Partner."
-      },
-      {
-        "question": "Warum heisst der Schieber so?",
-        "answer": "Der Name «Schieber» kommt davon, dass Vorhand die Trumpf-Entscheidung zum Partner schiebt."
+        "question": "Darf der Partner zurückschieben?",
+        "answer": "Nein. Beim Schieber muss er ansagen."
       }
     ],
     "see_also": [
@@ -2254,7 +2169,7 @@
   },
   "expressions_schlecken": {
     "id": "expressions_schlecken",
-    "text": "Definition:\nBeim Schlecken kann ein Spieler nach dem Ablupf bei der Jassart Zwick-Jass die unterste Karte des Stocks (siehe Begriff \"weis_rules_stock\") (Lukas) nehmen.\n\nVorteil:\n• Wer schleckt, bekommt eine Karte mehr zur Auswahl\n• Macht diese Variante besonders interessant",
+    "text": "Schlecken gehört zum Zwick-Jass (siehe Begriff \"variants_multi_player_zwick_jass\"). Wer abgehoben hat, schaut die unterste Karte seines Ablupfs (siehe Begriff \"expressions_ablupf\") an und behält sie, falls sie ihm gefällt. Bis zu fünf Karten darf er so schlecken. Verzichtet er ganz, kommt der Geber zum Zug.\n\nAnderswo heisst das Spicken.",
     "metadata": {
       "id": "expressions_schlecken_meta",
       "category": {
@@ -2273,20 +2188,13 @@
       "difficulty": 2,
       "taxonomy_tier": 3,
       "datePublished": "2025-11-22",
-      "dateModified": "2026-06-16"
+      "dateModified": "2026-12-13",
+      "seoDescription": "Schlecken gehört zum Zwick-Jass: Wer abhebt, darf bis zu fünf Karten von unten anschauen und die guten behalten."
     },
     "faqs": [
       {
         "question": "Was ist Schlecken beim Jassen?",
-        "answer": "Beim Schlecken kann ein Spieler nach dem Ablupf die unterste Karte des Stocks nehmen."
-      },
-      {
-        "question": "Bei welcher Jassvariante gibt es das Schlecken?",
-        "answer": "Das Schlecken kommt bei der Jassart Zwick-Jass vor."
-      },
-      {
-        "question": "Was ist der Vorteil des Schleckens?",
-        "answer": "Wer schleckt, bekommt eine Karte mehr zur Auswahl."
+        "answer": "Beim Zwick-Jass darf der Spieler, der abgehoben hat, bis zu fünf Karten von unten anschauen und die guten behalten."
       }
     ],
     "see_also": [
@@ -2295,7 +2203,7 @@
   },
   "expressions_schmieren": {
     "id": "expressions_schmieren",
-    "text": "**Definition:**\n• Schmieren bedeutet, dem Partner wertvolle Karten in seinen Stich zu spielen\n\n**Beispiele:**\n• Partner sticht mit dem Trumpf-Ass → man gibt ihm das Banner (10 Punkte)\n• Partner hat sicheren Bock → man «schmiert» ihm ein Ass oder Zehner\n\n**Taktische Bedeutung:**\n• Schmieren ist eine wichtige Teamtaktik\n• So holt man aus einem sicheren Stich möglichst viele Punkte\n• Dazu muss man abschätzen, ob der Stich wirklich sicher ist",
+    "text": "Schmieren ist am Jasstisch erlaubt und sogar erwünscht. Man legt dem Partner eine Karte mit vielen Punkten in den Stich, den er ohnehin macht. Am besten eignet sich das Banner (siehe Begriff \"expressions_banner\"): Es zählt 10 Punkte und gewinnt selbst selten etwas.\n\nVoraussetzung ist ein sicherer Stich. Sicher ist er, wenn man als Letzter legt und der Partner vorn liegt oder wenn er einen Bock (siehe Begriff \"expressions_bock\") gespielt hat und die Gegner keinen Trumpf mehr halten. In allen anderen Fällen schmiert man womöglich den Gegner.",
     "metadata": {
       "id": "expressions_schmieren_meta",
       "category": {
@@ -2314,20 +2222,17 @@
       "difficulty": 2,
       "taxonomy_tier": 3,
       "datePublished": "2025-11-22",
-      "dateModified": "2026-02-02"
+      "dateModified": "2026-12-13",
+      "seoDescription": "Schmieren heisst: dem Partner Punkte in einen Stich legen, der ihm schon gehört. Mit welchen Karten und wann es schiefgeht."
     },
     "faqs": [
       {
         "question": "Was bedeutet Schmieren beim Jassen?",
-        "answer": "Schmieren bedeutet, dass man seinem Partner punktemässig wertvolle Karten zu seinem Stich beigibt."
+        "answer": "Dem Partner eine Karte mit vielen Punkten in seinen Stich legen, zum Beispiel ein Banner mit 10 Punkten."
       },
       {
-        "question": "Wann sollte man schmieren?",
-        "answer": "Man sollte schmieren, wenn der Partner einen Stich macht, um möglichst viele Punkte für das Team zu sammeln."
-      },
-      {
-        "question": "Warum ist Schmieren wichtig?",
-        "answer": "Weil ein sicherer Stich des Partners so viel mehr Punkte bringt."
+        "question": "Wann soll man schmieren?",
+        "answer": "Wenn der Stich dem Partner sicher ist, zum Beispiel weil man als Letzter legt und er vorn liegt."
       }
     ],
     "see_also": [
@@ -2337,7 +2242,7 @@
   },
   "expressions_schnorren": {
     "id": "expressions_schnorren",
-    "text": "**Definition:**\n• Schnorren sind verbotene Bemerkungen während des Spiels, die etwas über die eigenen Karten oder die Taktik verraten\n\n**Beispiele für verbotenes Schnorren:**\n• «Ich habe einen guten Trumpf»\n• «Spiel mal Schellen»\n• Seufzen oder übertriebenes Zögern\n\n**Konsequenzen:**\n• Schnorren ist Spielverrat (siehe Begriff \"spielverrat\"). Die Gegner können dann verlangen, dass das Spiel samt den geschriebenen Punkten annulliert wird",
+    "text": "Schnorren heisst: während des Spiels etwas sagen, das die Karten verrät. «Spiel mal Schellen» gehört dazu, «Ich habe einen guten Trumpf» ebenso. Auch ein tiefer Seufzer zählt und das lange Zögern vor einer Karte, die man ohnehin spielen musste.\n\nVerboten ist es, weil nur eine Seite etwas davon hat. Schnorren ist Spielverrat (siehe Begriff \"spielverrat\"): Die Gegner dürfen verlangen, dass das Spiel samt den geschriebenen Punkten annulliert wird.\n\nÜber das Wetter darf man reden, über die Wurst auch. Sobald es um Karten geht, wird geschwiegen.",
     "metadata": {
       "id": "expressions_schnorren_meta",
       "category": {
@@ -2361,20 +2266,17 @@
       "difficulty": 2,
       "taxonomy_tier": 3,
       "datePublished": "2025-11-22",
-      "dateModified": "2026-11-23"
+      "dateModified": "2026-12-13",
+      "seoDescription": "Schnorren sind Bemerkungen, die etwas über die Karten verraten. Was dazu zählt, vom Satz bis zum Seufzer, was es kostet und worüber man reden darf."
     },
     "faqs": [
       {
         "question": "Was bedeutet Schnorren beim Jassen?",
-        "answer": "Als Schnorren werden Bemerkungen während des Spiels bezeichnet, die etwas über die eigenen Karten oder die Taktik verraten. Schnorren ist daher grundsätzlich verboten."
+        "answer": "Bemerkungen oder Zeichen während des Spiels, die etwas über die Karten verraten. Das ist verboten und gilt als Spielverrat."
       },
       {
-        "question": "Ist Schnorren erlaubt?",
-        "answer": "Nein, Schnorren ist grundsätzlich verboten."
-      },
-      {
-        "question": "Was sind Beispiele für Schnorren?",
-        "answer": "«Ich habe einen guten Trumpf», «Spiel mal Schellen», dazu Seufzen und übertriebenes Zögern."
+        "question": "Was passiert, wenn jemand schnorrt?",
+        "answer": "Die Gegner dürfen verlangen, dass das Spiel samt den geschriebenen Punkten annulliert wird."
       }
     ],
     "see_also": [
@@ -2384,7 +2286,7 @@
   },
   "expressions_slalom": {
     "id": "expressions_slalom",
-    "text": "Definition:\nSlalom (oder Zickzack) ist eine Ansage ohne Trumpf.\n\nAblauf:\nEs wird abwechselnd je ein Stich nach Undenufe (siehe Begriff \"expressions_undenufe\")-Regeln und dann nach Obenabe (siehe Begriff \"expressions_obenabe\")-Regeln gespielt, wobei die Reihenfolge auch umgekehrt sein kann. Wer die Ansage macht, bestimmt, ob zuerst Obenabe oder Undenufe sticht. Danach wechseln Obenabe und Undenufe von Stich zu Stich.\n\nVerwerfen:\nBeim Slalom ist das Verwerfen schwieriger als sonst. Wie sonst auch wirft man zuerst seine schwächste, dann die zweitschwächste Farbe ab. Beim Slalom kommt eines dazu: Verwirft man eine hohe Karte (höher als das Banner), signalisiert man dem Partner, dass er **oben** übergeben soll. Verwirft man tief (ein Brättli), möchte man, dass **unten** übergeben wird. Mehr dazu im Artikel Verwerfen beim Slalom (siehe Begriff \"schieber_taktiken_verwerfen_slalom\").",
+    "text": "Beim Slalom wechselt die Richtung nach jedem Stich. Was eben noch die stärkste Karte war, ist gleich darauf die schwächste. Am Tisch heisst die Ansage auch Zickzack.\n\n## Der Ablauf\n\nGespielt wird ohne Trumpf, abwechselnd obenabe (siehe Begriff \"expressions_obenabe\") und undenufe (siehe Begriff \"expressions_undenufe\"). Wer ansagt, bestimmt den Anfang. Beginnt er oben, gehen die Stiche 1, 3, 5, 7 und 9 obenabe und die vier dazwischen undenufe. Beginnt er unten, ist es umgekehrt.\n\n## Was zählt\n\nDie Punkte wechseln nicht mit. Gezählt wird bis zum Schluss wie im ersten Stich: Beginnt der Slalom oben, zählen die Asse 11 Punkte, beginnt er unten, die Sechser. Die Achter zählen immer 8. Beim Slalom von oben ist der Sechser also in jedem zweiten Stich die höchste Karte und zählt trotzdem 0.\n\n## Verwerfen beim Slalom\n\nBeim Übergeben zählen hier zwei Dinge: die Farbe und die Richtung. Dafür gibt es eine verbreitete Abmachung beim Verwerfen: Eine Karte über dem Banner heisst «oben übergeben», eine darunter «unten übergeben». Mehr dazu steht unter «Verwerfen beim Slalom» (siehe Begriff \"schieber_taktiken_verwerfen_slalom\").",
     "metadata": {
       "id": "expressions_slalom_meta",
       "category": {
@@ -2404,24 +2306,18 @@
       "difficulty": 2,
       "taxonomy_tier": 3,
       "datePublished": "2025-11-22",
-      "dateModified": "2026-06-28"
+      "dateModified": "2026-12-13",
+      "seoTitle": "Slalom beim Jassen: Ablauf, Punkte, Verwerfen | Jass-Wiki",
+      "seoDescription": "Slalom oder Zickzack: Obenabe und Undenufe wechseln von Stich zu Stich. Wer den Anfang bestimmt, was zählt und wie man beim Slalom verwirft."
     },
     "faqs": [
       {
-        "question": "Was ist Slalom (Zickzack) beim Jassen?",
-        "answer": "Slalom ist eine Ansage ohne Trumpf, bei der sich pro Stich Obenabe und Undenufe abwechseln."
+        "question": "Was ist Slalom beim Jassen?",
+        "answer": "Eine Ansage ohne Trumpf, bei der Obenabe und Undenufe von Stich zu Stich wechseln. Wer ansagt, bestimmt, womit begonnen wird."
       },
       {
-        "question": "Wie funktioniert Slalom beim Jassen?",
-        "answer": "Wer ansagt, bestimmt, ob der erste Stich Obenabe oder Undenufe sticht. Danach wechselt die Richtung bei jedem Stich ab."
-      },
-      {
-        "question": "Warum ist das Verwerfen beim Slalom schwierig?",
-        "answer": "Weil oft unklar ist, ob dem Partner hoch oder tief übergeben werden soll. Dafür gibt es die Konvention im Artikel «Verwerfen beim Slalom»."
-      },
-      {
-        "question": "Wie verwirft man korrekt beim Slalom?",
-        "answer": "Wie sonst auch wirft man zuerst die schwächste, dann die zweitschwächste Farbe ab. Die Slalom-Nuance: Verwirft man eine hohe Karte (höher als das Banner), soll der Partner oben übergeben. Verwirft man tief (ein Brättli), unten."
+        "question": "Wie zählen die Karten beim Slalom?",
+        "answer": "Wie im ersten Stich. Beginnt der Slalom oben, zählen die Asse 11 Punkte, beginnt er unten, die Sechser. Die Achter zählen immer 8."
       }
     ],
     "see_also": [
@@ -2521,7 +2417,7 @@
   },
   "expressions_stechkarten": {
     "id": "expressions_stechkarten",
-    "text": "Definition:\n• Eine Stechkarte ist eine Karte, die den laufenden Stich noch nehmen kann\n\nBedeutung:\n• Mit diesen Karten kann man den Stich holen\n\nHierarchie:\n• Wer weiss, welche Karte welche sticht, spielt besser",
+    "text": "Eine Stechkarte ist eine Karte, mit der man einen Stich machen kann. Welche das sind, entscheidet die Ansage: Beim Trumpf ist es zuerst der Puur (siehe Begriff \"expressions_trumpf_bauer\"), beim Obenabe das Ass, beim Undenufe der Sechser.\n\nDer Rang steht nicht für das ganze Spiel fest. Ist das Ass gespielt, rückt der König nach. Die höchste Karte, die in einer Farbe noch übrig ist, heisst Bock (siehe Begriff \"expressions_bock\").",
     "metadata": {
       "id": "expressions_stechkarten_meta",
       "category": {
@@ -2541,20 +2437,13 @@
       "difficulty": 2,
       "taxonomy_tier": 3,
       "datePublished": "2025-11-22",
-      "dateModified": "2026-01-08"
+      "dateModified": "2026-12-13",
+      "seoDescription": "Stechkarten sind Karten, die einen Stich machen können. Welche das sind, hängt von der Ansage ab und ändert sich mit jedem Stich."
     },
     "faqs": [
       {
         "question": "Was sind Stechkarten beim Jassen?",
-        "answer": "Eine Stechkarte ist eine Karte, die den laufenden Stich noch nehmen kann."
-      },
-      {
-        "question": "Warum sind Stechkarten wichtig?",
-        "answer": "Mit Stechkarten kann man den Stich holen."
-      },
-      {
-        "question": "Was ist die höchste Stechkarte?",
-        "answer": "Die höchste Stechkarte hängt von der Spielart ab. Bei Trumpf ist es der Trumpf-Bauer, bei anderen Farben normalerweise das Ass."
+        "answer": "Karten, mit denen man einen Stich machen kann. Welche das sind, hängt von der Ansage ab und davon, was schon gespielt ist."
       }
     ],
     "see_also": [
@@ -2563,7 +2452,7 @@
   },
   "expressions_stich": {
     "id": "expressions_stich",
-    "text": "Definition:\n• Ein Stich entsteht, wenn jeder Spieler genau eine Karte in einem Umgang ausgespielt hat\n• Der Stich ist die grundlegende Einheit des Spiels (siehe Begriff \"ausspiel\")\n• Bildet die Basis für die Punktezählung\n• Wer die höchste Karte legt, gewinnt den Stich",
+    "text": "Ein Stich ist eine Runde am Tisch: Einer spielt aus, die anderen legen je eine Karte dazu. Zu viert sind das vier Karten. Nach neun Stichen ist das Spiel vorbei.\n\nDen Stich gewinnt der höchste Trumpf (siehe Begriff \"expressions_trumpffarbe\"). Liegt keiner, gewinnt die höchste Karte der ausgespielten Farbe. Wer den Stich macht, nimmt die Karten und spielt als Nächster aus. Dafür braucht er schon wieder eine gute Karte.\n\nDer letzte Stich bringt 5 zusätzliche Punkte (siehe Begriff \"general_scoring_rules\"). Wer alle neun macht, hat einen Matsch (siehe Begriff \"expressions_matsch\").",
     "metadata": {
       "id": "expressions_stich_meta",
       "category": {
@@ -2582,20 +2471,17 @@
       "difficulty": 2,
       "taxonomy_tier": 3,
       "datePublished": "2025-11-22",
-      "dateModified": "2025-11-22"
+      "dateModified": "2026-12-13",
+      "seoDescription": "Ein Stich sind beim Jassen vier Karten, von jedem eine. Wer ihn gewinnt, was er zählt und wer danach ausspielt."
     },
     "faqs": [
       {
         "question": "Was ist ein Stich beim Jassen?",
-        "answer": "Ein Stich entsteht, wenn jeder Spieler genau eine Karte in einem Umgang ausgespielt hat."
+        "answer": "Die Karten einer Runde: Jeder legt eine. Wer die höchste gelegt hat, nimmt sie und spielt als Nächster aus."
       },
       {
-        "question": "Wer gewinnt den Stich?",
-        "answer": "Wer die höchste Karte legt (unter Berücksichtigung von Trumpf und Farbe), gewinnt den Stich."
-      },
-      {
-        "question": "Wie viele Stiche gibt es in einem Spiel?",
-        "answer": "Bei den meisten Jassvarianten gibt es 9 Stiche pro Spiel, da jeder Spieler 9 Karten hat."
+        "question": "Wie viele Stiche hat ein Spiel?",
+        "answer": "Zu viert neun, weil jeder neun Karten hält. Der letzte bringt 5 zusätzliche Punkte."
       }
     ],
     "see_also": [
@@ -2707,7 +2593,7 @@
   },
   "expressions_team": {
     "id": "expressions_team",
-    "text": "Grundkonzept:\n• Ein Team besteht aus zwei oder drei Spielern\n• Die beiden spielen zusammen gegen die andere Partei\n• Die beiden Partner gewinnen zusammen oder gar nicht\n• Erfordert gutes Zusammenspiel und Taktik",
+    "text": "Beim Schieber bilden die zwei ein Team, die sich gegenübersitzen. Sie zählen ihre Stiche zusammen, gewinnen zusammen und verlieren zusammen.\n\nDie Schwierigkeit: Über die Karten dürfen sie kein Wort verlieren. Verständigen kann man sich einzig mit den Karten selbst, durch Anziehen (siehe Begriff \"schieber_taktiken_anziehen\") und Verwerfen (siehe Begriff \"schieber_taktiken_verwerfen\"). Ob der Partner es verstanden hat, zeigt sich im nächsten Stich. Besprochen wird es nach dem Spiel, dafür meist ausführlich.\n\nIn einigen Jassarten spielen auch drei gegen drei.",
     "metadata": {
       "id": "expressions_team_meta",
       "category": {
@@ -2726,20 +2612,17 @@
       "difficulty": 2,
       "taxonomy_tier": 3,
       "datePublished": "2025-11-22",
-      "dateModified": "2025-11-22"
+      "dateModified": "2026-12-13",
+      "seoDescription": "Beim Schieber sitzen sich zwei Partner gegenüber, gewinnen zusammen und verlieren zusammen. Reden dürfen sie darüber erst nach dem Spiel."
     },
     "faqs": [
       {
-        "question": "Wie viele Spieler hat ein Team beim Jassen?",
-        "answer": "Ein Team besteht normalerweise aus zwei Spielern, bei manchen Varianten auch aus drei Spielern."
+        "question": "Wer spielt beim Schieber zusammen?",
+        "answer": "Die zwei, die sich gegenübersitzen."
       },
       {
-        "question": "Kann beim Jassen ein Spieler allein gewinnen?",
-        "answer": "Die beiden Partner gewinnen zusammen oder gar nicht."
-      },
-      {
-        "question": "Wer sitzt im Team zusammen?",
-        "answer": "Beim Schieber sitzen sich die beiden Partner gegenüber."
+        "question": "Wie verständigt man sich mit dem Partner?",
+        "answer": "Mit den Karten, durch Anziehen und Verwerfen. Bemerkungen über die Karten sind verboten."
       }
     ],
     "see_also": [
@@ -2749,7 +2632,7 @@
   },
   "expressions_trio": {
     "id": "expressions_trio",
-    "text": "Definition:\nTrio (oder 3×3) ist eine Ansage-Variante, bei der drei Stiche mit Trumpf (siehe Begriff \"expressions_trumpffarbe\"), drei Stiche nach Undenufe (siehe Begriff \"expressions_undenufe\")-Regeln und drei Stiche nach Obenabe (siehe Begriff \"expressions_obenabe\")-Regeln gespielt werden. Die Reihenfolge ist frei wählbar. Im Jassführer [«STÖCK WYS STICH»](/referenzen/) von Dani Müller steht Trio als Option beim erweiterten Schieber.\n\nZählweise:\nGezählt wird in jedem Fall wie beim angesagten Trumpf: Der Puur (siehe Begriff \"expressions_trumpf_bauer\") zählt 20, das Nell (siehe Begriff \"expressions_nell\") 14 und die Asse je 11 Punkte.\n\nSpezialvariante:\nWeil Trio bei frei wählbarer Reihenfolge verhältnismässig oft angesagt werden kann, gibt es eine schwierigere Form: Dabei müssen die drei Trumpfstiche in der Mitte liegen (also Stich 4 bis 6), und man kann nur bestimmen, ob Obenabe oder Undenufe zuerst oder zuletzt gespielt wird. Das macht Trio schwieriger.",
+    "text": "Trio ist das Menü in drei Gängen: drei Stiche mit Trumpf (siehe Begriff \"expressions_trumpffarbe\"), drei obenabe (siehe Begriff \"expressions_obenabe\"), drei undenufe (siehe Begriff \"expressions_undenufe\"). Die Reihenfolge bestimmt der Ansager. Ein anderer Name ist 3×3.\n\n## Was zählt\n\nGezählt wird durchgehend wie beim Trumpf: Der Puur (siehe Begriff \"expressions_trumpf_bauer\") zählt 20 Punkte, das Nell (siehe Begriff \"expressions_nell\") 14. Ob die Asse oder die Sechser 11 Punkte bringen, hält jede Runde anders. Das JassWiki empfiehlt die Asse, gleich womit begonnen wird.\n\n## Der Puur muss mit\n\nSolange Trumpf gilt, darf man den Puur in der Hand behalten. In den sechs anderen Stichen ist er ein gewöhnlicher Under. Wird seine Farbe ausgespielt und hat man nur noch ihn, muss er auf den Tisch.\n\n## Die strengere Form\n\nBei freier Reihenfolge passt Trio auf viele Blätter. Manche Runden legen den Trumpf darum fest in die Mitte, auf die Stiche 4 bis 6. Der Ansager wählt dann nur noch, ob es oben oder unten losgeht.\n\n## Quelle\n\nDani Müller führt Trio in [«Stöck Wys Stich»](/referenzen/) als Option beim erweiterten Schieber.",
     "metadata": {
       "id": "expressions_trio_meta",
       "category": {
@@ -2770,24 +2653,18 @@
       "difficulty": 2,
       "taxonomy_tier": 3,
       "datePublished": "2025-11-22",
-      "dateModified": "2026-10-26"
+      "dateModified": "2026-12-13",
+      "seoTitle": "Trio (3x3) beim Jassen: Ablauf und Punkte | Jass-Wiki",
+      "seoDescription": "Trio oder 3x3: drei Stiche Trumpf, drei obenabe, drei undenufe. Die Reihenfolge, die Punkte und warum der Puur dabei seine Freiheit verliert."
     },
     "faqs": [
       {
-        "question": "Was ist Trio (3×3) beim Jassen?",
-        "answer": "Trio ist eine Ansage, bei der je drei Stiche mit Trumpf, nach Undenufe-Regeln und nach Obenabe-Regeln gespielt werden. Die Reihenfolge ist frei wählbar."
+        "question": "Was ist Trio beim Jassen?",
+        "answer": "Eine Ansage mit drei Stichen Trumpf, drei Stichen obenabe und drei Stichen undenufe. Die Reihenfolge bestimmt der Ansager. Trio heisst auch 3×3."
       },
       {
         "question": "Wie zählen die Karten beim Trio?",
-        "answer": "In jedem Fall wie beim Trumpf: Der Puur zählt 20, das Nell 14 und die Asse je 11 Punkte."
-      },
-      {
-        "question": "Gibt es eine schwierigere Trio-Variante?",
-        "answer": "Ja. Dort müssen die drei Trumpfstiche in der Mitte liegen (Stich 4 bis 6), und man bestimmt nur, ob Obenabe oder Undenufe zuerst oder zuletzt kommt."
-      },
-      {
-        "question": "Ist 3×3 dasselbe wie Trio?",
-        "answer": "Ja. 3×3 und Trio meinen dieselbe Ansage. Dani Müllers Jassführer «STÖCK WYS STICH» nennt sie Trio, als Option beim erweiterten Schieber."
+        "answer": "Wie beim Trumpf: Puur 20, Nell 14. Das JassWiki empfiehlt, dass immer die Asse 11 Punkte zählen."
       }
     ],
     "see_also": [
@@ -2799,7 +2676,7 @@
   },
   "expressions_trumpf_bauer": {
     "id": "expressions_trumpf_bauer",
-    "text": "Definition:\n• Der Trumpf-Bauer, auch Trumpf-Under oder Trumpf-Bube genannt, ist die höchste und zugleich die wertvollste Karte einer Trumpffarbe\n• Der Under der Trumpffarbe wird zum Puur, auch Buur oder Bauer genannt\n\nBesonderheit:\n• Der Trumpf Puur muss als einzige Karte nicht gefarbt werden, wenn Trumpf ausgespielt ist.\n\nAusnahme beim Trio/3x3:\n• Bei der Trumpf-Variante «Trio/3x3» (siehe Begriff \"expressions_trio\") muss der Puur während Obenabe oder Undenufe gespielt werden",
+    "text": "Der Puur ist der Under der Trumpffarbe, auch Buur, Trumpf-Bauer oder im französischen Blatt Trumpf-Bube. Er sticht jede andere Karte und zählt 20 Punkte. Ist eine andere Farbe Trumpf, zählt derselbe Under noch 2 Punkte. Es kommt eben darauf an, wo man gerade gebraucht wird.\n\n[[karten: schilten-under! | Der Puur bei Trumpf Schilten: der Schilten-Under, 20 Punkte | Puur]]\n\n## Das Vorrecht des Puurs\n\nWird Trumpf ausgespielt, muss jeder Trumpf geben, der einen hat. Der Puur ist die Ausnahme: Wer nur noch ihn hält, darf ihn behalten und eine beliebige Karte spielen. Die Gegner merken daran meistens, wo er sitzt.\n\nEine Einschränkung gibt es beim Trio (siehe Begriff \"expressions_trio\"): In den Stichen obenabe und undenufe ist der Puur ein gewöhnlicher Under und muss mit.",
     "metadata": {
       "id": "expressions_trumpf_bauer_meta",
       "category": {
@@ -2820,26 +2697,18 @@
       "difficulty": 2,
       "taxonomy_tier": 3,
       "datePublished": "2025-11-22",
-      "dateModified": "2026-11-23",
-      "seoTitle": "Trumpf-Bauer (Puur): die höchste Karte beim Jassen | Jass-Wiki",
-      "seoDescription": "Der Trumpf-Bauer, Puur oder Trumpf-Under: 20 Punkte, sticht alles und darf als einzige Karte zurückbehalten werden, wenn Trumpf verlangt ist."
+      "dateModified": "2026-12-13",
+      "seoTitle": "Trumpf-Bauer (Puur): höchste Karte beim Jassen | Jass-Wiki",
+      "seoDescription": "Der Puur ist der Under der Trumpffarbe: höchste Karte, 20 Punkte und die einzige, die man bei ausgespieltem Trumpf in der Hand behalten darf."
     },
     "faqs": [
       {
-        "question": "Was ist der Trumpf-Bauer?",
-        "answer": "Der Trumpf-Bauer (Puur) ist die höchste Karte einer Trumpffarbe und die wertvollste Karte im Spiel."
+        "question": "Was ist der Puur beim Jassen?",
+        "answer": "Der Under der Trumpffarbe. Er ist die höchste Karte und zählt 20 Punkte."
       },
       {
-        "question": "Wie viele Punkte ist der Trumpf-Bauer wert?",
-        "answer": "Der Trumpf-Bauer ist 20 Punkte wert."
-      },
-      {
-        "question": "Kann der Trumpf-Bauer geschlagen werden?",
-        "answer": "Nein, der Trumpf-Bauer kann von keiner anderen Karte geschlagen werden."
-      },
-      {
-        "question": "Muss ich den Trumpf-Puur spielen, wenn Trumpf verlangt ist?",
-        "answer": "Nein. Der Trumpf Puur ist die einzige Karte, die bei ausgespieltem Trumpf nicht gefarbt werden muss. Eine Ausnahme gilt bei Trio/3x3: Während Obenabe oder Undenufe muss der Puur gespielt werden."
+        "question": "Muss man den Puur spielen, wenn Trumpf ausgespielt wird?",
+        "answer": "Man darf ihn behalten. Das gilt einzig für den Puur, jeden anderen Trumpf muss man geben."
       }
     ],
     "see_also": [
@@ -2905,7 +2774,7 @@
   },
   "expressions_undenufe": {
     "id": "expressions_undenufe",
-    "text": "Definition:\nUndenufe ist eine Ansage ohne Trumpf: Die Sechser stechen am höchsten, dann folgen Siebner, Achter und so weiter.\n\nBeim Undenufe zählen die Sechser 11 Punkte und die Asse null Punkte. Die Achter zählen acht Punkte.",
+    "text": "Undenufe ist der grosse Tag des Sechsers. Beim Trumpf wirft man ihn weg, ohne hinzuschauen. Hier ist er die höchste Karte und das Ass die tiefste.\n\n## Was sticht\n\nEs gibt keinen Trumpf. Den Stich gewinnt die tiefste Karte der ausgespielten Farbe.\n\n[[karten: schilten-6!, schilten-7, schilten-8, schilten-9, schilten-banner, schilten-under, schilten-ober, schilten-koenig, schilten-ass | Die Reihenfolge beim Undenufe, links die Karte, die alle anderen sticht | Undenufe]]\n\nDer König schlägt in seiner Farbe noch genau eine Karte: das Ass.\n\n## Was zählt\n\n| Karte | Punkte |\n|---|---|\n| Sechser | 11 |\n| Banner (siehe Begriff \"expressions_banner\") | 10 |\n| Achter | 8 |\n| König | 4 |\n| Ober | 3 |\n| Under | 2 |\n| Siebner, Neuner, Ass | 0 |\n\nSechser und Ass tauschen also auch die Punkte. Alles andere zählt wie beim Obenabe (siehe Begriff \"expressions_obenabe\"), mit dem letzten Stich sind es 157 Punkte.\n\n## Beim Weisen\n\nAuch beim Weisen (siehe Begriff \"expressions_weis\") zählt die umgekehrte Reihe. Ein Dreiblatt ab dem Sechser ist darum besser als eines bis zum Ass. Im Coiffeur (siehe Begriff \"variants_family_coiffeur_schieber\") zählt Undenufe sechsfach.",
     "metadata": {
       "id": "expressions_undenufe_meta",
       "category": {
@@ -2924,22 +2793,18 @@
       "difficulty": 2,
       "taxonomy_tier": 1,
       "datePublished": "2025-11-22",
-      "dateModified": "2026-08-18",
+      "dateModified": "2026-12-13",
       "seoTitle": "Undenufe beim Jassen: Regeln, Stichfolge, Punkte | Jass-Wiki",
-      "seoDescription": "Undenufe: der Sechser sticht am höchsten und zählt 11, das Ass null, der Achter 8. Die Stichfolge und die Punkte auf einen Blick."
+      "seoDescription": "Undenufe: Der Sechser sticht am höchsten und zählt 11 Punkte, das Ass zählt 0, der Achter 8. Die Stichfolge und die Punkte auf einen Blick."
     },
     "faqs": [
       {
         "question": "Was ist Undenufe beim Jassen?",
-        "answer": "Undenufe ist eine Ansage ohne Trumpf: Die Stechwerte sind umgekehrt, die Sechser stechen am höchsten, dann folgen Siebner, Achter und so weiter."
-      },
-      {
-        "question": "Welche Karte ist beim Undenufe die höchste?",
-        "answer": "Der Sechser. Danach folgen Siebner, Achter, Neuner und so weiter nach oben."
+        "answer": "Eine Ansage ohne Trumpf mit umgekehrter Reihenfolge. Der Sechser ist die höchste Karte, das Ass die tiefste."
       },
       {
         "question": "Wie zählen die Karten beim Undenufe?",
-        "answer": "Die Sechser zählen 11 Punkte, die Asse null Punkte, die Achter acht Punkte."
+        "answer": "Sechser 11, Banner 10, Achter 8, König 4, Ober 3, Under 2. Siebner, Neuner und Ass zählen 0."
       }
     ],
     "see_also": [
@@ -3077,7 +2942,7 @@
   },
   "expressions_vorhand": {
     "id": "expressions_vorhand",
-    "text": "Definition:\n• Vorhand ist der Spieler, der rechts vom Geber sitzt\n• Sie spielt als Erste eine Karte aus\n\nWas Vorhand bringt:\n• Vorhand spielt die erste Karte und bestimmt damit die Farbe des ersten Stichs\n• Wer anzieht, gibt den anderen vor, was sie bedienen müssen",
+    "text": "Vorhand ist, wer rechts vom Geber sitzt. Gejasst wird im Gegenuhrzeigersinn, darum ist dieser Platz als Erster dran.\n\nBeim Schieber (siehe Begriff \"general_schieber\") hat Vorhand zwei Aufgaben. Sie sagt an oder schiebt (siehe Begriff \"expressions_schieben\") und überlässt die Wahl dem Partner. Danach spielt sie die erste Karte aus, auch wenn der Partner angesagt hat. Man darf die Verantwortung also abgeben, die erste Karte bleibt.\n\nBeim Coiffeur (siehe Begriff \"variants_family_coiffeur_schieber\") ist das anders: Dort spielt aus, wer die Variante gewählt hat.",
     "metadata": {
       "id": "expressions_vorhand_meta",
       "category": {
@@ -3096,22 +2961,18 @@
       "difficulty": 2,
       "taxonomy_tier": 3,
       "datePublished": "2025-11-22",
-      "dateModified": "2026-08-23",
+      "dateModified": "2026-12-13",
       "seoTitle": "Vorhand beim Jassen: wer zuerst ausspielt | Jass-Wiki",
-      "seoDescription": "Vorhand sitzt rechts vom Geber und spielt die erste Karte aus. Was die Position bringt und wo sie beim Ansagen zählt."
+      "seoDescription": "Vorhand sitzt rechts vom Geber, sagt beim Schieber zuerst an und spielt die erste Karte. Auch dann, wenn sie geschoben hat."
     },
     "faqs": [
       {
         "question": "Was ist Vorhand beim Jassen?",
-        "answer": "Vorhand ist der Spieler, der rechts vom Geber sitzt und als Erster eine Karte ausspielt."
+        "answer": "Der Spieler rechts vom Geber. Beim Schieber sagt er zuerst an oder schiebt, dann spielt er die erste Karte aus."
       },
       {
-        "question": "Welche Vorteile hat Vorhand?",
-        "answer": "Vorhand spielt die erste Karte und bestimmt damit die Farbe des ersten Stichs."
-      },
-      {
-        "question": "Wer sitzt wo beim Schieber?",
-        "answer": "Vorhand sitzt rechts vom Geber. Ihr Partner sitzt ihr gegenüber, also links vom Geber. Die beiden Gegner sind der Geber selbst und der Spieler ihm gegenüber."
+        "question": "Wer spielt aus, wenn Vorhand geschoben hat?",
+        "answer": "Beim Schieber trotzdem Vorhand. Beim Coiffeur spielt aus, wer die Variante gewählt hat."
       }
     ],
     "see_also": [
@@ -10604,7 +10465,7 @@
   },
   "expressions_mitte": {
     "id": "expressions_mitte",
-    "text": "Definition:\nMitte (auch Tännli oder Mezzo genannt) ist eine Spielart ohne feste Trumpffarbe. Die mittlere Karte, das Banner (siehe Begriff \"expressions_banner\") (Zehner), ist die höchste Karte. Von der Mitte aus geht es abwechselnd nach oben und nach unten weiter. Es gibt zwei Richtungen: Mitte Obenabe und Mitte Undenufe.\n\n## Mitte Obenabe\nDie Stechwerte von der höchsten zur tiefsten Karte:\nBanner, Under, Neuner, Ober (Dame), Achter, König, Siebner, Ass, Sechser.\n\n## Mitte Undenufe\nDie Stechwerte von der höchsten zur tiefsten Karte:\nBanner, Neuner, Under, Achter, Ober (Dame), Siebner, König, Sechser, Ass.\n\nPunkte:\nDie Punkte werden wie bei Obenabe (siehe Begriff \"expressions_obenabe\") oder Undenufe (siehe Begriff \"expressions_undenufe\") gezählt. Es gibt also keinen Puur und kein Nell mit Sonderwerten, dafür zählen die Achter.",
+    "text": "Das Banner (siehe Begriff \"expressions_banner\") bringt zehn Punkte und hat sonst wenig zu melden: Vier Karten stehen über ihm. Bei der Mitte ist es die höchste Karte von allen. Von dort geht es abwechselnd nach oben und nach unten weiter. Andere Namen sind Tännli und Mezzo.\n\n[[karten: eichel-6, eichel-7, eichel-8, eichel-9, eichel-banner!, eichel-under, eichel-ober, eichel-koenig, eichel-ass | Das Banner steht in der Mitte der Farbe. Vier Karten liegen links davon, vier rechts | Mitte]]\n\n## Mitte Obenabe\n\nNach dem Banner kommt zuerst die Karte darüber, der Under. Die ganze Reihe: Banner, Under, Neuner, Ober, Achter, König, Siebner, Ass, Sechser.\n\n## Mitte Undenufe\n\nHier kommt zuerst die Karte darunter, der Neuner. Die ganze Reihe: Banner, Neuner, Under, Achter, Ober, Siebner, König, Sechser, Ass.\n\n## Was zählt\n\nTrumpf gibt es keinen, die Achter zählen 8 Punkte. Der Rest richtet sich nach der Ansage: Bei der Mitte Obenabe zählt das Ass 11 Punkte, bei der Mitte Undenufe der Sechser. Beide sind beim Stechen die zweitschwächste Karte. Man jagt hier also mit dem Banner nach Assen oder Sechsern.",
     "metadata": {
       "id": "expressions_mitte_meta",
       "category": {
@@ -10630,24 +10491,18 @@
       "difficulty": 3,
       "taxonomy_tier": 3,
       "datePublished": "2026-06-28",
-      "dateModified": "2026-06-28"
+      "dateModified": "2026-12-13",
+      "seoTitle": "Mitte (Tännli, Mezzo) beim Jassen: Reihenfolge | Jass-Wiki",
+      "seoDescription": "Bei der Mitte sticht das Banner am höchsten. Von dort geht es abwechselnd nach oben und nach unten. Beide Reihenfolgen und die Punkte."
     },
     "faqs": [
       {
         "question": "Was ist Mitte beim Jassen?",
-        "answer": "Mitte (auch Tännli oder Mezzo) ist eine Spielart ohne feste Trumpffarbe, bei der das Banner (Zehner) die höchste Karte ist. Es gibt Mitte Obenabe und Mitte Undenufe."
-      },
-      {
-        "question": "Welche Karte ist bei Mitte die höchste?",
-        "answer": "Das Banner, also der Zehner. Von der Mitte aus geht es abwechselnd nach oben und nach unten weiter."
-      },
-      {
-        "question": "Wie werden bei Mitte die Punkte gezählt?",
-        "answer": "Wie bei Obenabe oder Undenufe: Es gibt keinen Puur und kein Nell mit Sonderwerten, dafür zählen die Achter."
+        "answer": "Eine Ansage ohne Trumpf, bei der das Banner die höchste Karte ist. Von dort geht es abwechselnd nach oben und nach unten. Sie heisst auch Tännli oder Mezzo."
       },
       {
         "question": "Was ist der Unterschied zwischen Mitte Obenabe und Mitte Undenufe?",
-        "answer": "Bei Mitte Obenabe stechen die Karten in dieser Reihenfolge: Banner, Under, Neuner, Ober, Achter, König, Siebner, Ass, Sechser. Bei Mitte Undenufe Banner, Neuner, Under, Achter, Ober, Siebner, König, Sechser, Ass."
+        "answer": "Die zweite Karte nach dem Banner: Bei Mitte Obenabe ist es der Under, bei Mitte Undenufe der Neuner. Dazu zählt einmal das Ass 11 Punkte, einmal der Sechser."
       }
     ],
     "see_also": [
@@ -10658,31 +10513,23 @@
   },
   "expressions_trumpffarbe": {
     "id": "expressions_trumpffarbe",
-    "text": "Die häufigste Ansage beim Jassen ist Trumpf in einer der vier Farben. Die Trumpffarbe ist dann allen anderen überlegen: Jede Trumpfkarte sticht jede Karte einer anderen Farbe, ganz gleich wie hoch oder tief sie ist.\n\n## Die vier Farben\n\nAngesagt werden kann jede der vier Farben. Bei den Deutschschweizer Jasskarten sind das Eichel, Rosen, Schellen und Schilten, bei den französischen Karten Ecke, Herz, Kreuz und Schaufel. Beide Blätter meinen dieselben vier Farben.\n\nWelche Farbe als Trumpf angesagt wird, hängt vom Blatt ab. Als Faustregel gilt: Wer den Puur zu dritt oder das Nell zu viert hält, hat einen starken Trumpf in der Hand. Alle 36 Karten beider Blätter zeigt der Artikel zu den [Jasskarten](/grundlagen-kultur/jasskarten/).\n\n## Die Rangordnung in der Trumpffarbe\n\nInnerhalb der Trumpffarbe ändert sich die Rangordnung. Zwei sonst unscheinbare Karten werden zur höchsten und zur zweithöchsten, im Stechen wie im Zählen:\n\n- Der Under wird zum [Puur](/begriffe/kartenbezeichnungen/trumpf-bauer/) und ist die höchste Karte im ganzen Spiel. Er zählt 20 Punkte.\n- Die Neun wird zum [Nell](/begriffe/kartenbezeichnungen/nell/), der zweithöchsten Karte. Sie zählt 14 Punkte.\n\n## Wo wird die Trumpffarbe angesagt?\n\nEine einzelne Farbe als Trumpf anzusagen ist der Kern vom [Schieber](/schieber/) und vom [Coiffeur](/varianten/coiffeur/). Wer nicht selber bestimmen will, kann schieben und die Wahl dem Partner überlassen. Daneben gibt es Ansagen ganz ohne Trumpf, etwa [Obenabe](/ansagen/obenabe/) oder [Undenufe](/ansagen/undenufe/), und eine mit allen vier Farben als Trumpf zugleich: das [Tutti](/ansagen/tutti/).\n\nIn manchen Jassarten zeigt die unterste Karte nach dem Abheben die Trumpffarbe an. Dieser Trumpf heisst Bodentrumpf (siehe Begriff \"bodentrumpf\").",
+    "text": "Trumpf ist die Farbe, die alle anderen sticht. Der Trumpf-Sechser schlägt das Ass jeder anderen Farbe. Das ist ungerecht und der halbe Spass am Jassen.\n\n## Die Reihenfolge im Trumpf\n\nZwei sonst unscheinbare Karten rücken an die Spitze. Der Under wird zum Puur (siehe Begriff \"expressions_trumpf_bauer\"), der Neuner zum Nell (siehe Begriff \"expressions_nell\"). Erst dann kommt das Ass, gefolgt von König, Ober, Banner, Achter, Siebner und Sechser.\n\n[[karten: rosen-6, rosen-7, rosen-8, rosen-9!, rosen-banner, rosen-under!, rosen-ober, rosen-koenig, rosen-ass | Rosen ist Trumpf: Under und Neuner sind jetzt die zwei höchsten Karten | Trumpf Rosen]]\n\n| Karte | Im Trumpf | In den anderen Farben |\n|---|---|---|\n| Under | 20 (Puur) | 2 |\n| Neuner | 14 (Nell) | 0 |\n| Ass | 11 | 11 |\n| Banner | 10 | 10 |\n| König | 4 | 4 |\n| Ober | 3 | 3 |\n| Achter, Siebner, Sechser | 0 | 0 |\n\n## Welche Farbe man ansagt\n\nZur Wahl stehen alle vier: Eichel, Rosen, Schellen und Schilten, im französischen Blatt Ecke, Herz, Kreuz und Schaufel (siehe Begriff \"expressions_kartenfarben\"). Als Faustregel gilt: Der Puur zu dritt oder das Nell zu viert ist ein starker Trumpf. Wem beides fehlt, der darf im Schieber (siehe Begriff \"general_schieber\") die Wahl dem Partner überlassen. Auch das nennt man Vertrauen.\n\n## Was mit Trumpf erlaubt ist\n\nMit einem Trumpf darf man jederzeit abstechen, auch wenn man die ausgespielte Farbe noch hat. Liegt schon ein höherer Trumpf, gilt die Regel fürs Untertrumpfen (siehe Begriff \"untertrumpfen\"). Wird Trumpf ausgespielt, muss man Trumpf geben. Einzig den Puur darf man behalten.\n\n## Andere Wege zum Trumpf\n\nGanz ohne Trumpf geht es bei Obenabe (siehe Begriff \"expressions_obenabe\") und Undenufe (siehe Begriff \"expressions_undenufe\"). Beim Tutti (siehe Begriff \"expressions_tutti\") wechselt er mit jedem Stich. In manchen Jassarten entscheidet die unterste Karte nach dem Abheben, das ist der Bodentrumpf (siehe Begriff \"bodentrumpf\").",
     "faqs": [
       {
         "question": "Was ist Trumpf beim Jassen?",
-        "answer": "Trumpf sind die Karten der angesagten Farbe. Jede Trumpfkarte sticht jede Karte einer anderen Farbe."
-      },
-      {
-        "question": "Was ist die höchste Karte beim Jassen?",
-        "answer": "Im Trumpf ist der Puur die höchste Karte. Das ist der Under der angesagten Trumpffarbe, und er zählt 20 Punkte. Zweithöchste ist das Nell, die Neun der Trumpffarbe, mit 14 Punkten."
-      },
-      {
-        "question": "Wie viele Punkte zählen Puur und Nell?",
-        "answer": "Der Puur zählt 20 Punkte, das Nell 14. So hoch zählen Under und Neun nur in der angesagten Trumpffarbe, sonst behalten sie ihren tiefen Wert."
-      },
-      {
-        "question": "Welche Farben kann man als Trumpf ansagen?",
-        "answer": "Jede der vier Farben: Eichel, Rosen, Schellen oder Schilten. Im französischen Blatt heissen sie Ecke, Herz, Kreuz und Schaufel."
-      },
-      {
-        "question": "Was bedeutet es, eine Trumpffarbe anzusagen?",
-        "answer": "Man bestimmt eine Farbe zum Trumpf. Jede Karte dieser Farbe sticht dann jede Karte einer anderen Farbe, und in der Trumpffarbe werden Under und Neun zu Puur und Nell."
+        "answer": "Die angesagte Farbe. Jede ihrer Karten sticht jede Karte einer anderen Farbe."
       },
       {
         "question": "In welcher Reihenfolge stechen die Trumpfkarten?",
-        "answer": "Von hoch nach tief: Puur (Under), Nell (Neun), Ass, König, Ober, Banner (10), 8, 7, 6."
+        "answer": "Puur (Under), Nell (Neuner), Ass, König, Ober, Banner, Achter, Siebner, Sechser."
+      },
+      {
+        "question": "Wie viele Punkte zählen Puur und Nell?",
+        "answer": "Der Puur zählt 20 Punkte, das Nell 14. Das gilt allein in der Trumpffarbe. Sonst zählt der Under 2 und der Neuner 0."
+      },
+      {
+        "question": "Welche Farben kann man als Trumpf ansagen?",
+        "answer": "Alle vier: Eichel, Rosen, Schellen oder Schilten. Im französischen Blatt sind es Ecke, Herz, Kreuz und Schaufel."
       }
     ],
     "see_also": [
@@ -10719,8 +10566,8 @@
       ],
       "taxonomy_tier": 2,
       "datePublished": "2026-06-28",
-      "dateModified": "2026-11-23",
-      "seoTitle": "Trumpffarbe beim Jassen: Ansage, Stichfolge, Punkte | Jass-Wiki",
+      "dateModified": "2026-12-13",
+      "seoTitle": "Trumpf beim Jassen: Ansage, Stichfolge, Punkte | Jass-Wiki",
       "seoDescription": "Eine Farbe wird Trumpf: Jede Trumpfkarte sticht jede andere Farbe. Stichfolge Puur, Nell, Ass, König, Ober, Banner, die Punkte und die Regeln der Ansage."
     }
   },
