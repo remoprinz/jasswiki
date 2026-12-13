@@ -157,7 +157,7 @@
   },
   "ausmachregel": {
     "id": "ausmachregel",
-    "text": "Erreichen beide Teams im selben Stich das Ziel, entscheidet die Ausmachregel. Ist nichts anderes abgemacht, gilt Stöck vor Wys, Wys vor Stich. Das Ziel ist das Schlussziel oder der Bergpreis (siehe Begriff \"bergpreis\"). Auch beim Schneider (siehe Begriff \"schneider\") gilt die Regel.\n\nRangfolge Stöck, Weis, Stich:\nErreichen beide Teams gleichzeitig das Ziel, entscheidet, über welche der drei Kategorien ein Team es erreicht:\n• Erreicht ein Team das Ziel mit den Stöck, gewinnt es, auch wenn die Gegner einen regulären Weis haben oder den Stich machen. Wichtig: Die Stöck können in diesem speziellen Fall jederzeit gewiesen werden, also schon im ersten Stich.\n• Hat kein Team die Stöck, gewinnt das Team, das mit dem Weis ans Ziel kommt.\n• Erst zuletzt zählt der Stich.\n\nBeispiel:\nGespielt wird auf 1000 Punkte, vor dem letzten Spiel steht es 982 zu 975. Im ersten Stich macht das zurückliegende Team genug Stichpunkte für 1001. Das andere Team weist gleichzeitig die Stöck und kommt mit den 20 Punkten ebenfalls über 1000. Beide sind im ersten Stich am Ziel. Weil Stöck vor Stich steht, gewinnt das Team mit den Stöck.\n\nWann sie gilt:\nWys zählen allein im ersten Stich. Die Stöck dürfen beim Ausmachen sofort gewiesen werden. Darum entscheidet die Rangfolge im ersten Stich. Ab dem zweiten Stich gewinnt, wer sich zuerst mit genügend Punkten bedankt.\n\nAuch beim Schneider entscheidend:\nHier bestimmt die Rangfolge sogar, ob ein Team beschneidert wird. Ein zurückliegendes Team kann sich aus dem Schneider weisen. Unter Stöck-Weis-Stich wird sein Weis vor dem siegbringenden Stich der Gegner gewertet, das Team erreicht die Hälfte der Punktzahl rechtzeitig und ist aus dem Schneider.\n\nVarianten:\nWeil es eine Ausmachregel ist, wird sie vor dem Spiel vereinbart. Neben Stöck-Weis-Stich ist Stöck-Stich-Weis verbreitet, sofern vorher abgemacht. In Vorarlberg gilt oft Stich-Stöck-Weis. Fehlt eine Abmachung und ist keine ortsübliche Regel bekannt, gilt Stöck-Weis-Stich.",
+    "text": "Zwei Teams kommen im selben Stich ans Ziel. Beide sind überzeugt, gewonnen zu haben. Für genau diesen Moment gibt es die Ausmachregel. Ist nichts anderes abgemacht und am Ort nichts anderes üblich, gilt: Stöck vor Wys, Wys vor Stich.\n\n## Die Reihenfolge\n\n1. **Stöck:** Wer mit den Stöck (siehe Begriff \"weis_rules_stock\") ans Ziel kommt, gewinnt. In diesem Fall darf man sie sofort weisen, auch im ersten Stich.\n2. **Wys:** Hat niemand die Stöck, gewinnt das Team, das mit seinem Wys (siehe Begriff \"expressions_weis\") ans Ziel kommt.\n3. **Stich:** Die Kartenpunkte kommen zuletzt dran.\n\n## Ein Beispiel\n\nGespielt wird auf 1000 Punkte. Es steht 982 zu 975. Im ersten Stich holt das Team mit 975 Punkten 26 dazu und steht bei 1001. Das andere Team weist die Stöck mit 20 Punkten und steht bei 1002. Beide sind am Ziel. Es gewinnt das Team mit den Stöck, weil Stöck vor Stich kommt. Dass es auch einen Punkt mehr hat, spielt keine Rolle.\n\n## Wann sie gilt\n\nSie entscheidet im ersten Stich, denn nur dort zählt ein Wys. Ab dem zweiten Stich gewinnt, wer sich zuerst bedankt (siehe Begriff \"bedanken\") und genug Punkte hat.\n\nDieselbe Reihenfolge gilt für den Berg (siehe Begriff \"bergpreis\") und für den Schneider (siehe Begriff \"schneider\").\n\n## Andere Reihenfolgen\n\nVerbreitet ist auch Stöck, Stich, Wys. In Vorarlberg heisst es oft Stich, Stöck, Wys. Wer so spielen will, sagt es vor dem ersten Spiel. Danach glaubt es ihm niemand mehr.",
     "metadata": {
       "id": "ausmachregel_meta",
       "category": {
@@ -181,28 +181,22 @@
       "difficulty": 2,
       "taxonomy_tier": 1,
       "datePublished": "2025-11-22",
-      "dateModified": "2026-06-16"
+      "dateModified": "2026-12-13",
+      "seoTitle": "Ausmachregel: Stöck, Wys, Stich beim Jassen | Jass-Wiki",
+      "seoDescription": "Beide Teams kommen im selben Stich ans Ziel: Wer gewinnt? Stöck vor Wys, Wys vor Stich. Die Ausmachregel mit Beispiel und Varianten."
     },
     "faqs": [
       {
-        "question": "Was ist die Ausmachregel?",
-        "answer": "Sie entscheidet, wer gewinnt, wenn beide Teams im ersten Stich gleichzeitig das Ziel erreichen."
+        "question": "Was ist die Ausmachregel beim Jassen?",
+        "answer": "Sie entscheidet, wer gewinnt, wenn beide Teams im selben Stich ans Ziel kommen. Stöck kommt vor Wys, Wys vor Stich."
       },
       {
-        "question": "In welcher Reihenfolge gilt Stöck, Weis, Stich?",
-        "answer": "Stöck schlägt Weis, Weis schlägt Stich."
+        "question": "Wann gilt Stöck, Wys, Stich?",
+        "answer": "Im ersten Stich. Danach gewinnt, wer sich zuerst bedankt und genug Punkte hat."
       },
       {
-        "question": "Wann gilt die Regel?",
-        "answer": "Nur im ersten Stich. Danach gewinnt, wer sich zuerst bedankt."
-      },
-      {
-        "question": "Kann man sich aus dem Schneider weisen?",
-        "answer": "Ja. Unter Stöck-Weis-Stich wird der Weis vor dem siegbringenden Stich gewertet."
-      },
-      {
-        "question": "Was gilt, wenn nichts vereinbart wurde?",
-        "answer": "Stöck-Weis-Stich."
+        "question": "Was gilt, wenn nichts abgemacht wurde?",
+        "answer": "Stöck vor Wys, Wys vor Stich. Eine andere Reihenfolge gilt, wenn sie am Ort üblich ist."
       }
     ],
     "see_also": [
@@ -216,7 +210,7 @@
   },
   "ausspiel": {
     "id": "ausspiel",
-    "text": "Definition:\nAusspiel ist das Legen der ersten Karte zum ersten Stich einer Runde. Alle Spieler haben bereits Karten aufgenommen und der Trumpf (siehe Begriff \"expressions_trumpffarbe\") ist bestimmt.\n\nGrundregel:\n• Vorhand (siehe Begriff \"expressions_vorhand\") (Spieler rechts vom Kartengeber) spielt zum ersten Stich aus\n\nBeim Schieber:\n• Vorhand spielt aus, auch wenn sie geschoben hat und ihr Partner den Trumpf bestimmt\n• Das gilt in jeder Spielart, auch bei Guschti, Slalom und Trio\n\nBeim Coiffeur-Schieber:\n• Zum ersten Stich spielt aus, wer die Variante gewählt hat (siehe Begriff \"variants_family_coiffeur_schieber\")\n\nSonderregel Pandur/Misère:\n• Beim Pandur zeigt bei einer Punktansage die erste Karte des Spielübernehmers die Trumpffarbe an, wenn er sie ohne Bemerkung spielt. Will er eine andere Farbe als Trumpf, sagt er sie beim Ausspiel an. Beim Pandur mit Trumpf und beim Misère mit Trumpf ist die Farbe der ersten Karte der Trumpf\n\nKartenwahl und Spielablauf:\n• Wer ausspielt, darf jede Karte seiner Hand spielen\n• Wer vorherigen Stich gewann, spielt als Nächstes aus\n• Andere Spieler müssen gespielte Farbe bedienen, sofern vorhanden\n• Kann Spieler Farbe nicht bedienen, darf andere Karte gewählt werden (Nichtfarben (siehe Begriff \"nichtfarben\"))",
+    "text": "Vor dem ersten Stich fragt fast immer jemand: «Wer spielt aus?» Die Antwort hängt von der Jassart ab.\n\n| Jassart | Wer spielt die erste Karte? |\n|---|---|\n| Schieber (siehe Begriff \"general_schieber\") | Vorhand (siehe Begriff \"expressions_vorhand\"), auch wenn sie geschoben hat |\n| Coiffeur (siehe Begriff \"variants_family_coiffeur_schieber\") | Wer die Variante gewählt hat |\n| Sidi-Barrani (siehe Begriff \"variants_strategic_sidi_barrani\") | Wer das Spiel übernommen hat |\n| Pandur (siehe Begriff \"variants_strategic_pandur\") | Wer das Spiel übernommen hat |\n\nBeim Schieber gilt das in jeder Spielart, auch bei Slalom, Guschti und Trio.\n\n## Was man ausspielen darf\n\nErlaubt ist jede Karte der eigenen Hand. Wer die ausgespielte Farbe hat, muss sie angeben (siehe Begriff \"nichtfarben\") oder trumpfen. Den nächsten Stich eröffnet, wer den vorigen gemacht hat.\n\n## Wenn die erste Karte den Trumpf bestimmt\n\nBeim Pandur (siehe Begriff \"variants_strategic_pandur\") kann die erste Karte zugleich die Ansage sein. Hat jemand das Spiel mit einer Punktzahl übernommen und legt die Karte wortlos hin, ist ihre Farbe Trumpf. Will er eine andere, muss er es beim Ausspielen sagen. Bei den Ansagen «Pandur mit Trumpf» und «Misère mit Trumpf» gilt immer die Farbe der ersten Karte.",
     "metadata": {
       "id": "ausspiel_meta",
       "category": {
@@ -240,24 +234,22 @@
       "difficulty": 2,
       "taxonomy_tier": 3,
       "datePublished": "2025-11-22",
-      "dateModified": "2026-11-21"
+      "dateModified": "2026-12-13",
+      "seoTitle": "Ausspielen beim Jassen: Wer legt die erste Karte? | Jass-Wiki",
+      "seoDescription": "Beim Schieber spielt Vorhand aus, auch wenn sie geschoben hat. Beim Coiffeur spielt aus, wer gewählt hat. Was man ausspielen darf."
     },
     "faqs": [
       {
-        "question": "Was bedeutet Ausspiel beim Jassen?",
-        "answer": "Ausspiel ist das Legen der ersten Karte zum ersten Stich einer Runde."
+        "question": "Wer spielt beim Schieber die erste Karte?",
+        "answer": "Vorhand, also der Spieler rechts vom Geber. Das gilt auch, wenn geschoben wurde."
       },
       {
-        "question": "Wer spielt zum ersten Stich aus?",
-        "answer": "Vorhand (Spieler rechts vom Kartengeber) spielt zum ersten Stich aus. Beim Schieber gilt das in jeder Spielart, auch wenn Vorhand geschoben hat."
+        "question": "Wer spielt beim Coiffeur aus?",
+        "answer": "Wer die Variante gewählt hat."
       },
       {
-        "question": "Welche Karte darf beim Ausspiel gewählt werden?",
-        "answer": "Wer ausspielt, darf jede Karte seiner Hand spielen. Beim Pandur mit Trumpf und beim Misère mit Trumpf zeigt seine erste Karte den Trumpf an."
-      },
-      {
-        "question": "Wer spielt beim Schieber zum ersten Stich aus?",
-        "answer": "Beim Schieber spielt Vorhand zum ersten Stich aus. Schiebt sie, bestimmt ihr Partner den Trumpf. Das Ausspiel bleibt bei Vorhand. Beim Coiffeur-Schieber spielt aus, wer die Variante gewählt hat."
+        "question": "Welche Karte darf man ausspielen?",
+        "answer": "Jede Karte der eigenen Hand."
       }
     ],
     "see_also": [
@@ -324,7 +316,7 @@
   },
   "bergpreis": {
     "id": "bergpreis",
-    "text": "Der Bergpreis (auch Berg genannt) ist eine Zusatzprämie für das Team, das als Erstes die Hälfte des vereinbarten Spielziels erreicht. Bei einer Partie auf 2000 Punkte liegt er also bei 1000.\n\nSo gewinnt man den Bergpreis:\nDas Team, das als Erstes die Hälfte des Ziels erreicht, bedankt sich für den «Berg» und erhält einen Strich. Der Bergpreis wird separat notiert und zählt am Schluss mit.\n\nSonderfall erster Stich:\nErreichen beide Teams im ersten Stich gleichzeitig den Bergpreis, eines durch Weis, das andere durch Kartenpunkte, entscheidet die Ausmachregel (siehe Begriff \"ausmachregel\") Stöck-Weis-Stich. Die Stöck dürfen dabei vorgewiesen werden.\n\nFalsches Bedanken:\nWer sich fälschlich für den Bergpreis bedankt, ohne die Punktzahl erreicht zu haben, verliert ihn an den Gegner.",
+    "text": "Wer den Berg hat, hat noch nichts gewonnen, ausser einem Strich und guter Laune. Der Bergpreis geht an das Team, das zuerst die Hälfte des Ziels erreicht. Wird auf 2000 Punkte gespielt, liegt der Berg bei 1000.\n\n## So holt man ihn\n\nMan bedankt sich (siehe Begriff \"bedanken\") für den Berg und schreibt einen Strich. Die Partie geht weiter und der Strich zählt am Schluss mit.\n\n## Zwei Streitfälle\n\n- **Beide zugleich:** Erreichen beide Teams den Berg im ersten Stich, entscheidet die Ausmachregel (siehe Begriff \"ausmachregel\"), also Stöck vor Wys, Wys vor Stich. Die Stöck darf man dafür sofort weisen.\n- **Zu früh bedankt:** Fehlen noch Punkte, gehört der Berg den Gegnern.",
     "metadata": {
       "id": "bergpreis_meta",
       "category": {
@@ -347,24 +339,18 @@
       "difficulty": 2,
       "taxonomy_tier": 3,
       "datePublished": "2025-11-22",
-      "dateModified": "2026-06-16"
+      "dateModified": "2026-12-13",
+      "seoTitle": "Bergpreis beim Jassen: ein Strich für die Hälfte | Jass-Wiki",
+      "seoDescription": "Wer zuerst die Hälfte des Ziels erreicht und sich dafür bedankt, holt den Berg und schreibt einen Strich. Was gilt, wenn man sich irrt."
     },
     "faqs": [
       {
         "question": "Was ist der Bergpreis beim Jassen?",
-        "answer": "Eine Zusatzprämie für das Team, das als Erstes die Hälfte des Spielziels erreicht. Bei Ziel 2000 also bei 1000."
+        "answer": "Ein Strich für das Team, das zuerst die Hälfte des Ziels erreicht. Bei einer Partie auf 2000 Punkte liegt der Berg bei 1000."
       },
       {
-        "question": "Wie viele Striche gibt der Bergpreis?",
-        "answer": "Einen Strich."
-      },
-      {
-        "question": "Wie gewinnt man den Bergpreis?",
-        "answer": "Indem man als Erstes die Hälfte des Ziels erreicht und sich für den «Berg» bedankt."
-      },
-      {
-        "question": "Gilt die Ausmachregel auch beim Bergpreis?",
-        "answer": "Ja. Erreichen beide Teams im ersten Stich gleichzeitig den Bergpreis, entscheidet Stöck-Weis-Stich."
+        "question": "Was passiert, wenn man sich zu früh für den Berg bedankt?",
+        "answer": "Der Berg gehört den Gegnern."
       }
     ],
     "see_also": [
@@ -377,7 +363,7 @@
   },
   "bodentrumpf": {
     "id": "bodentrumpf",
-    "text": "Definition:\nBodentrumpf ist die unterste Karte nach dem Abheben (siehe Begriff \"abheben\") des Stapels, die die Trumpffarbe für dieses Spiel bestimmt. Alle spielen mit demselben Trumpf, den keiner gewählt hat.\n\nRegeln zum Auslegen:\n• Die Karte wird beim Verteilen offen auf den Tisch gelegt\n• Die Trumpfkarte bleibt offen liegen, bis Vorhand (siehe Begriff \"expressions_vorhand\") zum ersten Stich ausspielt\n\nKonsequenz bei Fehler:\n• Liegt sie verdeckt, werden die Karten neu verteilt",
+    "text": "Beim Bodentrumpf sagt niemand an. Nach dem Abheben (siehe Begriff \"abheben\") bestimmt die unterste Karte des Stapels den Trumpf. Alle müssen damit leben und niemand ist schuld.\n\nBeim Geben wird sie offen auf den Tisch gelegt. Dort bleibt sie, bis Vorhand (siehe Begriff \"expressions_vorhand\") die erste Karte ausspielt. Danach muss man sich den Trumpf merken.\n\nLiegt sie verdeckt, wird neu gegeben. In einigen Jassarten darf man sie rauben (siehe Begriff \"expressions_rauben\").",
     "metadata": {
       "id": "bodentrumpf_meta",
       "category": {
@@ -400,28 +386,18 @@
       "difficulty": 2,
       "taxonomy_tier": 3,
       "datePublished": "2025-11-22",
-      "dateModified": "2026-11-23"
+      "dateModified": "2026-12-13",
+      "seoTitle": "Bodentrumpf beim Jassen: die unterste Karte entscheidet | Jass-Wiki",
+      "seoDescription": "Beim Bodentrumpf bestimmt die unterste Karte des Stapels den Trumpf. Wie lange sie offen liegt und was gilt, wenn sie verdeckt ist."
     },
     "faqs": [
       {
-        "question": "Welche Karte bestimmt beim Jassen den Bodentrumpf?",
-        "answer": "Bodentrumpf ist die unterste Karte nach dem Abheben (siehe Begriff \"abheben\") des Stapels, die die Trumpffarbe für die Runde bestimmt."
-      },
-      {
         "question": "Was ist der Bodentrumpf?",
-        "answer": "Der Bodentrumpf ist die unterste Karte nach dem Abheben des Stapels, die die Trumpffarbe für dieses Spiel bestimmt."
+        "answer": "Die unterste Karte des Stapels nach dem Abheben. Ihre Farbe ist in diesem Spiel Trumpf."
       },
       {
-        "question": "Wie lange bleibt die Bodentrumpf-Karte offen liegen?",
-        "answer": "Die Trumpfkarte bleibt offen liegen, bis Vorhand zum ersten Stich ausspielt."
-      },
-      {
-        "question": "Was passiert, wenn der Bodentrumpf nicht sichtbar gelegt wird?",
-        "answer": "Wenn der Bodentrumpf nicht sichtbar gelegt wird, müssen die Karten neu verteilt werden."
-      },
-      {
-        "question": "Bei welchen Jassarten spielt man mit Bodentrumpf?",
-        "answer": "Unter anderem beim Handjass, beim Hindersi und beim Schafhauser. Dort bestimmt die unterste Karte die Trumpffarbe."
+        "question": "Was gilt, wenn die Trumpfkarte verdeckt liegt?",
+        "answer": "Es wird neu gegeben."
       }
     ],
     "see_also": [
@@ -875,7 +851,7 @@
   },
   "expressions_fort": {
     "id": "expressions_fort",
-    "text": "«Fort» sagt man beim Bieten (siehe Begriff \"bietrunde\"), wenn es einem zu teuer wird. «Ich passe» heisst dasselbe.\n\nWie endgültig das ist, hängt von der Jassart ab.\n\n| Jassart | Was «fort» bewirkt |\n|---|---|\n| Pandur (siehe Begriff \"variants_strategic_pandur\") | Wer draussen ist, bleibt draussen |\n| Sidi-Barrani (siehe Begriff \"variants_strategic_sidi_barrani\") | Ebenso. So empfiehlt es der Verband |\n| Bieter (siehe Begriff \"variants_strategic_bieder\") | Vor dem ersten Gebot bindet es nicht. Man darf noch einsteigen, sobald jemand bietet. In der Innerschweiz gilt jedes «fort» endgültig |",
+    "text": "«Fort» sagt man beim Bieten (siehe Begriff \"bietrunde\"), wenn es einem zu teuer wird. «Ich passe» heisst dasselbe.\n\nWie endgültig das ist, hängt von der Jassart ab.\n\n| Jassart | Was «fort» bewirkt |\n|---|---|\n| Pandur (siehe Begriff \"variants_strategic_pandur\") | Wer draussen ist, bleibt draussen |\n| Sidi-Barrani (siehe Begriff \"variants_strategic_sidi_barrani\") | Ebenso. So empfiehlt es der Verband |\n| Bieter (siehe Begriff \"variants_strategic_bieder\") | Vor dem ersten Gebot bindet es nicht. Man darf noch einsteigen, sobald jemand bietet. In der Innerschweiz ist jedes «fort» endgültig |",
     "metadata": {
       "id": "expressions_fort_meta",
       "category": {
@@ -1088,7 +1064,7 @@
   },
   "expressions_joker": {
     "id": "expressions_joker",
-    "text": "Im Jassblatt gibt es keinen Joker. Am Jasstisch gibt es ihn trotzdem.\n\n**Im Coiffeur** (siehe Begriff \"variants_family_coiffeur_schieber\") heissen so die zwei letzten Varianten der Tafel. Sie zählen sieben- und achtfach. Das Team wählt frei: eine Trumpffarbe, Obenabe oder Undenufe. Jedes Team hat beide genau einmal.\n\n**Beim Schieber zu fünft** heisst so der fünfte Spieler, auch Knecht genannt. Eine einheitliche Regel dafür gibt es nicht. Wann er einspringt und für wen, macht die Runde vor der Partie ab.\n\n**Beim Arschlöchle** (siehe Begriff \"variants_multi_player_arschloechle\") ist er eine Karte, die alles überbietet, sogar vier Asse. Mit Jasskarten bestimmt man dafür eine, zum Beispiel den Rosen-Sechser.",
+    "text": "Im Jassblatt gibt es keinen Joker. Am Jasstisch gibt es ihn trotzdem.\n\n**Im Coiffeur** (siehe Begriff \"variants_family_coiffeur_schieber\") heissen so die zwei letzten Varianten der Tafel. Sie zählen sieben- und achtfach. Das Team wählt frei: eine Trumpffarbe, Obenabe oder Undenufe. Jedes Team hat beide genau einmal.\n\n**Beim Schieber zu fünft** heisst so der fünfte Spieler, auch Knecht genannt. Eine einheitliche Regel dafür gibt es nicht. Wann er einspringt und für wen, macht die Runde vor der Partie ab.\n\n**Beim Arschlöchle** (siehe Begriff \"variants_multi_player_arschloechle\") ist er eine Karte, die alles überbietet, sogar vier Asse. Im Jassblatt macht man eine Karte zum Joker, zum Beispiel den Rosen-Sechser.",
     "metadata": {
       "id": "expressions_joker_meta",
       "category": {
@@ -1933,7 +1909,7 @@
   },
   "expressions_rauben": {
     "id": "expressions_rauben",
-    "text": "Beim Jassen ist Rauben erlaubt, sogar vor Zeugen. Man nimmt die offene Trumpfkarte vom Tisch und legt dafür eine eigene hin. Meist ist das der Trumpf-Sechser, die tiefste Karte der Farbe.\n\n| Jassart | Wer raubt? |\n|---|---|\n| Schnüffler (siehe Begriff \"variants_two_player_schnueffler\") | Wer den Trumpf-Sechser hat, solange noch Karten im Stock sind |\n| «Handjass mit Blindem» (siehe Begriff \"variants_strategic_handjass_blinder\") | Wer den Trumpf-Sechser hat und mitspielt |\n| Aucho (siehe Begriff \"variants_strategic_aucho_vier\") | Beim Kehr (siehe Begriff \"expressions_kehr\") der Sechser derselben Farbe, zu zweit der Trumpf-Sechser |\n| Ramset (siehe Begriff \"variants_multi_player_ramset\") | Der Geber |\n| «Handjass zu viert» (siehe Begriff \"variants_strategic_handjass\"), Differenzler (siehe Begriff \"variants_strategic_differenzler_offen\"), Hindersi (siehe Begriff \"variants_specialty_hindersi_vier\") | Niemand |\n\nIn den anderen Jassarten klärt man es vor dem ersten Spiel.",
+    "text": "Beim Jassen ist Rauben erlaubt, sogar vor Zeugen. Man nimmt die offene Trumpfkarte vom Tisch und legt dafür eine eigene hin. Meist ist das der Trumpf-Sechser, die tiefste Karte der Farbe.\n\n| Jassart | Wer raubt? |\n|---|---|\n| Schnüffler (siehe Begriff \"variants_two_player_schnueffler\") | Wer den Trumpf-Sechser hat, solange noch Karten im Stock sind |\n| «Handjass mit Blindem» (siehe Begriff \"variants_strategic_handjass_blinder\") | Wer den Trumpf-Sechser hat und mitspielt |\n| Aucho (siehe Begriff \"variants_strategic_aucho_vier\") | Beim Kehr (siehe Begriff \"expressions_kehr\"), wer den Sechser der aufgedeckten Farbe hat. Zu zweit, wer den Trumpf-Sechser hat |\n| Ramset (siehe Begriff \"variants_multi_player_ramset\") | Der Geber |\n| «Handjass zu viert» (siehe Begriff \"variants_strategic_handjass\"), Differenzler (siehe Begriff \"variants_strategic_differenzler_offen\"), Hindersi (siehe Begriff \"variants_specialty_hindersi_vier\") | Niemand |\n\nIn den anderen Jassarten klärt man es vor dem ersten Spiel.",
     "metadata": {
       "id": "expressions_rauben_meta",
       "category": {
@@ -3156,7 +3132,7 @@
   },
   "general_card_values": {
     "id": "general_card_values",
-    "text": "Beim Jassen hat jede Karte einen festen Punktwert. Eine Farbe umfasst neun Karten, und je nach Spielart ändern sich einige Werte. Pro Spiel sind 157 Punkte zu vergeben: 152 aus den Karten und 5 für den letzten Stich.\n\nGrundwerte (ohne Trumpf):\n• Ass: 11 Punkte\n• Banner (Zehner): 10 Punkte\n• König: 4 Punkte\n• Ober (Dame): 3 Punkte\n• Under: 2 Punkte\n• Neuner, Achter, Siebner, Sechser: 0 Punkte\n\nIm Trumpf:\nIn der Trumpffarbe erhalten zwei Karten einen Sonderwert. Der Under wird zum Puur und zählt 20 Punkte, der Neuner wird zum Nell (siehe Begriff \"expressions_nell\") und zählt 14 Punkte. Puur und Nell sind die zwei höchsten Trümpfe. Die übrigen Trumpfkarten behalten ihre Grundwerte.\n\nObenabe und Undenufe:\nIn Obenabe (siehe Begriff \"expressions_obenabe\") und Undenufe (siehe Begriff \"expressions_undenufe\") gibt es keinen Trumpf, also weder Puur noch Nell. Stattdessen zählt der Achter 8 Punkte. In Undenufe ist die Reihenfolge umgekehrt, der Sechser ist die höchste Karte und übernimmt die 11 Punkte. Die vier Achter ersetzen die 32 Punkte, die ohne Puur und Nell fehlen. So bleibt das Total bei 157.",
+    "text": "Beim Obenabe verliert das Banner gegen Under, Ober und König. Trotzdem zählt es mehr als alle drei zusammen. Stärke und Punkte sind beim Jassen zwei verschiedene Dinge.\n\n| Karte | Trumpffarbe | Andere Farben | Obenabe | Undenufe |\n|---|---|---|---|---|\n| Ass | 11 | 11 | 11 | 0 |\n| König | 4 | 4 | 4 | 4 |\n| Ober | 3 | 3 | 3 | 3 |\n| Under | 20 (Puur) | 2 | 2 | 2 |\n| Banner | 10 | 10 | 10 | 10 |\n| Neuner | 14 (Nell) | 0 | 0 | 0 |\n| Achter | 0 | 0 | 8 | 8 |\n| Siebner | 0 | 0 | 0 | 0 |\n| Sechser | 0 | 0 | 0 | 11 |\n\nIm französischen Blatt heissen Ober, Under und Banner Dame, Bube und Zehn. Die Werte sind dieselben.\n\n## Im Trumpf\n\nZwei Karten machen Karriere: Der Under wird zum Puur (siehe Begriff \"expressions_trumpf_bauer\") und zählt 20 Punkte statt 2. Der Neuner wird zum Nell (siehe Begriff \"expressions_nell\") und zählt 14 statt nichts.\n\n## Ohne Trumpf\n\nBeim Obenabe (siehe Begriff \"expressions_obenabe\") und beim Undenufe (siehe Begriff \"expressions_undenufe\") gibt es weder Puur noch Nell. Damit fehlen 32 Punkte. Die vier Achter zu 8 Punkten bringen sie zurück. Beim Undenufe bekommt zudem der Sechser als stärkste Karte die 11 Punkte des Asses.\n\nSo bleibt es immer bei 152 Punkten aus den Karten. Mit 5 für den letzten Stich sind es 157.",
     "metadata": {
       "id": "general_card_values_meta",
       "category": {
@@ -3180,34 +3156,22 @@
       "difficulty": 2,
       "taxonomy_tier": 1,
       "datePublished": "2025-11-22",
-      "dateModified": "2026-11-23",
+      "dateModified": "2026-12-13",
       "seoTitle": "Kartenwerte beim Jassen: Trumpf, Obenabe, Undenufe | Jass-Wiki",
-      "seoDescription": "Was jede Karte zählt: Ass 11, König 4, Ober 3, Under 2, Banner 10, im Trumpf Puur 20 und Nell 14, Achter 8 ohne Trumpf, 157 je Spiel. Dazu, warum der Achter ohne Trumpf 8 zählt."
+      "seoDescription": "Was jede Jasskarte zählt: Ass 11, Banner 10, König 4, Ober 3, Under 2. Im Trumpf Puur 20 und Nell 14, ohne Trumpf der Achter 8."
     },
     "faqs": [
       {
-        "question": "Was sind die Kartenwerte beim Jassen?",
-        "answer": "Ohne Trumpf zählt das Ass 11, das Banner (Zehner) 10, der König 4, der Ober 3 und der Under 2 Punkte. Neuner, Achter, Siebner und Sechser zählen null. In der Trumpffarbe wird der Under zum Puur (20 Punkte) und der Neuner zum Nell (14 Punkte). Pro Spiel sind 157 Punkte zu vergeben: 152 aus den Karten und 5 für den letzten Stich."
+        "question": "Was zählen die Karten beim Jassen?",
+        "answer": "Ass 11, Banner 10, König 4, Ober 3, Under 2. Im Trumpf zählt der Under als Puur 20 und der Neuner als Nell 14."
       },
       {
-        "question": "Wie viele Punkte zählt das Ass?",
-        "answer": "11 Punkte. In Undenufe zählt dafür der Sechser 11, er ist dort die höchste Karte."
+        "question": "Warum zählt der Achter ohne Trumpf 8 Punkte?",
+        "answer": "Ohne Trumpf fehlen Puur und Nell und damit 32 Punkte. Die vier Achter bringen sie zurück."
       },
       {
-        "question": "Wie viele Punkte zählt der Puur?",
-        "answer": "20 Punkte, die höchste Karte im Trumpf. Das Nell folgt mit 14."
-      },
-      {
-        "question": "Wie viele Punkte hat ein Jass-Spiel insgesamt?",
-        "answer": "157: 152 aus den Karten plus 5 für den letzten Stich."
-      },
-      {
-        "question": "Welche Karten zählen null Punkte?",
-        "answer": "Ohne Trumpf der Neuner, Achter, Siebner und Sechser. Im Trumpf wird der Neuner zum Nell, in Obenabe und Undenufe zählt der Achter 8."
-      },
-      {
-        "question": "Warum zählt der Achter bei Obenabe und Undenufe 8 Punkte?",
-        "answer": "Weil Puur und Nell wegfallen. Die vier Achter gleichen die fehlenden 32 Punkte aus, damit das Total 157 bleibt."
+        "question": "Was zählt der Sechser beim Undenufe?",
+        "answer": "Er zählt 11 Punkte und ist die stärkste Karte. Das Ass zählt 0."
       }
     ],
     "see_also": [
@@ -3221,7 +3185,7 @@
   },
   "general_dealing_methods": {
     "id": "general_dealing_methods",
-    "text": "**Schweizer Besonderheit: gegen den Uhrzeigersinn**\n\nEine typisch schweizerische Eigenheit beim Jassen ist die Verteilrichtung:\n• Während in der ganzen Welt Karten im Uhrzeigersinn ausgegeben werden, geben die Schweizer **gegen den Uhrzeigersinn** aus und spielen auch gegen den Uhrzeigersinn\n• «Immer der Ohrfeige nach», wie es so schön heisst, das gilt zumindest für die meisten Rechtshänder\n\n**Standard-Verteilmethode (3×3):**\n\nDie häufigste Methode beim Schieber:\n• Der Kartengeber verteilt jedem Spieler dreimal 3 Karten\n• Gegen den Uhrzeigersinn, beginnend rechts vom Geber (siehe Begriff \"expressions_vorhand\") (Vorhand)\n• Total: 9 Karten pro Spieler\n\n**Es gibt aber auch Ausnahmen. Zum Beispiel:**\n• Bei Varianten wie Tschau Sepp kommt nur ein Teil der 36 Karten auf die Hand\n• Beim Bieter zu dritt (siehe Begriff \"variants_strategic_bieder\"), wo im ersten Spiel zweimal 5 Karten je Spieler gegeben werden und sechs auf dem Tisch liegen\n• Beim Molotow (siehe Begriff \"variants_molotow\"), wo meistens mehr als vier Spieler teilnehmen\n\nDie 3×3-Methode gegen den Uhrzeigersinn ist aber die klassische Schweizer Variante.",
+    "text": "Anderswo gibt man Karten meist im Uhrzeigersinn. In der Schweiz gibt man gegen den Uhrzeigersinn und spielt auch so. Wer sich das nicht merken kann, dem hilft der Spruch: «Immer der Ohrfeige nach.» Das gilt für Rechtshänder.\n\n## So geht es beim Schieber\n\n1. Der Geber beginnt rechts von sich, bei Vorhand (siehe Begriff \"expressions_vorhand\").\n2. Jeder bekommt drei Karten.\n3. Das macht der Geber dreimal. Am Schluss hat jeder neun Karten und alle 36 sind verteilt.\n\n## Wo es anders ist\n\n| Jassart | Wie gegeben wird |\n|---|---|\n| «Bieter zu dritt» (siehe Begriff \"variants_strategic_bieder\"), erstes Spiel | zweimal fünf, sechs Karten bleiben auf dem Tisch |\n| Bieter zu dritt, ab dem zweiten Spiel | dreimal vier |\n| Schnüffler (siehe Begriff \"variants_two_player_schnueffler\") | dreimal vier, zwölf Karten bleiben im Stock |\n\nAlles Weitere, vom Mischen bis zum Einspruch, steht unter «Spiel geben» (siehe Begriff \"spiel_geben\").",
     "metadata": {
       "id": "general_dealing_methods_meta",
       "category": {
@@ -3245,22 +3209,18 @@
       "difficulty": 2,
       "taxonomy_tier": 3,
       "datePublished": "2025-11-22",
-      "dateModified": "2026-08-18",
-      "seoTitle": "Verteilmethoden beim Jassen: Gegenuhrzeigersinn, Abheben | Jass-Wiki",
-      "seoDescription": "Wie in der Schweiz gegeben wird: gegen den Uhrzeigersinn, dreimal drei Karten, Abheben, wer zuerst gibt. Die Verteilmethoden beim Jassen."
+      "dateModified": "2026-12-13",
+      "seoTitle": "Karten geben beim Jassen: Richtung und Anzahl | Jass-Wiki",
+      "seoDescription": "Beim Jassen gibt man gegen den Uhrzeigersinn, zuerst dem Spieler rechts, beim Schieber dreimal drei Karten. Die Richtung merkt man sich mit einer Ohrfeige."
     },
     "faqs": [
       {
-        "question": "Wie werden Karten beim Jassen verteilt?",
-        "answer": "Die klassische Schweizer Methode ist 3×3 gegen den Uhrzeigersinn, beginnend rechts vom Geber (Vorhand). Der Kartengeber verteilt jedem Spieler dreimal 3 Karten."
+        "question": "In welche Richtung gibt man beim Jassen?",
+        "answer": "Gegen den Uhrzeigersinn. Der Geber beginnt beim Spieler rechts von sich."
       },
       {
-        "question": "Warum verteilt man beim Jassen gegen den Uhrzeigersinn?",
-        "answer": "Das ist eine typisch schweizerische Eigenheit. Während weltweit im Uhrzeigersinn gespielt wird, geben und spielen die Schweizer gegen den Uhrzeigersinn, «Immer der Ohrfeige nach»."
-      },
-      {
-        "question": "Gibt es Ausnahmen bei der Kartenverteilung?",
-        "answer": "Ja, bei Varianten wie Tschau Sepp, Bieter (2×5 Karten bei erster Runde) oder Molotow (mehr als 4 Spieler) wird anders verteilt."
+        "question": "Wie viele Karten gibt man beim Schieber aufs Mal?",
+        "answer": "Drei. Nach drei Runden hat jeder neun."
       }
     ],
     "see_also": [
@@ -3272,7 +3232,7 @@
   },
   "general_dealing_special": {
     "id": "general_dealing_special",
-    "text": "Sonderregeln bei der Kartenverteilung:\n• Abheben (siehe Begriff \"abheben\"): Der Spieler links vom Kartengeber kann die Karten teilen\n• Vorspielen (siehe Begriff \"vorspielen\"): Spezielle Regel für erstes Ausspiel\n• Schieber: Besondere Regeln beim Schieben des Trumpfs (siehe Begriff \"expressions_trumpffarbe\")\n• Von Gegend zu Gegend wird unterschiedlich gegeben",
+    "text": "Beim Aucho zu viert gibt der Geber allen Karten, nur sich selbst nicht. Auch andere Jassarten haben fürs Geben ihre eigenen Regeln.\n\n| Jassart | Was beim Geben anders ist |\n|---|---|\n| Zwick-Jass (siehe Begriff \"variants_multi_player_zwick_jass\") | Wer abhebt, darf schlecken (siehe Begriff \"expressions_schlecken\"): bis zu fünf Karten von unten ansehen und die guten behalten |\n| «Aucho zu viert» (siehe Begriff \"variants_strategic_aucho_vier\") | Der Geber gibt den drei anderen je neun Karten und sich selbst keine. Der Rest heisst Lukas (siehe Begriff \"expressions_lukas\") |\n| Ramset (siehe Begriff \"variants_multi_player_ramset\") | Jeder bekommt fünf Karten. Bis zu fünf Spielern liegt dazu ein Blinder (siehe Begriff \"expressions_blinder\") auf dem Tisch |\n| «Handjass zu dritt» (siehe Begriff \"variants_strategic_handjass_bessern_drei\") | Jeder bekommt neun Karten und drei verdeckte dazu, zum Bessern (siehe Begriff \"expressions_bessern\") |\n\nÜberall gleich ist der Anfang: Zuerst wird gemischt (siehe Begriff \"mischen\"), dann abgehoben (siehe Begriff \"abheben\").",
     "metadata": {
       "id": "general_dealing_special_meta",
       "category": {
@@ -3297,16 +3257,18 @@
       "difficulty": 2,
       "taxonomy_tier": 3,
       "datePublished": "2025-11-22",
-      "dateModified": "2025-11-22"
+      "dateModified": "2026-12-13",
+      "seoTitle": "Sonderregeln beim Geben: Schlecken, Lukas, Blinder | Jass-Wiki",
+      "seoDescription": "Beim Zwick schleckt man, beim Aucho geht der Geber leer aus und beim Ramset liegt ein Blatt für niemanden. Sonderregeln beim Geben."
     },
     "faqs": [
       {
-        "question": "Gibt es Sonderregeln beim Kartenverteilen?",
-        "answer": "Ja, es gibt mehrere Sonderregeln wie das Abheben, spezielle Regeln für das erste Ausspiel und regionale Unterschiede."
+        "question": "Gibt es beim Jassen Sonderregeln fürs Geben?",
+        "answer": "Ja, je nach Jassart. Beim Aucho zu viert gibt der Geber sich selbst keine Karten, beim Ramset liegt ein Blinder auf dem Tisch."
       },
       {
-        "question": "Was bedeutet Abheben beim Jassen?",
-        "answer": "Abheben bedeutet, dass der Spieler links vom Kartengeber die Karten teilen kann, bevor sie verteilt werden."
+        "question": "Muss man in jeder Jassart abheben?",
+        "answer": "Ja. Zuerst wird gemischt, dann abgehoben."
       }
     ],
     "see_also": [
@@ -3365,7 +3327,7 @@
   },
   "general_game_end": {
     "id": "general_game_end",
-    "text": "Regel:\nEin Jass endet in drei Fällen:\n• Ein Team (siehe Begriff \"expressions_team\") hat die Zielpunktzahl erreicht und bedankt (siehe Begriff \"bedanken\") sich\n• Beide Teams werfen zusammen (siehe Begriff \"zusammenwerfen\") (Einigung auf Neustart)\n• Das Spiel wird annulliert (siehe Begriff \"spiel_annullieren\") (z.B. wegen schwerer Regelverstösse)\n\nNach Spielende:\n• Die Punkte werden gezählt und notiert\n• Ist die Zielpunktzahl erreicht, ist die Partie (siehe Begriff \"expressions_partie\") vorbei\n• Ansonsten beginnt eine neue Runde\n\nPlätze tauschen:\n• Die Plätze bleiben, bis die Partie (siehe Begriff \"expressions_partie\") fertig ist. Getauscht wird zwischen zwei Partien.",
+    "text": "Eine Partie (siehe Begriff \"expressions_partie\") kann mitten in einem Spiel zu Ende sein: sobald ein Team das Ziel erreicht hat und sich bedankt (siehe Begriff \"bedanken\"). Sonst spielt man alle neun Stiche. Dann wird gezählt, geschrieben und neu gegeben.\n\n## Wenn ein Spiel früher endet\n\n- **Zusammenwerfen** (siehe Begriff \"zusammenwerfen\"): Beide Teams sind sich einig, dass man dieses Spiel vergisst. Es wird neu gegeben.\n- **Annullieren** (siehe Begriff \"spiel_annullieren\"): Nach einem schweren Regelverstoss wird das Spiel gestrichen.\n\n## Plätze tauschen\n\nGetauscht wird zwischen zwei Partien. Wer vorher aufsteht, um dem schlechten Platz zu entkommen, muss sich wieder hinsetzen.",
     "metadata": {
       "id": "general_game_end_meta",
       "category": {
@@ -3391,24 +3353,18 @@
       "difficulty": 2,
       "taxonomy_tier": 3,
       "datePublished": "2025-11-22",
-      "dateModified": "2026-11-23"
+      "dateModified": "2026-12-13",
+      "seoTitle": "Spielende beim Jassen: Wann ist Schluss? | Jass-Wiki",
+      "seoDescription": "Eine Partie endet, wenn sich ein Team mit genug Punkten bedankt. Wie ein Spiel früher endet und wann man die Plätze tauscht."
     },
     "faqs": [
       {
-        "question": "Wann endet ein Jass?",
-        "answer": "Ein Jass endet, wenn ein Team die Zielpunktzahl erreicht und sich bedankt, wenn beide Teams zusammenwerfen oder wenn das Spiel annulliert wird."
+        "question": "Wann ist eine Partie beim Jassen zu Ende?",
+        "answer": "Wenn ein Team das Ziel erreicht hat und sich bedankt."
       },
       {
-        "question": "Was passiert nach dem Spielende?",
-        "answer": "Nach dem Spielende werden die Punkte gezählt und notiert. Bei Erreichen der Gesamtpunktzahl ist die Partie vorbei, ansonsten beginnt eine neue Runde."
-      },
-      {
-        "question": "Können beide Teams ein Spiel beenden?",
-        "answer": "Ja, beide Teams können sich darauf einigen, zusammenzuwerfen und das Spiel neu zu beginnen."
-      },
-      {
-        "question": "Wann darf man die Plätze tauschen?",
-        "answer": "Zwischen zwei Partien. Während einer Partie bleiben die Plätze, wie sie sind."
+        "question": "Wann darf man beim Jassen die Plätze tauschen?",
+        "answer": "Zwischen zwei Partien."
       }
     ],
     "see_also": [
@@ -3676,7 +3632,7 @@
   },
   "general_scoring_rules": {
     "id": "general_scoring_rules",
-    "text": "Ein Spiel zählt 157 Punkte: 152 Kartenpunkte und 5 Punkte für den letzten Stich. Was die einzelnen Karten zählen, hängt von der Ansage ab (siehe Begriff \"matsch\").\n\n## Was zu den Kartenpunkten dazukommt\n\n- **Letzter Stich:** Der letzte Stich eines Spiels zählt zusätzlich 5 Punkte. Sie stecken schon in den 157 Punkten. Ausnahmen sind Cinq Cents (siehe Begriff \"variants_two_player_cinq_cents\") und Doppelkart-Spiele.\n- **Wys:** Kartenfolgen ab drei Karten und vier Gleiche zählen zusätzlich (siehe Begriff \"expressions_weis\").\n- **Stöck:** König und Ober der Trumpffarbe zählen 20 Punkte (siehe Begriff \"weis_rules_stock\").\n- **Matsch:** Wer alle neun Stiche macht, schreibt 100 Punkte Matschprämie dazu (siehe Begriff \"expressions_matsch\").\n\n## Stechregeln\n\n- Bei Trumpf (siehe Begriff \"expressions_trumpffarbe\") sticht jede Trumpfkarte jede Karte einer anderen Farbe.\n- Bei Obenabe (siehe Begriff \"expressions_obenabe\") und Undenufe (siehe Begriff \"expressions_undenufe\") gewinnt die stärkste Karte der ausgespielten Farbe den Stich: bei Obenabe die höchste, bei Undenufe die tiefste.",
+    "text": "Die wichtigste Zahl beim Jassen ist 157. So viele Punkte gibt es in jedem Spiel: 152 in den Karten und 5 für den letzten Stich. Wer seine eigenen gezählt hat, kennt darum auch die der Gegner. Er muss nur noch abziehen können.\n\nWas jede Karte zählt, steht bei den Kartenwerten (siehe Begriff \"general_card_values\").\n\n## Was dazukommen kann\n\n| Wofür | Punkte |\n|---|---|\n| Wys (siehe Begriff \"expressions_weis\"): drei oder mehr Karten einer Farbe in Folge oder vier gleiche | ab 20 |\n| Stöck (siehe Begriff \"weis_rules_stock\"): König und Ober der Trumpffarbe in einer Hand | 20 |\n| Matsch (siehe Begriff \"expressions_matsch\"): alle neun Stiche | 100 |\n\nDiese Punkte kommen zu den 157 dazu. Die 5 für den letzten Stich sind dagegen schon drin. Anders rechnen «Cinq Cents» (siehe Begriff \"variants_two_player_cinq_cents\") und Jassarten mit doppeltem Kartenspiel.\n\n## Wem der Stich gehört\n\nLiegt Trumpf (siehe Begriff \"expressions_trumpffarbe\") im Stich, gewinnt der höchste Trumpf. Sonst gewinnt die stärkste Karte der ausgespielten Farbe: beim Obenabe (siehe Begriff \"expressions_obenabe\") die höchste, beim Undenufe (siehe Begriff \"expressions_undenufe\") die tiefste. Ein Ass einer anderen Farbe sticht dann nicht.",
     "metadata": {
       "id": "general_scoring_rules_meta",
       "category": {
@@ -3702,28 +3658,22 @@
       "difficulty": 2,
       "taxonomy_tier": 3,
       "datePublished": "2025-11-22",
-      "dateModified": "2026-11-23"
+      "dateModified": "2026-12-13",
+      "seoTitle": "Punkte zählen beim Jassen: 157 und was dazukommt | Jass-Wiki",
+      "seoDescription": "Jedes Spiel hat 157 Punkte: 152 aus den Karten und 5 für den letzten Stich. Dazu kommen Wys, Stöck und bei einem Matsch 100 Punkte."
     },
     "faqs": [
       {
-        "question": "Wie zählt man die Punkte beim Jassen?",
-        "answer": "Ein Spiel zählt 157 Punkte: 152 Kartenpunkte und 5 für den letzten Stich. Dazu kommen Wys, Stöck und bei einem Matsch 100 Punkte Matschprämie."
+        "question": "Wie viele Punkte hat ein Jass?",
+        "answer": "Jedes Spiel hat 157 Punkte: 152 aus den Karten und 5 für den letzten Stich."
       },
       {
-        "question": "Wie viele Punkte zählt der letzte Stich?",
-        "answer": "Der letzte Stich zählt zusätzlich 5 Punkte (ausser bei Cinq Cents und Doppelkart)."
+        "question": "Was zählt der letzte Stich?",
+        "answer": "Er zählt 5 Punkte. Sie sind in den 157 schon drin."
       },
       {
-        "question": "Wie viele Punkte hat ein komplettes Jass-Spiel?",
-        "answer": "Ein komplettes Spiel zählt insgesamt 157 Punkte."
-      },
-      {
-        "question": "Können beim Obenabe Karten über alle Farben stechen?",
-        "answer": "Nein. Bei Obenabe und Undenufe gewinnt den Stich nur, wer dieselbe Farbe legt. Nur im Trumpf sticht eine Karte über die Farben hinweg."
-      },
-      {
-        "question": "Zählen die 5 Punkte für den letzten Stich zu den 157 Punkten?",
-        "answer": "Ja. Sie gehören zu den Kartenpunkten dazu und stecken in den 157 Punkten eines Spiels."
+        "question": "Was kommt zu den 157 Punkten dazu?",
+        "answer": "Wys, Stöck mit 20 Punkten und bei einem Matsch 100 Punkte."
       }
     ],
     "see_also": [
@@ -4918,7 +4868,7 @@
   },
   "kontermatsch": {
     "id": "kontermatsch",
-    "text": "Definition:\nKontermatsch ist ein Matsch, bei dem das nicht trumpfmachende Team (siehe Begriff \"expressions_team\") sämtliche Stiche erzielt.\n\nWertung Punkte:\n• Wird wie ein Matsch (siehe Begriff \"expressions_matsch\") mit 257 Punkten gewertet\n• Die Matschprämie von 100 Punkten geht an das Team, das alle Stiche gemacht hat\n\nWertung Striche:\n• Ein Kontermatsch ist selten, darum zählt er 2 Striche",
+    "text": "Ein Team sagt Trumpf an und macht keinen einzigen Stich. Das andere macht alle neun. Das heisst Kontermatsch. Er kommt selten vor. Wer ihn kassiert, erzählt noch seltener davon.\n\nIn Punkten zählt er wie jeder Matsch (siehe Begriff \"expressions_matsch\"): 157 plus 100 Prämie, also 257. In Strichen zählt er doppelt: 2 statt 1.",
     "metadata": {
       "id": "kontermatsch_meta",
       "category": {
@@ -4945,30 +4895,18 @@
       "difficulty": 2,
       "taxonomy_tier": 3,
       "datePublished": "2025-11-22",
-      "dateModified": "2026-11-23",
+      "dateModified": "2026-12-13",
       "seoTitle": "Kontermatsch beim Jassen: Bedeutung und Wertung | Jass-Wiki",
-      "seoDescription": "Kontermatsch: Das Team, das den Trumpf nicht bestimmt hat, holt alle Stiche. Gewertet wird er wie ein Matsch, beim Schieber mit 2 Strichen."
+      "seoDescription": "Kontermatsch: Das Team, das den Trumpf nicht bestimmt hat, macht alle Stiche. Er zählt 257 Punkte und beim Schieber 2 Striche."
     },
     "faqs": [
       {
-        "question": "Wie funktioniert Kontermatsch beim Jassen?",
-        "answer": "Kontermatsch ist ein Matsch, bei dem das nicht trumpfmachende Team (siehe Begriff \"expressions_team\") sämtliche Stiche erzielt."
-      },
-      {
         "question": "Was ist ein Kontermatsch?",
-        "answer": "Ein Kontermatsch ist ein Matsch, bei dem das nicht trumpfmachende Team alle Stiche erzielt."
+        "answer": "Das Team, das den Trumpf nicht bestimmt hat, macht alle neun Stiche."
       },
       {
-        "question": "Wie viele Striche gibt ein Kontermatsch?",
-        "answer": "Ein Kontermatsch gibt 2 Striche."
-      },
-      {
-        "question": "Wie viele Punkte gibt ein Kontermatsch?",
-        "answer": "Ein Kontermatsch wird wie ein Matsch mit 257 Punkten gewertet."
-      },
-      {
-        "question": "Warum gibt Kontermatsch mehr Striche als Matsch?",
-        "answer": "Weil er selten ist: Das Team, das den Trumpf nicht bestimmt hat, macht alle Stiche."
+        "question": "Wie viel zählt ein Kontermatsch?",
+        "answer": "257 Punkte wie ein Matsch, in Strichen 2 statt 1."
       }
     ],
     "see_also": [
@@ -5177,7 +5115,7 @@
   },
   "nichtfarben": {
     "id": "nichtfarben",
-    "text": "Wer die ausgespielte Farbe hat, muss sie spielen. Am Tisch heisst das farben, Farbe angeben oder Farben halten, auch Leih halten (siehe Begriff \"expressions_leih_halten\"). Mit einer Trumpfkarte darf man die ausgespielte Farbe immer abstechen, ausser beim Untertrumpfen (siehe Begriff \"untertrumpfen\"). Den Puur (siehe Begriff \"expressions_trumpf_bauer\") darf man zurückbehalten, auch wenn Trumpf ausgespielt ist. Wer die Farbe nicht hat, darf eine beliebige Karte spielen.\n\nWer die Farbe hat und trotzdem eine Karte einer anderen Farbe spielt, ausgenommen Trumpf, begeht ein Nichtfarben.\n\n## Fehler im laufenden Stich\n\nFällt der Fehler auf, bevor die Karten gekehrt sind, gilt:\n- Der laufende Stich geht an die Gegner.\n- Die falsch gespielte Karte wird gegen die korrekte Karte ausgetauscht.\n- Beide Karten verlieren den Stechwert. Der Zählwert bleibt erhalten.\n\n**Mehrere Karten:** Hält der fehlbare Spieler noch mehrere Karten der ausgespielten Farbe in der Hand, muss er die höchste abgeben. Ausgenommen ist der Puur, den man immer zurückbehalten darf.\n\n**Nächster Stich:** Folgt noch ein Stich, spielt ihn aus, wer rechts vom fehlbaren Spieler sitzt. Ist der Spieler links vom fehlbaren Spieler bereits im Stich, spielt dieser normal weiter.\n\n## Fehler nach dem Kehren\n\nFällt das Nichtfarben erst auf, wenn die Karten gekehrt sind, gehen dieser Stich und alle weiteren an die Gegner, auch wenn das einen Matsch (siehe Begriff \"expressions_matsch\") oder Kontermatsch (siehe Begriff \"kontermatsch\") bedeutet.\n\n## Ausnahmen\n\nBei Spielarten wie Misère nützt es dem fehlbaren Spieler, wenn seine Karten den Stechwert verlieren. Dort entfällt die Regel.\n\n## Praxis am Tisch\n\nViele Runden nehmen es weniger streng: Beide Karten verlieren zwar den Stechwert, aber die Stiche nach dem Fehler bleiben dort, wo sie gewonnen wurden.",
+    "text": "Wer die ausgespielte Farbe hat, muss sie spielen oder trumpfen. Wer etwas anderes legt, begeht ein Nichtfarben. Das kostet mindestens den Stich. Meist ist eine Karte schuld, die sich hinter einer anderen versteckt hat.\n\nDie Farbe zu spielen heisst am Tisch farben, Farbe angeben oder «Leih halten» (siehe Begriff \"expressions_leih_halten\").\n\n## Was erlaubt ist\n\n- **Trumpfen:** Einen Trumpf darf man in den meisten Jassarten auch spielen, wenn man die Farbe hat. Die Grenze setzt das Untertrumpfen (siehe Begriff \"untertrumpfen\").\n- **Den Puur behalten:** Wird Trumpf ausgespielt, darf der Puur (siehe Begriff \"expressions_trumpf_bauer\") in der Hand bleiben.\n- **Beliebig spielen:** Wer die Farbe nicht hat, legt, was er will. Die Grenze beim Untertrumpfen gilt auch hier.\n\n## Was es kostet\n\n| Bemerkt | Was gilt |\n|---|---|\n| bevor der Stich gekehrt ist | Der Stich geht an die Gegner. Die falsche Karte wird gegen die richtige getauscht. Beide verlieren den Stechwert (siehe Begriff \"stechwert_verlieren\") und behalten ihre Punkte |\n| nachdem der Stich gekehrt ist | Dieser Stich und alle weiteren gehen an die Gegner, auch wenn daraus ein Matsch (siehe Begriff \"expressions_matsch\") oder Kontermatsch (siehe Begriff \"kontermatsch\") wird |\n\nHat der Spieler mehrere Karten der richtigen Farbe, muss er beim Tauschen die höchste geben. Ausgenommen ist der Puur.\n\nDen nächsten Stich spielt aus, wer rechts vom fehlbaren Spieler sitzt. Ist der Spieler links von ihm schon im Stich, spielt dieser weiter.\n\n## Wo die Strafe entfällt\n\nBei Spielarten wie der Misère (siehe Begriff \"expressions_misere\") will man keinen Stich machen. Eine Karte ohne Stechwert wäre ein Geschenk. Darum entfällt diese Regel.\n\n## Wie streng man ist\n\nViele Runden nehmen es lockerer: Die beiden Karten verlieren den Stechwert, aber die späteren Stiche bleiben dort, wo sie gewonnen wurden.",
     "metadata": {
       "id": "nichtfarben_meta",
       "category": {
@@ -5228,40 +5166,22 @@
       "difficulty": 2,
       "taxonomy_tier": 3,
       "datePublished": "2025-11-22",
-      "dateModified": "2026-11-23"
+      "dateModified": "2026-12-13",
+      "seoTitle": "Nichtfarben beim Jassen: Regel und Strafe | Jass-Wiki",
+      "seoDescription": "Wer die ausgespielte Farbe hat, muss sie spielen oder trumpfen. Was gilt, wenn jemand nicht gefarbt hat und man es sofort oder erst später merkt."
     },
     "faqs": [
       {
-        "question": "Muss man die ausgespielte Farbe bedienen?",
-        "answer": "Wer Karten der ausgespielten Farbe besitzt, muss diese bekennen."
+        "question": "Muss man beim Jassen die Farbe angeben?",
+        "answer": "Ja, wer die ausgespielte Farbe hat, muss sie spielen oder mit Trumpf stechen."
       },
       {
-        "question": "Was bedeutet Nichtfarben?",
-        "answer": "Nichtfarben bedeutet, dass ein Spieler die ausgespielte Farbe nicht bedient, obwohl er sie noch besitzt. Mit einer Trumpfkarte darf die ausgespielte Farbe immer abgestochen werden, ausser bei Untertrumpfen."
+        "question": "Was passiert beim Nichtfarben?",
+        "answer": "Wird es vor dem Kehren bemerkt, geht der Stich an die Gegner und die Karte wird getauscht. Bemerkt man es erst nach dem Kehren, gehen dieser und alle weiteren Stiche an die Gegner."
       },
       {
-        "question": "Was passiert bei Nichtfarben, wenn der Fehler während des Stiches festgestellt wird?",
-        "answer": "Der laufende Stich geht an die Gegner, die falsch gespielte Karte wird gegen die korrekte Karte ausgetauscht und beide Karten verlieren den Stechwert, während der Zählwert erhalten bleibt."
-      },
-      {
-        "question": "Was passiert, wenn der fehlbare Spieler mehrere nicht gefarbte Karten hat?",
-        "answer": "Er muss die höchste abgeben, ausser den Puur, da dieser sowieso nicht ausgespielt werden muss."
-      },
-      {
-        "question": "Was passiert, wenn Nichtfarben zu spät entdeckt wird?",
-        "answer": "Dieser Stich und alle weiteren gehen an die Gegenpartei, auch wenn das einen Matsch oder Kontermatsch bedeutet."
-      },
-      {
-        "question": "Gilt die Nichtfarben-Regel auch bei Misère?",
-        "answer": "Nein, bei Spielarten wie Misère, bei denen es dem fehlbaren Spieler nützt, wenn seine Karten den Stechwert verlieren, wird die Regel nicht angewendet."
-      },
-      {
-        "question": "Können Gegner beim Nichtfarben kulant sein?",
-        "answer": "Ja, oft zeigen sich die Gegner kulant. Beide Karten verlieren dann den Stechwert, aber die Stiche nach dem Fehler bleiben dort, wo sie gewonnen wurden."
-      },
-      {
-        "question": "Was darf man spielen, wenn man die Farbe nicht hat?",
-        "answer": "Eine beliebige Karte, auch einen Trumpf."
+        "question": "Muss man den Puur geben, wenn Trumpf ausgespielt wird?",
+        "answer": "Nein, er darf in der Hand bleiben."
       }
     ],
     "synonyms": [
@@ -5894,7 +5814,7 @@
   },
   "schneider": {
     "id": "schneider",
-    "text": "Schneider bezeichnet die Situation, in der ein Team bis zum Spielende nicht die Hälfte des vereinbarten Ziels (oder den gemäss Tischregel festgelegten Wert) erreicht, während sich der Gegner bereits bedankt hat. Dieses Team ist «nicht aus dem Schneider».\n\nSchneidergrenze:\nDie Schneidergrenze liegt bei der Hälfte des Spielziels, sofern keine andere Tischregel gilt. Bei einer Partie auf 2500 Punkte ist sie 1250. Wer beim Bedanken des Gegners darunter liegt, ist im Schneider.\n\nAus dem Schneider weisen:\nDas unterlegene Team kann sich aus dem Schneider retten. Wer nach der Ausmachregel (siehe Begriff \"ausmachregel\") weist, bevor die Gegner den siegbringenden Stich machen, kommt mit diesen Punkten noch über den Schneider. Die Stöck (20 Punkte) dürfen dabei jederzeit vorgewiesen werden, auch wenn die Karten noch nicht gespielt sind. Gilt Stöck-Stich-Wys, zählt der siegbringende Stich der Gegner vor dem Wys. Dann bleibt das unterlegene Team im Schneider. Erreichen die Gegner das Ziel mit den Stöck, schreibt das unterlegene Team weder Wys noch Kartenpunkte an und bleibt ebenfalls im Schneider.\n\nBelohnung und Einsatz:\nWeil der Schneider selten ist, gewinnt das siegreiche Team zwei Striche. Geht es um Geld, zahlt das Team im Schneider den doppelten Einsatz.\n\nVarianten mit Schneider:\nSchieber, Kreuzjass, Bieter (Steiger) und Sidi-Barrani werden grundsätzlich mit Schneider gespielt.",
+    "text": "Im Schneider ist, wer am Schluss nicht einmal die Hälfte des Ziels erreicht hat. Verlieren ist schlimm genug. So verlieren kostet extra.\n\nWird auf 2500 Punkte gespielt, liegt die Grenze bei 1250. Es zählt der Moment, in dem sich der Gegner bedankt (siehe Begriff \"bedanken\"). Eine Runde kann vor dem ersten Spiel eine andere Grenze abmachen.\n\n## Was er kostet\n\nDer Sieger schreibt dafür 2 Striche. Wird um Geld gespielt, zahlt das Team im Schneider den doppelten Einsatz. Üblich ist der Schneider beim Schieber (siehe Begriff \"general_schieber\"), beim Kreuzjass, beim Bieter (siehe Begriff \"variants_strategic_bieder\") und beim Sidi-Barrani (siehe Begriff \"variants_strategic_sidi_barrani\").\n\n## Aus dem Schneider weisen\n\nMan kann sich noch herausweisen. Ein Wys zählt nur im ersten Stich, die Stöck darf man jederzeit weisen. Was davon noch reicht, sagt die Ausmachregel (siehe Begriff \"ausmachregel\").\n\n| Abgemacht ist | Womit der Gegner gewinnt | Was den Verlierern hilft |\n|---|---|---|\n| Stöck, Wys, Stich | mit dem Stich | Stöck und Wys zählen noch |\n| Stöck, Stich, Wys | mit dem Stich | Nur die Stöck zählen noch, der Wys kommt zu spät |\n| das eine oder das andere | mit den Stöck | Nichts mehr |\n\nDie Stöck zählen 20 Punkte. König und Ober dürfen dabei noch in der Hand sein.",
     "metadata": {
       "id": "schneider_meta",
       "category": {
@@ -5917,28 +5837,22 @@
       "difficulty": 2,
       "taxonomy_tier": 3,
       "datePublished": "2025-11-22",
-      "dateModified": "2026-11-23"
+      "dateModified": "2026-12-13",
+      "seoTitle": "Schneider beim Jassen: Grenze, Striche, Rettung | Jass-Wiki",
+      "seoDescription": "Im Schneider ist, wer am Schluss nicht einmal die Hälfte des Ziels hat. Das gibt dem Sieger zwei Striche. Wie man sich noch herausweist."
     },
     "faqs": [
       {
-        "question": "Was bedeutet Schneider beim Jassen?",
-        "answer": "Ein Team erreicht bis Spielende nicht die Hälfte des Ziels, während der Gegner schon gewonnen hat."
-      },
-      {
-        "question": "Was ist die Schneidergrenze?",
-        "answer": "Die Hälfte des Spielziels, bei 2500 Punkten also 1250, sofern keine abweichende Tischregel gilt."
-      },
-      {
-        "question": "Kann man sich aus dem Schneider retten?",
-        "answer": "Ja, indem man rechtzeitig genug weist oder die Stöck vorweist und so die Schneidergrenze noch überschreitet."
+        "question": "Was heisst Schneider beim Jassen?",
+        "answer": "Ein Team hat am Schluss nicht einmal die Hälfte des Ziels erreicht. Bei 2500 Punkten liegt die Grenze bei 1250."
       },
       {
         "question": "Wie viele Striche gibt der Schneider?",
-        "answer": "Das siegreiche Team gewinnt zwei Striche."
+        "answer": "Der Sieger schreibt dafür 2 Striche."
       },
       {
-        "question": "Bei welchen Varianten wird mit Schneider gespielt?",
-        "answer": "Schieber, Kreuzjass, Bieter und Sidi-Barrani."
+        "question": "Kann man sich aus dem Schneider retten?",
+        "answer": "Ja, mit den Stöck oder im ersten Stich mit einem Wys. Ob es reicht, sagt die Ausmachregel."
       }
     ],
     "see_also": [
@@ -5951,7 +5865,7 @@
   },
   "schreiben": {
     "id": "schreiben",
-    "text": "Definition:\nSchreiben bezeichnet das Notieren der erzielten Kartenpunkte nach einem beendeten Spiel.\n\nGrundregeln:\n• Direkt nach einem beendeten Spiel werden die Punkte übersichtlich notiert\n• Der Schreiber darf diese Punkte notieren, bis er an der Reihe ist, eine Karte zum ersten Stich des neuen Spiels zu geben\n\nTafelregeln:\n• Auf der rechten Tafelseite darf jeweils nur eine gültige (arabische) Zahl geschrieben sein\n• Alle Spieler können eine übersichtliche Darstellung der Striche und/oder Zahlen verlangen\n\nSonderregeln und Korrekturen:\n• Bei Jassarten mit nur einem Schreiber (z.B. Coiffeur-Schieber, Pandur, Handjass) gelten spezielle Korrekturregeln\n• Bei Unstimmigkeiten können alle Spieler während dem gesamten Ablauf des folgenden Spiels Korrekturen verlangen\n\nModerne Zählapps:\n• Auf jassguru.ch (siehe Begriff \"jassapps_jassguru\") schreibt die App jede Runde mit\n• Jeder am Tisch sieht den Stand und kann jede Runde einzeln nachschauen",
+    "text": "Die Kreide hat beim Jassen mehr Macht als der Puur. Was auf der Tafel steht, gilt, bis jemand rechtzeitig reklamiert.\n\n## Wann man schreibt\n\nGeschrieben wird gleich nach dem Spiel. Zeit hat der Schreiber, bis er im neuen Spiel seine erste Karte legen muss. Danach ist es zu spät.\n\n## Wann man reklamiert\n\nSchreibt nur einer, etwa beim Coiffeur (siehe Begriff \"variants_family_coiffeur_schieber\"), beim Pandur (siehe Begriff \"variants_strategic_pandur\") oder beim Handjass (siehe Begriff \"variants_strategic_handjass\"), darf jeder während des ganzen nächsten Spiels eine Korrektur (siehe Begriff \"weis_rules_notation_correction\") verlangen.\n\n## Wie die Tafel aussieht\n\nAlle müssen sie lesen können. Jeder darf das verlangen. Wohin die Striche kommen, steht unter «Schreibweise» (siehe Begriff \"weis_rules_notation_basics\"). Was auf die rechte Seite gehört, steht unter «Rechte Tafelseite» (siehe Begriff \"weis_rules_notation_numbers\").\n\nAuf «jassguru.ch» (siehe Begriff \"jassapps_jassguru\") schreibt man mit dem Handy statt mit der Kreide. Jeder am Tisch sieht den Stand.",
     "metadata": {
       "id": "schreiben_meta",
       "category": {
@@ -5974,24 +5888,18 @@
       "difficulty": 2,
       "taxonomy_tier": 3,
       "datePublished": "2025-11-22",
-      "dateModified": "2026-01-08"
+      "dateModified": "2026-12-13",
+      "seoTitle": "Schreiben beim Jassen: Bis wann darf man? | Jass-Wiki",
+      "seoDescription": "Nach jedem Spiel werden die Punkte notiert. Bis wann man schreiben darf, wie lange man reklamieren kann und wer die Tafel sehen darf."
     },
     "faqs": [
       {
-        "question": "Was bedeutet Schreiben beim Jassen?",
-        "answer": "Schreiben bezeichnet das Notieren der erzielten Kartenpunkte nach einem beendeten Spiel."
+        "question": "Bis wann darf man beim Jassen schreiben?",
+        "answer": "Bis man im neuen Spiel seine erste Karte legen muss."
       },
       {
-        "question": "Bis wann darf der Schreiber die Punkte notieren?",
-        "answer": "Der Schreiber darf die Punkte notieren, bis er an der Reihe ist, eine Karte zum ersten Stich des neuen Spiels zu geben."
-      },
-      {
-        "question": "Wie viele Zahlen dürfen auf der rechten Tafelseite stehen?",
-        "answer": "Auf der rechten Tafelseite darf jeweils nur eine gültige (arabische) Zahl geschrieben sein."
-      },
-      {
-        "question": "Können Korrekturen verlangt werden?",
-        "answer": "Ja, bei Unstimmigkeiten können alle Spieler während dem gesamten Ablauf des folgenden Spiels Korrekturen verlangen."
+        "question": "Wie lange darf man eine Korrektur verlangen?",
+        "answer": "Schreibt nur einer, während des ganzen nächsten Spiels."
       }
     ],
     "see_also": [
@@ -6041,7 +5949,7 @@
   },
   "spiel_geben": {
     "id": "spiel_geben",
-    "text": "Definition:\n• Das Spiel geben umfasst die ganze Kartenverteilung: vom Bestimmen des ersten Kartengebers bis zu dem Moment, in dem alle Mitspieler ihre Karten haben\n\nBestimmung des ersten Kartengebers:\n• Die Methode zur Ermittlung des ersten Kartengebers variiert je nach Jassart\n• Detaillierte Erläuterungen finden sich in den Beschreibungen der jeweiligen Jassarten (siehe Kapitel «Jassarten»)\n\nAblauf des Verteilens:\n• Nach sorgfältigem Mischen (siehe Begriff \"mischen\") und Abheben (siehe Begriff \"abheben\") erfolgt die Kartenverteilung\n• Die Karten werden vom Stapel von oben entnommen\n• Der Spieler links vom Kartengeber hebt ab\n• Die Verteilung erfolgt im Gegenuhrzeigersinn, was der Spielrichtung entspricht. Der Kartengeber beginnt beim Spieler rechts von sich, bei Vorhand (siehe Begriff \"expressions_vorhand\")\n• Das ist eine Schweizer Eigenheit. In der übrigen Welt wird meist im Uhrzeigersinn gespielt. Am Tisch heisst die Richtung «immer der Ohrfeige nach»\n• Während der Verteilung müssen die Kartenbilder verdeckt bleiben (siehe Abschnitt «Spielverrat»)\n\nVerteilmethoden nach Kartenanzahl:\n• 12 Karten je Spieler: Entweder 4 × 3 Karten oder 3 × 4 Karten\n• 10 Karten je Spieler: 2 × 5 Karten\n• 9 Karten je Spieler: 3 × 3 Karten\n• 8 Karten je Spieler: 2 × 4 Karten\n• 7 Karten je Spieler: 1 × 4 Karten und 1 × 3 Karten\n\nWechsel des Kartengebers:\n• Nach Beendigung eines Spiels wechselt das Geben zum nächsten Spieler\n• Die Reihenfolge der Kartengeber orientiert sich an der Spielrichtung im Gegenuhrzeigersinn\n• Nach Abschluss einer Partie (siehe Begriff \"expressions_partie\") bestimmen die Verlierer den nächsten Kartengeber\n\nEinspruchsmöglichkeit:\n• Wird nicht in der vorgegebenen Reihenfolge verteilt, kann jeder Spieler Einspruch erheben\n• Dies ist möglich bis zum Ausspiel der eigenen Karte\n• Nach Einspruch verteilt der Spieler, der an der Reihe gewesen wäre, die Karten neu\n• Nach dem Kehren des ersten Stichs ist kein Einspruch mehr möglich\n\nKontrolle bei Stock-Spielen:\n• Bei Jassarten, bei denen die restlichen Karten den Stock bilden, kontrolliert der Kartengeber die Kartenanzahl\n• Es muss überprüft werden, ob sämtliche 36 Karten (oder die entsprechende Anzahl je nach Jassart) vorhanden sind\n• Wird mit zu vielen oder zu wenigen Karten gespielt, bleiben jene Spiele gültig, bei denen der erste Stich bereits gekehrt worden ist",
+    "text": "Zum Geben muss sich niemand freiwillig melden. Nach jedem Spiel ist der Nächste rechts an der Reihe.\n\n## Der Ablauf\n\n1. Der Geber mischt (siehe Begriff \"mischen\").\n2. Der Spieler links von ihm hebt ab (siehe Begriff \"abheben\").\n3. Der Geber gibt von oben, gegen den Uhrzeigersinn, zuerst dem Spieler rechts von sich. Das ist Vorhand (siehe Begriff \"expressions_vorhand\").\n4. Die Karten bleiben dabei verdeckt.\n\n## Wie viele aufs Mal\n\n| Karten je Spieler | Gegeben werden |\n|---|---|\n| 12 | dreimal 4 oder viermal 3 |\n| 10 | zweimal 5 |\n| 9 | dreimal 3 |\n| 8 | zweimal 4 |\n| 7 | einmal 4, einmal 3 |\n\n## Wer beginnt\n\nWer das allererste Spiel gibt, regelt jede Jassart selbst. Nach einer fertigen Partie (siehe Begriff \"expressions_partie\") bestimmen die Verlierer, wer als Nächster gibt. Ein kleiner Trost.\n\n## Wenn der Falsche gibt\n\nWird in der falschen Reihenfolge gegeben, darf jeder Einspruch erheben, bis er seine erste Karte spielt. Dann gibt neu, wer an der Reihe gewesen wäre. Ist der erste Stich gekehrt, bleibt es, wie es ist.\n\n## Wenn Karten übrig bleiben\n\nBilden die restlichen Karten einen Stock (siehe Begriff \"expressions_stapel\"), zählt der Geber nach, ob alle da sind. Merkt man erst später, dass eine Karte fehlt oder zu viel ist, bleiben die Spiele gültig, in denen der erste Stich schon gekehrt war. Mehr dazu steht unter «Fehlende Karte» (siehe Begriff \"fehlende_karte\").",
     "metadata": {
       "id": "spiel_geben_meta",
       "category": {
@@ -6072,46 +5980,22 @@
       "difficulty": 2,
       "taxonomy_tier": 3,
       "datePublished": "2025-11-22",
-      "dateModified": "2026-11-23",
+      "dateModified": "2026-12-13",
       "seoTitle": "Spiel geben beim Jassen: wer gibt und wie | Jass-Wiki",
-      "seoDescription": "Vom ersten Kartengeber bis zur letzten Karte: Geber bestimmen, mischen, abheben, dreimal drei geben, gegen den Uhrzeigersinn. Was gilt und was Brauch ist."
+      "seoDescription": "Mischen, abheben, gegen den Uhrzeigersinn geben: wer beim Jassen gibt, wie viele Karten aufs Mal und bis wann man Einspruch erheben darf."
     },
     "faqs": [
       {
-        "question": "Was bedeutet Spiel geben beim Jassen?",
-        "answer": "Spiel geben umfasst die ganze Kartenverteilung: vom Bestimmen des ersten Kartengebers bis zu dem Moment, in dem alle Mitspieler ihre Karten haben."
+        "question": "Wer gibt beim Jassen?",
+        "answer": "Nach jedem Spiel der nächste Spieler nach rechts. Nach einer fertigen Partie bestimmen die Verlierer, wer gibt."
       },
       {
-        "question": "In welche Richtung werden die Karten verteilt?",
-        "answer": "Die Karten werden im Gegenuhrzeigersinn verteilt, was der Spielrichtung entspricht."
+        "question": "Wie viele Karten gibt man aufs Mal?",
+        "answer": "Bei 9 Karten je Spieler dreimal 3, bei 12 dreimal 4 oder viermal 3."
       },
       {
-        "question": "Wie werden 12 Karten je Spieler verteilt?",
-        "answer": "Bei 12 Karten je Spieler gibt es zwei Möglichkeiten: Entweder 4 × 3 Karten oder 3 × 4 Karten."
-      },
-      {
-        "question": "Wer gibt nach einem beendeten Spiel?",
-        "answer": "Nach Beendigung eines Spiels wechselt das Geben zum nächsten Spieler in der Spielrichtung (Gegenuhrzeigersinn)."
-      },
-      {
-        "question": "Wer bestimmt den nächsten Kartengeber nach einer Partie?",
-        "answer": "Nach Abschluss einer Partie bestimmen die Verlierer den nächsten Kartengeber."
-      },
-      {
-        "question": "Bis wann kann Einspruch gegen die Verteilung erhoben werden?",
-        "answer": "Einspruch kann bis zum Ausspiel der eigenen Karte erhoben werden. Nach dem Kehren des ersten Stichs ist kein Einspruch mehr möglich."
-      },
-      {
-        "question": "Was passiert bei falscher Kartenanzahl bei Stock-Spielen?",
-        "answer": "Wird mit zu vielen oder zu wenigen Karten gespielt, bleiben jene Spiele gültig, bei denen der erste Stich bereits gekehrt worden ist."
-      },
-      {
-        "question": "Wie viele Karten erhält jeder Spieler beim Jassen?",
-        "answer": "Zu viert erhält jeder Spieler 9 Karten, gegeben dreimal drei."
-      },
-      {
-        "question": "Wer hebt beim Jassen ab?",
-        "answer": "Der Spieler links vom Kartengeber."
+        "question": "Was gilt, wenn der Falsche gegeben hat?",
+        "answer": "Jeder darf Einspruch erheben, bis er seine erste Karte spielt. Ist der erste Stich gekehrt, bleibt es dabei."
       }
     ],
     "see_also": [
@@ -6261,7 +6145,7 @@
   },
   "stechwert_verlieren": {
     "id": "stechwert_verlieren",
-    "text": "Definition:\n• Unter bestimmten Voraussetzungen verliert eine Karte den Stechwert, behält aber den Zählwert (siehe Abschnitte «Falscher Spieler spielt aus» (siehe Begriff \"falscher_spieler\"), «Nichtfarben» (siehe Begriff \"nichtfarben\"), «Vorspielen» (siehe Begriff \"vorspielen\"), «Zwei Karten spielen» (siehe Begriff \"zwei_karten_spielen\"))\n• Eine Karte ohne Stechwert kann dem Partner geschmiert werden, falls keine Karte der ausgespielten Farbe mehr vorhanden ist\n\nRegel für Karten ohne Stechwert:\n• Mit einer Karte ohne Stechwert darf ausschliesslich der letzte Stich (siehe Begriff \"general_scoring_rules\") eröffnet werden\n• Die Farbe bestimmt der Spieler rechts vom fehlbaren Spieler: Seine Karte gilt als die ausgespielte Farbe\n• Der Partner des fehlbaren Spielers kann den Stich dennoch mit einer Trumpfkarte oder einer höheren Karte der gültigen Farbe gewinnen\n\nSpezialfall Trumpf-Bauer:\n• Der Trumpf-Bauer (siehe Begriff \"expressions_trumpf_bauer\") verliert den Stechwert, wenn er versehentlich ausgespielt wird, in einer überflüssigen Weismeldung enthalten ist, gleichzeitig mit einer anderen Karte gespielt wird oder weil er nicht gefarbt hat und die Karte darum getauscht wird\n• Nach Verlust des Stechwerts kann der Trumpf-Bauer wie jede andere Karte ohne Stechwert dem Partner geschmiert werden, sofern keine Karte der ausgespielten Farbe mehr vorhanden ist",
+    "text": "Es kann sogar den Puur treffen: Nach manchen Fehlern sticht eine Karte nicht mehr. Ihre Punkte behält sie.\n\n## Wann das passiert\n\nZum Beispiel bei diesen Fehlern:\n\n- «Der Falsche spielt aus» (siehe Begriff \"falscher_spieler\")\n- «Falsche Farbe gespielt» (siehe Begriff \"nichtfarben\")\n- «Zwei Karten aufs Mal» (siehe Begriff \"zwei_karten_spielen\")\n- «Karte aus der Hand gefallen» (siehe Begriff \"karte_faellt_runter\")\n\n## Was man mit ihr noch darf\n\n- **Schmieren** (siehe Begriff \"expressions_schmieren\"): Hat man die ausgespielte Farbe nicht mehr, darf man die Karte dem Partner in den Stich legen.\n- **Den letzten Stich eröffnen:** Ausspielen darf man sie erst zum letzten Stich. Dann bestimmt der Spieler rechts mit seiner Karte die Farbe. Der Partner kann den Stich trotzdem holen, mit Trumpf oder mit einer höheren Karte dieser Farbe.\n\n## Puur ohne Stechwert\n\nAuch der Puur (siehe Begriff \"expressions_trumpf_bauer\") verliert den Stechwert, zum Beispiel so:\n\n- Man spielt ihn aus Versehen aus.\n- Man spielt ihn zusammen mit einer zweiten Karte.\n- Man muss ihn beim Nichtfarben tauschen.\n- Man zeigt ihn in einem unnötigen Wys (siehe Begriff \"expressions_weis\") vor.\n\nSeine 20 Punkte bleiben ihm. Schmieren darf man ihn wie jede andere Karte ohne Stechwert.",
     "metadata": {
       "id": "stechwert_verlieren_meta",
       "category": {
@@ -6290,32 +6174,22 @@
       "difficulty": 2,
       "taxonomy_tier": 3,
       "datePublished": "2025-11-22",
-      "dateModified": "2025-11-22"
+      "dateModified": "2026-12-13",
+      "seoTitle": "Karte ohne Stechwert beim Jassen: was gilt? | Jass-Wiki",
+      "seoDescription": "Nach manchen Fehlern verliert eine Karte den Stechwert. Ihre Punkte behält sie. Was man mit ihr noch darf und was für den Puur gilt."
     },
     "faqs": [
       {
-        "question": "Was bedeutet es, wenn eine Karte den Stechwert verliert?",
-        "answer": "Wenn eine Karte den Stechwert verliert, behält sie weiterhin den Zählwert. Zum Stechen taugt sie dann nicht mehr, dem Partner schmieren darf man sie weiterhin."
+        "question": "Was heisst es, wenn eine Karte den Stechwert verliert?",
+        "answer": "Sie kann keinen Stich mehr machen. Ihre Punkte behält sie."
       },
       {
-        "question": "Wann verliert eine Karte den Stechwert?",
-        "answer": "Eine Karte verliert den Stechwert unter bestimmten Voraussetzungen, wie z.B. bei Falscher Spieler spielt aus, Nichtfarben, Vorspielen oder wenn zwei Karten gleichzeitig gespielt werden."
+        "question": "Darf man mit einer Karte ohne Stechwert ausspielen?",
+        "answer": "Nur zum letzten Stich. Die Farbe bestimmt dann der Spieler rechts mit seiner Karte."
       },
       {
-        "question": "Darf man mit einer Karte ohne Stechwert einen Stich eröffnen?",
-        "answer": "Mit einer Karte ohne Stechwert darf nur der letzte Stich eröffnet werden."
-      },
-      {
-        "question": "Was passiert mit dem Trumpf-Bauer, wenn er den Stechwert verliert?",
-        "answer": "Hat der Trumpf-Bauer den Stechwert verloren, kann er wie jede andere Karte ohne Stechwert dem Partner geschmiert werden, sofern keine Karte der ausgespielten Farbe mehr vorhanden ist."
-      },
-      {
-        "question": "Kann der Partner den Stich noch holen, wenn eine Karte ohne Stechwert ausgespielt wurde?",
-        "answer": "Ja, der Partner kann den Stich trotzdem noch mit einer Trumpfkarte oder einer höheren Karte der gültigen Farbe gewinnen."
-      },
-      {
-        "question": "Wann verliert der Trumpf-Bauer den Stechwert?",
-        "answer": "Der Trumpf-Bauer verliert den Stechwert, wenn er versehentlich ausgespielt wird, in einer überflüssigen Weismeldung enthalten ist, gleichzeitig mit einer anderen Karte gespielt wird oder weil er nicht gefarbt hat und die Karte darum getauscht wird."
+        "question": "Kann auch der Puur den Stechwert verlieren?",
+        "answer": "Ja. Seine 20 Punkte behält er."
       }
     ],
     "see_also": [
@@ -6329,7 +6203,7 @@
   },
   "trumpfansage": {
     "id": "trumpfansage",
-    "text": "Regel:\n• Bei Jassarten mit Trumpfansage gilt die zuerst genannte Ansage (Trumpffarbe, Obenabe (siehe Begriff \"expressions_obenabe\") oder Undenufe (siehe Begriff \"expressions_undenufe\")). Was zuerst gesagt ist, steht\n\nHinweis zur Praxis:\n• Wird ein Versprecher beim Ansagen im selben Atemzug korrigiert, lassen das faire Gegner gelten\n\nFehlende Ansage:\n• Wenn keine Trumpfansage gemacht wurde, zeigt beim Schieber (siehe Begriff \"general_schieber\") die von Vorhand (siehe Begriff \"expressions_vorhand\") ausgespielte erste Karte die Trumpffarbe an\n• Werden Obenabe, Undenufe, Slalom (siehe Begriff \"expressions_slalom\") etc. angesagt, muss das ausdrücklich erwähnt werden\n• Wird ein Ass oder ein Sechser ohne Ansage ausgespielt, ist die betreffende Farbe Trumpf\n\nRechte von Vorhand:\n• Vorhand kann entscheiden, ob sie selber Trumpf ansagen will oder schieben will\n\nRegel für Partner:\n• Solange Vorhand nicht angesagt oder geschoben hat, darf ihr Partner die Karten nicht in die Hand nehmen, um Spielverrat (siehe Begriff \"spielverrat\") zu vermeiden",
+    "text": "Beim Ansagen gilt das erste Wort. Wer «Eichel» sagt und «Schilten» gemeint hat, spielt Eichel. Verbessert er sich im selben Atemzug, lassen faire Gegner das gelten.\n\n## Wenn niemand etwas sagt\n\nAuch das ist eine Ansage. Spielt Vorhand (siehe Begriff \"expressions_vorhand\") beim Schieber (siehe Begriff \"general_schieber\") wortlos aus, ist die Farbe ihrer ersten Karte Trumpf. Das gilt sogar für ein Ass oder einen Sechser. Wer Obenabe (siehe Begriff \"expressions_obenabe\"), Undenufe (siehe Begriff \"expressions_undenufe\") oder Slalom (siehe Begriff \"expressions_slalom\") spielen will, muss es also sagen. Gedacht genügt nicht.\n\n## Der Partner wartet\n\nSolange Vorhand weder angesagt noch geschoben hat, lässt ihr Partner seine Karten auf dem Tisch liegen. Wer sein Blatt noch nicht kennt, kann auch nichts verraten (siehe Begriff \"spielverrat\").",
     "metadata": {
       "id": "trumpfansage_meta",
       "category": {
@@ -6357,32 +6231,22 @@
       "difficulty": 2,
       "taxonomy_tier": 3,
       "datePublished": "2025-11-22",
-      "dateModified": "2025-11-22"
+      "dateModified": "2026-12-13",
+      "seoTitle": "Trumpf ansagen: Versprecher, vergessene Ansage | Jass-Wiki",
+      "seoDescription": "Beim Ansagen gilt, was zuerst gesagt ist. Wer beim Schieber gar nichts sagt, bestimmt mit der ersten Karte trotzdem den Trumpf."
     },
     "faqs": [
       {
-        "question": "Ist eine Trumpfansage korrigierbar?",
-        "answer": "Nein. Es gilt die zuerst genannte Ansage: Trumpffarbe, Obenabe oder Undenufe. Was zuerst gesagt ist, steht."
+        "question": "Kann man eine Ansage beim Jassen korrigieren?",
+        "answer": "Es gilt, was zuerst gesagt ist. Einen Versprecher, den man im selben Atemzug verbessert, lassen faire Gegner gelten."
       },
       {
-        "question": "Was passiert bei einem Versprecher beim Ansagen?",
-        "answer": "Wird ein Versprecher beim Ansagen im selben Atemzug korrigiert, lassen das faire Gegner gelten."
+        "question": "Was gilt, wenn man beim Schieber die Ansage vergisst?",
+        "answer": "Die Farbe der ersten ausgespielten Karte ist Trumpf, auch bei einem Ass oder einem Sechser."
       },
       {
-        "question": "Was passiert, wenn keine Trumpfansage gemacht wurde?",
-        "answer": "Beim Schieber zeigt die von Vorhand ausgespielte erste Karte die Trumpffarbe an."
-      },
-      {
-        "question": "Müssen Obenabe, Undenufe oder Slalom angesagt werden?",
-        "answer": "Ja, Obenabe, Undenufe, Slalom etc. müssen ausdrücklich angesagt werden. Wird ein Ass oder Sechser ohne Ansage ausgespielt, ist die betreffende Farbe Trumpf."
-      },
-      {
-        "question": "Was darf Vorhand entscheiden?",
-        "answer": "Vorhand kann entscheiden, ob sie selber Trumpf ansagen will oder schieben will."
-      },
-      {
-        "question": "Darf der Partner die Karten vor der Ansage in die Hand nehmen?",
-        "answer": "Nein, solange Vorhand nicht angesagt oder geschoben hat, darf ihr Partner die Karten nicht in die Hand nehmen, um Spielverrat zu vermeiden."
+        "question": "Wann darf der Partner seine Karten aufnehmen?",
+        "answer": "Sobald Vorhand angesagt oder geschoben hat."
       }
     ],
     "see_also": [
@@ -6396,7 +6260,7 @@
   },
   "untertrumpfen": {
     "id": "untertrumpfen",
-    "text": "Definition:\nUntertrumpfen bedeutet, einen tieferen Trumpf zu spielen als den höheren, der schon liegt.\n\nRegel:\nBei Jassarten, bei denen möglichst viele Punkte zu machen sind, darf untertrumpfen, wer nur noch Trumpfkarten hat.\nBeispiele: Schieber, Kreuzjass, Handjass, Zuger, Bieter.\n\nRegel bei Hindersi-Spielen:\nBei den Hindersi-Spielen, bei denen möglichst wenige Punkte zu machen sind, darf auch untertrumpfen, wer die ausgespielte Farbe nicht bedienen kann.\nBeispiele: Differenzler, Misère, Hindersi-Jass, Molotow, Mittlere.",
+    "text": "Eine Farbe ist ausgespielt, jemand hat schon getrumpft und man legt selbst einen tieferen Trumpf dazu. Das heisst Untertrumpfen. Beim Schieber darf das nur, wer nichts als Trumpf in der Hand hat.\n\n| Jassart | Wann man untertrumpfen darf |\n|---|---|\n| Schieber, Kreuzjass, Handjass, Zuger, Bieter | Wenn man nur noch Trumpf in der Hand hat |\n| Differenzler, Misère, Hindersi, Molotow, Mittlere | Auch dann, wenn man die ausgespielte Farbe nicht hat |\n\nIn der zweiten Gruppe will man möglichst wenig Punkte oder genau die angesagten. Dort gehört das Loswerden zum Spiel.\n\nIst Trumpf ausgespielt, gibt es kein Untertrumpfen. Dann muss man Trumpf angeben (siehe Begriff \"nichtfarben\"), ob hoch oder tief. Einzig der Puur darf in der Hand bleiben.",
     "metadata": {
       "id": "untertrumpfen_meta",
       "category": {
@@ -6420,20 +6284,22 @@
       "difficulty": 2,
       "taxonomy_tier": 3,
       "datePublished": "2025-11-22",
-      "dateModified": "2026-06-28"
+      "dateModified": "2026-12-13",
+      "seoTitle": "Untertrumpfen beim Jassen: Wann darf man es? | Jass-Wiki",
+      "seoDescription": "Untertrumpfen heisst: einen tieferen Trumpf spielen, als schon liegt. Beim Schieber darf das nur, wer nichts als Trumpf hat."
     },
     "faqs": [
       {
         "question": "Was bedeutet Untertrumpfen beim Jassen?",
-        "answer": "Untertrumpfen heisst, einen niedrigeren Trumpf zu spielen als ein bereits gespielter höherer Trumpf."
+        "answer": "Jemand hat schon getrumpft und man legt selbst einen tieferen Trumpf dazu."
       },
       {
-        "question": "Wann darf man untertrumpfen?",
-        "answer": "Bei Vorwärts-Spielen (z.B. Schieber) nur, wenn man nur noch Trümpfe hat. Bei Hindersi-Spielen (z.B. Differenzler, Misère) auch dann, wenn man die ausgespielte Farbe nicht bedienen kann."
+        "question": "Darf man beim Schieber untertrumpfen?",
+        "answer": "Nur wer nichts als Trumpf in der Hand hat."
       },
       {
-        "question": "Bei welchen Jassarten ist Untertrumpfen erlaubt?",
-        "answer": "Besonders bei den Hindersi-Spielen wie Differenzler, Misère, Hindersi-Jass, Molotow und Mittlere, bei denen möglichst wenige Punkte zu machen sind."
+        "question": "Darf man beim Differenzler untertrumpfen?",
+        "answer": "Ja, sobald man die ausgespielte Farbe nicht hat."
       }
     ],
     "see_also": [
@@ -9422,7 +9288,7 @@
   },
   "weis_rules_notation_basics": {
     "id": "weis_rules_notation_basics",
-    "text": "Grundregel:\nDas erzielte Resultat eines Spieles (Kartenpunkte) wird nach Beendigung sofort notiert. Schreiben (siehe Begriff \"schreiben\") ist erlaubt bis zum ersten Stich des neuen Spieles. Der Schreiber muss die Punkte jederzeit übersichtlich notieren.\n\nSchreibweise auf der Tafelseite:\n• Striche für 100 Punkte: Oben von links nach rechts\n• Striche für 50 Punkte: Mitte der Tafelseite\n• Striche für 20 Punkte: Unten von links nach rechts\n\nVorteile von Apps:\nEine Jass-App rechnet mit, zeigt beiden Teams (siehe Begriff \"expressions_team\") den Stand und erspart das Nachzählen. So bleibt mehr Zeit zum Jassen.",
+    "text": "Auf der Jasstafel ist nicht jeder Strich gleich viel wert. Es kommt darauf an, wo er steht.\n\n| Wo auf der Tafel | Ein Strich zählt |\n|---|---|\n| Oben | 100 Punkte |\n| In der Mitte | 50 Punkte |\n| Unten | 20 Punkte |\n\nOben und unten schreibt man von links nach rechts. Was sich mit Strichen nicht schreiben lässt, kommt als Zahl auf die rechte Seite (siehe Begriff \"weis_rules_notation_numbers\").\n\n## Ein Beispiel\n\nEin Team hat 97 Punkte gemacht. Das sind ein Strich in der Mitte für 50, zwei Striche unten für 40 und rechts die Zahl 7.\n\nGeschrieben (siehe Begriff \"schreiben\") wird gleich nach dem Spiel. Alle müssen es lesen können.",
     "metadata": {
       "id": "weis_rules_notation_basics_meta",
       "category": {
@@ -9448,26 +9314,18 @@
       "difficulty": 1,
       "taxonomy_tier": 2,
       "datePublished": "2025-11-22",
-      "dateModified": "2026-08-18",
-      "seoTitle": "Punkte schreiben beim Jassen: Regeln fürs Notieren | Jass-Wiki",
-      "seoDescription": "Wann und wie die Punkte auf die Tafel kommen: sofort nach dem Spiel, Korrektur bis zum ersten Stich des nächsten. Die Regeln fürs Schreiben."
+      "dateModified": "2026-12-13",
+      "seoTitle": "Punkte schreiben beim Jassen: Striche auf der Tafel | Jass-Wiki",
+      "seoDescription": "Oben zählt ein Strich 100 Punkte, in der Mitte 50, unten 20. So schreibt man beim Schieber auf die Jasstafel, mit Beispiel."
     },
     "faqs": [
       {
         "question": "Wie schreibt man die Punkte auf die Jasstafel?",
-        "answer": "Das erzielte Resultat eines Spieles (Kartenpunkte) wird nach Beendigung sofort notiert. Schreiben (siehe Begriff \"schreiben\") ist erlaubt bis zum ersten Stich des neuen Spieles."
+        "answer": "Mit Strichen: oben 100 Punkte, in der Mitte 50, unten 20. Der Rest kommt als Zahl auf die rechte Seite."
       },
       {
-        "question": "Wann müssen die Punkte notiert werden?",
-        "answer": "Das erzielte Resultat wird nach Beendigung sofort notiert. Schreiben ist erlaubt bis zum ersten Stich des neuen Spieles."
-      },
-      {
-        "question": "Wie werden Punkte auf der Tafel notiert?",
-        "answer": "Striche für 100 Punkte oben von links nach rechts, für 50 Punkte in der Mitte, für 20 Punkte unten von links nach rechts."
-      },
-      {
-        "question": "Was sind die Vorteile von Jass-Apps?",
-        "answer": "Apps sind schneller und präziser, rechnen automatisch für beide Teams, vermeiden Fehler und lassen mehr Zeit zum Jassen."
+        "question": "Wie schreibt man 97 Punkte?",
+        "answer": "Ein Strich in der Mitte, zwei unten und rechts die Zahl 7."
       }
     ],
     "see_also": [
@@ -9484,7 +9342,7 @@
   },
   "weis_rules_notation_correction": {
     "id": "weis_rules_notation_correction",
-    "text": "Regel bei nur einem Schreiber:\nSchreibt nur einer, gilt eine besondere Regel.\n\nKorrekturmöglichkeiten:\n• Wer meint, es sei etwas falsch angeschrieben, sagt es\n• Korrekturwünsche sind möglich bei vermuteten Fehlern\n• Das geht das ganze nächste Spiel lang\n\nRecht auf übersichtliche Darstellung:\n• Jeder darf jederzeit verlangen, dass die Tafel übersichtlich geführt wird\n• Alle Punkte von Anfang an müssen darauf ablesbar sein",
+    "text": "Schreibt beim Jassen nur einer, schauen ihm die anderen besser auf die Finger. Einen Fehler können sie während des ganzen nächsten Spiels korrigieren lassen.\n\n- **Wer:** Jeder, der einen Fehler vermutet, darf eine Korrektur verlangen.\n- **Wie lange:** Während des ganzen nächsten Spiels. Danach bleibt stehen, was steht.\n- **Die Tafel:** Alle Punkte von Anfang an müssen darauf ablesbar sein. Auch das darf jeder jederzeit verlangen.\n\nSchreiben beide Teams, gilt die Regel für die rechte Tafelseite (siehe Begriff \"weis_rules_notation_numbers\").",
     "metadata": {
       "id": "weis_rules_notation_correction_meta",
       "category": {
@@ -9510,24 +9368,14 @@
       "difficulty": 1,
       "taxonomy_tier": 2,
       "datePublished": "2025-11-22",
-      "dateModified": "2026-02-02"
+      "dateModified": "2026-12-13",
+      "seoTitle": "Falsch geschrieben beim Jassen: wie lange korrigieren? | Jass-Wiki",
+      "seoDescription": "Schreibt beim Jassen nur einer, darf jeder während des ganzen nächsten Spiels eine Korrektur verlangen. Was sonst noch gilt."
     },
     "faqs": [
       {
-        "question": "Wie lange kann man einen Eintrag auf der Tafel korrigieren?",
-        "answer": "Alle Mitspieler können während des ganzen nächsten Spiels einen Korrekturwunsch äussern, wenn sie einen Fehler vermuten. Die Gegner dürfen jederzeit eine übersichtliche Darstellung aller bisherigen Einträge verlangen."
-      },
-      {
-        "question": "Wann kann man Korrekturen verlangen?",
-        "answer": "Alle Teilnehmer können im Verlauf des nächsten Spiels Korrekturwünsche äussern, wenn nur eine Person die Resultate einträgt."
-      },
-      {
-        "question": "Wie lange gilt die Korrekturmöglichkeit?",
-        "answer": "Die Möglichkeit besteht während der kompletten Dauer der folgenden Runde."
-      },
-      {
-        "question": "Kann man eine übersichtliche Darstellung verlangen?",
-        "answer": "Ja, Gegenspieler können jederzeit eine klar strukturierte Darstellung aller bisherigen Notierungen verlangen."
+        "question": "Wie lange kann man beim Jassen einen Schreibfehler korrigieren?",
+        "answer": "Schreibt nur einer, während des ganzen nächsten Spiels."
       }
     ],
     "synonyms": [
@@ -9543,7 +9391,7 @@
   },
   "weis_rules_notation_numbers": {
     "id": "weis_rules_notation_numbers",
-    "text": "Grundregel:\nDie rechte Seite der Jass-Tafel (siehe Begriff \"expressions_braettli\") ist ausschliesslich für eine einzige Zahl reserviert. Die Zahl kann positiv oder negativ sein (z.B. 8 oder -12).\n\nNach Eintragung durch beide Schreiber (siehe Begriff \"schreiben\"):\n• Änderungen sind nur noch bei eindeutigen Beweisen möglich\n• So bleibt der Stand, wie ihn beide eingetragen haben\n• So steht am Schluss für beide dasselbe da\n\nVorteile von Apps:\n• Rechen- und Schreibfehler sind ausgeschlossen (höchstens Tippfehler möglich)\n• Die App rechnet und schreibt\n• Resultate für jeden Umgang werden digital erfasst\n• Resultate können jederzeit überprüft werden\n• Bei Bedarf können Resultate korrigiert werden",
+    "text": "Rechts auf der Jasstafel hat genau eine Zahl Platz. Ändert sie sich, wird die alte weggewischt. Stünden zwei da, gäbe es auch zwei Meinungen.\n\nDie Zahl ist der Rest, der sich mit Strichen (siehe Begriff \"weis_rules_notation_basics\") nicht schreiben lässt. Sie darf positiv oder negativ sein, zum Beispiel 8 oder -12.\n\nHaben beide Schreiber die Zahl eingetragen, gilt sie. Ändern darf man sie danach nur noch, wenn der Fehler eindeutig bewiesen ist.",
     "metadata": {
       "id": "weis_rules_notation_numbers_meta",
       "category": {
@@ -9569,24 +9417,18 @@
       "difficulty": 1,
       "taxonomy_tier": 2,
       "datePublished": "2025-11-22",
-      "dateModified": "2026-02-02"
+      "dateModified": "2026-12-13",
+      "seoTitle": "Rechte Tafelseite beim Jassen: Platz für eine Zahl | Jass-Wiki",
+      "seoDescription": "Auf der rechten Seite der Jasstafel steht immer nur eine Zahl. Sie darf auch negativ sein. Wann man sie noch ändern kann."
     },
     "faqs": [
       {
-        "question": "Wie funktioniert Rechte Tafelseite beim Jassen?",
-        "answer": "Die rechte Seite der Jass-Tafel (siehe Begriff \"expressions_braettli\") ist ausschliesslich für eine einzige Zahl reserviert. Die Zahl kann positiv oder negativ sein (z.B. 8 oder -12)."
+        "question": "Was steht rechts auf der Jasstafel?",
+        "answer": "Eine einzige Zahl: der Rest, der sich mit Strichen nicht schreiben lässt. Sie darf auch negativ sein."
       },
       {
-        "question": "Wofür ist die rechte Seite der Tafel?",
-        "answer": "Die rechte Seite der Jass-Tafel ist ausschliesslich für eine einzige Zahl (positiv oder negativ) reserviert."
-      },
-      {
-        "question": "Kann man Zahlen nach Eintragung ändern?",
-        "answer": "Änderungen sind nach Eintragung durch beide Schreiber nur noch bei eindeutigen Beweisen möglich, um Manipulationen zu verhindern."
-      },
-      {
-        "question": "Was sind die Vorteile von Apps beim Schreiben?",
-        "answer": "Apps schliessen Rechen- und Schreibfehler aus, erfassen Resultate digital und ermöglichen jederzeit Überprüfung und Korrektur."
+        "question": "Kann man die Zahl nachträglich ändern?",
+        "answer": "Haben beide Schreiber sie eingetragen, nur noch mit einem eindeutigen Beweis."
       }
     ],
     "see_also": [
@@ -9726,7 +9568,7 @@
   },
   "zaehlweise_striche": {
     "id": "zaehlweise_striche",
-    "text": "Definition:\n• Im Verlauf einer Partie oder bei entsprechenden Turnierformaten gewinnen die Teams bei bestimmten Ereignissen Striche (siehe Begriff \"expressions_striche\")\n• Gezählt wird nach Strichen statt nach Punkten: Es gewinnt, wer über die Partie oder das Turnier am meisten Striche sammelt\n\nZählweise:\n• Berg gibt 1 Strich\n• Sieg gibt 2 Striche\n• Matsch gibt 1 Strich\n• Schneider (siehe Begriff \"schneider\") gibt 2 Striche\n• Kontermatsch (siehe Begriff \"kontermatsch\") gibt 2 Striche\n\nBemerkung:\n• Alte Jassregeln zählen für Schneider und Kontermatsch 1 Strich\n• Schneider und Kontermatsch sind selten. Darum geben sie nach dem JassWiki-Regelwerk je 2 Striche",
+    "text": "Beim Schieber (siehe Begriff \"general_schieber\") kann man eine Partie verlieren und trotzdem mit Strichen nach Hause gehen. Es gibt sie nämlich auch unterwegs.\n\n| Wofür | Striche |\n|---|---|\n| Sieg | 2 |\n| Berg (siehe Begriff \"bergpreis\") | 1 |\n| Matsch (siehe Begriff \"expressions_matsch\") | 1 |\n| Schneider (siehe Begriff \"schneider\") | 2 |\n| Kontermatsch (siehe Begriff \"kontermatsch\") | 2 |\n\nAm Schluss zählt man alle Striche zusammen. Ein Beispiel: Team A holt den Berg und gewinnt die Partie, das sind 3 Striche. Team B hat unterwegs zwei Matsche gemacht, das sind 2. Team A liegt einen Strich vorn.\n\n## Warum Schneider und Kontermatsch 2 geben\n\nÄltere Regeln geben für beide nur 1 Strich. Der Jassverband Schweiz gibt 2, weil beides selten gelingt. Wer es anders halten will, macht es vor dem ersten Spiel ab.",
     "metadata": {
       "id": "zaehlweise_striche_meta",
       "category": {
@@ -9755,20 +9597,18 @@
       "difficulty": 2,
       "taxonomy_tier": 3,
       "datePublished": "2025-11-22",
-      "dateModified": "2025-11-22"
+      "dateModified": "2026-12-13",
+      "seoTitle": "Striche zählen beim Schieber: Sieg 2, Berg 1 | Jass-Wiki",
+      "seoDescription": "Wofür es beim Schieber Striche gibt: Sieg 2, Berg 1, Matsch 1, Schneider 2, Kontermatsch 2. Mit Rechenbeispiel."
     },
     "faqs": [
       {
-        "question": "Wie funktioniert die Zählweise mit Strichen?",
-        "answer": "Im Verlauf einer Partie oder bei Turnierformaten gewinnen die Teams bei bestimmten Ereignissen Striche. Beim Strichformat gewinnt, wer am meisten Striche sammelt."
-      },
-      {
-        "question": "Wie viele Striche gibt es für verschiedene Ereignisse?",
-        "answer": "Berg gibt 1 Strich, Sieg gibt 2 Striche, Matsch gibt 1 Strich, Schneider gibt 2 Striche, Kontermatsch gibt 2 Striche."
+        "question": "Wofür gibt es beim Schieber Striche?",
+        "answer": "Für den Sieg 2, für den Berg 1, für einen Matsch 1, für Schneider und Kontermatsch je 2."
       },
       {
         "question": "Warum geben Schneider und Kontermatsch 2 Striche?",
-        "answer": "Schneider und Kontermatsch sind selten. Darum geben sie nach dem JassWiki-Regelwerk je 2 Striche, ältere Jassregeln zählen 1."
+        "answer": "Weil beides selten gelingt. Ältere Regeln geben dafür nur 1 Strich."
       }
     ],
     "see_also": [
@@ -10284,7 +10124,7 @@
   },
   "color_eichel": {
     "id": "color_eichel",
-    "text": "Der Eichel-Under trägt in jeder Hand einen Eichelzweig, als müsste er beweisen, zu wem er gehört. Eichel ist eine der vier Farben des Deutschschweizer Blatts.\n\n[[karten: eichel-6, eichel-7, eichel-8, eichel-9, eichel-banner, eichel-under, eichel-ober, eichel-koenig, eichel-ass | Die neun Eichel-Karten, rechts die höchste. So gilt es, wenn Eichel nicht Trumpf ist | Eichel]]\n\n**Als Trumpf:** Der Under wird zum Puur (siehe Begriff \"expressions_trumpf_bauer\") und zählt 20 Punkte, der Neuner wird zum Nell (siehe Begriff \"expressions_nell\") und zählt 14.\n\n**Im französischen Blatt** heisst dieselbe Farbe Ecke (siehe Begriff \"color_ecke\"), ihr Zeichen ist ♦.\n\n**Im Coiffeur** (siehe Begriff \"variants_family_coiffeur_schieber\") ist Eichel nach Dani Müller die bescheidenste Variante: Sie zählt einfach.",
+    "text": "Der Eichel-Under trägt in jeder Hand einen Eichelzweig, als müsste er beweisen, zu wem er gehört. Eichel ist eine der vier Farben des Deutschschweizer Blatts.\n\n[[karten: eichel-6, eichel-7, eichel-8, eichel-9, eichel-banner, eichel-under, eichel-ober, eichel-koenig, eichel-ass | Die neun Eichel-Karten, rechts die höchste. So gilt es, wenn Eichel nicht Trumpf ist | Eichel]]\n\n**Als Trumpf:** Der Under wird zum Puur (siehe Begriff \"expressions_trumpf_bauer\") und zählt 20 Punkte, der Neuner wird zum Nell (siehe Begriff \"expressions_nell\") und zählt 14.\n\n**Im französischen Blatt** heisst dieselbe Farbe [Ecke](/begriffe/kartenbezeichnungen/ecke/), ihr Zeichen ist ♦.\n\n**Im Coiffeur** (siehe Begriff \"variants_family_coiffeur_schieber\") ist Eichel nach Dani Müller die bescheidenste Variante: Sie zählt einfach.",
     "faqs": [
       {
         "question": "Welche Farbe ist Eichel im französischen Blatt?",
@@ -10330,7 +10170,7 @@
   },
   "color_rosen": {
     "id": "color_rosen",
-    "text": "Die Rose auf den Jasskarten ist gelb mit roter Mitte. Sie ist das Zeichen für Rosen, eine der vier Farben des Deutschschweizer Blatts. Der Rosen-Under hält eine in der Hand und raucht dazu Pfeife.\n\n[[karten: rosen-6, rosen-7, rosen-8, rosen-9, rosen-banner, rosen-under, rosen-ober, rosen-koenig, rosen-ass | Die neun Rosen-Karten, rechts die höchste. So gilt es, wenn Rosen nicht Trumpf ist | Rosen]]\n\n**Als Trumpf:** Der Under wird zum Puur (siehe Begriff \"expressions_trumpf_bauer\") und zählt 20 Punkte, der Neuner wird zum Nell (siehe Begriff \"expressions_nell\") und zählt 14.\n\n**Im französischen Blatt** heisst dieselbe Farbe Herz (siehe Begriff \"color_herz\"), ihr Zeichen ist ♥.\n\n**Im Coiffeur** (siehe Begriff \"variants_family_coiffeur_schieber\") zählt Rosen zweifach.",
+    "text": "Die Rose auf den Jasskarten ist gelb mit roter Mitte. Sie ist das Zeichen für Rosen, eine der vier Farben des Deutschschweizer Blatts. Der Rosen-Under hält eine in der Hand und raucht dazu Pfeife.\n\n[[karten: rosen-6, rosen-7, rosen-8, rosen-9, rosen-banner, rosen-under, rosen-ober, rosen-koenig, rosen-ass | Die neun Rosen-Karten, rechts die höchste. So gilt es, wenn Rosen nicht Trumpf ist | Rosen]]\n\n**Als Trumpf:** Der Under wird zum Puur (siehe Begriff \"expressions_trumpf_bauer\") und zählt 20 Punkte, der Neuner wird zum Nell (siehe Begriff \"expressions_nell\") und zählt 14.\n\n**Im französischen Blatt** heisst dieselbe Farbe [Herz](/begriffe/kartenbezeichnungen/herz/), ihr Zeichen ist ♥.\n\n**Im Coiffeur** (siehe Begriff \"variants_family_coiffeur_schieber\") zählt Rosen zweifach.",
     "faqs": [
       {
         "question": "Welche Farbe ist Rosen im französischen Blatt?",
@@ -10376,7 +10216,7 @@
   },
   "color_schellen": {
     "id": "color_schellen",
-    "text": "Schellen sind kleine Glöckchen, wie sie am Kragen eines Narren hängen. So heisst auch eine der vier Farben des Deutschschweizer Blatts. Den Narren dazu gibt es ebenfalls: Es ist der Schellen-Under. Wird Schellen Trumpf, ist der Narr die höchste Karte im Spiel.\n\n[[karten: schellen-6, schellen-7, schellen-8, schellen-9, schellen-banner, schellen-under, schellen-ober, schellen-koenig, schellen-ass | Die neun Schellen-Karten, rechts die höchste. So gilt es, wenn Schellen nicht Trumpf ist | Schellen]]\n\n**Als Trumpf:** Der Under wird zum Puur (siehe Begriff \"expressions_trumpf_bauer\") und zählt 20 Punkte, der Neuner wird zum Nell (siehe Begriff \"expressions_nell\") und zählt 14.\n\n**Im französischen Blatt** heisst dieselbe Farbe Kreuz (siehe Begriff \"color_kreuz\"), ihr Zeichen ist ♣.\n\n**Im Schellenjass** (siehe Begriff \"variants_strategic_schellenjass\") will sie niemand haben. Dort verliert, wer am meisten Schellen in seinen Stichen hat. Alle neun auf einmal sind dagegen wieder ein Volltreffer.",
+    "text": "Schellen sind kleine Glöckchen, wie sie am Kragen eines Narren hängen. So heisst auch eine der vier Farben des Deutschschweizer Blatts. Den Narren dazu gibt es ebenfalls: Es ist der Schellen-Under. Wird Schellen Trumpf, ist der Narr die höchste Karte im Spiel.\n\n[[karten: schellen-6, schellen-7, schellen-8, schellen-9, schellen-banner, schellen-under, schellen-ober, schellen-koenig, schellen-ass | Die neun Schellen-Karten, rechts die höchste. So gilt es, wenn Schellen nicht Trumpf ist | Schellen]]\n\n**Als Trumpf:** Der Under wird zum Puur (siehe Begriff \"expressions_trumpf_bauer\") und zählt 20 Punkte, der Neuner wird zum Nell (siehe Begriff \"expressions_nell\") und zählt 14.\n\n**Im französischen Blatt** heisst dieselbe Farbe [Kreuz](/begriffe/kartenbezeichnungen/kreuz/), ihr Zeichen ist ♣.\n\n**Im Schellenjass** (siehe Begriff \"variants_strategic_schellenjass\") will sie niemand haben. Dort verliert, wer am meisten Schellen in seinen Stichen hat. Alle neun auf einmal sind dagegen wieder ein Volltreffer.",
     "faqs": [
       {
         "question": "Welche Farbe ist Schellen im französischen Blatt?",
@@ -10422,7 +10262,7 @@
   },
   "color_schilten": {
     "id": "color_schilten",
-    "text": "Schilten ist die Farbe mit dem Schild, eine von vieren im Deutschschweizer Blatt. Der Schilten-Under hält einen Brief in der Hand. Was darin steht, hat in all den Jahren noch niemand erfahren.\n\n[[karten: schilten-6, schilten-7, schilten-8, schilten-9, schilten-banner, schilten-under, schilten-ober, schilten-koenig, schilten-ass | Die neun Schilten-Karten, rechts die höchste. So gilt es, wenn Schilten nicht Trumpf ist | Schilten]]\n\n**Als Trumpf:** Der Under wird zum Puur (siehe Begriff \"expressions_trumpf_bauer\") und zählt 20 Punkte, der Neuner wird zum Nell (siehe Begriff \"expressions_nell\") und zählt 14.\n\n**Im französischen Blatt** heisst dieselbe Farbe Schaufel (siehe Begriff \"color_schaufel\"), ihr Zeichen ist ♠.\n\n**Im Coiffeur** (siehe Begriff \"variants_family_coiffeur_schieber\") zählt Schilten nach Dani Müller vierfach, mehr als jede andere Farbe. Nach Göpf Egg zählt sie dreifach, dort sind die Schellen vierfach.",
+    "text": "Schilten ist die Farbe mit dem Schild, eine von vieren im Deutschschweizer Blatt. Der Schilten-Under hält einen Brief in der Hand. Was darin steht, hat in all den Jahren noch niemand erfahren.\n\n[[karten: schilten-6, schilten-7, schilten-8, schilten-9, schilten-banner, schilten-under, schilten-ober, schilten-koenig, schilten-ass | Die neun Schilten-Karten, rechts die höchste. So gilt es, wenn Schilten nicht Trumpf ist | Schilten]]\n\n**Als Trumpf:** Der Under wird zum Puur (siehe Begriff \"expressions_trumpf_bauer\") und zählt 20 Punkte, der Neuner wird zum Nell (siehe Begriff \"expressions_nell\") und zählt 14.\n\n**Im französischen Blatt** heisst dieselbe Farbe [Schaufel](/begriffe/kartenbezeichnungen/schaufel/), ihr Zeichen ist ♠.\n\n**Im Coiffeur** (siehe Begriff \"variants_family_coiffeur_schieber\") zählt Schilten nach Dani Müller vierfach, mehr als jede andere Farbe. Nach Göpf Egg zählt sie dreifach, dort sind die Schellen vierfach.",
     "faqs": [
       {
         "question": "Welche Farbe ist Schilten im französischen Blatt?",
@@ -10468,7 +10308,7 @@
   },
   "color_kreuz": {
     "id": "color_kreuz",
-    "text": "Die Deutschschweizer sehen im schwarzen ♣ ein Kreuz, die Romands ein Kleeblatt: Auf Französisch heisst die Farbe Trèfle, also Klee. Sie ist eine der vier Farben des französischen Blatts.\n\nIm Deutschschweizer Blatt heisst dieselbe Farbe Schellen (siehe Begriff \"color_schellen\").\n\n**Als Trumpf:** Der Kreuz-Bube wird zum Puur (siehe Begriff \"expressions_trumpf_bauer\") und zählt 20 Punkte, die Kreuz-Neun wird zum Nell (siehe Begriff \"expressions_nell\") und zählt 14.\n\n**Beim Ramset** (siehe Begriff \"variants_multi_player_ramset\") hat der Kreuz-Siebner seinen grossen Auftritt. Er heisst Belli (siehe Begriff \"expressions_belli\") und wird nur vom Trumpf-Ass gestochen.",
+    "text": "Die Deutschschweizer sehen im schwarzen ♣ ein Kreuz, die Romands ein Kleeblatt: Auf Französisch heisst die Farbe Trèfle, also Klee. Sie ist eine der vier Farben des französischen Blatts.\n\nIm Deutschschweizer Blatt heisst dieselbe Farbe [Schellen](/begriffe/kartenbezeichnungen/schellen/).\n\n**Als Trumpf:** Der Kreuz-Bube wird zum Puur (siehe Begriff \"expressions_trumpf_bauer\") und zählt 20 Punkte, die Kreuz-Neun wird zum Nell (siehe Begriff \"expressions_nell\") und zählt 14.\n\n**Beim Ramset** (siehe Begriff \"variants_multi_player_ramset\") hat der Kreuz-Siebner seinen grossen Auftritt. Er heisst Belli (siehe Begriff \"expressions_belli\") und wird nur vom Trumpf-Ass gestochen.",
     "faqs": [
       {
         "question": "Wie heisst Kreuz im Deutschschweizer Blatt?",
@@ -10513,7 +10353,7 @@
   },
   "color_herz": {
     "id": "color_herz",
-    "text": "Herz ist die Farbe mit dem ♥ im französischen Blatt, auf Französisch Cœur. Im Deutschschweizer Blatt heisst sie Rosen (siehe Begriff \"color_rosen\").\n\n**Als Trumpf:** Der Herz-Bube wird zum Puur (siehe Begriff \"expressions_trumpf_bauer\") und zählt 20 Punkte, die Herz-Neun wird zum Nell (siehe Begriff \"expressions_nell\") und zählt 14.\n\n**Beim Herzjass** ist es mit der Liebe vorbei. So heisst der Schellenjass (siehe Begriff \"variants_strategic_schellenjass\") mit französischen Karten: Verloren hat, wer am meisten Herz in seinen Stichen hat.",
+    "text": "Herz ist die Farbe mit dem ♥ im französischen Blatt, auf Französisch Cœur. Im Deutschschweizer Blatt heisst dieselbe Farbe [Rosen](/begriffe/kartenbezeichnungen/rosen/).\n\n**Als Trumpf:** Der Herz-Bube wird zum Puur (siehe Begriff \"expressions_trumpf_bauer\") und zählt 20 Punkte, die Herz-Neun wird zum Nell (siehe Begriff \"expressions_nell\") und zählt 14.\n\n**Beim Herzjass** ist es mit der Liebe vorbei. So heisst der Schellenjass (siehe Begriff \"variants_strategic_schellenjass\") mit französischen Karten: Verloren hat, wer am meisten Herz in seinen Stichen hat.",
     "faqs": [
       {
         "question": "Wie heisst Herz im Deutschschweizer Blatt?",
@@ -10558,7 +10398,7 @@
   },
   "color_ecke": {
     "id": "color_ecke",
-    "text": "In Deutschland heisst sie Karo, auf Französisch Carreau, am Schweizer Jasstisch Ecke: die Farbe mit der roten Raute ♦ im französischen Blatt.\n\nIm Deutschschweizer Blatt heisst dieselbe Farbe Eichel (siehe Begriff \"color_eichel\"). Der Ecke-König und der Eichel-König sind also dieselbe Karte, nur anders angezogen.\n\n**Als Trumpf:** Der Ecke-Bube wird zum Puur (siehe Begriff \"expressions_trumpf_bauer\") und zählt 20 Punkte, die Ecke-Neun wird zum Nell (siehe Begriff \"expressions_nell\") und zählt 14.",
+    "text": "In Deutschland heisst sie Karo, auf Französisch Carreau, am Schweizer Jasstisch Ecke: die Farbe mit der roten Raute ♦ im französischen Blatt.\n\nIm Deutschschweizer Blatt heisst dieselbe Farbe [Eichel](/begriffe/kartenbezeichnungen/eichel/). Der Ecke-König und der Eichel-König sind also dieselbe Karte, nur anders angezogen.\n\n**Als Trumpf:** Der Ecke-Bube wird zum Puur (siehe Begriff \"expressions_trumpf_bauer\") und zählt 20 Punkte, die Ecke-Neun wird zum Nell (siehe Begriff \"expressions_nell\") und zählt 14.",
     "faqs": [
       {
         "question": "Wie heisst Ecke im Deutschschweizer Blatt?",
@@ -10603,7 +10443,7 @@
   },
   "color_schaufel": {
     "id": "color_schaufel",
-    "text": "Das schwarze ♠ im französischen Blatt heisst in Deutschland Pik und auf Französisch Pique. Am Schweizer Jasstisch sieht man darin eine Schaufel und nennt es auch so.\n\nIm Deutschschweizer Blatt heisst dieselbe Farbe Schilten (siehe Begriff \"color_schilten\").\n\n**Als Trumpf:** Der Schaufel-Bube wird zum Puur (siehe Begriff \"expressions_trumpf_bauer\") und zählt 20 Punkte, die Schaufel-Neun wird zum Nell (siehe Begriff \"expressions_nell\") und zählt 14.\n\n**Die Schaufel-Dame** hat einen eigenen Jass (siehe Begriff \"variants_specialty_schaufel_dame\"). Geehrt wird sie dort nicht: Wer sie in seinen Stichen hat, kassiert 100 Minuspunkte.",
+    "text": "Das schwarze ♠ im französischen Blatt heisst in Deutschland Pik und auf Französisch Pique. Am Schweizer Jasstisch sieht man darin eine Schaufel und nennt es auch so.\n\nIm Deutschschweizer Blatt heisst dieselbe Farbe [Schilten](/begriffe/kartenbezeichnungen/schilten/).\n\n**Als Trumpf:** Der Schaufel-Bube wird zum Puur (siehe Begriff \"expressions_trumpf_bauer\") und zählt 20 Punkte, die Schaufel-Neun wird zum Nell (siehe Begriff \"expressions_nell\") und zählt 14.\n\n**Die Schaufel-Dame** hat einen eigenen Jass (siehe Begriff \"variants_specialty_schaufel_dame\"). Geehrt wird sie dort nicht: Wer sie in seinen Stichen hat, kassiert 100 Minuspunkte.",
     "faqs": [
       {
         "question": "Wie heisst Schaufel im Deutschschweizer Blatt?",
