@@ -67,7 +67,7 @@
             "aufgabe": "Was sticht was?",
             "mp4": "https://firebasestorage.googleapis.com/v0/b/jassguru-bilder/o/sendungen%2Flehrblatt-trumpf.mp4?alt=media",
             "poster": "https://firebasestorage.googleapis.com/v0/b/jassguru-bilder/o/sendungen%2Flehrblatt-trumpf.jpg?alt=media",
-            "dauer": "PT58S",
+            "dauer": "PT59S",
             "youtube": null,
             "lehrfilm": {
               "kennung": "trumpf",
@@ -78,7 +78,7 @@
         {
           "nach": "5. Punkte zählen",
           "jdt": {
-            "datum": "2026-11-25",
+            "datum": "2026-12-13",
             "satz": "Der Film zählt ein ganzes Spiel mit Trumpf Schellen, Stich um Stich. Gelbe Zahlen zeigen, was die Karten wert sind. Am Schluss steht es 143 zu 14, zusammen sind das 157 Punkte.",
             "aufgabe": "Zähle mit: Trumpf Schellen bis 157.",
             "mp4": "https://firebasestorage.googleapis.com/v0/b/jassguru-bilder/o/sendungen%2Flehrblatt-zaehlen-trumpf.mp4?alt=media",
@@ -99,7 +99,7 @@
             "aufgabe": "Der Schieber: zwei gegen zwei.",
             "mp4": "https://firebasestorage.googleapis.com/v0/b/jassguru-bilder/o/sendungen%2Flehrblatt-schieber.mp4?alt=media",
             "poster": "https://firebasestorage.googleapis.com/v0/b/jassguru-bilder/o/sendungen%2Flehrblatt-schieber.jpg?alt=media",
-            "dauer": "PT67S",
+            "dauer": "PT65S",
             "youtube": null,
             "lehrfilm": {
               "kennung": "schieber",

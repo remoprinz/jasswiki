@@ -249,11 +249,11 @@
       "anzahl": 0,
       "lehrfilm": "zaehlen-trumpf",
       "video": {
-        "datum": "2026-11-23",
+        "datum": "2026-12-13",
         "aufgabe": "Zähle mit: Trumpf Schellen bis 157.",
         "mp4": "https://firebasestorage.googleapis.com/v0/b/jassguru-bilder/o/sendungen%2Flehrblatt-zaehlen-trumpf.mp4?alt=media",
         "poster": "https://firebasestorage.googleapis.com/v0/b/jassguru-bilder/o/sendungen%2Flehrblatt-zaehlen-trumpf.jpg?alt=media",
-        "dauer": "PT84S",
+        "dauer": "PT81S",
         "youtube": null,
         "lehrfilm": {
           "kennung": "zaehlen-trumpf",
