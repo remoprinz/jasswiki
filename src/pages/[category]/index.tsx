@@ -145,7 +145,7 @@ const CATEGORY_FAQS: Record<string, { question: string; answer: string }[]> = {
     { question: 'Was ist die beliebteste Jass-Variante?', answer: 'Der Schieber: Vier Personen spielen in zwei Teams. Vorhand wählt die Trumpffarbe oder schiebt die Wahl dem Partner zu.' },
   ],
   geschichte: [
-    { question: 'Woher kommt das Jassen?', answer: 'Der Ursprung liegt in den Niederlanden. Über Frankreich gelangte das Spiel im späten 18. Jahrhundert in die Schweiz. Die erste bekannte Erwähnung stammt von 1796 aus Schaffhausen.' },
+    { question: 'Woher kommt das Jassen?', answer: 'Aus den Niederlanden. Schweizer Söldner brachten das Spiel wohl nach Hause. Der älteste bekannte Beleg in der Schweiz stammt von 1796 aus Siblingen im Kanton Schaffhausen.' },
   ],
   'grundlagen-kultur': [
     { question: 'Wie geht Jassen?', answer: 'Vier Personen bilden zwei Teams und erhalten je 9 der 36 Karten. Eine Farbe wird zum Trumpf bestimmt. Der Reihe nach spielt jede Person eine Karte. Wer die ausgespielte Farbe hat, muss sie spielen oder mit Trumpf abstechen. Den Stich gewinnt die höchste Trumpfkarte. Liegt kein Trumpf im Stich, gewinnt die höchste Karte der ausgespielten Farbe. Gezählt werden die Kartenpunkte der gewonnenen Stiche, 157 pro Runde.' },

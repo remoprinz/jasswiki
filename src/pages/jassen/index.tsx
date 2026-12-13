@@ -83,7 +83,7 @@ const FAQS = [
   // 12. Herkunft
   {
     question: 'Woher kommt das Jassen?',
-    answer: 'Der Ursprung liegt in den Niederlanden. Über Frankreich gelangte das Spiel im späten 18. Jahrhundert in die Schweiz. Die erste bekannte Erwähnung stammt von 1796 aus Schaffhausen.',
+    answer: 'Aus den Niederlanden. Schweizer Söldner brachten das Spiel wohl nach Hause. Der älteste bekannte Beleg in der Schweiz stammt von 1796 aus Siblingen im Kanton Schaffhausen.',
   },
   // 13. Kulturgut
   {
@@ -415,15 +415,18 @@ const JassenPage: NextPage = () => {
             </h2>
             <div className="font-inter text-[15px] text-[#5f5b53] leading-[1.7] space-y-4">
               <p>
-                Der Ursprung des Jass liegt in den Niederlanden. Über Frankreich gelangte das Spiel im späten 18. Jahrhundert in die Schweiz. Die älteste bekannte Erwähnung stammt von 1796 aus Schaffhausen: Zwei Pfarrer verklagten zwei Bauern, die um ein Glas Wein ein Spiel spielten, «welches man das Jassen nenne».
+                Der Jass kommt aus den Niederlanden. Schweizer Söldner brachten ihn wohl nach Hause. Der älteste bekannte Beleg stammt von 1796 aus Siblingen im Kanton Schaffhausen: Bauern hatten «um ein Glas Wein» ein Spiel gespielt, «welches man das Jassen nenne».
               </p>
               <p>
-                Im 19. Jahrhundert verbreitete sich das Jassen mit der Industrialisierung. Die Menschen zogen in die Städte und brachten das Spiel mit. In Fabriken und Gasthäusern wurde es zum beliebten Freizeitvergnügen. Im März 1895 erschien das «Ramstein-Reglement», das älteste bekannte Jassreglement der Schweiz, verfasst von J.N. Ramstein und Leo Philipona in Freiburg.
+                Ende des 19. Jahrhunderts hatte der Jass laut dem Schweizerischen Idiotikon «nachgerade alle anderen Kartenspiele fast gänzlich verdrängt». 1891 widmete ihm{' '}
+                <Link href="/geschichte/jassbuch-heinrich-koch-1891/" className="text-[#ff0000] hover:underline">Heinrich Koch</Link>{' '}
+                ein Buch. Im März 1895 erschien das{' '}
+                <Link href="/geschichte/das-aelteste-jassreglement-der-schweiz/" className="text-[#ff0000] hover:underline">Jassreglement</Link>{' '}
+                von J. N. Ramstein und Leo Philipona.
               </p>
               <p>
-                Den «Samschtig-Jass» von SRF gibt es seit 1967. Am Fernsehtisch wird die{' '}
-                <Link href="/varianten/differenzler/" className="text-[#ff0000] hover:underline">Differenzler-Variante</Link>{' '}
-                gejasst.
+                Seit 1968 jasst auch das Schweizer Fernsehen, heute im «Samschtig-Jass». Gejasst wird dort der{' '}
+                <Link href="/varianten/differenzler/" className="text-[#ff0000] hover:underline">Differenzler</Link>.
               </p>
               <p>
                 Heute steht das Jassen auf der Liste der lebendigen Traditionen in der Schweiz und wird vom{' '}

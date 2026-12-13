@@ -4497,13 +4497,13 @@
   },
   "history_ramstein_reglement": {
     "id": "history_ramstein_reglement",
-    "text": "Definition:\nDas älteste bekannte Jassreglement der Schweiz wurde im März 1895 von J.N. Ramstein und Leo Philipona in Freiburg veröffentlicht. Dieses Reglement, das von einer Gruppe erfahrener Jasser aus verschiedenen Schweizer Kantonen sorgfältig erarbeitet wurde, wurde in der gesamten Eidgenossenschaft und im Ausland mit grossem Wohlgefallen aufgenommen.\n\nHistorischer Kontext:\n• Erste Auflage: März 1895 (deutsch und französisch)\n• Zweite Auflage: Juli 1901 mit Ergänzungen basierend auf Erfahrungen\n• Autoren: J.N. Ramstein und Leo Philipona\n• Bedeutung: Das Reglement trug dazu bei, die Jassliebhaber durch das Labyrinth von Regeln und Grundsätzen zu führen und Streitigkeiten unter Spielern zu vermeiden\n\nBeschriebene Spielarten:\nDas Reglement beschreibt fünf verschiedene Jassarten:\n• A) Gewöhnlicher Jass, jeder für sich\n• B) Kreuz-Jass\n• C) Königs-Jass\n• D) Zuger-Jass\n• E) Schmaus-Jass\n\nFür alle diese Jassarten gelten die allgemeinen Grundsätze, die im Reglement festgehalten sind.\n\nGrundsätze des Jassens:\nBereits im ältesten Jassreglement von 1895 wurden fundamentale Prinzipien formuliert, die bis heute Gültigkeit haben. Diese Grundsätze basieren auf gesundem Menschenverstand und bilden die Basis für ein harmonisches und faires Jassspiel:\n\nAuszug aus dem Reglement:\n\n1. Der Jass soll unter Freunden gespielt werden ohne jeden Streit und derart, dass kein Wort gesprochen wird, das irgendetwas vom Spiel verraten könnte.\n\n2. Personen, welche dem Spiel zuschauen, müssen das strengste Stillschweigen beobachten.\n\n3. Der Anstand erfordert es, dass man nicht in die Karten des Nachbars zu schauen trachtet.\n\n4. Es ist verboten, die Karten der Gegenpartei nachzusehen.\n\nBedeutung:\nDas Ramstein-Reglement ist der Anfang der geschriebenen Jassregeln in der Schweiz. Es war das erste systematische Regelwerk, das die verschiedenen Jassvarianten und Grundsätze dokumentierte und damit zur Standardisierung des Spiels beitrug. Die Prinzipien von Fairness, Anstand und Stillschweigen, die bereits 1895 festgehalten wurden, gelten bis heute am Jasstisch.",
+    "text": "«Unser Tableau hat sich seinen Platz an der Sonne erobert und bildet heute eine Zierde der meisten Wirtschaften in der Schweiz.» So schreiben J. N. Ramstein und Leo Philipona 1901 über ihr eigenes Jassreglement. Eigenlob war darin offenbar erlaubt.\n\n## Zwei Auflagen\n\nDie erste Auflage erschien im März 1895, auf Deutsch und Französisch. Im Juli 1901 folgte in Freiburg eine neue, mit einigen Zusätzen. Durchstudiert hatte das Reglement laut Vorwort eine «Gruppe der erfahrensten Jasser aus den verschiedenen Kantonen der Schweiz». Es gehört zu den ältesten des Landes. Gedruckte Jassregeln gab es schon 1891 in Zürich.\n\n## Die Frage der vier Nell\n\n1891 klagt Heinrich Koch in seinem Jassbuch (siehe Begriff \"history_koch_1891\"): «In X werden vier Nell gewiesen, in Y gelten sie nichts.» Zehn Jahre später melden Ramstein und Philipona den Sieg: «Wir sind glücklich, konstatieren zu können, dass die Frage der 4 Nell definitiv gewonnen wurde und dass sie jetzt in allen Jassspielen gemeldet werden.» Dabei ist es geblieben. Vier Neuner zählen heute im Wys (siehe Begriff \"expressions_weis\") 150 Punkte.\n\n## Fünf Jassarten\n\nDas Reglement beschreibt den gewöhnlichen Jass, «jeder für sich», dazu Kreuz-Jass, Königs-Jass, Zuger-Jass und Schmaus-Jass.\n\n## Vier Regeln für den Tisch\n\n1. «Der Jass soll unter Freunden gespielt werden ohne jeden Streit und derart, dass kein Wort gesprochen wird, das irgendetwas vom Spiel verraten könnte.»\n2. «Personen, welche dem Spiel zuschauen, müssen das strengste Stillschweigen beobachten.»\n3. «Der Anstand erfordert es, dass man nicht in die Karten des Nachbars zu schauen trachtet.»\n4. «Es ist verboten, die Karten der Gegenpartei nachzusehen.»\n\nDie Herausgeber wollten damit «jeden Streit unter den Spielern» vermeiden. 1936 gab der Wirteverein ein neues Reglement heraus. Der Grund: Streit um die Regeln.\n\n## Quellen\n\n- André Stutz: [Das älteste Jassreglement der Schweiz](https://www.edjv.ch/Das_aelteste_Jassreglement_der_Schweiz.pdf), Eidgenössischer Differenzler-Jass-Verband, nach «Alli Trümpf» 1994. Vorwort, Jassarten und Regeln sind dort aus der Auflage von 1901 zitiert.\n- [Schweizerisches Idiotikon](https://archive.org/details/schweizerischesi03antiuoft), Band III, Spalte 69, «Jass», mit dem Hinweis auf die Zürcher Regeln von 1891.\n- Heinrich Koch: [Der Jass](https://doi.org/10.3931/e-rara-84819), St. Gallen 1891, Seite 51.\n- [Jassen](https://www.lebendige-traditionen.ch/de/jassen), Lebendige Traditionen der Schweiz, Bundesamt für Kultur (Reglement von 1936).",
     "metadata": {
       "id": "history_ramstein_reglement_meta",
       "category": {
         "main": "Geschichte",
-        "sub": "Das älteste Jassreglement der Schweiz",
-        "topic": "Das älteste Jassreglement der Schweiz"
+        "sub": "Jassreglement von 1895",
+        "topic": "Jassreglement von 1895"
       },
       "adresse": "/geschichte/das-aelteste-jassreglement-der-schweiz/",
       "keywords": [
@@ -4529,33 +4529,27 @@
       ],
       "importance": 2,
       "difficulty": 1,
-      "source": "J.N. Ramstein; Schweizerisches Jass-Reglement (1895, 2. Auflage 1901). Artikel von André Stutz, veröffentlicht auf edjv.ch (Eidgenössischer Differenzler Verband).",
+      "source": "André Stutz: Das älteste Jassreglement der Schweiz, EDJV (nach «Alli Trümpf» 1994).",
       "taxonomy_tier": 3,
       "datePublished": "2026-01-04",
-      "dateModified": "2026-01-04"
+      "dateModified": "2026-12-13",
+      "seoTitle": "Jassreglement von 1895: Ramstein und Philipona | Jass-Wiki",
+      "seoDescription": "Fünf Jassarten, vier Regeln und die Frage der vier Nell: das Jassreglement von J. N. Ramstein und Leo Philipona, erschienen im März 1895."
     },
     "faqs": [
       {
-        "question": "Wann wurde das älteste Jassreglement der Schweiz veröffentlicht?",
-        "answer": "Das älteste bekannte Jassreglement der Schweiz wurde im März 1895 von J.N. Ramstein und Leo Philipona in Freiburg veröffentlicht."
+        "question": "Wann erschien das Jassreglement von Ramstein und Philipona?",
+        "answer": "Die erste Auflage erschien im März 1895 auf Deutsch und Französisch. Im Juli 1901 folgte in Freiburg eine neue Auflage."
       },
       {
-        "question": "Wer waren die Autoren des ersten Jassreglements?",
-        "answer": "Die Autoren waren J.N. Ramstein und Leo Philipona aus Freiburg. Sie veröffentlichten das Reglement in deutscher und französischer Sprache."
-      },
-      {
-        "question": "Welche Jassarten wurden im ersten Reglement beschrieben?",
-        "answer": "Das Reglement beschreibt fünf Jassarten: Gewöhnlicher Jass (jeder für sich), Kreuz-Jass, Königs-Jass, Zuger-Jass und Schmaus-Jass."
-      },
-      {
-        "question": "Welche Grundsätze wurden im ersten Jassreglement festgehalten?",
-        "answer": "Die vier Grundsätze waren: 1) Jass unter Freunden ohne Streit und ohne Worte, die das Spiel verraten, 2) Stillschweigen für Zuschauer, 3) Anstand beim Spiel (nicht in Nachbars Karten schauen), 4) Verbot, Karten der Gegenpartei nachzusehen."
+        "question": "Welche Jassarten beschreibt das Reglement von Ramstein und Philipona?",
+        "answer": "Fünf: den gewöhnlichen Jass, den Kreuz-Jass, den Königs-Jass, den Zuger-Jass und den Schmaus-Jass. So steht es in der Auflage von 1901."
       }
     ],
     "see_also": [
-      "history_first_mention",
-      "history_origin",
-      "regeln_tischregel"
+      "history_koch_1891",
+      "expressions_weis",
+      "history_industrialization"
     ]
   },
   "history_social_significance": {
