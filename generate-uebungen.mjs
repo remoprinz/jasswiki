@@ -87,8 +87,8 @@ const LEHRFILME = {
     quelle: 'zR3bGhi34yXz6Ky6pTgP',
     aufgabe: 'Zähle mit: Trumpf Schellen bis 157.',
     satz: 'Stich um Stich gezählt: 143 zu 14, zusammen 157.',
-    dauer: 'PT84S',
-    erstellt: '2026-11-23',
+    dauer: 'PT81S',
+    erstellt: '2026-12-13',
   },
   // general_special_games ging in der Gliederung (Schritt 7) in den Artikel Kartenwerte auf.
   general_card_values: {
