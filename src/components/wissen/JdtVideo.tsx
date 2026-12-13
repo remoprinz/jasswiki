@@ -179,7 +179,15 @@ export const JdtVideo: React.FC<{ daten: JdtVideoDaten; mitTuer?: boolean; satz?
                 className="absolute inset-0 h-full w-full object-cover"
               />
             )}
-            <span className="absolute left-1/2 top-1/2 flex h-[64px] w-[64px] -translate-x-1/2 -translate-y-1/2 items-center justify-center rounded-full bg-[#ff0101] shadow-lg transition-transform group-hover:scale-110">
+            {/* Der Knopf liegt über den Handkarten (SCHIRI 13.12.2026): In der Mitte verdeckte er den gelben Titel auf dem
+                Filz. Jedes Deckbild zeigt denselben Tisch: der Filz mit Titel oder Stich bei 26 bis 60 Prozent der Höhe, der
+                Kopf des Spielers bei 61 bis 73, darunter die Hand. Ohne Deckbild steht der Knopf in der Mitte. */}
+            <span
+              data-film-knopf
+              className={`absolute left-1/2 flex h-[64px] w-[64px] -translate-x-1/2 -translate-y-1/2 items-center justify-center rounded-full bg-[#ff0101] shadow-lg transition-transform group-hover:scale-110 ${
+                daten.poster && !deckbildKaputt ? 'top-[87%]' : 'top-1/2'
+              }`}
+            >
               <svg viewBox="0 0 24 24" width="28" height="28" aria-hidden="true">
                 <path d="M8 5v14l11-7z" fill="#fff" />
               </svg>
