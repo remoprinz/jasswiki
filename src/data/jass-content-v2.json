@@ -103,7 +103,7 @@
   },
   "abheben": {
     "id": "abheben",
-    "text": "Definition:\nBeim Abheben teilt der links vom Kartengeber sitzende Spieler den gemischten Kartenstapel (siehe Begriff \"expressions_stapel\"). Vor dem Abheben hat der Kartengeber die Karten gründlich durchgemischt (siehe Begriff \"mischen\") und den Stapel verdeckt auf den Tisch gelegt.\n\nAbhebregeln:\n• Bei jeder Jassart ist das Abheben Pflicht\n• Der Spieler muss mindestens drei Karten vom Stapel nehmen\n• Die maximale Anzahl ist so begrenzt, dass auf dem Tisch mindestens eine Karte zurückbleibt\n• Der untere Teil des Stapels kommt nach oben, der obere darunter",
+    "text": "Abheben ist in jeder Jassart Pflicht. Es ist die billigste Versicherung gegen einen Geber, der zu gut mischt.\n\nSo geht es:\n\n- Der Geber mischt (siehe Begriff \"mischen\") und legt den Stapel verdeckt hin.\n- Wer links von ihm sitzt, nimmt einen Teil ab. Mindestens drei Karten müssen es sein, mindestens eine bleibt liegen.\n- Der untere Teil kommt auf den oberen. Dann wird gegeben.\n\nAm Tisch heisst das Abheben auch Ablupf (siehe Begriff \"expressions_ablupf\").",
     "metadata": {
       "id": "abheben_meta",
       "category": {
@@ -131,28 +131,22 @@
       "difficulty": 2,
       "taxonomy_tier": 3,
       "datePublished": "2025-11-22",
-      "dateModified": "2025-11-22"
+      "dateModified": "2026-12-13",
+      "seoTitle": "Abheben beim Jassen: wer, wie viele Karten, warum | Jass-Wiki",
+      "seoDescription": "Abheben ist beim Jassen Pflicht. Wer links vom Geber sitzt, nimmt mindestens drei Karten ab und lässt mindestens eine liegen."
     },
     "faqs": [
       {
-        "question": "Was bedeutet Abheben beim Jassen?",
-        "answer": "Abheben (auch Ablupfen genannt) bezeichnet das Teilen des gemischten Kartenstapels durch den links vom Kartengeber sitzenden Spieler."
+        "question": "Wer hebt beim Jassen ab?",
+        "answer": "Der Spieler links vom Geber."
       },
       {
-        "question": "Ist Abheben Pflicht?",
-        "answer": "Ja, bei jeder Jassart ist das Abheben Pflicht."
+        "question": "Wie viele Karten muss man abheben?",
+        "answer": "Mindestens drei. Auf dem Tisch muss mindestens eine Karte liegen bleiben."
       },
       {
-        "question": "Wie viele Karten müssen beim Abheben genommen werden?",
-        "answer": "Es sind mindestens drei Karten zu nehmen, maximal jedoch so viele, dass auf dem Tisch noch mindestens eine Karte verbleibt."
-      },
-      {
-        "question": "Wer hebt die Karten ab?",
-        "answer": "Der Spieler, der links neben dem Kartengeber sitzt, führt das Abheben durch."
-      },
-      {
-        "question": "Wie funktioniert das Abheben?",
-        "answer": "Der untere Teil des Stapels wird auf den oberen Teil gelegt. Zuvor hat der Kartengeber die Karten durchgemischt und den Stapel verdeckt auf den Tisch platziert."
+        "question": "Muss man beim Jassen abheben?",
+        "answer": "Ja, in jeder Jassart."
       }
     ],
     "see_also": [
@@ -1739,7 +1733,7 @@
     "faqs": [
       {
         "question": "Ist das Nell die 9 oder die 10?",
-        "answer": "Die 9 der Trumpffarbe. Der Zehner heisst Banner."
+        "answer": "Der Neuner der Trumpffarbe. Der Zehner heisst Banner."
       },
       {
         "question": "Welche Karte sticht das Nell?",
@@ -2048,7 +2042,7 @@
   },
   "expressions_rest": {
     "id": "expressions_rest",
-    "text": "Definition:\n• Wer sicher ist, dass ihm alle restlichen Stiche gehören, legt die Karten hin und sagt «Rest»\n\nWichtiger Hinweis:\n• Diese Ansage ist in den meisten Spielvarianten nicht erlaubt\n• Sollte daher vor dem Spiel geklärt werden",
+    "text": "«Rest» sagt, wer alle restlichen Stiche sicher hat, allein oder mit dem Partner. Er legt die Karten offen hin und das Spiel ist vorbei. Das spart Zeit und sieht gut aus.\n\nVoreilig gesagt wird es teuer: Könnte ein Gegner noch einen Stich machen, gehen alle restlichen Stiche an die Gegner. Die genaue Regel steht unter «Rest machen» (siehe Begriff \"rest_machen\").",
     "metadata": {
       "id": "expressions_rest_meta",
       "category": {
@@ -2067,20 +2061,13 @@
       "difficulty": 2,
       "taxonomy_tier": 3,
       "datePublished": "2025-11-22",
-      "dateModified": "2026-01-08"
+      "dateModified": "2026-12-13",
+      "seoDescription": "«Rest» sagt beim Jassen, wer alle restlichen Stiche sicher hat. Was dann gilt und was ein voreiliger Rest kostet."
     },
     "faqs": [
       {
         "question": "Was bedeutet «Rest» beim Jassen?",
-        "answer": "«Rest» ist die Ankündigung eines Spielers, alle restlichen Stiche machen zu können."
-      },
-      {
-        "question": "Ist «Rest» überall erlaubt?",
-        "answer": "Nein, die Ansage «Rest» ist in den meisten Spielvarianten nicht erlaubt und sollte vor dem Spiel geklärt werden."
-      },
-      {
-        "question": "Wann darf man «Rest» sagen?",
-        "answer": "Die Regeln für «Rest machen» variieren je nach Spielvariante und Tischregel. In vielen Fällen muss man die Karten offen zeigen können."
+        "answer": "Die Ansage, dass man alle restlichen Stiche sicher hat. Dazu legt man die Karten offen hin. Stimmt es nicht, gehen diese Stiche an die Gegner."
       }
     ],
     "see_also": [
@@ -3142,7 +3129,7 @@
   },
   "falscher_spieler": {
     "id": "falscher_spieler",
-    "text": "Definition:\nFalscher Spieler spielt aus bedeutet, dass jemand zu einem Stich die erste Karte ausspielt, obwohl ein anderer Spieler an der Reihe gewesen wäre (beim ersten Stich oder wenn der Gewinner des vorherigen Stichs hätte ausspielen müssen).\n\nGrundregeln bei Fehler:\n• Die irrtümlich gespielte Karte muss wieder zurückgenommen werden\n• Diese Karte verliert den Stechwert, aber nicht den Zählwert\n• Der Spieler, der eigentlich an der Reihe gewesen wäre, spielt nun zum Stich aus\n• Der Zählwert dieses Stichs gehört dem nicht fehlbaren Gegner\n\nNächster Stich:\n• Zum nächsten Stich spielt der Jasser rechts vom fehlbaren Spieler aus\n• Ausnahme: Wenn ein Spieler vom nicht fehlbaren Team (siehe Begriff \"expressions_team\") bereits im Stich ist und der Spieler rechts von ihm falsch ausgespielt hat, dann bleibt der betreffende Spieler weiterhin im Stich\n\nAusnahme hindersi-Spiele:\n• Beim Differenzler, Hindersi (siehe Begriff \"expressions_hindersi\"), Molotow, Schellenjass und so weiter, also bei allen Jassarten, bei denen es dem fehlbaren Spieler nützt, wenn seine Karten den Stechwert verlieren, gilt die Regel betreffend Stechwert verlieren nicht\n• Die Gegner dürfen überdies entscheiden, ob der fehlbare Spieler beim nächsten Stich ausspielen muss oder ob der Spieler rechts vom fehlbaren Spieler an der Reihe ist",
+    "text": "Hat der Falsche ausgespielt, nimmt er die Karte zurück in die Hand. Dann spielt aus, wer an der Reihe war. So etwas kommt vor, meist nach einem guten Witz.\n\n## Was es kostet\n\n- Die zurückgenommene Karte verliert den Stechwert (siehe Begriff \"stechwert_verlieren\") und behält ihre Punkte.\n- Die Punkte dieses Stichs gehören den Gegnern des fehlbaren Spielers.\n- Den nächsten Stich spielt aus, wer rechts vom fehlbaren Spieler sitzt.\n\nEinen Sonderfall gibt es: Ein Spieler des anderen Teams ist bereits im Stich und der Spieler rechts von ihm hat falsch ausgespielt. Dann bleibt der Spieler des anderen Teams im Stich.\n\n## Wo es anders ist\n\nIn manchen Jassarten wäre eine Karte ohne Stechwert ein Vorteil. Dort behält sie ihn: beim Differenzler, beim Schellenjass und in den Hindersi-Jassarten (siehe Begriff \"expressions_hindersi\") wie Molotow. Dafür entscheiden die Gegner, ob der fehlbare Spieler den nächsten Stich ausspielen muss oder der Spieler rechts von ihm.",
     "metadata": {
       "id": "falscher_spieler_meta",
       "category": {
@@ -3165,24 +3152,18 @@
       "difficulty": 2,
       "taxonomy_tier": 3,
       "datePublished": "2025-11-22",
-      "dateModified": "2026-01-08"
+      "dateModified": "2026-12-13",
+      "seoTitle": "Falscher Spieler spielt aus: was gilt beim Jassen? | Jass-Wiki",
+      "seoDescription": "Beim Jassen hat der Falsche ausgespielt: Die Karte geht zurück und verliert den Stechwert. Wer weiterspielt und was beim Differenzler anders ist."
     },
     "faqs": [
       {
-        "question": "Was bedeutet «Falscher Spieler spielt aus»?",
-        "answer": "Das bedeutet, dass jemand die erste Karte eines Stichs ausspielt, obwohl ein anderer Spieler an der Reihe gewesen wäre."
-      },
-      {
         "question": "Was passiert, wenn der falsche Spieler ausspielt?",
-        "answer": "Die irrtümlich gespielte Karte muss zurückgenommen werden und verliert den Stechwert (aber nicht den Zählwert). Der richtige Spieler spielt dann aus."
+        "answer": "Die Karte geht zurück in die Hand und verliert den Stechwert. Danach spielt aus, wer an der Reihe war. Die Punkte des Stichs gehören den Gegnern des fehlbaren Spielers."
       },
       {
-        "question": "Gilt die Regel bei hindersi-Spielen gleich?",
-        "answer": "Nein, bei hindersi-Spielen (Differenzler, Hindersi, Molotow, etc.) gilt die Regel betreffend Stechwert verlieren nicht, da es dem Spieler dort nützt, wenn seine Karten den Stechwert verlieren."
-      },
-      {
-        "question": "Wer spielt nach einem falschen Ausspiel korrekt weiter?",
-        "answer": "Der eigentlich an der Reihe gewesene Spieler spielt aus. Die falsch gespielte Karte verliert ihren Stechwert, ihren Zählwert behält sie. Beim nächsten Stich spielt der rechts vom fehlerhaften Spieler."
+        "question": "Was gilt beim Differenzler, wenn der Falsche ausspielt?",
+        "answer": "Dort behält die Karte den Stechwert, weil der Verlust ein Vorteil wäre. Die Gegner entscheiden, ob der fehlbare Spieler den nächsten Stich ausspielt oder der Spieler rechts von ihm."
       }
     ],
     "see_also": [
@@ -3193,7 +3174,7 @@
   },
   "fehlende_karte": {
     "id": "fehlende_karte",
-    "text": "Regel:\nWird während eines Spiels bemerkt, dass eine Karte fehlt, entscheiden die Gegner des betroffenen Spielers über das weitere Vorgehen.\n\nZwei Wege sind üblich:\n• Möglichkeit 1: Die Runde wird annulliert und neu gestartet\n• Möglichkeit 2: Das Spiel wird ohne fehlende Karte zu Ende gespielt, wobei die Karte ihren Stechwert verloren hat\n\nVor Spielbeginn:\nFehlt nach dem Verteilen eine Karte oder ist eine beschädigt, wird das Kartenspiel ersetzt. Danach gibt derselbe Kartengeber neu.",
+    "text": "Zuerst schaut man unter den Tisch. Bleibt die Karte verschwunden, zählt der Zeitpunkt: Vor dem ersten Stich wird neu gegeben, danach haben die Gegner die Wahl.\n\n## Vor dem ersten Stich\n\nDas Kartenspiel wird ersetzt und derselbe Geber gibt neu. Dasselbe gilt, wenn eine Karte beschädigt ist.\n\n## Mitten im Spiel\n\nDie Gegner des Spielers, dem die Karte fehlt, wählen:\n\n- Das Spiel wird annulliert (siehe Begriff \"spiel_annullieren\") und neu gegeben.\n- Das Spiel wird fertig gespielt. Die fehlende Karte hat dann keinen Stechwert mehr.",
     "metadata": {
       "id": "fehlende_karte_meta",
       "category": {
@@ -3217,28 +3198,14 @@
       "difficulty": 2,
       "taxonomy_tier": 3,
       "datePublished": "2025-11-22",
-      "dateModified": "2026-11-23"
+      "dateModified": "2026-12-13",
+      "seoTitle": "Beim Jassen fehlt eine Karte: was gilt? | Jass-Wiki",
+      "seoDescription": "Eine Karte fehlt. Was gilt, hängt davon ab, wann man es merkt: Vor dem ersten Stich gibt derselbe neu, danach entscheiden die Gegner."
     },
     "faqs": [
       {
-        "question": "Wie funktioniert Fehlende Karte beim Jassen?",
-        "answer": "Wird während eines Spiels bemerkt, dass eine Karte fehlt, entscheiden die Gegner des betroffenen Spielers über das weitere Vorgehen."
-      },
-      {
-        "question": "Was passiert, wenn eine Karte fehlt?",
-        "answer": "Wenn während eines Spiels bemerkt wird, dass eine Karte fehlt, entscheiden die Gegner des betroffenen Spielers über das weitere Vorgehen."
-      },
-      {
-        "question": "Welche Möglichkeiten gibt es bei fehlender Karte?",
-        "answer": "Möglichkeit 1: Die Runde wird annulliert und neu gestartet. Möglichkeit 2: Das Spiel wird ohne fehlende Karte zu Ende gespielt, wobei die Karte ihren Stechwert verloren hat."
-      },
-      {
-        "question": "Wer entscheidet bei fehlender Karte?",
-        "answer": "Die Gegner des betroffenen Spielers entscheiden über das weitere Vorgehen."
-      },
-      {
-        "question": "Was gilt, wenn vor Spielbeginn eine Karte fehlt oder beschädigt ist?",
-        "answer": "Das Kartenspiel wird ersetzt, danach gibt derselbe Kartengeber neu."
+        "question": "Was gilt, wenn beim Jassen eine Karte fehlt?",
+        "answer": "Vor dem ersten Stich wird das Kartenspiel ersetzt und derselbe Geber gibt neu. Mitten im Spiel entscheiden die Gegner des betroffenen Spielers, ob neu gegeben oder fertig gespielt wird."
       }
     ],
     "see_also": [
@@ -3248,7 +3215,7 @@
   },
   "fragen_waehrend_spiel": {
     "id": "fragen_waehrend_spiel",
-    "text": "Grundregel:\nWährend einer laufenden Runde dürfen Spieler keine Fragen zu bereits gespielten Stichen stellen (siehe Begriff \"spielverrat\").\n\nBeispiele verbotener Fragen:\n• Ist Schellen schon mal gelaufen?\n• Ist das Ass schon gegangen?\n\nErlaubte Fragen:\n• Allgemeine Fragen zum Spiel, solange die Antwort nichts über die Karten verrät\n\nBeispiele erlaubter Fragen:\n• Wer ist an der Reihe?\n• Wie viel Punkte haben wir?",
+    "text": "Fragen darf man, solange die Antwort nichts über die Karten verrät.\n\n| Erlaubt | Verboten |\n|---|---|\n| «Wer ist an der Reihe?» | «Ist das Ass schon gegangen?» |\n| «Wie steht es auf der Tafel?» | «Ist Schellen schon mal gelaufen?» |\n\nWas in den Stichen lag, muss jeder selbst im Kopf haben. Wer danach fragt, begeht Spielverrat (siehe Begriff \"spielverrat\"). Wer antwortet, ebenso.",
     "metadata": {
       "id": "fragen_waehrend_spiel_meta",
       "category": {
@@ -3273,20 +3240,18 @@
       "difficulty": 2,
       "taxonomy_tier": 3,
       "datePublished": "2025-11-22",
-      "dateModified": "2025-11-22"
+      "dateModified": "2026-12-13",
+      "seoTitle": "Was darf man beim Jassen fragen? | Jass-Wiki",
+      "seoDescription": "«Wer ist an der Reihe?» ist beim Jassen erlaubt, «Ist das Ass schon gegangen?» verboten. Wo die Grenze liegt."
     },
     "faqs": [
       {
-        "question": "Darf man während des Spiels Fragen zu bereits gespielten Stichen stellen?",
-        "answer": "Nein, während einer laufenden Runde dürfen Spieler keine Fragen zu bereits gespielten Stichen stellen."
+        "question": "Was darf man während des Spiels fragen?",
+        "answer": "Alles, was nichts über die Karten verrät, zum Beispiel wer an der Reihe ist oder wie es auf der Tafel steht."
       },
       {
-        "question": "Welche Fragen sind verboten?",
-        "answer": "Verboten sind Fragen wie «Ist Schellen schon mal gelaufen?» oder «Ist das Ass schon gegangen?». Diese stellen Spielverrat dar."
-      },
-      {
-        "question": "Welche Fragen sind erlaubt?",
-        "answer": "Grundsätzliche Fragen zum Spiel, welche keinen Spielverrat darstellen, sind erlaubt, z.B. «Wer ist an der Reihe?» oder «Wie viel Punkte haben wir?»"
+        "question": "Darf man fragen, ob eine Karte schon gespielt ist?",
+        "answer": "Nein. Die Frage ist Spielverrat und die Antwort auch."
       }
     ],
     "see_also": [
@@ -3675,7 +3640,7 @@
   },
   "general_playing_errors": {
     "id": "general_playing_errors",
-    "text": "Übersicht:\nBeim Jassen können verschiedene Spielfehler auftreten, die unterschiedliche Konsequenzen haben.\n\nHäufige Spielfehler:\n• Zwei Karten gleichzeitig gespielt: Beide verlieren Stechwert (siehe Begriff \"nichtfarben\"), Gegner wählt eine Karte aus\n• Voreiliges Ausspielen: Karte kann nicht zurückgenommen werden\n• Falsche Farbe gespielt: Karte verliert Stechwert\n• Trumpf (siehe Begriff \"expressions_trumpffarbe\") nicht bedient: Alle Trümpfe (ausser Puur ) verlieren Stechwert\n\nSchwerwiegende Verstösse:\n• Wer in bereits gekehrte Stiche schaut, verliert die Punkte an die Gegner\n• Kartenverrat durch Bemerkungen: Spiel kann annulliert werden",
+    "text": "Auch guten Jassern fällt einmal eine Karte aus der Hand. Was dann gilt, klärt man am besten, bevor jemand laut wird.\n\n## Beim Spielen\n\n| Was passiert ist | Was gilt |\n|---|---|\n| «Falsche Farbe gespielt» (siehe Begriff \"nichtfarben\"), vor dem Kehren bemerkt | Der Stich geht an die Gegner, die Karte wird getauscht, beide Karten verlieren den Stechwert |\n| Falsche Farbe gespielt, erst nach dem Kehren bemerkt | Dieser Stich und alle weiteren gehen an die Gegner |\n| «Der Falsche spielt aus» (siehe Begriff \"falscher_spieler\") | Die Karte geht zurück in die Hand und verliert den Stechwert, der Richtige spielt aus, die Punkte des Stichs gehen an die Gegner |\n| «Zu früh gespielt» (siehe Begriff \"vorspielen\") | Die Karte bleibt liegen |\n| «Zwei Karten aufs Mal» (siehe Begriff \"zwei_karten_spielen\") | Beide verlieren den Stechwert, die Gegner sagen, welche gilt |\n| «Karte aus der Hand gefallen» (siehe Begriff \"karte_faellt_runter\") | Die Gegner entscheiden, wie es weitergeht |\n| «Mitten im Spiel fehlt eine Karte» (siehe Begriff \"fehlende_karte\") | Die Gegner entscheiden: neu geben oder fertig spielen |\n\n## Bei den Stichen\n\n| Was passiert ist | Was gilt |\n|---|---|\n| «In gekehrte Stiche geschaut» (siehe Begriff \"nachschauen_gekehrter_stiche\") | Die Punkte dieser Karten gehen an die Gegner |\n| «Stich offen liegen gelassen» (siehe Begriff \"liegengelassene_stiche\") | Sobald der nächste Stich fertig ist, gehört der alte den Gegnern |\n| «Niemand hat gezählt» (siehe Begriff \"kartenpunkte_nicht_gezaehlt\") | Beide Teams schätzen und einigen sich |\n\n## Beim Reden\n\n| Was passiert ist | Was gilt |\n|---|---|\n| «Karten verraten» (siehe Begriff \"spielverrat\") | Die Gegner dürfen das Spiel annullieren lassen |\n\nEine Karte, die den Stechwert verliert (siehe Begriff \"stechwert_verlieren\"), kann keinen Stich mehr machen. Ihre Punkte zählen weiterhin. Und über allem steht die Tischregel (siehe Begriff \"regeln_tischregel\"): Was die Runde vor dem ersten Spiel abgemacht hat, gilt.",
     "metadata": {
       "id": "general_playing_errors_meta",
       "category": {
@@ -3700,28 +3665,18 @@
       "difficulty": 2,
       "taxonomy_tier": 3,
       "datePublished": "2025-11-22",
-      "dateModified": "2026-02-02"
+      "dateModified": "2026-12-13",
+      "seoTitle": "Fehler beim Jassen: was gilt, wenn etwas schiefgeht | Jass-Wiki",
+      "seoDescription": "Falsche Farbe, Karte aus der Hand gefallen, zu früh gespielt, in die Stiche geschaut: was beim Jassen gilt. Die Übersicht für den Streitfall."
     },
     "faqs": [
       {
-        "question": "Welche Spielfehler gibt es beim Jassen?",
-        "answer": "Beim Jassen können verschiedene Spielfehler auftreten, die unterschiedliche Konsequenzen haben."
+        "question": "Was passiert, wenn man beim Jassen die falsche Farbe spielt?",
+        "answer": "Der Stich geht an die Gegner. Die falsche Karte wird gegen die richtige getauscht und beide verlieren den Stechwert. Bemerkt man es erst nach dem Kehren, gehen dieser Stich und alle weiteren an die Gegner."
       },
       {
-        "question": "Was passiert, wenn man zwei Karten gleichzeitig spielt?",
-        "answer": "Beide Karten verlieren ihren Stechwert und der Gegner wählt aus, welche Karte gezählt wird."
-      },
-      {
-        "question": "Kann man eine voreilig ausgespielte Karte zurücknehmen?",
-        "answer": "Nein, eine voreilig ausgespielte Karte kann nicht zurückgenommen werden."
-      },
-      {
-        "question": "Was passiert bei Kartenverrat?",
-        "answer": "Bei Kartenverrat durch Bemerkungen kann das Spiel annulliert werden."
-      },
-      {
-        "question": "Welche Fehler kann man beim Jassen machen?",
-        "answer": "Häufige Fehler: nicht bedient, zwei Karten gleichzeitig gespielt, zu früh ausgespielt, falsche Farbe gespielt, in bereits gekehrte Stiche geschaut, Kartenverrat durch Bemerkungen. (Siehe Detailartikel für Konsequenzen.)"
+        "question": "Darf man eine gespielte Karte zurücknehmen?",
+        "answer": "Nein. Wer zu früh gespielt hat, lässt die Karte liegen. Zurück in die Hand muss sie, wenn der Falsche ausgespielt hat. Bei falscher Farbe wird sie getauscht."
       }
     ],
     "see_also": [
@@ -3883,7 +3838,7 @@
   },
   "hingelegter_matsch": {
     "id": "hingelegter_matsch",
-    "text": "Definition:\n• Ein hingelegter Matsch bezeichnet ein Blatt, bei dem der trumpfansagende Spieler garantiert neun Stiche macht, also sein Blatt hinlegen kann, ohne dass die Runde ausgespielt werden muss (vgl. auch Rest machen (siehe Begriff \"rest_machen\")).\n\nAblauf:\n• Der Spieler legt in diesem Fall sein Blatt offen auf den Tisch und sagt «hingelegt!»\n\nKonsequenz falls nicht «hingelegt»:\n• Wird festgestellt, dass es sich nicht um neun sichere Bock-Karten handelt, kassiert das fehlbare Team einen Kontermatsch (siehe Begriff \"kontermatsch\")\n• Das gilt auch dann, wenn die Wahrscheinlichkeit sehr gering ist, eine Karte theoretisch halten zu können",
+    "text": "Es gibt Blätter, die spielen sich von selbst. Hat der Ansager neun sichere Stiche in der Hand, legt er die Karten offen auf den Tisch und sagt «hingelegt!». Das Spiel ist vorbei und der Matsch (siehe Begriff \"expressions_matsch\") gemacht.\n\nSicher müssen alle neun sein. Könnte ein Gegner auch nur im unwahrscheinlichsten Fall einen Stich machen, schreiben die Gegner einen Kontermatsch (siehe Begriff \"kontermatsch\"). Vor dem grossen Auftritt schaut man besser zweimal hin.",
     "metadata": {
       "id": "hingelegter_matsch_meta",
       "category": {
@@ -3912,24 +3867,17 @@
       "difficulty": 2,
       "taxonomy_tier": 3,
       "datePublished": "2025-11-22",
-      "dateModified": "2025-11-22"
+      "dateModified": "2026-12-13",
+      "seoDescription": "Neun sichere Stiche auf der Hand: Dann darf der Ansager das Blatt hinlegen. Ist einer davon unsicher, schreiben die Gegner einen Kontermatsch."
     },
     "faqs": [
       {
         "question": "Was ist ein hingelegter Matsch?",
-        "answer": "Ein hingelegter Matsch bezeichnet ein Blatt, bei dem der trumpfansagende Spieler garantiert neun Stiche macht und sein Blatt hinlegen kann, ohne dass die Runde ausgespielt werden muss."
+        "answer": "Der Ansager hat neun sichere Stiche, legt sein Blatt offen hin und sagt «hingelegt!». Das Spiel wird nicht ausgespielt."
       },
       {
-        "question": "Wie funktioniert ein hingelegter Matsch?",
-        "answer": "Der Spieler legt sein Blatt offen auf den Tisch und sagt «hingelegt!». Die Runde muss nicht ausgespielt werden."
-      },
-      {
-        "question": "Was passiert, wenn ein hingelegter Matsch nicht korrekt ist?",
-        "answer": "Wird festgestellt, dass es sich nicht um neun sichere Bock-Karten handelt, kassiert das fehlbare Team einen Kontermatsch. Das gilt auch dann, wenn die Wahrscheinlichkeit sehr gering ist, eine Karte theoretisch halten zu können."
-      },
-      {
-        "question": "Was ist der Unterschied zwischen hingelegtem Matsch und Rest machen?",
-        "answer": "Beim hingelegten Matsch legt der trumpfansagende Spieler sein Blatt hin, wenn er garantiert neun Stiche macht. Rest machen ist eine allgemeinere Regel, bei der man die restlichen Stiche zeigen kann."
+        "question": "Was passiert, wenn der hingelegte Matsch nicht sicher ist?",
+        "answer": "Die Gegner schreiben einen Kontermatsch, auch wenn ein Stich für sie sehr unwahrscheinlich war."
       }
     ],
     "see_also": [
@@ -4950,7 +4898,7 @@
   },
   "karte_faellt_runter": {
     "id": "karte_faellt_runter",
-    "text": "Definition:\nFällt einem Spieler während des Spiels versehentlich eine Karte aus der Hand, sodass die anderen sie sehen, entscheidet die Gegenpartei, wie es weitergeht.\n\nEntscheidung durch Gegner:\nDie Gegner entscheiden, wie in dieser Situation verfahren wird:\n\n• Option 1 - Weiterspielen: Die Karte wird ignoriert und das Spiel wird normal fortgesetzt\n• Option 2 - Spiel annullieren: Das Spiel wird für ungültig erklärt und neu begonnen\n• Option 3 - Der Stich geht an die Gegenpartei: Die Karte verliert ihren Stechwert, und ausgespielt wird rechts vom fehlbaren Spieler, wie bei den Nichtfarben (siehe Begriff \"nichtfarben\")\n\nKonsequenz:\n• In jedem Fall verliert die heruntergefallene Karte ihren Stechwert",
+    "text": "Fällt während des Spiels eine Karte so aus der Hand, dass die anderen sie sehen, entscheiden die Gegner. Sie haben drei Möglichkeiten:\n\n- **Weiterspielen:** Das Spiel geht normal weiter.\n- **Neu geben:** Das Spiel wird annulliert (siehe Begriff \"spiel_annullieren\"), derselbe Geber gibt neu.\n- **Den Stich verlangen:** Der laufende Stich geht an sie. Danach spielt aus, wer rechts vom Pechvogel sitzt, wie beim Nichtfarben (siehe Begriff \"nichtfarben\").\n\nIn jedem Fall verliert die Karte, die aus der Hand gefallen ist, ihren Stechwert (siehe Begriff \"stechwert_verlieren\"). War es der Puur, tut das besonders weh.",
     "metadata": {
       "id": "karte_faellt_runter_meta",
       "category": {
@@ -4976,28 +4924,14 @@
       "difficulty": 2,
       "taxonomy_tier": 3,
       "datePublished": "2025-11-22",
-      "dateModified": "2026-06-16"
+      "dateModified": "2026-12-13",
+      "seoTitle": "Karte aus der Hand gefallen: was gilt beim Jassen? | Jass-Wiki",
+      "seoDescription": "Fällt beim Jassen eine Karte offen auf den Tisch, entscheiden die Gegner: weiterspielen, annullieren oder den Stich verlangen."
     },
     "faqs": [
       {
-        "question": "Was gilt, wenn einem eine Karte runterfällt?",
-        "answer": "Karte fällt runter ist ein versehentlicher Spielfehler, bei dem einem Spieler während eines laufenden Umgangs eine Karte aus der Hand fällt und für die Mitspieler sichtbar wird."
-      },
-      {
-        "question": "Was passiert, wenn eine Karte runterfällt?",
-        "answer": "Die Gegner entscheiden, ob das Spiel normal fortgesetzt wird, annulliert wird oder der Stich an sie geht. In jedem Fall verliert die Karte ihren Stechwert."
-      },
-      {
-        "question": "Wer entscheidet bei heruntergefallenen Karten?",
-        "answer": "Die Gegner des betroffenen Spielers entscheiden über das weitere Vorgehen."
-      },
-      {
-        "question": "Verliert eine heruntergefallene Karte ihren Wert?",
-        "answer": "Ja, in jedem Fall verliert die heruntergefallene Karte ihren Stechwert."
-      },
-      {
-        "question": "Was passiert, wenn eine Karte sichtbar herunterfällt?",
-        "answer": "Die Gegner entscheiden: weiterspielen, Spiel annullieren oder Stich an Gegner. In jedem Fall verliert die Karte ihren Stechwert."
+        "question": "Was passiert, wenn beim Jassen eine Karte aus der Hand fällt?",
+        "answer": "Die Gegner entscheiden: weiterspielen, das Spiel annullieren oder den laufenden Stich verlangen. Die Karte verliert in jedem Fall den Stechwert."
       }
     ],
     "see_also": [
@@ -5007,7 +4941,7 @@
   },
   "karte_zu_frueh": {
     "id": "karte_zu_frueh",
-    "text": "Regel:\nEs gelten folgende Anweisungen:\n\nVerbot:\n• Karten in die Hand zu nehmen, bevor ein neuer Stich begonnen hat, ist untersagt\n\nErlaubnis:\n• Während eines laufenden Stichs darf eine Karte schon in die Hand genommen werden, solange damit keine Zeichen gegeben werden (siehe Begriff \"spielverrat\")",
+    "text": "Die nächste Karte bleibt im Blatt, bis der neue Stich begonnen hat. Sie vorher in die Hand zu nehmen ist verboten. Wer es tut, zeigt allen, dass er nicht mehr überlegen muss.\n\nLäuft der Stich bereits, darf man seine Karte bereithalten, solange daraus kein Zeichen wird. Sonst ist es Spielverrat (siehe Begriff \"spielverrat\").",
     "metadata": {
       "id": "karte_zu_frueh_meta",
       "category": {
@@ -5032,20 +4966,13 @@
       "difficulty": 2,
       "taxonomy_tier": 3,
       "datePublished": "2025-11-22",
-      "dateModified": "2025-11-22"
+      "dateModified": "2026-12-13",
+      "seoDescription": "Die nächste Karte bereithalten, bevor der Stich beginnt: Das ist beim Jassen verboten. Während des Stichs ist es erlaubt, solange es kein Zeichen ist."
     },
     "faqs": [
       {
-        "question": "Darf man Karten vor einem neuen Stich in die Hand nehmen?",
-        "answer": "Nein, Karten in die Hand zu nehmen, bevor ein neuer Stich begonnen hat, ist untersagt."
-      },
-      {
-        "question": "Darf man während eines laufenden Stichs eine Karte in die Hand nehmen?",
-        "answer": "Ja, während eines laufenden Stichs darf eine Karte schon in die Hand genommen werden, solange damit keine Zeichen gegeben werden."
-      },
-      {
-        "question": "Was passiert, wenn man beim Nehmen einer Karte Zeichen gibt?",
-        "answer": "Während eines laufenden Stichs darf man eine Karte in die Hand nehmen. Wer dabei ein Zeichen gibt, verrät das Spiel."
+        "question": "Darf man seine Karte schon vorher in die Hand nehmen?",
+        "answer": "Während eines laufenden Stichs ja, solange es kein Zeichen ist. Bevor der neue Stich begonnen hat, ist es verboten."
       }
     ],
     "see_also": [
@@ -5054,7 +4981,7 @@
   },
   "kartenpunkte_nicht_gezaehlt": {
     "id": "kartenpunkte_nicht_gezaehlt",
-    "text": "Regel:\nIst ein Spiel fertig und die Karten sind schon zusammengelegt, ohne dass jemand gezählt hat, gilt Folgendes.\n\nVorgehensweise:\n• Eine Wiederholung des Spiels erfolgt nicht\n• Jedes Team (siehe Begriff \"expressions_team\") schätzt seine Punkte\n• Die beiden Teams einigen sich auf eine Zahl",
+    "text": "Hat niemand gezählt und die Karten sind schon zusammengelegt, schätzt jedes Team seine Punkte. Dann einigt man sich auf eine Zahl. Wiederholt wird das Spiel nicht, so schön es auch war.\n\nBeim Schätzen hilft eine Rechnung: Beide Zahlen zusammen ergeben 157. Wer 110 für sich beansprucht, lässt den anderen 47.",
     "metadata": {
       "id": "kartenpunkte_nicht_gezaehlt_meta",
       "category": {
@@ -5079,20 +5006,14 @@
       "difficulty": 2,
       "taxonomy_tier": 3,
       "datePublished": "2025-11-22",
-      "dateModified": "2025-11-22"
+      "dateModified": "2026-12-13",
+      "seoTitle": "Punkte vergessen zu zählen: was gilt beim Jassen? | Jass-Wiki",
+      "seoDescription": "Das Spiel ist fertig, die Karten sind zusammengelegt und niemand hat gezählt. Was beim Jassen dann gilt: schätzen und sich einigen."
     },
     "faqs": [
       {
-        "question": "Was passiert, wenn Punkte nicht gezählt wurden?",
-        "answer": "Wenn nach Beendigung eines Spiels die Punkte nicht gezählt wurden und die Karten bereits beiseitegelegt sind, muss eine ungefähre Punktezahl pro Team ermittelt werden und die Teams müssen sich einigen."
-      },
-      {
-        "question": "Wird das Spiel wiederholt, wenn Punkte vergessen wurden?",
-        "answer": "Nein, eine Wiederholung des Spiels erfolgt nicht. Die Teams müssen sich auf eine ungefähre Punktezahl einigen."
-      },
-      {
-        "question": "Wie wird vorgegangen, wenn Punkte nicht gezählt wurden?",
-        "answer": "Es muss eine ungefähre Punktezahl pro Team ermittelt werden und die Teams müssen sich verständigen und eine Einigung finden."
+        "question": "Was gilt, wenn niemand die Punkte gezählt hat?",
+        "answer": "Das Spiel wird nicht wiederholt. Beide Teams schätzen ihre Punkte und einigen sich. Zusammen müssen es 157 sein."
       }
     ],
     "see_also": [
@@ -5162,7 +5083,7 @@
   },
   "liegengelassene_stiche": {
     "id": "liegengelassene_stiche",
-    "text": "Definition:\nWer einen Stich macht, kehrt ihn sofort zu sich. Bleibt er offen liegen, bis der nächste Stich fertig ist, gehören die Karten der Gegenpartei.\n\nRegeln:\n• Stiche müssen umgehend gekehrt werden\n• Werden Stiche solange offen liegengelassen, bis der nachfolgende Stich beendet ist, gehen die liegengelassenen Karten an den Gegner",
+    "text": "Wer einen Stich macht, nimmt ihn zu sich und kehrt ihn sofort. Liegt er noch offen da, wenn der nächste Stich fertig ist, gehören die Karten den Gegnern.\n\nDas klingt streng. Aber ein offener Stich ist ein Spickzettel für den ganzen Tisch.",
     "metadata": {
       "id": "liegengelassene_stiche_meta",
       "category": {
@@ -5187,20 +5108,13 @@
       "difficulty": 2,
       "taxonomy_tier": 3,
       "datePublished": "2025-11-22",
-      "dateModified": "2026-02-02"
+      "dateModified": "2026-12-13",
+      "seoDescription": "Wer einen Stich macht, kehrt ihn sofort. Bleibt er offen liegen, bis der nächste fertig ist, gehört er beim Jassen den Gegnern."
     },
     "faqs": [
       {
-        "question": "Was sind liegengelassene Stiche?",
-        "answer": "Liegengelassene Stiche sind Stiche, die nicht sofort nach dem Gewinnen an sich genommen werden."
-      },
-      {
-        "question": "Müssen Stiche sofort gekehrt werden?",
-        "answer": "Ja, Stiche müssen umgehend gekehrt werden."
-      },
-      {
-        "question": "Was passiert, wenn Stiche zu lange offen liegen bleiben?",
-        "answer": "Werden Stiche solange offen liegengelassen, bis der nachfolgende Stich beendet ist, gehen die liegengelassenen Karten an den Gegner."
+        "question": "Was passiert, wenn man einen Stich liegen lässt?",
+        "answer": "Ist der nächste Stich fertig und der alte liegt noch offen, gehen dessen Karten an die Gegner."
       }
     ],
     "see_also": [
@@ -5275,7 +5189,7 @@
   },
   "mischen": {
     "id": "mischen",
-    "text": "Grundregel:\nVor jeder Runde müssen die Karten gründlich gemischt werden.\n\nRegeln zum Mischen:\n• Der Kartengeber mischt\n• Jeder am Tisch, auch der Partner, darf vom Kartengeber verlangen, dass er besser mischelt\n• Nach dem Abheben (siehe Begriff \"abheben\") gilt das Mischen als akzeptiert",
+    "text": "Vor jedem Spiel mischt der Geber die Karten gründlich. Jeder am Tisch darf verlangen, dass er nochmals mischt, auch sein Partner.\n\nReklamieren muss man vor dem Abheben (siehe Begriff \"abheben\"). Danach gilt das Mischen als angenommen, so schlecht das eigene Blatt auch sein mag.",
     "metadata": {
       "id": "mischen_meta",
       "category": {
@@ -5299,28 +5213,17 @@
       "difficulty": 2,
       "taxonomy_tier": 3,
       "datePublished": "2025-11-22",
-      "dateModified": "2026-02-02"
+      "dateModified": "2026-12-13",
+      "seoDescription": "Vor jedem Spiel mischt der Geber. Wer ihn nochmals mischen lassen darf und ab wann Reklamieren zu spät ist."
     },
     "faqs": [
       {
-        "question": "Wie werden die Karten gemischt?",
-        "answer": "Vor jeder Runde müssen die Karten gründlich gemischt werden."
+        "question": "Wer mischt beim Jassen?",
+        "answer": "Der Geber, vor jedem Spiel."
       },
       {
-        "question": "Wer ist für das Mischen verantwortlich?",
-        "answer": "Der Kartengeber mischt."
-      },
-      {
-        "question": "Muss vor jeder Runde gemischt werden?",
-        "answer": "Ja, vor jeder Runde müssen die Karten gründlich gemischt werden."
-      },
-      {
-        "question": "Können Mitspieler ein besseres Mischen verlangen?",
-        "answer": "Ja. Jeder am Tisch, auch der Partner, darf vom Kartengeber verlangen, dass er besser mischelt."
-      },
-      {
-        "question": "Wann gilt das Mischen als akzeptiert?",
-        "answer": "Nach dem Abheben gilt das Mischen als akzeptiert."
+        "question": "Darf man verlangen, dass nochmals gemischt wird?",
+        "answer": "Ja, jeder am Tisch darf das, auch der Partner des Gebers. Nach dem Abheben ist es zu spät."
       }
     ],
     "see_also": [
@@ -5330,7 +5233,7 @@
   },
   "nachschauen_gekehrter_stiche": {
     "id": "nachschauen_gekehrter_stiche",
-    "text": "Grundregel:\nBereits gekehrte Stiche dürfen während des laufenden Spiels nicht mehr angeschaut werden.\n\nWas es kostet:\n• Die Punkte der gekehrten Karten gehen an den Gegner. Ein Matsch entsteht dadurch aber nicht.\n\nAusnahme:\n• Beim Differenzler darf jeder seine eigenen Stiche anschauen\n\nTischregel:\n• Eine verbreitete Tischregel (siehe Begriff \"regeln_tischregel\") ist, dass der erste Stich jederzeit eingesehen werden darf",
+    "text": "Gekehrt ist gekehrt. Wer während des Spiels in einen gekehrten Stich schaut, verliert die Punkte dieser Karten an die Gegner. Ein Matsch entsteht daraus nicht.\n\nZwei Ausnahmen gibt es:\n\n- **Differenzler:** Dort darf jeder seine eigenen Stiche anschauen. Er muss wissen, wie viele Punkte ihm zur Ansage noch fehlen.\n- **Der erste Stich:** An vielen Tischen darf man ihn jederzeit ansehen. Das ist eine Tischregel (siehe Begriff \"regeln_tischregel\") und wird vor dem Spiel abgemacht.",
     "metadata": {
       "id": "nachschauen_gekehrter_stiche_meta",
       "category": {
@@ -5358,24 +5261,18 @@
       "difficulty": 2,
       "taxonomy_tier": 3,
       "datePublished": "2025-11-22",
-      "dateModified": "2025-11-22"
+      "dateModified": "2026-12-13",
+      "seoTitle": "Darf man beim Jassen die Stiche anschauen? | Jass-Wiki",
+      "seoDescription": "Gekehrte Stiche bleiben beim Jassen zu. Was das Nachschauen kostet und wo es erlaubt ist: beim Differenzler und oft beim ersten Stich."
     },
     "faqs": [
       {
-        "question": "Darf man gekehrte Stiche während dem Spiel anschauen?",
-        "answer": "Nein, bereits gekehrte Stiche dürfen während des laufenden Spiels nicht mehr angeschaut werden."
+        "question": "Darf man gekehrte Stiche anschauen?",
+        "answer": "Nein. Wer es tut, verliert die Punkte dieser Karten an die Gegner. Beim Differenzler darf man die eigenen Stiche anschauen."
       },
       {
-        "question": "Was passiert, wenn man gekehrte Stiche anschaut?",
-        "answer": "Die Punkte der gekehrten Karten gehen an den Gegner. Das hat aber keine Matsch-Konsequenz."
-      },
-      {
-        "question": "Gibt es Ausnahmen beim Nachschauen gekehrter Stiche?",
-        "answer": "Beim Differenzler darf jeder seine eigenen Stiche anschauen."
-      },
-      {
-        "question": "Gibt es eine Tischregel zum Nachschauen von Stichen?",
-        "answer": "Eine verbreitete Tischregel ist, dass der erste Stich jederzeit eingesehen werden darf."
+        "question": "Darf man den ersten Stich nochmals ansehen?",
+        "answer": "An vielen Tischen ja. Das ist eine Tischregel, die man vor dem Spiel abmacht."
       }
     ],
     "see_also": [
@@ -5485,7 +5382,7 @@
   },
   "regeln_tischregel": {
     "id": "regeln_tischregel",
-    "text": "Definition:\nWenn sich Jasser an einen Tisch setzen, können sie für ihre Runde spezielle Vereinbarungen treffen. Solche individuellen Abmachungen werden als Tischregeln bezeichnet.\n\nVorrang:\n• Was am Tisch abgemacht wird, gilt vor jeder anderen Regel\n• Das gilt auch dann, wenn eine offizielle Regel etwas anderes sagt",
+    "text": "Eine Tischregel ist, was die Runde vor dem ersten Spiel abmacht. Sie gilt vor jeder anderen Regel, auch vor jener des Jassverbands Schweiz. An fremden Tischen lohnt sich darum die Frage: «Wie spielt ihr?»\n\nDrei Dinge gelten an vielen Tischen verschieden:\n\n- ob man den ersten Stich nochmals ansehen (siehe Begriff \"nachschauen_gekehrter_stiche\") darf\n- welche Ausmachregel (siehe Begriff \"ausmachregel\") gilt, wenn beide Teams im selben Stich ans Ziel kommen\n- welche Ansagen neben Trumpf, Obenabe und Undenufe erlaubt sind\n\nWer erst im neunten Stich fragt, bekommt die Antwort, die den anderen nützt.",
     "metadata": {
       "id": "regeln_tischregel_meta",
       "category": {
@@ -5508,24 +5405,18 @@
       ],
       "taxonomy_tier": 3,
       "datePublished": "2025-11-22",
-      "dateModified": "2026-02-02"
+      "dateModified": "2026-12-13",
+      "seoTitle": "Tischregel beim Jassen: was am Tisch abgemacht ist, gilt | Jass-Wiki",
+      "seoDescription": "Eine Tischregel gilt beim Jassen vor jeder anderen Regel. Wann man sie abmacht und welche Fragen sich vor dem ersten Spiel lohnen."
     },
     "faqs": [
       {
-        "question": "Wie funktioniert Tischregel beim Jassen?",
-        "answer": "Wenn sich Jasser an einen Tisch setzen, können sie für ihre Runde spezielle Vereinbarungen treffen. Solche individuellen Abmachungen werden als Tischregeln bezeichnet."
+        "question": "Was ist eine Tischregel beim Jassen?",
+        "answer": "Eine Abmachung, die eine Runde vor dem ersten Spiel trifft."
       },
       {
-        "question": "Was sind Tischregeln beim Jassen?",
-        "answer": "Tischregeln sind spezielle Vereinbarungen, die Jasser für ihre Runde treffen können. Sie sind individuelle Abmachungen für den jeweiligen Tisch."
-      },
-      {
-        "question": "Haben Tischregeln Vorrang vor offiziellen Regeln?",
-        "answer": "Ja. Was am Tisch abgemacht wird, gilt vor jeder anderen Regel."
-      },
-      {
-        "question": "Wann werden Tischregeln vereinbart?",
-        "answer": "Tischregeln werden vereinbart, wenn sich Jasser an einen Tisch setzen, bevor das Spiel beginnt."
+        "question": "Gilt die Tischregel vor den offiziellen Regeln?",
+        "answer": "Ja. Was die Runde abgemacht hat, gilt an ihrem Tisch."
       }
     ],
     "see_also": [
@@ -5536,7 +5427,7 @@
   },
   "regeln_verschlagen": {
     "id": "regeln_verschlagen",
-    "text": "Definition:\nVerschlagen ist das absichtliche Nichtfarben (siehe Begriff \"nichtfarben\"), um die Regel auszunutzen. Eine falsch gespielte Karte verliert ihren Stechwert.\n\nSituation:\n• Kommt vor, wenn ein Spieler einen blutten Bock (siehe Begriff \"expressions_bock\") hat und sein Partner den Rest\n• Der Spieler verschlägt den Bock absichtlich, damit der Partner den Rest der Stiche machen kann\n• Die Nichtfarben-Regel wird dabei bewusst missbraucht",
+    "text": "Verschlagen ist absichtliches Nichtfarben (siehe Begriff \"nichtfarben\"): Man spielt die falsche Farbe, damit die Karte den Stechwert verliert. Ob das erlaubt ist, entscheidet die Tischregel (siehe Begriff \"regeln_tischregel\").\n\nDazu kommt es, wenn der Partner alle restlichen Stiche machen könnte und der eigene blutte (siehe Begriff \"expressions_solokarte\") Bock (siehe Begriff \"expressions_bock\") ihm im Weg steht. Ohne Stechwert ist das Hindernis weg. So wird aus einer Strafe ein Vorteil.",
     "metadata": {
       "id": "regeln_verschlagen_meta",
       "category": {
@@ -5562,20 +5453,17 @@
       ],
       "taxonomy_tier": 3,
       "datePublished": "2025-11-22",
-      "dateModified": "2025-11-22"
+      "dateModified": "2026-12-13",
+      "seoDescription": "Verschlagen heisst: absichtlich die falsche Farbe spielen, damit eine starke Karte dem Partner nicht im Weg steht. Ob das erlaubt ist."
     },
     "faqs": [
       {
         "question": "Was bedeutet Verschlagen beim Jassen?",
-        "answer": "Verschlagen ist das absichtliche Nichtfarben, um die Regel auszunutzen. Eine falsch gespielte Karte verliert ihren Stechwert."
-      },
-      {
-        "question": "Wann wird verschlagen?",
-        "answer": "Verschlagen kommt vor, wenn ein Spieler einen blutten Bock hat und sein Partner den Rest: Der Spieler verschlägt den Bock absichtlich, damit der Partner die restlichen Stiche machen kann."
+        "answer": "Absichtlich die falsche Farbe spielen, damit die eigene starke Karte den Stechwert verliert und der Partner die restlichen Stiche machen kann."
       },
       {
         "question": "Ist Verschlagen erlaubt?",
-        "answer": "Ob Verschlagen erlaubt ist, hängt von der Tischregel ab."
+        "answer": "Das entscheidet die Tischregel."
       }
     ],
     "see_also": [
@@ -5585,7 +5473,7 @@
   },
   "rest_machen": {
     "id": "rest_machen",
-    "text": "Definition:\n• Rest machen ermöglicht es, das Spiel zu verkürzen, wenn man alle restlichen Stiche erzielen kann\n\nAblauf:\n• Ein Spieler ist der Ansicht, alleine oder mit seinem Partner (siehe Begriff \"expressions_team\") die restlichen Stiche zu erzielen\n• Mit «Rest» oder «Rest machen» kann das Spiel verkürzt werden\n• Die restlichen Karten können offen auf den Tisch gelegt und gezeigt werden\n\nWenn ein Gegner doch noch einen Stich holt:\n• Kann ein Gegner noch einen Stich holen, gehen alle restlichen Stiche an die Gegner\n• Das gilt auch dann, wenn die Wahrscheinlichkeit nur sehr gering ist, dass einer der Gegner eine Karte klemmen (siehe Begriff \"expressions_klemmen\") kann (vgl. auch Hingelegter Matsch (siehe Begriff \"hingelegter_matsch\"))",
+    "text": "Sind alle restlichen Stiche sicher, kann man das Spiel abkürzen. Man sagt «Rest» und legt die Karten offen hin. Das gilt auch, wenn man es nur zusammen mit dem Partner schafft.\n\nStimmt es nicht, gehen alle restlichen Stiche an die Gegner. Dafür genügt es, dass einer von ihnen theoretisch noch einen Stich machen könnte, zum Beispiel mit einer geklemmten (siehe Begriff \"expressions_klemmen\") Karte.\n\nHat der Ansager schon vor dem ersten Stich alle neun sicher, ist das ein «hingelegter Matsch» (siehe Begriff \"hingelegter_matsch\"). Dort ist die Strafe noch höher.",
     "metadata": {
       "id": "rest_machen_meta",
       "category": {
@@ -5611,24 +5499,18 @@
       "difficulty": 2,
       "taxonomy_tier": 3,
       "datePublished": "2025-11-22",
-      "dateModified": "2025-11-22"
+      "dateModified": "2026-12-13",
+      "seoTitle": "Rest machen beim Jassen: abkürzen mit Risiko | Jass-Wiki",
+      "seoDescription": "Wer alle restlichen Stiche sicher hat, sagt «Rest» und legt die Karten hin. Was passiert, wenn es doch nicht stimmt."
     },
     "faqs": [
       {
         "question": "Wann darf man Rest machen?",
-        "answer": "Man darf Rest machen, wenn man der Ansicht ist, alleine oder mit seinem Partner alle restlichen Stiche erzielen zu können."
+        "answer": "Wenn alle restlichen Stiche sicher sind, allein oder zusammen mit dem Partner."
       },
       {
-        "question": "Was passiert, wenn man fälschlicherweise Rest macht?",
-        "answer": "Dann gehen alle restlichen Stiche an die Gegner."
-      },
-      {
-        "question": "Muss man die Karten zeigen beim Rest machen?",
-        "answer": "Die restlichen Karten können offen auf den Tisch gelegt und gezeigt werden."
-      },
-      {
-        "question": "Was passiert, wenn der Rest nicht automatisch gemacht werden kann?",
-        "answer": "Kann ein Gegner noch einen Stich holen, gehen alle restlichen Stiche an die Gegner. Das gilt auch dann, wenn die Wahrscheinlichkeit nur sehr gering ist, dass einer der Gegner eine Karte klemmen kann."
+        "question": "Was passiert, wenn der Rest nicht stimmt?",
+        "answer": "Alle restlichen Stiche gehen an die Gegner, auch wenn ein Stich für sie unwahrscheinlich war."
       }
     ],
     "see_also": [
@@ -6223,7 +6105,7 @@
   },
   "spiel_annullieren": {
     "id": "spiel_annullieren",
-    "text": "Definition:\n• Wird ein Spiel annulliert, etwa wegen Spielverrat, werden für das laufende Spiel keine Punkte geschrieben\n• Schon angeschriebene Weispunkte werden wieder gestrichen\n• Das Spiel wird wiederholt und die Karten werden vom selben Kartengeber nochmals verteilt",
+    "text": "Ein annulliertes Spiel hat es nie gegeben. Punkte daraus werden nicht geschrieben und Weispunkte, die schon auf der Tafel stehen, werden wieder gestrichen. Derselbe Geber gibt neu.\n\nDazu kommt es zum Beispiel nach einem Spielverrat (siehe Begriff \"spielverrat\"), wenn die Gegner es verlangen. Einigen sich beide Teams darauf, neu zu geben, heisst das Zusammenwerfen (siehe Begriff \"zusammenwerfen\").",
     "metadata": {
       "id": "spiel_annullieren_meta",
       "category": {
@@ -6248,20 +6130,13 @@
       "difficulty": 2,
       "taxonomy_tier": 3,
       "datePublished": "2025-11-22",
-      "dateModified": "2025-11-22"
+      "dateModified": "2026-12-13",
+      "seoDescription": "Wird ein Spiel annulliert, zählt nichts davon, auch die Weispunkte nicht. Derselbe Geber gibt neu. Wann es dazu kommt."
     },
     "faqs": [
       {
         "question": "Was passiert, wenn ein Spiel annulliert wird?",
-        "answer": "Wird ein Spiel annulliert, werden für das laufende Spiel keine Punkte geschrieben. Schon angeschriebene Weispunkte werden wieder gestrichen. Das Spiel wird wiederholt und die Karten werden vom selben Kartengeber nochmals verteilt."
-      },
-      {
-        "question": "Werden Weispunkte bei Annullierung storniert?",
-        "answer": "Ja, schon angeschriebene Weispunkte werden bei einer Annullierung wieder gestrichen."
-      },
-      {
-        "question": "Wer verteilt die Karten nach einer Annullierung?",
-        "answer": "Nach einer Annullierung werden die Karten vom selben Kartengeber nochmals verteilt."
+        "answer": "Es zählt nichts davon, auch geschriebene Weispunkte werden gestrichen. Derselbe Geber gibt neu."
       }
     ],
     "see_also": [
@@ -6352,7 +6227,7 @@
   },
   "spiel_vergeben": {
     "id": "spiel_vergeben",
-    "text": "Definition:\n• Ein Spiel gilt als vergeben, wenn bei der Kartenverteilung bestimmte Fehler auftreten\n• In diesem Fall muss das Spiel neu verteilt werden\n\nGründe für ein vergebenes Spiel:\n• Ungleiche Kartenanzahl: Nicht jeder Spieler erhält die gleiche Anzahl Karten\n• Sichtbares Kartenbild: Während des Verteilens wird ein Kartenbild sichtbar (siehe Abschnitt «Spielverrat»)\n• Fehlende Karte: Am Ende des Verteilens fehlt eine Karte\n\nNeuverteilung:\n• Wer neu verteilt, ist je nach Jassart verschieden, das steht bei der jeweiligen Jassart (siehe Kapitel «Jassarten»)\n\nKarte fällt herunter:\n• Fällt beim Verteilen eine Karte herunter, gilt die Regel «Karte fällt runter» (siehe Begriff \"karte_faellt_runter\")",
+    "text": "Ein Spiel ist vergeben, wenn beim Geben etwas schiefging. Dann wird neu gegeben. Ob auch dem Geber vergeben wird, entscheidet der Tisch.\n\nDrei Fehler zählen:\n\n- Die Spieler haben ungleich viele Karten bekommen.\n- Beim Geben war das Bild einer Karte zu sehen.\n- Nach dem Geben fehlt eine Karte.\n\nWer neu gibt, derselbe oder der Nächste, steht bei der jeweiligen Jassart. Fehlt eine Karte (siehe Begriff \"fehlende_karte\") ganz, wird zuerst das Kartenspiel ersetzt und derselbe Geber gibt nochmals.",
     "metadata": {
       "id": "spiel_vergeben_meta",
       "category": {
@@ -6379,24 +6254,14 @@
       "difficulty": 2,
       "taxonomy_tier": 3,
       "datePublished": "2025-11-22",
-      "dateModified": "2026-11-23"
+      "dateModified": "2026-12-13",
+      "seoTitle": "Vergeben beim Jassen: wann wird neu gegeben? | Jass-Wiki",
+      "seoDescription": "Ungleich viele Karten, ein Bild war zu sehen oder eine Karte fehlt: Dann ist das Spiel vergeben und wird neu gegeben."
     },
     "faqs": [
       {
-        "question": "Wann gilt ein Spiel als vergeben?",
-        "answer": "Ein Spiel gilt als vergeben, wenn nicht jeder Spieler gleich viele Karten erhält, ein Kartenbild beim Verteilen sichtbar ist oder am Schluss des Verteilens eine Karte fehlt."
-      },
-      {
-        "question": "Was passiert, wenn ein Spiel vergeben ist?",
-        "answer": "Wenn ein Spiel vergeben ist, muss es neu verteilt werden. Ob der gleiche oder der nächste Spieler neu verteilt, ist je nach Jassart unterschiedlich geregelt."
-      },
-      {
-        "question": "Was sind die Gründe für ein vergebenes Spiel?",
-        "answer": "Die Gründe sind: Ungleiche Kartenanzahl pro Spieler, ein sichtbares Kartenbild beim Verteilen oder eine fehlende Karte am Ende des Verteilens."
-      },
-      {
-        "question": "Wer verteilt neu, wenn ein Spiel vergeben ist?",
-        "answer": "Ob der gleiche Spieler oder der nächste Spieler neu verteilt, ist je nach Jassart unterschiedlich geregelt. Die genauen Bestimmungen finden sich in den Beschreibungen der jeweiligen Jassarten."
+        "question": "Wann muss beim Jassen neu gegeben werden?",
+        "answer": "Wenn jemand zu viele oder zu wenige Karten hat, wenn beim Geben ein Bild zu sehen war oder wenn eine Karte fehlt."
       }
     ],
     "see_also": [
@@ -6406,7 +6271,7 @@
   },
   "spielverlust": {
     "id": "spielverlust",
-    "text": "Definition:\n• Bei einem Spielverlust (z.B. Zusammenwerfen der Karten, ein falscher Weis) gibt es keine Spielwiederholung\n• Der fehlbare Spieler beziehungsweise das fehlbare Team (siehe Begriff \"expressions_team\") erhält keine Punkte\n• Der Gegner kann somit einen Matsch (siehe Abschnitt «Matsch und Matschprämie») schreiben",
+    "text": "Viele Fehler kosten einen Stich. Wer die Karten hinwirft, verliert das ganze Spiel.\n\nWiederholt wird es nicht. Das fehlbare Team bekommt keine Punkte, die Gegner dürfen einen Matsch (siehe Begriff \"expressions_matsch\") schreiben. Wer aus Ärger über ein schlechtes Blatt die Karten hinwirft, macht es also zum schlechtesten des Abends.\n\nBeim falschen Weis (siehe Begriff \"expressions_weis\") empfiehlt der Verband, allein den Weis zu streichen. Eine höhere Strafe macht die Runde vor der Partie ab.",
     "metadata": {
       "id": "spielverlust_meta",
       "category": {
@@ -6432,32 +6297,13 @@
       "difficulty": 2,
       "taxonomy_tier": 3,
       "datePublished": "2025-11-22",
-      "dateModified": "2026-02-02"
+      "dateModified": "2026-12-13",
+      "seoDescription": "Wer beim Jassen die Karten hinwirft, verliert das ganze Spiel. Was die Gegner dann schreiben dürfen und was beim falschen Weis gilt."
     },
     "faqs": [
       {
-        "question": "Wie funktioniert Spielverlust beim Jassen?",
-        "answer": "Wer ein Spiel verliert, weil er die Karten zusammenwirft oder falsch weist, geht leer aus. Das Spiel wird ohne Wiederholung abgeschlossen, und die Gegenpartei schreibt den Matsch."
-      },
-      {
-        "question": "Was ist ein Spielverlust?",
-        "answer": "Bei einem Spielverlust (z.B. Zusammenwerfen der Karten, ein falscher Weis) gibt es keine Spielwiederholung. Der fehlbare Spieler beziehungsweise das fehlbare Team erhält keine Punkte."
-      },
-      {
-        "question": "Was passiert bei einem Spielverlust?",
-        "answer": "Der fehlbare Spieler beziehungsweise das fehlbare Team erhält keine Punkte. Der Gegner kann somit einen Matsch schreiben."
-      },
-      {
-        "question": "Gibt es eine Spielwiederholung bei Spielverlust?",
-        "answer": "Nein, bei einem Spielverlust gibt es keine Spielwiederholung."
-      },
-      {
-        "question": "Kann der Gegner bei Spielverlust einen Matsch schreiben?",
-        "answer": "Ja, der Gegner kann bei einem Spielverlust einen Matsch schreiben."
-      },
-      {
-        "question": "Was sind Beispiele für Spielverlust?",
-        "answer": "Beispiele für Spielverlust sind das Zusammenwerfen der Karten oder ein falscher Weis."
+        "question": "Wann verliert man beim Jassen das ganze Spiel?",
+        "answer": "Zum Beispiel, wenn man die Karten hinwirft. Das Team bekommt keine Punkte und die Gegner dürfen einen Matsch schreiben."
       }
     ],
     "see_also": [
@@ -6468,7 +6314,7 @@
   },
   "spielverrat": {
     "id": "spielverrat",
-    "text": "Definition:\n• Alle Handlungen wie Klopfen oder Bemerkungen (siehe Begriff \"expressions_schnorren\"), die das Spiel verraten, sind verboten\n• Klopfen verrät etwas über die eigenen Karten und ist darum verboten\n\nBeispiele:\n• Bemerkungen über gelaufene Karten\n• Andeutungen über Bockkarten, etwa «Bock» (siehe Begriff \"expressions_bock\")\n• Wiederholungen von angezogenen oder verworfenen Farben\n• Bemerkungen zu Taktiken\n• Kommentare über Punkte, die ein Gegner während des Spiels erzielt\n• Fragen, die das Spiel verraten, sind ebenso verboten wie die Antworten darauf, etwa auf «Wie viele Trümpfe sind gelaufen?» oder «Wem gehört dieser Stich?»\n• Zeichen ohne Worte: Blicke, Gesten, Mienenspiel\n\nKonsequenzen bei Spielverrat:\n• Die Gegner können verlangen, dass das Spiel samt geschriebener Punkte annulliert wird\n\nAusnahmen:\n• Erlaubt bleibt, was über Karten und Punkte nichts verrät\n• Beim Aucho gelten eigene Regeln für Bemerkungen",
+    "text": "Beim Jassen redet man mit den Karten. Alles andere, was etwas über sie verrät, ist Spielverrat.\n\n## Was dazu gehört\n\n- Bemerkungen (siehe Begriff \"expressions_schnorren\") über Karten, die schon gespielt sind\n- Andeutungen über starke Karten, auch ein leises «Bock» (siehe Begriff \"expressions_bock\")\n- Hinweise auf Farben, die jemand angezogen oder verworfen hat\n- Ratschläge zur Taktik\n- Kommentare zu den Punkten, die der Gegner in diesem Spiel gerade macht\n- Klopfen auf den Tisch\n- Blicke, Gesten und Mienenspiel\n- Fragen, die etwas verraten, etwa «Wem gehört dieser Stich?»\n\nAuch die Antwort auf eine solche Frage ist verboten. «Wie viele Trümpfe sind gelaufen?» bringt also gleich zwei in Schwierigkeiten.\n\n## Was es kostet\n\nDie Gegner dürfen verlangen, dass das Spiel samt den geschriebenen Punkten annulliert wird (siehe Begriff \"spiel_annullieren\").\n\n## Was erlaubt ist\n\nAlles, was über Karten und Punkte dieses Spiels nichts verrät. Das gilt auch für Fragen (siehe Begriff \"fragen_waehrend_spiel\"). Beim Aucho gelten eigene Regeln für Bemerkungen.",
     "metadata": {
       "id": "spielverrat_meta",
       "category": {
@@ -6494,32 +6340,22 @@
       "difficulty": 2,
       "taxonomy_tier": 3,
       "datePublished": "2025-11-22",
-      "dateModified": "2026-11-23"
+      "dateModified": "2026-12-13",
+      "seoTitle": "Spielverrat beim Jassen: was man sagen darf | Jass-Wiki",
+      "seoDescription": "Bemerkungen, Klopfen, Blicke: was beim Jassen als Spielverrat gilt, was erlaubt ist und was die Gegner verlangen dürfen."
     },
     "faqs": [
       {
         "question": "Was ist Spielverrat beim Jassen?",
-        "answer": "Spielverrat sind alle Handlungen wie Klopfen oder Bemerkungen, welche das Spiel verraten. Diese sind verboten."
+        "answer": "Jede Bemerkung und jedes Zeichen, das etwas über die Karten verrät. Auch Klopfen, Blicke und Gesten gehören dazu."
       },
       {
-        "question": "Was sind Beispiele für Spielverrat?",
-        "answer": "Beispiele für Spielverrat sind Bemerkungen über gelaufene Karten, Andeutungen über Bock-Karten, Wiederholungen von angezogenen oder verworfenen Farben, Bemerkungen zu Taktiken, Fragen, die das Spiel verraten, und Zeichen ohne Worte wie Blicke oder Gesten."
-      },
-      {
-        "question": "Was sind die Konsequenzen bei Spielverrat?",
-        "answer": "Die Gegner können verlangen, dass das Spiel, inklusive bereits geschriebener Punkte, annulliert wird."
-      },
-      {
-        "question": "Sind auch Zeichen ohne Worte verboten?",
-        "answer": "Ja, auch Zeichen ohne Worte wie Blicke oder Gesten, die das Spiel verraten, sind verboten."
+        "question": "Was passiert bei Spielverrat?",
+        "answer": "Die Gegner dürfen verlangen, dass das Spiel samt den geschriebenen Punkten annulliert wird."
       },
       {
         "question": "Ist Klopfen beim Jassen erlaubt?",
-        "answer": "Klopfen verrät etwas über die eigenen Karten und gilt darum als Spielverrat. Es ist verboten."
-      },
-      {
-        "question": "Was ist Schnorren beim Jassen?",
-        "answer": "Schnorren heisst, während des Spiels etwas über die Karten zu sagen. Das ist Spielverrat, ebenso Andeutungen, Gesten und Antworten auf Fragen wie «Wie viele Trümpfe sind gelaufen?»."
+        "answer": "Nein. Es verrät etwas über die eigenen Karten und gilt als Spielverrat."
       }
     ],
     "see_also": [
@@ -9588,7 +9424,7 @@
   },
   "vorspielen": {
     "id": "vorspielen",
-    "text": "Definition:\nVorspielen heisst, eine Karte zu legen, bevor der Hintermann gelegt hat. Auf Mundart sagt man auch vorgeben. Die zu früh abgelegte Karte kann nicht mehr zurückgenommen werden.\n\nAusnahme bei Nichtfarben:\n• Falls der Spieler nicht gefarbt hat, gelten die Regeln des Nichtfarbens (siehe Begriff \"nichtfarben\"): Der Stich geht an den Gegner und die vorgespielte Karte wird mit der eigentlich zu spielenden Karte ausgetauscht\n\nKonsequenzen:\n• Sowohl die vorgespielte als auch die nachträglich ausgetauschte Karte verlieren ihren Stechwert, behalten aber den Zählwert\n• Zum nächsten Stich spielt aus, wer rechts vom fehlbaren Spieler sitzt\n\nAusnahme letzter Stich:\n• Beim letzten Stich (siehe Begriff \"general_scoring_rules\") hat Vorspielen keine Folgen und ist daher erlaubt",
+    "text": "Wer seine Karte legt, bevor er an der Reihe ist, spielt vor. Die Karte bleibt liegen, zurücknehmen darf man sie nicht. Wer noch vor ihm an der Reihe ist, kennt sie jetzt schon. Das ist Strafe genug.\n\nAuf Mundart sagt man auch vorgeben.\n\n## Wenn es auch noch die falsche Farbe war\n\nDann gelten die Regeln fürs Nichtfarben (siehe Begriff \"nichtfarben\"): Der Stich geht an die Gegner, die Karte wird gegen die richtige getauscht. Beide Karten verlieren den Stechwert und behalten ihre Punkte. Den nächsten Stich spielt aus, wer rechts vom fehlbaren Spieler sitzt.\n\n## Beim letzten Stich\n\nHier ist Vorspielen erlaubt. Jeder hat nur noch eine Karte, die Reihenfolge ändert nichts mehr.",
     "metadata": {
       "id": "vorspielen_meta",
       "category": {
@@ -9613,24 +9449,18 @@
       "difficulty": 2,
       "taxonomy_tier": 3,
       "datePublished": "2025-11-22",
-      "dateModified": "2026-01-08"
+      "dateModified": "2026-12-13",
+      "seoTitle": "Vorspielen beim Jassen: zu früh gespielt, was gilt? | Jass-Wiki",
+      "seoDescription": "Wer beim Jassen eine Karte legt, bevor er an der Reihe ist, lässt sie liegen. Was gilt, wenn es dazu noch die falsche Farbe war."
     },
     "faqs": [
       {
         "question": "Was bedeutet Vorspielen beim Jassen?",
-        "answer": "Vorspielen ist ein Regelverstoss, bei dem eine Karte zu früh abgelegt wird, bevor der links sitzende Spieler seine Karte gelegt hat."
+        "answer": "Eine Karte legen, bevor man an der Reihe ist. Sie bleibt liegen."
       },
       {
-        "question": "Kann man eine vorgespielte Karte zurücknehmen?",
-        "answer": "Nein, die zu früh abgelegte Karte kann nicht mehr zurückgenommen werden."
-      },
-      {
-        "question": "Was passiert beim Vorspielen?",
-        "answer": "Beide Karten (die vorgespielte und die nachträglich ausgetauschte) verlieren ihren Stechwert, behalten aber den Zählwert. Zum nächsten Stich spielt aus, wer rechts vom fehlbaren Spieler sitzt."
-      },
-      {
-        "question": "Ist Vorspielen beim letzten Stich erlaubt?",
-        "answer": "Ja, beim letzten Stich hat Vorspielen keine Folgen und ist daher erlaubt."
+        "question": "Darf man beim letzten Stich vorspielen?",
+        "answer": "Ja. Jeder hat nur noch eine Karte, darum hat es keine Folgen."
       }
     ],
     "see_also": [
@@ -10054,7 +9884,7 @@
   },
   "zusammenwerfen": {
     "id": "zusammenwerfen",
-    "text": "Definition:\nZusammenwerfen bedeutet, dass sich beide Teams (siehe Begriff \"expressions_team\") darauf einigen, das aktuelle Spiel abzubrechen und neu zu beginnen.\n\nGründe für Zusammenwerfen:\n• Fehler beim Verteilen\n• Einigung, dass die Karten ungünstig verteilt sind\n• Einigkeit, dass es sich so nicht spielen lässt\n\nVoraussetzung und Ablauf:\n• Beide Teams müssen zustimmen\n• Keine Punkte werden vergeben\n• Es wird neu gemischt (siehe Begriff \"mischen\") und ausgeteilt",
+    "text": "Zusammenwerfen heisst: Beide Teams sind sich einig, dass man dieses Spiel besser vergisst. Vielleicht ging beim Geben etwas schief, vielleicht sind die Karten so ungünstig verteilt, dass niemand Freude daran hat. Es gibt keine Punkte, es wird neu gemischt und neu gegeben.\n\nNötig ist das Ja von beiden Teams. Wer allein die Karten hinwirft, hat das Spiel verloren (siehe Begriff \"spielverlust\").",
     "metadata": {
       "id": "zusammenwerfen_meta",
       "category": {
@@ -10077,24 +9907,17 @@
       "difficulty": 2,
       "taxonomy_tier": 3,
       "datePublished": "2025-11-22",
-      "dateModified": "2026-02-02"
+      "dateModified": "2026-12-13",
+      "seoDescription": "Zusammenwerfen heisst: Beide Teams brechen das Spiel ab und geben neu. Wann man es tut und warum alle einverstanden sein müssen."
     },
     "faqs": [
       {
-        "question": "Was bedeutet Zusammenwerfen?",
-        "answer": "Zusammenwerfen bedeutet, dass sich beide Teams darauf einigen, das aktuelle Spiel abzubrechen und neu zu beginnen."
+        "question": "Was bedeutet Zusammenwerfen beim Jassen?",
+        "answer": "Beide Teams einigen sich, das Spiel abzubrechen. Es gibt keine Punkte und es wird neu gegeben."
       },
       {
-        "question": "Wann kann man zusammenwerfen?",
-        "answer": "Man kann zusammenwerfen bei Fehlern beim Verteilen, wenn die Karten ungünstig verteilt sind oder wenn sich alle einig sind, dass es sich so nicht spielen lässt."
-      },
-      {
-        "question": "Müssen beide Teams zustimmen?",
-        "answer": "Ja, beide Teams müssen dem Zusammenwerfen zustimmen."
-      },
-      {
-        "question": "Zählen die Punkte beim Zusammenwerfen?",
-        "answer": "Nein, beim Zusammenwerfen werden keine Punkte vergeben, es wird neu gemischt und ausgeteilt."
+        "question": "Kann ein Team allein zusammenwerfen?",
+        "answer": "Nein, beide müssen einverstanden sein. Wer allein die Karten hinwirft, hat das Spiel verloren."
       }
     ],
     "see_also": [
@@ -10104,7 +9927,7 @@
   },
   "zwei_karten_spielen": {
     "id": "zwei_karten_spielen",
-    "text": "Definition:\nWer zwei Karten aufs Mal legt, sodass beide Kartenbilder zu sehen sind, macht einen Fehler.\n\nKonsequenzen:\n• Beide Karten verlieren ihren Stechwert (Zählwert bleibt erhalten)\n• Die Gegner sagen, welche der beiden Karten im Stich gilt",
+    "text": "Manchmal kleben zwei Karten zusammen. Liegen beide mit dem Bild nach oben auf dem Tisch, suchen sich die Gegner aus, welche im Stich gilt. Die andere kommt zurück in die Hand.\n\nBeide Karten verlieren den Stechwert (siehe Begriff \"stechwert_verlieren\"), ihre Punkte behalten sie.",
     "metadata": {
       "id": "zwei_karten_spielen_meta",
       "category": {
@@ -10127,24 +9950,14 @@
       "difficulty": 2,
       "taxonomy_tier": 3,
       "datePublished": "2025-11-22",
-      "dateModified": "2026-02-02"
+      "dateModified": "2026-12-13",
+      "seoTitle": "Zwei Karten aufs Mal gespielt: was gilt beim Jassen? | Jass-Wiki",
+      "seoDescription": "Wer beim Jassen zwei Karten gleichzeitig legt, überlässt den Gegnern die Wahl. Beide Karten verlieren den Stechwert."
     },
     "faqs": [
       {
-        "question": "Was passiert, wenn jemand zwei Karten aufs Mal legt?",
-        "answer": "Legt jemand zwei Karten aufs Mal mit sichtbarem Bild, verlieren beide ihren Stechwert, der Zählwert bleibt. Die Gegner bestimmen, welche der beiden zum Stich zählt."
-      },
-      {
         "question": "Was passiert, wenn man zwei Karten gleichzeitig spielt?",
-        "answer": "Beide Karten verlieren ihren Stechwert (Zählwert bleibt) und die Gegner bestimmen, welche Karte dem Stich zugeordnet wird."
-      },
-      {
-        "question": "Verlieren zwei gleichzeitig gespielte Karten ihren Wert?",
-        "answer": "Ja, beide Karten verlieren ihren Stechwert, behalten aber den Zählwert."
-      },
-      {
-        "question": "Wer entscheidet, welche Karte gilt?",
-        "answer": "Die Gegner sagen, welche der beiden Karten im Stich gilt."
+        "answer": "Die Gegner sagen, welche im Stich gilt. Beide Karten verlieren den Stechwert, ihre Punkte zählen weiterhin."
       }
     ],
     "see_also": [
