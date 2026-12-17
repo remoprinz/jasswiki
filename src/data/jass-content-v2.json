@@ -6768,7 +6768,7 @@
   },
   "variants_learning_tschau_sepp": {
     "id": "variants_learning_tschau_sepp",
-    "text": "Definition:\nTschau Sepp ist die Schweizer Variante des bekannten Kartenspiels Mau-Mau (auch bekannt als Mau Mau).\n\nSpieleranzahl:\n• Eignet sich für 2 bis 8 Spieler\n• Ab 5 Spielern wird mit zwei Kartenspielen gespielt\n\nGrundprinzip:\n• Bei diesem Ablegespiel müssen die Spieler ihre Karten so ablegen, dass sie entweder in der Farbe oder im Wert mit der zuletzt offenliegenden Karte übereinstimmen\n• Auf diese Weise lernen Anfänger die Kartenfarben und Kartenwerte spielerisch kennen\n• Gewonnen hat, wer als Erster alle Karten los ist. Die Kartenwerte entscheiden nur, was man ablegen darf\n\nSpielablauf:\n• Zum ersten Spiel mischt und gibt der Schreiber die Karten\n• In den folgenden Runden wechselt das Geben im Gegenuhrzeigersinn\n• Jeder Spieler erhält fünf Karten, die einzeln ausgeteilt werden\n• Die übrigen Karten bilden den verdeckten Stock (siehe Begriff \"expressions_stapel\")\n\nAnsage-Regel:\n• Bei der vorletzten Karte muss der Spieler «Tschau» rufen, bei der letzten «Sepp»\n• Vergisst er diese Meldung, muss er vier Strafkarten aufnehmen\n\nZiel:\nGewonnen hat, wer als Erster alle Karten abgelegt und «Sepp» angesagt hat.\n\nRegelung:\nDa es häufig regionale Unterschiede bei den Regeln und Funktionskarten gibt, sollte man vor Spielbeginn gemeinsam festlegen, welche Regeln gelten sollen.",
+    "text": "Definition:\nTschau Sepp ist die Schweizer Variante des bekannten Kartenspiels Mau-Mau (auch bekannt als Mau Mau).\n\nSpieleranzahl:\n• Eignet sich für 2 bis 8 Spieler\n• Ab 5 Spielern wird mit zwei Kartenspielen gespielt\n\nGrundprinzip:\n• Bei diesem Ablegespiel müssen die Spieler ihre Karten so ablegen, dass sie entweder in der Farbe oder im Wert mit der zuletzt offenliegenden Karte übereinstimmen\n• Auf diese Weise lernen Anfänger die Kartenfarben und Kartenwerte spielerisch kennen\n• Gewonnen hat, wer als Erster alle Karten los ist. Die Kartenwerte entscheiden nur, was man ablegen darf\n\nSpielablauf:\n• Zum ersten Spiel mischt und gibt der Schreiber die Karten\n• In den folgenden Runden wechselt das Geben im Gegenuhrzeigersinn\n• Jeder Spieler erhält fünf Karten, die einzeln ausgeteilt werden\n• Die übrigen Karten bilden den verdeckten Stock (siehe Begriff \"expressions_stapel\")\n\nAnsage-Regel:\n• Bei der vorletzten Karte muss der Spieler «Tschau» rufen, bei der letzten «Sepp»\n• Wer eine Ansage vergisst, nimmt Strafkarten auf. Üblich sind zwei bis vier. Die genaue Zahl ist Tischregel (siehe Begriff \"regeln_tischregel\") und wird vor dem Spiel vereinbart. Verbreitet sind zwei Karten für ein vergessenes «Tschau» und vier für ein vergessenes «Sepp»\n• Empfehlung des Verbands: Der Fehler zählt, wenn ihn jemand meldet, bevor der nächste Spieler eine Karte ablegt oder zieht. Danach ist der Zug abgeschlossen und die Strafe fällt weg\n\nZiel:\nGewonnen hat, wer als Erster alle Karten abgelegt und «Sepp» angesagt hat.\n\nRegelung:\nDa es häufig regionale Unterschiede bei den Regeln und Funktionskarten gibt, sollte man vor Spielbeginn gemeinsam festlegen, welche Regeln gelten sollen.",
     "metadata": {
       "id": "variants_learning_tschau_sepp_meta",
       "category": {
@@ -6807,7 +6807,7 @@
       "difficulty": 1,
       "taxonomy_tier": 2,
       "datePublished": "2025-11-22",
-      "dateModified": "2026-08-14"
+      "dateModified": "2026-12-17"
     },
     "faqs": [
       {
@@ -6816,7 +6816,7 @@
       },
       {
         "question": "Was sind die Regeln von Tschau Sepp?",
-        "answer": "Jede Person erhält fünf Karten, der Rest bildet den verdeckten Stock. Der Reihe nach legt man eine Karte ab, die in Farbe oder Wert zur obersten offenen Karte passt. Wer nicht ablegen kann, zieht eine Karte vom Stock. Bei der zweitletzten Karte ruft man «Tschau», bei der letzten «Sepp», wer das vergisst, nimmt vier Strafkarten. Gewonnen hat, wer als Erster alle Karten abgelegt und «Sepp» gesagt hat. Die Funktionskarten (Spezialwirkungen) variieren regional und werden vor Spielbeginn vereinbart."
+        "answer": "Jede Person erhält fünf Karten, der Rest bildet den verdeckten Stock. Der Reihe nach legt man eine Karte ab, die in Farbe oder Wert zur obersten offenen Karte passt. Wer nicht ablegen kann, zieht eine Karte vom Stock. Bei der vorletzten Karte ruft man «Tschau», bei der letzten «Sepp». Wer das vergisst, nimmt üblicherweise zwei bis vier Strafkarten auf. Gewonnen hat, wer als Erster alle Karten abgelegt und «Sepp» gesagt hat. Die Funktionskarten (Spezialwirkungen) variieren regional und werden vor Spielbeginn vereinbart."
       },
       {
         "question": "Wie spielt man Tschau Sepp?",
@@ -6828,7 +6828,7 @@
       },
       {
         "question": "Was passiert, wenn ich vergesse «Tschau» oder «Sepp» zu sagen?",
-        "answer": "Wenn du die Ansage vergisst, musst du vier Strafkarten aufnehmen."
+        "answer": "Wenn du die Ansage vergisst, nimmst du Strafkarten auf. Üblich sind zwei bis vier. Die genaue Zahl wird vor dem Spiel am Tisch vereinbart. Der Verband empfiehlt eine Frist: Der Fehler zählt, wenn ihn jemand meldet, bevor der nächste Spieler eine Karte ablegt oder zieht. Danach ist der Zug abgeschlossen und die Strafe fällt weg."
       },
       {
         "question": "Wie gewinnt man bei Tschau Sepp?",
@@ -6840,7 +6840,8 @@
       }
     ],
     "see_also": [
-      "expressions_stapel"
+      "expressions_stapel",
+      "regeln_tischregel"
     ],
     "synonyms": [
       "tschau-sepp",

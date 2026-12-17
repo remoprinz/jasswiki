@@ -4,7 +4,7 @@ description: "Alle 44 Jassvarianten: Coiffeur, Differenzler, Molotow und mehr"
 module_type: "knowledge_fragment"
 parent: "https://jasswiki.ch/llms.txt"
 entries_count: 51
-last_updated: 2026-11-30
+last_updated: 2026-12-17
 format: "markdown"
 encoding: "utf-8"
 ---
@@ -394,6 +394,10 @@ Auf einen Blick:
 | Differenzler mit verdeckter Ansage | Jede Person schreibt ihre Zahl auf einen Zettel, der bis zum Spielende verdeckt liegt |
 | Differenzler zu dritt | Jede Person erhält zwölf Karten, dem Kartengeber als letztem Ansager werden Punkte gutgeschrieben |
 | Stich-Differenzler | Angesagt und gezählt werden die Stiche statt der Kartenpunkte |
+
+## Schätzen und spielen
+
+Zum Schätzen gibt es zwei Faustregeln, vom EDJV und von Jürg von Burg. Sie stehen mit Tipps fürs Spiel im Artikel Differenzler-Taktik.
 
 ## Differenzler online
 
@@ -1251,15 +1255,37 @@ Punktesystem:
 
 **Kategorie:** Ansagen > Spielrichtung
 
-Definition:
-Obenabe ist eine Ansage ohne Trumpf. Die höchste Karte sticht: Ass, König, Ober (Dame), Under und so weiter.
+Beim Obenabe gibt es keinen Trumpf. Das Ass ist die höchste Karte, dahinter geht es der Grösse nach hinunter bis zum Sechser. Sogar der Puur ist für ein Spiel wieder ein gewöhnlicher Under.
 
-Da es keinen Puur und kein Nell gibt, zählen die Achter je acht Punkte.
+## Was sticht
+
+Den Stich gewinnt die höchste Karte der ausgespielten Farbe.
+
+
+Wer die Farbe nicht hat, kann den Stich auch mit einem Ass nicht gewinnen. Er schenkt dann elf Punkte her, hoffentlich dem Partner.
+
+## Was zählt
+
+| Karte | Punkte |
+|---|---|
+| Ass | 11 |
+| Banner | 10 |
+| Achter | 8 |
+| König | 4 |
+| Ober | 3 |
+| Under | 2 |
+| Neuner, Siebner, Sechser | 0 |
+
+Der Achter springt für Puur und Nell ein. Im Trumpf bringen die beiden zusammen 32 Punkte mehr als ein gewöhnlicher Under und ein gewöhnlicher Neuner. Vier Achter zu 8 Punkten sind ebenfalls 32. So geht die Rechnung mit dem letzten Stich wieder auf 157 auf. Stöck gibt es keine, denn die brauchen einen Trumpf.
+
+## Wann man es ansagt
+
+Obenabe lebt vom Ausspielen. Ein Blatt mit Ass, König und Ober in einer Farbe und einem Ass daneben macht Stiche, solange man selbst am Zug ist. Im Coiffeur zählt die Ansage fünffach.
 
 **Häufige Fragen:**
-- **Was ist Obenabe beim Jassen?** Obenabe ist eine Ansage ohne Trumpf, bei der die höchste Karte sticht: Das Ass ist am stärksten, gefolgt von König, Ober, Under und so weiter.
-- **Welche Karte ist beim Obenabe die höchste?** Das Ass. Danach folgen König, Ober (Dame), Under, Banner und so weiter nach unten.
-- **Wie zählen die Karten beim Obenabe?** Wie im normalen Spiel, aber ohne Puur und Nell. Dafür zählen die Achter je acht Punkte.
+- **Was ist Obenabe beim Jassen?** Eine Ansage ohne Trumpf. Den Stich gewinnt die höchste Karte der ausgespielten Farbe: Ass, König, Ober, Under, Banner und so weiter.
+- **Wie zählen die Karten beim Obenabe?** Ass 11, Banner 10, Achter 8, König 4, Ober 3, Under 2. Neuner, Siebner und Sechser zählen 0.
+- **Warum zählt der Achter beim Obenabe 8 Punkte?** Weil Puur und Nell wegfallen. Vier Achter bringen die 32 Punkte zurück, die sonst fehlen. So bleibt es bei 157 Punkten.
 
 *Keywords: obenabe*
 
@@ -1269,15 +1295,36 @@ Da es keinen Puur und kein Nell gibt, zählen die Achter je acht Punkte.
 
 **Kategorie:** Ansagen > Spielrichtung
 
-Definition:
-Undenufe ist eine Ansage ohne Trumpf: Die Sechser stechen am höchsten, dann folgen Siebner, Achter und so weiter.
+Undenufe ist der grosse Tag des Sechsers. Beim Trumpf wirft man ihn weg, ohne hinzuschauen. Hier ist er die höchste Karte und das Ass die tiefste.
 
-Beim Undenufe zählen die Sechser 11 Punkte und die Asse null Punkte. Die Achter zählen acht Punkte.
+## Was sticht
+
+Es gibt keinen Trumpf. Den Stich gewinnt die tiefste Karte der ausgespielten Farbe.
+
+
+Der König schlägt in seiner Farbe noch genau eine Karte: das Ass.
+
+## Was zählt
+
+| Karte | Punkte |
+|---|---|
+| Sechser | 11 |
+| Banner | 10 |
+| Achter | 8 |
+| König | 4 |
+| Ober | 3 |
+| Under | 2 |
+| Siebner, Neuner, Ass | 0 |
+
+Sechser und Ass tauschen also auch die Punkte. Alles andere zählt wie beim Obenabe, mit dem letzten Stich sind es 157 Punkte.
+
+## Beim Weisen
+
+Auch beim Weisen zählt die umgekehrte Reihe. Ein Dreiblatt ab dem Sechser ist darum besser als eines bis zum Ass. Im Coiffeur zählt Undenufe sechsfach.
 
 **Häufige Fragen:**
-- **Was ist Undenufe beim Jassen?** Undenufe ist eine Ansage ohne Trumpf: Die Stechwerte sind umgekehrt, die Sechser stechen am höchsten, dann folgen Siebner, Achter und so weiter.
-- **Welche Karte ist beim Undenufe die höchste?** Der Sechser. Danach folgen Siebner, Achter, Neuner und so weiter nach oben.
-- **Wie zählen die Karten beim Undenufe?** Die Sechser zählen 11 Punkte, die Asse null Punkte, die Achter acht Punkte.
+- **Was ist Undenufe beim Jassen?** Eine Ansage ohne Trumpf mit umgekehrter Reihenfolge. Der Sechser ist die höchste Karte, das Ass die tiefste.
+- **Wie zählen die Karten beim Undenufe?** Sechser 11, Banner 10, Achter 8, König 4, Ober 3, Under 2. Siebner, Neuner und Ass zählen 0.
 
 *Keywords: undenufe*
 
@@ -1287,15 +1334,24 @@ Beim Undenufe zählen die Sechser 11 Punkte und die Asse null Punkte. Die Achter
 
 **Kategorie:** Ansagen > Ziel
 
-Definition:
-Misère ist die Spezialvariante beim Ansagen, bei der die Teams möglichst keinen Stich machen wollen. Misère wird beim Pandur gespielt. Manche Jassgruppen spielen sie als zusätzliche Variante im Coiffeur oder im Schieber.
+Misère ist Französisch für Elend. Am Jasstisch ist das Elend ein Plan: Wer ansagt, will keinen einzigen Stich machen.
 
-Speziell beim Misère ist, dass Untertrumpfen erlaubt ist, wenn der entsprechende Spieler die gespielte Farbe nicht auf der Hand hat.
+## Wo sie gespielt wird
+
+Zu Hause ist die Misère beim Pandur. Dort gibt es sie mit und ohne Trumpf und beide bringen 4 Schreibpunkte. Manche Runden spielen sie auch im Coiffeur oder im Schieber. Dort will das ganze Team ohne Stich bleiben.
+
+## Das Blatt dafür
+
+Gesucht ist, worüber man sich sonst ärgert: ein Blatt ohne Ass, ohne Under und ohne lange Farbe.
+
+## Zwei Regeln sind anders
+
+- **Tiefer trumpfen:** Wer die ausgespielte Farbe nicht hat, darf untertrumpfen, also einen tieferen Trumpf unter einen höheren legen.
+- **Falsche Farbe:** Sonst verliert eine falsch gespielte Karte den Stechwert. Bei der Misère wäre das ein Geschenk, darum entfällt diese Regel.
 
 **Häufige Fragen:**
-- **Was ist Misère beim Jassen?** Misère ist eine Spezialvariante, bei der das Ziel umgekehrt ist: Man will möglichst keinen Stich machen. Gespielt wird sie beim Pandur, in manchen Jassgruppen auch als zusätzliche Variante im Coiffeur oder im Schieber.
-- **Darf man bei Misère untertrumpfen?** Ja. Beim Misère ist Untertrumpfen auch dann erlaubt, wenn man die ausgespielte Farbe nicht bedienen kann.
-- **Wo wird Misère gespielt?** Beim Pandur. Manche Jassgruppen spielen sie als zusätzliche Variante im Coiffeur oder im Schieber.
+- **Was ist Misère beim Jassen?** Eine Ansage mit umgekehrtem Ziel: Wer sie spielt, will keinen Stich machen. Sie gehört zum Pandur, manche Runden spielen sie auch im Coiffeur oder im Schieber.
+- **Darf man bei Misère untertrumpfen?** Ja, sobald man die ausgespielte Farbe nicht hat.
 
 *Keywords: misère, pandur, bieter, schieber*
 
@@ -1565,25 +1621,29 @@ Zum Rechnen: Im Stock liegen im Mittel rund 50 der 152 Kartenpunkte, und wer bie
 
 **Kategorie:** Ansagen > Spielrichtung
 
-Definition:
-Quer ist eine Spielart ohne feste Trumpffarbe, bei der die neun Stiche geteilt werden: ein Teil wird nach Obenabe-Regeln gespielt, der andere nach Undenufe-Regeln. Quer wird auch Zwischendurch genannt. Am Tisch heisst Quer in Teilen der Schweiz auch Gusti oder, nach den vier und fünf Stichen der beiden Teile, 5/4 beziehungsweise 4/5.
+Quer ist der Slalom für Leute, die nur einmal umdenken wollen. Es gibt keinen Trumpf. Ein Teil der neun Stiche geht obenabe, der andere undenufe.
 
-Beim klassischen Quer wählt der Ansager frei, ob er mit Obenabe oder Undenufe beginnt und ob der erste Teil vier oder fünf Stiche umfasst. Gezählt wird nach jener Spielart, mit der begonnen wird.
+## Die drei Formen
 
-Zwei feste Formen tragen eigene Namen:
+| Ansage | Zuerst | Danach | Gezählt wird wie |
+|---|---|---|---|
+| Quer | vier oder fünf Stiche, oben oder unten | der Rest in der anderen Richtung | die Richtung am Anfang |
+| Guschti | vier Stiche obenabe | fünf Stiche undenufe | Obenabe |
+| Mary | vier Stiche undenufe | fünf Stiche obenabe | Undenufe |
 
-## Guschti
-Beim Guschti werden zuerst vier Stiche nach Obenabe und dann die fünf letzten Stiche nach Undenufe gespielt. Die Punkte werden wie beim Obenabe gezählt.
+Beim freien Quer sagt der Ansager also zwei Dinge: wo es losgeht und wann gewechselt wird. Bei Guschti und Mary steckt beides schon im Namen.
 
-## Mary
-Bei der Mary werden zuerst vier Stiche nach Undenufe und dann die fünf letzten Stiche nach Obenabe gespielt. Die Punkte werden wie beim Undenufe gezählt.
+## Andere Namen
+
+Quer heisst auch Zwischendurch. In Teilen der Schweiz sagt man Gusti oder nach den Stichen 5/4 und 4/5.
+
+## Nach dem Wechsel
+
+Der Ansager spielt seine starken Karten meist am Anfang durch. Sein Partner behält darum die Karten, die in der zweiten Hälfte stechen. Mehr dazu steht unter Verwerfen bei Quer.
 
 **Häufige Fragen:**
-- **Was ist Quer beim Jassen?** Quer ist eine Spielart ohne feste Trumpffarbe, bei der die neun Stiche geteilt werden: ein Teil nach Obenabe, ein Teil nach Undenufe. Quer wird auch Zwischendurch genannt.
-- **Was ist Guschti beim Jassen?** Guschti ist eine Variante von Quer: Es werden zuerst vier Stiche nach Obenabe und dann die fünf letzten Stiche nach Undenufe gespielt. Die Punkte werden wie beim Obenabe gezählt.
-- **Was ist Mary beim Jassen?** Mary ist eine Variante von Quer: Es werden zuerst vier Stiche nach Undenufe und dann die fünf letzten Stiche nach Obenabe gespielt. Die Punkte werden wie beim Undenufe gezählt.
-- **Was ist der Unterschied zwischen Guschti und Mary?** Beim Guschti werden zuerst vier Stiche nach Obenabe und dann fünf nach Undenufe gespielt, die Punkte zählen wie beim Obenabe. Bei der Mary zuerst vier Stiche nach Undenufe und dann fünf nach Obenabe, die Punkte zählen wie beim Undenufe.
-- **Wie heisst Quer sonst noch?** Quer heisst auch Zwischendurch. In Teilen der Schweiz sagt man Gusti oder 5/4 beziehungsweise 4/5, nach den vier und fünf Stichen der beiden Teile.
+- **Was ist Quer beim Jassen?** Eine Ansage ohne Trumpf, bei der die neun Stiche geteilt werden: ein Teil obenabe, der andere undenufe. Quer heisst auch Zwischendurch.
+- **Was ist der Unterschied zwischen Guschti und Mary?** Beim Guschti gehen vier Stiche obenabe und dann fünf undenufe, gezählt wird wie beim Obenabe. Bei der Mary ist es umgekehrt: vier undenufe, dann fünf obenabe, gezählt wie beim Undenufe.
 
 *Keywords: guschti, zwischendurch, quer, gusti, 5/4*
 
@@ -1593,20 +1653,23 @@ Bei der Mary werden zuerst vier Stiche nach Undenufe und dann die fünf letzten 
 
 **Kategorie:** Ansagen > Spielrichtung
 
-Definition:
-Slalom (oder Zickzack) ist eine Ansage ohne Trumpf.
+Beim Slalom wechselt die Richtung nach jedem Stich. Was eben noch die stärkste Karte war, ist gleich darauf die schwächste. Am Tisch heisst die Ansage auch Zickzack.
 
-Ablauf:
-Es wird abwechselnd je ein Stich nach Undenufe-Regeln und dann nach Obenabe-Regeln gespielt, wobei die Reihenfolge auch umgekehrt sein kann. Wer die Ansage macht, bestimmt, ob zuerst Obenabe oder Undenufe sticht. Danach wechseln Obenabe und Undenufe von Stich zu Stich.
+## Der Ablauf
 
-Verwerfen:
-Beim Slalom ist das Verwerfen schwieriger als sonst. Wie sonst auch wirft man zuerst seine schwächste, dann die zweitschwächste Farbe ab. Beim Slalom kommt eines dazu: Verwirft man eine hohe Karte (höher als das Banner), signalisiert man dem Partner, dass er **oben** übergeben soll. Verwirft man tief (ein Brättli), möchte man, dass **unten** übergeben wird. Mehr dazu im Artikel Verwerfen beim Slalom.
+Gespielt wird ohne Trumpf, abwechselnd obenabe und undenufe. Wer ansagt, bestimmt den Anfang. Beginnt er oben, gehen die Stiche 1, 3, 5, 7 und 9 obenabe und die vier dazwischen undenufe. Beginnt er unten, ist es umgekehrt.
+
+## Was zählt
+
+Die Punkte wechseln nicht mit. Gezählt wird bis zum Schluss wie im ersten Stich: Beginnt der Slalom oben, zählen die Asse 11 Punkte, beginnt er unten, die Sechser. Die Achter zählen immer 8. Beim Slalom von oben ist der Sechser also in jedem zweiten Stich die höchste Karte und zählt trotzdem 0.
+
+## Verwerfen beim Slalom
+
+Beim Übergeben zählen hier zwei Dinge: die Farbe und die Richtung. Dafür gibt es eine verbreitete Abmachung beim Verwerfen: Eine Karte über dem Banner heisst «oben übergeben», eine darunter «unten übergeben». Mehr dazu steht unter Verwerfen beim Slalom.
 
 **Häufige Fragen:**
-- **Was ist Slalom (Zickzack) beim Jassen?** Slalom ist eine Ansage ohne Trumpf, bei der sich pro Stich Obenabe und Undenufe abwechseln.
-- **Wie funktioniert Slalom beim Jassen?** Wer ansagt, bestimmt, ob der erste Stich Obenabe oder Undenufe sticht. Danach wechselt die Richtung bei jedem Stich ab.
-- **Warum ist das Verwerfen beim Slalom schwierig?** Weil oft unklar ist, ob dem Partner hoch oder tief übergeben werden soll. Dafür gibt es die Konvention im Artikel «Verwerfen beim Slalom».
-- **Wie verwirft man korrekt beim Slalom?** Wie sonst auch wirft man zuerst die schwächste, dann die zweitschwächste Farbe ab. Die Slalom-Nuance: Verwirft man eine hohe Karte (höher als das Banner), soll der Partner oben übergeben. Verwirft man tief (ein Brättli), unten.
+- **Was ist Slalom beim Jassen?** Eine Ansage ohne Trumpf, bei der Obenabe und Undenufe von Stich zu Stich wechseln. Wer ansagt, bestimmt, womit begonnen wird.
+- **Wie zählen die Karten beim Slalom?** Wie im ersten Stich. Beginnt der Slalom oben, zählen die Asse 11 Punkte, beginnt er unten, die Sechser. Die Achter zählen immer 8.
 
 *Keywords: slalom, zickzack*
 
@@ -1616,20 +1679,27 @@ Beim Slalom ist das Verwerfen schwieriger als sonst. Wie sonst auch wirft man zu
 
 **Kategorie:** Ansagen > Spielrichtung
 
-Definition:
-Trio (oder 3×3) ist eine Ansage-Variante, bei der drei Stiche mit Trumpf, drei Stiche nach Undenufe-Regeln und drei Stiche nach Obenabe-Regeln gespielt werden. Die Reihenfolge ist frei wählbar. Im Jassführer [«STÖCK WYS STICH»](/referenzen/) von Dani Müller steht Trio als Option beim erweiterten Schieber.
+Trio ist das Menü in drei Gängen: drei Stiche mit Trumpf, drei obenabe, drei undenufe. Die Reihenfolge bestimmt der Ansager. Ein anderer Name ist 3×3.
 
-Zählweise:
-Gezählt wird in jedem Fall wie beim angesagten Trumpf: Der Puur zählt 20, das Nell 14 und die Asse je 11 Punkte.
+## Was zählt
 
-Spezialvariante:
-Weil Trio bei frei wählbarer Reihenfolge verhältnismässig oft angesagt werden kann, gibt es eine schwierigere Form: Dabei müssen die drei Trumpfstiche in der Mitte liegen (also Stich 4 bis 6), und man kann nur bestimmen, ob Obenabe oder Undenufe zuerst oder zuletzt gespielt wird. Das macht Trio schwieriger.
+Gezählt wird durchgehend wie beim Trumpf: Der Puur zählt 20 Punkte, das Nell 14. Ob die Asse oder die Sechser 11 Punkte bringen, hält jede Runde anders. Das JassWiki empfiehlt die Asse, gleich womit begonnen wird.
+
+## Der Puur muss mit
+
+Solange Trumpf gilt, darf man den Puur in der Hand behalten. In den sechs anderen Stichen ist er ein gewöhnlicher Under. Wird seine Farbe ausgespielt und hat man nur noch ihn, muss er auf den Tisch.
+
+## Die strengere Form
+
+Bei freier Reihenfolge passt Trio auf viele Blätter. Manche Runden legen den Trumpf darum fest in die Mitte, auf die Stiche 4 bis 6. Der Ansager wählt dann nur noch, ob es oben oder unten losgeht.
+
+## Quelle
+
+Dani Müller führt Trio in [«Stöck Wys Stich»](/referenzen/) als Option beim erweiterten Schieber.
 
 **Häufige Fragen:**
-- **Was ist Trio (3×3) beim Jassen?** Trio ist eine Ansage, bei der je drei Stiche mit Trumpf, nach Undenufe-Regeln und nach Obenabe-Regeln gespielt werden. Die Reihenfolge ist frei wählbar.
-- **Wie zählen die Karten beim Trio?** In jedem Fall wie beim Trumpf: Der Puur zählt 20, das Nell 14 und die Asse je 11 Punkte.
-- **Gibt es eine schwierigere Trio-Variante?** Ja. Dort müssen die drei Trumpfstiche in der Mitte liegen (Stich 4 bis 6), und man bestimmt nur, ob Obenabe oder Undenufe zuerst oder zuletzt kommt.
-- **Ist 3×3 dasselbe wie Trio?** Ja. 3×3 und Trio meinen dieselbe Ansage. Dani Müllers Jassführer «STÖCK WYS STICH» nennt sie Trio, als Option beim erweiterten Schieber.
+- **Was ist Trio beim Jassen?** Eine Ansage mit drei Stichen Trumpf, drei Stichen obenabe und drei Stichen undenufe. Die Reihenfolge bestimmt der Ansager. Trio heisst auch 3×3.
+- **Wie zählen die Karten beim Trio?** Wie beim Trumpf: Puur 20, Nell 14. Das JassWiki empfiehlt, dass immer die Asse 11 Punkte zählen.
 
 *Keywords: trio, 3×3, 3x3*
 
@@ -1639,34 +1709,40 @@ Weil Trio bei frei wählbarer Reihenfolge verhältnismässig oft angesagt werden
 
 **Kategorie:** Ansagen > Trumpf
 
-Die häufigste Ansage beim Jassen ist Trumpf in einer der vier Farben. Die Trumpffarbe ist dann allen anderen überlegen: Jede Trumpfkarte sticht jede Karte einer anderen Farbe, ganz gleich wie hoch oder tief sie ist.
+Trumpf ist die Farbe, die alle anderen sticht. Der Trumpf-Sechser schlägt das Ass jeder anderen Farbe. Das ist ungerecht und der halbe Spass am Jassen.
 
-## Die vier Farben
+## Die Reihenfolge im Trumpf
 
-Angesagt werden kann jede der vier Farben. Bei den Deutschschweizer Jasskarten sind das Eichel, Rosen, Schellen und Schilten, bei den französischen Karten Ecke, Herz, Kreuz und Schaufel. Beide Blätter meinen dieselben vier Farben.
+Zwei sonst unscheinbare Karten rücken an die Spitze. Der Under wird zum Puur, der Neuner zum Nell. Erst dann kommt das Ass, gefolgt von König, Ober, Banner, Achter, Siebner und Sechser.
 
-Welche Farbe als Trumpf angesagt wird, hängt vom Blatt ab. Als Faustregel gilt: Wer den Puur zu dritt oder das Nell zu viert hält, hat einen starken Trumpf in der Hand. Alle 36 Karten beider Blätter zeigt der Artikel zu den [Jasskarten](/grundlagen-kultur/jasskarten/).
 
-## Die Rangordnung in der Trumpffarbe
+| Karte | Im Trumpf | In den anderen Farben |
+|---|---|---|
+| Under | 20 (Puur) | 2 |
+| Neuner | 14 (Nell) | 0 |
+| Ass | 11 | 11 |
+| Banner | 10 | 10 |
+| König | 4 | 4 |
+| Ober | 3 | 3 |
+| Achter, Siebner, Sechser | 0 | 0 |
 
-Innerhalb der Trumpffarbe ändert sich die Rangordnung. Zwei sonst unscheinbare Karten werden zur höchsten und zur zweithöchsten, im Stechen wie im Zählen:
+## Welche Farbe man ansagt
 
-- Der Under wird zum [Puur](/begriffe/kartenbezeichnungen/trumpf-bauer/) und ist die höchste Karte im ganzen Spiel. Er zählt 20 Punkte.
-- Die Neun wird zum [Nell](/begriffe/kartenbezeichnungen/nell/), der zweithöchsten Karte. Sie zählt 14 Punkte.
+Zur Wahl stehen alle vier: Eichel, Rosen, Schellen und Schilten, im französischen Blatt Ecke, Herz, Kreuz und Schaufel. Als Faustregel gilt: Der Puur zu dritt oder das Nell zu viert ist ein starker Trumpf. Wem beides fehlt, der darf im Schieber die Wahl dem Partner überlassen. Auch das nennt man Vertrauen.
 
-## Wo wird die Trumpffarbe angesagt?
+## Was mit Trumpf erlaubt ist
 
-Eine einzelne Farbe als Trumpf anzusagen ist der Kern vom [Schieber](/schieber/) und vom [Coiffeur](/varianten/coiffeur/). Wer nicht selber bestimmen will, kann schieben und die Wahl dem Partner überlassen. Daneben gibt es Ansagen ganz ohne Trumpf, etwa [Obenabe](/ansagen/obenabe/) oder [Undenufe](/ansagen/undenufe/), und eine mit allen vier Farben als Trumpf zugleich: das [Tutti](/ansagen/tutti/).
+Mit einem Trumpf darf man jederzeit abstechen, auch wenn man die ausgespielte Farbe noch hat. Liegt schon ein höherer Trumpf, gilt die Regel fürs Untertrumpfen. Wird Trumpf ausgespielt, muss man Trumpf geben. Einzig den Puur darf man behalten.
 
-In manchen Jassarten zeigt die unterste Karte nach dem Abheben die Trumpffarbe an. Dieser Trumpf heisst Bodentrumpf.
+## Andere Wege zum Trumpf
+
+Ganz ohne Trumpf geht es bei Obenabe und Undenufe. Beim Tutti wechselt er mit jedem Stich. In manchen Jassarten entscheidet die unterste Karte nach dem Abheben, das ist der Bodentrumpf.
 
 **Häufige Fragen:**
-- **Was ist Trumpf beim Jassen?** Trumpf sind die Karten der angesagten Farbe. Jede Trumpfkarte sticht jede Karte einer anderen Farbe.
-- **Was ist die höchste Karte beim Jassen?** Im Trumpf ist der Puur die höchste Karte. Das ist der Under der angesagten Trumpffarbe, und er zählt 20 Punkte. Zweithöchste ist das Nell, die Neun der Trumpffarbe, mit 14 Punkten.
-- **Wie viele Punkte zählen Puur und Nell?** Der Puur zählt 20 Punkte, das Nell 14. So hoch zählen Under und Neun nur in der angesagten Trumpffarbe, sonst behalten sie ihren tiefen Wert.
-- **Welche Farben kann man als Trumpf ansagen?** Jede der vier Farben: Eichel, Rosen, Schellen oder Schilten. Im französischen Blatt heissen sie Ecke, Herz, Kreuz und Schaufel.
-- **Was bedeutet es, eine Trumpffarbe anzusagen?** Man bestimmt eine Farbe zum Trumpf. Jede Karte dieser Farbe sticht dann jede Karte einer anderen Farbe, und in der Trumpffarbe werden Under und Neun zu Puur und Nell.
-- **In welcher Reihenfolge stechen die Trumpfkarten?** Von hoch nach tief: Puur (Under), Nell (Neun), Ass, König, Ober, Banner (10), 8, 7, 6.
+- **Was ist Trumpf beim Jassen?** Die angesagte Farbe. Jede ihrer Karten sticht jede Karte einer anderen Farbe.
+- **In welcher Reihenfolge stechen die Trumpfkarten?** Puur (Under), Nell (Neuner), Ass, König, Ober, Banner, Achter, Siebner, Sechser.
+- **Wie viele Punkte zählen Puur und Nell?** Der Puur zählt 20 Punkte, das Nell 14. Das gilt allein in der Trumpffarbe. Sonst zählt der Under 2 und der Neuner 0.
+- **Welche Farben kann man als Trumpf ansagen?** Alle vier: Eichel, Rosen, Schellen oder Schilten. Im französischen Blatt sind es Ecke, Herz, Kreuz und Schaufel.
 
 *Keywords: trumpf, trumpffarbe, puur, nell, ansagen*
 
@@ -1696,7 +1772,8 @@ Spielablauf:
 
 Ansage-Regel:
 • Bei der vorletzten Karte muss der Spieler «Tschau» rufen, bei der letzten «Sepp»
-• Vergisst er diese Meldung, muss er vier Strafkarten aufnehmen
+• Wer eine Ansage vergisst, nimmt Strafkarten auf. Üblich sind zwei bis vier. Die genaue Zahl ist Tischregel und wird vor dem Spiel vereinbart. Verbreitet sind zwei Karten für ein vergessenes «Tschau» und vier für ein vergessenes «Sepp»
+• Empfehlung des Verbands: Der Fehler zählt, wenn ihn jemand meldet, bevor der nächste Spieler eine Karte ablegt oder zieht. Danach ist der Zug abgeschlossen und die Strafe fällt weg
 
 Ziel:
 Gewonnen hat, wer als Erster alle Karten abgelegt und «Sepp» angesagt hat.
@@ -1706,10 +1783,10 @@ Da es häufig regionale Unterschiede bei den Regeln und Funktionskarten gibt, so
 
 **Häufige Fragen:**
 - **Was ist Tschau Sepp?** Tschau Sepp ist die Schweizer Variante des Kartenspiels Mau-Mau, ein Ablegespiel für 2 bis 8 Personen, gespielt mit Jasskarten. Ideal, um spielerisch Kartenfarben und -werte kennenzulernen.
-- **Was sind die Regeln von Tschau Sepp?** Jede Person erhält fünf Karten, der Rest bildet den verdeckten Stock. Der Reihe nach legt man eine Karte ab, die in Farbe oder Wert zur obersten offenen Karte passt. Wer nicht ablegen kann, zieht eine Karte vom Stock. Bei der zweitletzten Karte ruft man «Tschau», bei der letzten «Sepp», wer das vergisst, nimmt vier Strafkarten. Gewonnen hat, wer als Erster alle Karten abgelegt und «Sepp» gesagt hat. Die Funktionskarten (Spezialwirkungen) variieren regional und werden vor Spielbeginn vereinbart.
+- **Was sind die Regeln von Tschau Sepp?** Jede Person erhält fünf Karten, der Rest bildet den verdeckten Stock. Der Reihe nach legt man eine Karte ab, die in Farbe oder Wert zur obersten offenen Karte passt. Wer nicht ablegen kann, zieht eine Karte vom Stock. Bei der vorletzten Karte ruft man «Tschau», bei der letzten «Sepp». Wer das vergisst, nimmt üblicherweise zwei bis vier Strafkarten auf. Gewonnen hat, wer als Erster alle Karten abgelegt und «Sepp» gesagt hat. Die Funktionskarten (Spezialwirkungen) variieren regional und werden vor Spielbeginn vereinbart.
 - **Wie spielt man Tschau Sepp?** Man legt der Reihe nach eine Karte ab, die in Farbe oder Wert zur obersten offenen Karte passt. Wer nicht ablegen kann, zieht eine Karte vom Stock. Wer als Erster alle Karten losgeworden ist und «Sepp» angesagt hat, gewinnt.
 - **Wie viele Spieler braucht man für Tschau Sepp?** Tschau Sepp eignet sich für 2 bis 8 Spieler. Ab 5 Spielern wird mit zwei Kartenspielen gespielt.
-- **Was passiert, wenn ich vergesse «Tschau» oder «Sepp» zu sagen?** Wenn du die Ansage vergisst, musst du vier Strafkarten aufnehmen.
+- **Was passiert, wenn ich vergesse «Tschau» oder «Sepp» zu sagen?** Wenn du die Ansage vergisst, nimmst du Strafkarten auf. Üblich sind zwei bis vier. Die genaue Zahl wird vor dem Spiel am Tisch vereinbart. Der Verband empfiehlt eine Frist: Der Fehler zählt, wenn ihn jemand meldet, bevor der nächste Spieler eine Karte ablegt oder zieht. Danach ist der Zug abgeschlossen und die Strafe fällt weg.
 - **Wie gewinnt man bei Tschau Sepp?** Gewonnen hat, wer als Erster alle Karten abgelegt und «Sepp» angesagt hat.
 - **Für wen ist Tschau Sepp geeignet?** Tschau Sepp ist ein ideales Lernspiel für Anfänger, um die Kartenfarben und Kartenwerte spielerisch kennenzulernen.
 
@@ -2240,35 +2317,34 @@ Spielende:
 
 **Kategorie:** Ansagen > Trumpf
 
-Definition:
-Tutti ist eine Spielvariante, die vor allem beim Coiffeur gespielt wird. Es gibt zwei Varianten, die je nach Jassgruppe unterschiedlich gespielt werden. Gebräuchlicher ist die Trumpf-Variante.
+Beim Tutti ist der Trumpf ein Wanderpokal. In jedem Stich gehört er der Farbe, die ausgespielt wird. Gespielt wird Tutti vor allem im Coiffeur. Zwei Spielweisen sind im Umlauf, verbreiteter ist die mit Trumpf.
 
-## Variante Trumpf (gängige Variante)
-Bei der gängigen Variante wechselt der Trumpf bei jedem Stich: Er wird von der Karte bestimmt, die Vorhand ausspielt.
+## Tutti mit Trumpf
 
-Beispiel: Spielt Vorhand im vierten Stich Schilten Ober aus, ist Schilten in diesem Stich Trumpf. Dabei gelten die normalen Trumpfregeln, der Schilten Under ist also in diesem Stich der Puur und muss nicht gespielt werden.
+Wer Schilten ausspielt, macht Schilten für diesen Stich zum Trumpf. Der Schilten-Under ist dann der Puur, der Schilten-Neuner das Nell. Abstechen fällt aus, denn die einzige Trumpffarbe liegt schon auf dem Tisch. Den Puur darf man wie sonst auch in der Hand behalten.
 
-Zählwert: Puur und Nell zählen von jener Farbe, die im ersten Stich zuerst ausgespielt wurde.
+## Was zählt
 
-Von dieser Variante gibt es zudem eine Form, bei der alle vier Puur und alle vier Nell zählen. Dadurch sind in einer Runde 253 statt der üblichen 157 Punkte möglich.
+Puur und Nell gibt es nun viermal, gezählt werden sie nur einmal: 20 und 14 Punkte bringen sie in der Farbe, die im ersten Stich ausgespielt wurde. Mit dem letzten Stich sind es wie üblich 157 Punkte.
 
-Quelle: [Club de Jass Romand Biel-Bienne](https://www.jassbielbienne.ch/dokus/cours_tutti.pdf)
+Manche Runden zählen alle vier Puur und alle vier Nell. Dann liegen 253 Punkte im Spiel.
 
-## Variante Obenabe
-In der zweiten Variante wird Tutti als Obenabe gespielt, mit zwei Unterschieden zum normalen Obenabe:
+## Tutti als Obenabe
 
-- **Stechwert:** Die höchste Karte ist der Puur, die zweithöchste das Nell. Erst danach folgt das Ass.
-- **Zählwert:** Anstatt der Achter zählen der Puur und das Nell.
+In der zweiten Spielweise gelten die Regeln des Obenabe mit zwei Änderungen:
 
-Wie bei der Trumpf-Variante zählen Puur und Nell von jener Farbe, die im ersten Stich zuerst ausgespielt wurde.
+- **Stechen:** Zuoberst steht der Puur, dann das Nell, erst danach das Ass.
+- **Zählen:** Statt der Achter zählen Puur und Nell, wieder in der Farbe des ersten Stichs.
 
-Diese Variante spielt zum Beispiel der [Jassclub Tödi](https://www.jctoedi.ch/clubdesk/fileservlet?type=file&id=1000176).
+## Quellen
+
+- [Cours Tutti](https://www.jassbielbienne.ch/dokus/cours_tutti.pdf), Club de Jass Romand Biel-Bienne, für die Form mit 253 Punkten.
+- Die Zählweise mit 157 Punkten ist verbreitete Praxis.
+- [Jassclub Tödi](https://www.jctoedi.ch/clubdesk/fileservlet?type=file&id=1000176), für das Tutti als Obenabe.
 
 **Häufige Fragen:**
-- **Was ist Tutti beim Jassen?** Tutti ist eine Spielvariante, die vor allem beim Coiffeur gespielt wird. Es gibt zwei Varianten: die gängigere mit wechselndem Trumpf und eine als Obenabe.
-- **Wie funktioniert Tutti als Obenabe?** Tutti wird als Obenabe gespielt, mit zwei Unterschieden: Die höchste Karte ist der Puur, die zweithöchste das Nell (erst danach folgt das Ass), und anstatt der Achter zählen Puur und Nell. Beide zählen von jener Farbe, die im ersten Stich zuerst ausgespielt wurde.
-- **Wie funktioniert Tutti mit Trumpf?** Der Trumpf wechselt bei jedem Stich und wird von der Karte bestimmt, die Vorhand ausspielt. Dabei gelten die normalen Trumpfregeln. Puur und Nell zählen wie bei der Obenabe-Variante von der zuerst ausgespielten Farbe.
-- **Welche Karte ist beim Tutti die höchste?** Der Puur (Under) ist die höchste Karte, gefolgt vom Nell. Beide zählen von jener Farbe, die im ersten Stich zuerst ausgespielt wurde.
+- **Was ist Tutti beim Jassen?** Eine Ansage, bei der in jedem Stich die ausgespielte Farbe Trumpf ist. Gespielt wird sie vor allem im Coiffeur. Daneben gibt es eine Spielweise als Obenabe.
+- **Wie zählen Puur und Nell beim Tutti?** 20 und 14 Punkte in der Farbe, die im ersten Stich ausgespielt wurde. Manche Runden zählen alle vier Puur und alle vier Nell, dann sind es 253 Punkte.
 
 *Keywords: tutti, coiffeur, obenabe, trumpf, puur*
 
@@ -2540,25 +2616,24 @@ Kulturerbe:
 
 **Kategorie:** Ansagen > Spielrichtung
 
-Definition:
-Mitte (auch Tännli oder Mezzo genannt) ist eine Spielart ohne feste Trumpffarbe. Die mittlere Karte, das Banner (Zehner), ist die höchste Karte. Von der Mitte aus geht es abwechselnd nach oben und nach unten weiter. Es gibt zwei Richtungen: Mitte Obenabe und Mitte Undenufe.
+Das Banner bringt zehn Punkte und hat sonst wenig zu melden: Vier Karten stehen über ihm. Bei der Mitte ist es die höchste Karte von allen. Von dort geht es abwechselnd nach oben und nach unten weiter. Andere Namen sind Tännli und Mezzo.
+
 
 ## Mitte Obenabe
-Die Stechwerte von der höchsten zur tiefsten Karte:
-Banner, Under, Neuner, Ober (Dame), Achter, König, Siebner, Ass, Sechser.
+
+Nach dem Banner kommt zuerst die Karte darüber, der Under. Die ganze Reihe: Banner, Under, Neuner, Ober, Achter, König, Siebner, Ass, Sechser.
 
 ## Mitte Undenufe
-Die Stechwerte von der höchsten zur tiefsten Karte:
-Banner, Neuner, Under, Achter, Ober (Dame), Siebner, König, Sechser, Ass.
 
-Punkte:
-Die Punkte werden wie bei Obenabe oder Undenufe gezählt. Es gibt also keinen Puur und kein Nell mit Sonderwerten, dafür zählen die Achter.
+Hier kommt zuerst die Karte darunter, der Neuner. Die ganze Reihe: Banner, Neuner, Under, Achter, Ober, Siebner, König, Sechser, Ass.
+
+## Was zählt
+
+Trumpf gibt es keinen, die Achter zählen 8 Punkte. Der Rest richtet sich nach der Ansage: Bei der Mitte Obenabe zählt das Ass 11 Punkte, bei der Mitte Undenufe der Sechser. Beide sind beim Stechen die zweitschwächste Karte. Man jagt hier also mit dem Banner nach Assen oder Sechsern.
 
 **Häufige Fragen:**
-- **Was ist Mitte beim Jassen?** Mitte (auch Tännli oder Mezzo) ist eine Spielart ohne feste Trumpffarbe, bei der das Banner (Zehner) die höchste Karte ist. Es gibt Mitte Obenabe und Mitte Undenufe.
-- **Welche Karte ist bei Mitte die höchste?** Das Banner, also der Zehner. Von der Mitte aus geht es abwechselnd nach oben und nach unten weiter.
-- **Wie werden bei Mitte die Punkte gezählt?** Wie bei Obenabe oder Undenufe: Es gibt keinen Puur und kein Nell mit Sonderwerten, dafür zählen die Achter.
-- **Was ist der Unterschied zwischen Mitte Obenabe und Mitte Undenufe?** Bei Mitte Obenabe stechen die Karten in dieser Reihenfolge: Banner, Under, Neuner, Ober, Achter, König, Siebner, Ass, Sechser. Bei Mitte Undenufe Banner, Neuner, Under, Achter, Ober, Siebner, König, Sechser, Ass.
+- **Was ist Mitte beim Jassen?** Eine Ansage ohne Trumpf, bei der das Banner die höchste Karte ist. Von dort geht es abwechselnd nach oben und nach unten. Sie heisst auch Tännli oder Mezzo.
+- **Was ist der Unterschied zwischen Mitte Obenabe und Mitte Undenufe?** Die zweite Karte nach dem Banner: Bei Mitte Obenabe ist es der Under, bei Mitte Undenufe der Neuner. Dazu zählt einmal das Ass 11 Punkte, einmal der Sechser.
 
 *Keywords: mitte, tännli, mezzo, banner, obenabe*
 

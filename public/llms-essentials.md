@@ -4,7 +4,7 @@ description: "Die wichtigsten Grundlagen zum Jassen in 5 Minuten lernen"
 module_type: "knowledge_fragment"
 parent: "https://jasswiki.ch/llms.txt"
 entries_count: 6
-last_updated: 2026-12-06
+last_updated: 2026-12-17
 format: "markdown"
 encoding: "utf-8"
 ---
@@ -183,29 +183,36 @@ Wer gegen eine dieser Regeln verstösst, verliert je nach Fall den Stechwert sei
 
 **Kategorie:** Regeln > Kartenwerte
 
-Beim Jassen hat jede Karte einen festen Punktwert. Eine Farbe umfasst neun Karten, und je nach Spielart ändern sich einige Werte. Pro Spiel sind 157 Punkte zu vergeben: 152 aus den Karten und 5 für den letzten Stich.
+Beim Obenabe verliert das Banner gegen Under, Ober und König. Trotzdem zählt es mehr als alle drei zusammen. Stärke und Punkte sind beim Jassen zwei verschiedene Dinge.
 
-Grundwerte (ohne Trumpf):
-• Ass: 11 Punkte
-• Banner (Zehner): 10 Punkte
-• König: 4 Punkte
-• Ober (Dame): 3 Punkte
-• Under: 2 Punkte
-• Neuner, Achter, Siebner, Sechser: 0 Punkte
+| Karte | Trumpffarbe | Andere Farben | Obenabe | Undenufe |
+|---|---|---|---|---|
+| Ass | 11 | 11 | 11 | 0 |
+| König | 4 | 4 | 4 | 4 |
+| Ober | 3 | 3 | 3 | 3 |
+| Under | 20 (Puur) | 2 | 2 | 2 |
+| Banner | 10 | 10 | 10 | 10 |
+| Neuner | 14 (Nell) | 0 | 0 | 0 |
+| Achter | 0 | 0 | 8 | 8 |
+| Siebner | 0 | 0 | 0 | 0 |
+| Sechser | 0 | 0 | 0 | 11 |
 
-Im Trumpf:
-In der Trumpffarbe erhalten zwei Karten einen Sonderwert. Der Under wird zum Puur und zählt 20 Punkte, der Neuner wird zum Nell und zählt 14 Punkte. Puur und Nell sind die zwei höchsten Trümpfe. Die übrigen Trumpfkarten behalten ihre Grundwerte.
+Im französischen Blatt heissen Ober, Under und Banner Dame, Bube und Zehn. Die Werte sind dieselben.
 
-Obenabe und Undenufe:
-In Obenabe und Undenufe gibt es keinen Trumpf, also weder Puur noch Nell. Stattdessen zählt der Achter 8 Punkte. In Undenufe ist die Reihenfolge umgekehrt, der Sechser ist die höchste Karte und übernimmt die 11 Punkte. Die vier Achter ersetzen die 32 Punkte, die ohne Puur und Nell fehlen. So bleibt das Total bei 157.
+## Im Trumpf
+
+Zwei Karten machen Karriere: Der Under wird zum Puur und zählt 20 Punkte statt 2. Der Neuner wird zum Nell und zählt 14 statt nichts.
+
+## Ohne Trumpf
+
+Beim Obenabe und beim Undenufe gibt es weder Puur noch Nell. Damit fehlen 32 Punkte. Die vier Achter zu 8 Punkten bringen sie zurück. Beim Undenufe bekommt zudem der Sechser als stärkste Karte die 11 Punkte des Asses.
+
+So bleibt es immer bei 152 Punkten aus den Karten. Mit 5 für den letzten Stich sind es 157.
 
 **Häufige Fragen:**
-- **Was sind die Kartenwerte beim Jassen?** Ohne Trumpf zählt das Ass 11, das Banner (Zehner) 10, der König 4, der Ober 3 und der Under 2 Punkte. Neuner, Achter, Siebner und Sechser zählen null. In der Trumpffarbe wird der Under zum Puur (20 Punkte) und der Neuner zum Nell (14 Punkte). Pro Spiel sind 157 Punkte zu vergeben: 152 aus den Karten und 5 für den letzten Stich.
-- **Wie viele Punkte zählt das Ass?** 11 Punkte. In Undenufe zählt dafür der Sechser 11, er ist dort die höchste Karte.
-- **Wie viele Punkte zählt der Puur?** 20 Punkte, die höchste Karte im Trumpf. Das Nell folgt mit 14.
-- **Wie viele Punkte hat ein Jass-Spiel insgesamt?** 157: 152 aus den Karten plus 5 für den letzten Stich.
-- **Welche Karten zählen null Punkte?** Ohne Trumpf der Neuner, Achter, Siebner und Sechser. Im Trumpf wird der Neuner zum Nell, in Obenabe und Undenufe zählt der Achter 8.
-- **Warum zählt der Achter bei Obenabe und Undenufe 8 Punkte?** Weil Puur und Nell wegfallen. Die vier Achter gleichen die fehlenden 32 Punkte aus, damit das Total 157 bleibt.
+- **Was zählen die Karten beim Jassen?** Ass 11, Banner 10, König 4, Ober 3, Under 2. Im Trumpf zählt der Under als Puur 20 und der Neuner als Nell 14.
+- **Warum zählt der Achter ohne Trumpf 8 Punkte?** Ohne Trumpf fehlen Puur und Nell und damit 32 Punkte. Die vier Achter bringen sie zurück.
+- **Was zählt der Sechser beim Undenufe?** Er zählt 11 Punkte und ist die stärkste Karte. Das Ass zählt 0.
 
 *Keywords: kartenwerte, jass kartenwerte, punktewerte, kartenpunkte, 157 punkte*
 
@@ -364,32 +371,50 @@ Jassen lernt man am schnellsten mit dem Schieber, der häufigsten Jassart der Sc
 
 ## 1. Die Karten kennen
 
-Gejasst wird mit 36 Karten in vier Farben. Die Deutschschweizer Karten zeigen Eichel, Rosen, Schellen und Schilten, die französischen Karten Ecke, Herz, Kreuz und Schaufel. Jede Farbe hat neun Karten, vom Sechser bis zum Ass. Beide Kartenbilder zeigt der Artikel Jasskarten.
+Gejasst wird mit 36 Karten in vier Farben. Die Deutschschweizer Karten zeigen Eichel, Rosen, Schellen und Schilten, die französischen Karten Ecke, Herz, Kreuz und Schaufel. Jede Farbe hat neun Karten, vom Sechser bis zum Ass. Der Zehner heisst Banner. Im französischen Blatt heisst der Ober Dame und der Under Bube. Beide Kartenbilder zeigt der Artikel Jasskarten.
 
 ## 2. Farbe angeben
 
-Vier Personen spielen der Reihe nach je eine Karte. Diese vier Karten sind ein Stich. Wer die ausgespielte Farbe hat, muss sie spielen. Das heisst Farbe angeben und ist die erste der Grundregeln.
+Vier Personen legen der Reihe nach je eine Karte. Diese vier Karten sind ein Stich. Gespielt wird im Gegenuhrzeigersinn: Auf jede Person folgt die Person zu ihrer Rechten. Die erste Karte bestimmt die Farbe des Stichs. Wer die ausgespielte Farbe hat, muss sie spielen. Das heisst Farbe angeben und ist die erste der Grundregeln. Wer die Farbe nicht hat, darf eine beliebige Karte spielen.
 
 ## 3. Den Stich gewinnen
 
-Den Stich gewinnt die höchste Karte der ausgespielten Farbe. Wer den Stich macht, spielt die nächste Karte aus. Nach neun Stichen ist das Spiel fertig.
+Den Stich gewinnt die höchste Karte der ausgespielten Farbe. Die Reihenfolge, von der höchsten Karte bis zur tiefsten:
+
+**Ass, König, Ober, Under, Banner, Neuner, Achter, Siebner, Sechser**
+
+Wer den Stich macht, spielt die nächste Karte aus. Nach neun Stichen ist das Spiel fertig.
 
 ## 4. Den Trumpf verstehen
 
-Vor dem ersten Stich wird eine Farbe zum Trumpf. Jede Trumpfkarte sticht jede Karte einer anderen Farbe. Der höchste Trumpf ist der Under, er heisst Puur. Der zweithöchste ist der Neuner, das Nell. Mit einem Trumpf darf man jederzeit abstechen, auch mit der ausgespielten Farbe in der Hand.
+Vor dem ersten Stich wird eine Farbe zum Trumpf. Jede Trumpfkarte sticht jede Karte einer anderen Farbe. In der Trumpffarbe gilt eine eigene Reihenfolge: Der Under ist die höchste Karte und heisst Puur. Der Neuner ist die zweithöchste und heisst Nell.
+
+**Puur, Nell, Ass, König, Ober, Banner, Achter, Siebner, Sechser**
+
+Dazu kommen zwei Regeln:
+
+- **Abstechen:** Ist eine andere Farbe als Trumpf ausgespielt, darf man mit einem Trumpf abstechen, auch wenn man diese Farbe noch hat. Liegt schon ein Trumpf im Stich, muss der eigene höher sein. Tiefer trumpfen heisst untertrumpfen und ist erlaubt, wenn man nur noch Trumpf in der Hand hat.
+- **Puur behalten:** Ist Trumpf ausgespielt, muss man Trumpf angeben. Einzig den Puur darf man in der Hand behalten.
 
 ## 5. Punkte zählen
 
-Jede Karte hat einen Punktwert: Ass 11, Banner 10, König 4, Ober 3, Under 2. Die Karten vom Sechser bis zum Neuner zählen 0. In der Trumpffarbe zählt der Puur 20 und das Nell 14. Der letzte Stich bringt 5 Punkte dazu. So zählt ein Spiel 157 Punkte. Die ganze Tabelle steht im Artikel Kartenwerte.
+Jede Karte hat einen Punktwert: Ass 11, Banner 10, König 4, Ober 3, Under 2. Die Karten vom Sechser bis zum Neuner zählen 0. In der Trumpffarbe zählt der Puur 20 und das Nell 14. Der letzte Stich bringt 5 Punkte dazu. So zählt ein Spiel 157 Punkte. Alle Werte stehen im Artikel Kartenwerte.
 
 ## 6. Zu viert spielen: der Schieber
 
-Beim Schieber spielen zwei Teams gegeneinander, die Partner sitzen sich gegenüber. Vorhand sagt den Trumpf an oder schiebt die Wahl dem Partner zu. Die Partie endet, sobald ein Team die vereinbarte Punktzahl erreicht hat und sich bedankt. Wer geübt ist, rechnet mit 18 Karten: den eigenen neun und den neun des Partners.
+Beim Schieber spielen zwei Teams gegeneinander, die Partner sitzen sich gegenüber. Jede Person erhält neun Karten. So läuft ein Spiel:
+
+1. **Ansagen:** Die Person rechts vom Kartengeber heisst Vorhand. Sie sagt an, was gespielt wird: eine Trumpffarbe, Obenabe oder Undenufe. Obenabe und Undenufe spielt man ohne Trumpf, bei Undenufe gewinnt die tiefste Karte. Die Punktwerte für beide stehen im Artikel Kartenwerte.
+2. **Schieben:** Passt ihr Blatt zu keiner Ansage, schiebt Vorhand die Wahl dem Partner zu. Dann sagt der Partner an.
+3. **Ausspielen:** Vorhand spielt die erste Karte aus, auch wenn sie geschoben hat.
+4. **Zählen:** Nach neun Stichen zählt jedes Team seine Punkte. Macht ein Team alle neun Stiche, ist das ein Matsch. Er bringt 100 Punkte dazu.
+
+Eine Partie besteht aus mehreren Spielen. Sie endet, sobald ein Team die vereinbarte Punktzahl erreicht hat und sich bedankt.
 
 ## Üben
 
 - **Jass des Tages:** Jeden Tag liegt auf jassguru.ch ein Blatt mit neun Karten und einem Ziel. Um 19 Uhr löst ein Jasscoach das Blatt im Video. Mehr dazu auf der Seite [Jass des Tages](/jass-des-tages/).
-- **Online jassen:** In der Arena von JassGuru jasst man Schieber mit der Jass-KI Albis 001 als Partner und als Gegner, auch als Gast. Alle Wege zeigt die Seite [Online jassen](https://jassguru.ch/online-jassen/) auf jassguru.ch.
+- **Online jassen:** In der Arena von JassGuru jasst man Schieber mit der Jass-KI Albis 001 als Partner, auch als Gast. Alle Wege zeigt die Seite [Online jassen](https://jassguru.ch/online-jassen/) auf jassguru.ch.
 
 ## Wie es weitergeht
 
@@ -401,6 +426,7 @@ Wer die Regeln kennt, lernt das Zusammenspiel mit dem Partner: Verwerfen, Anzieh
 - **Welche Jassart lernt man zuerst?** Den Schieber. Er ist die häufigste Jassart der Schweiz und wird in der ganzen Schweiz nach denselben Regeln gejasst.
 - **Kann man das Jassen allein üben?** Ja. Der Jass des Tages stellt jeden Tag eine Aufgabe mit neun Karten. In der Arena von JassGuru jasst man als Gast sofort mit der Jass-KI Albis 001.
 - **Wie viele Karten braucht man zum Jassen?** 36 Karten in vier Farben, neun Karten je Farbe.
+- **Welche Karte ist beim Jassen die höchste?** In der Trumpffarbe ist es der Under, er heisst dann Puur. Danach folgen das Nell (der Neuner der Trumpffarbe) und das Ass. In den anderen Farben ist das Ass die höchste Karte, dann folgen König, Ober, Under und Banner.
 
 *Keywords: jassen lernen, jassen für anfänger, jass lernen, jassen anfänger, jassen lernen online*
 

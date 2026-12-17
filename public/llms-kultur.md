@@ -3,8 +3,8 @@ title: "JassWiki.ch - Geschichte & Kultur"
 description: "Die kulturelle Bedeutung des Jassens in der Schweiz"
 module_type: "knowledge_fragment"
 parent: "https://jasswiki.ch/llms.txt"
-entries_count: 23
-last_updated: 2026-12-06
+entries_count: 27
+last_updated: 2026-12-17
 format: "markdown"
 encoding: "utf-8"
 ---
@@ -20,7 +20,7 @@ Für den vollständigen Index siehe: https://jasswiki.ch/llms.txt
 
 ## Inhaltsverzeichnis
 
-- [Das älteste Jassreglement der Schweiz](#history_ramstein_reglement)
+- [Jassreglement von 1895](#history_ramstein_reglement)
 - [JassGuru](#jassapps_jassguru)
 - [Jasskarten](#expressions_kartenfarben)
 - [Etymologie des Begriffs Matsch](#history_etymology_matsch)
@@ -28,70 +28,67 @@ Für den vollständigen Index siehe: https://jasswiki.ch/llms.txt
 - [Jass-Elo](#jass_elo_meta)
 - [Jass-KI](#jass_ki)
 - [Jassen lernen](#jassen_lernen)
-- [Woher kommen Spielkarten?](#history_origin)
-- [Die Liste der lebendigen Traditionen](#history_unesco)
+- [Woher kommt der Jass?](#history_origin)
 - [Frühe Spielkarten in Europa](#history_medieval)
+- [Heinrich Kochs Jassbuch von 1891](#history_koch_1891)
 - [Jass.ch (Swisslos)](#jassapps_jassch)
-- [Jassen im europäischen Vergleich](#general_european_context)
+- [Jassen auf der Liste der lebendigen Traditionen](#history_unesco)
 - [Jasstafel](#jassapps_jasstafel)
 - [Samschtig-Jass](#samschtig_jass)
-- [Verbreitung und gesellschaftliche Bedeutung](#history_social_significance)
+- [Verwandte des Jass](#general_european_context)
+- [Wer jasst in der Schweiz?](#history_social_significance)
 - [Woher kommt das Wort Jass?](#history_etymology)
 - [JassPro](#jassapps_jasspro)
 - [Schweizer Kartenmacher](#history_swiss_production)
 - [SwissJass+](#jassapps_swissjass)
-- [UNESCO-Übereinkommen](#history_unesco_convention)
-- [Vom Luxusgut zur Massenware](#history_industrialization)
-- [Die Sprache rund um den Jasstisch](#history_linguistics)
+- [UNESCO-Übereinkommen und Jassen](#history_unesco_convention)
+- [Wie der Jass die Schweiz eroberte](#history_industrialization)
+- [Alte Jasswörter](#history_linguistics)
+- [Chasch Jasse?](#jassapps_chasch_jasse)
+- [jass-app.ch](#jassapps_jass_fuer_windows)
+- [Jassstube](#jassapps_jassstube)
 
 ---
 
 ## Einträge
 
-### Das älteste Jassreglement der Schweiz {#history_ramstein_reglement}
+### Jassreglement von 1895 {#history_ramstein_reglement}
 
-**Kategorie:** Geschichte > Das älteste Jassreglement der Schweiz
+**Kategorie:** Geschichte > Jassreglement von 1895
 
-Definition:
-Das älteste bekannte Jassreglement der Schweiz wurde im März 1895 von J.N. Ramstein und Leo Philipona in Freiburg veröffentlicht. Dieses Reglement, das von einer Gruppe erfahrener Jasser aus verschiedenen Schweizer Kantonen sorgfältig erarbeitet wurde, wurde in der gesamten Eidgenossenschaft und im Ausland mit grossem Wohlgefallen aufgenommen.
+«Unser Tableau hat sich seinen Platz an der Sonne erobert und bildet heute eine Zierde der meisten Wirtschaften in der Schweiz.» So schreiben J. N. Ramstein und Leo Philipona 1901 über ihr eigenes Jassreglement. Eigenlob war darin offenbar erlaubt.
 
-Historischer Kontext:
-• Erste Auflage: März 1895 (deutsch und französisch)
-• Zweite Auflage: Juli 1901 mit Ergänzungen basierend auf Erfahrungen
-• Autoren: J.N. Ramstein und Leo Philipona
-• Bedeutung: Das Reglement trug dazu bei, die Jassliebhaber durch das Labyrinth von Regeln und Grundsätzen zu führen und Streitigkeiten unter Spielern zu vermeiden
+## Zwei Auflagen
 
-Beschriebene Spielarten:
-Das Reglement beschreibt fünf verschiedene Jassarten:
-• A) Gewöhnlicher Jass, jeder für sich
-• B) Kreuz-Jass
-• C) Königs-Jass
-• D) Zuger-Jass
-• E) Schmaus-Jass
+Die erste Auflage erschien im März 1895, auf Deutsch und Französisch. Im Juli 1901 folgte in Freiburg eine neue, mit einigen Zusätzen. Durchstudiert hatte das Reglement laut Vorwort eine «Gruppe der erfahrensten Jasser aus den verschiedenen Kantonen der Schweiz». Es gehört zu den ältesten des Landes. Gedruckte Jassregeln gab es schon 1891 in Zürich.
 
-Für alle diese Jassarten gelten die allgemeinen Grundsätze, die im Reglement festgehalten sind.
+## Die Frage der vier Nell
 
-Grundsätze des Jassens:
-Bereits im ältesten Jassreglement von 1895 wurden fundamentale Prinzipien formuliert, die bis heute Gültigkeit haben. Diese Grundsätze basieren auf gesundem Menschenverstand und bilden die Basis für ein harmonisches und faires Jassspiel:
+1891 klagt Heinrich Koch in seinem Jassbuch: «In X werden vier Nell gewiesen, in Y gelten sie nichts.» Zehn Jahre später melden Ramstein und Philipona den Sieg: «Wir sind glücklich, konstatieren zu können, dass die Frage der 4 Nell definitiv gewonnen wurde und dass sie jetzt in allen Jassspielen gemeldet werden.» Dabei ist es geblieben. Vier Neuner zählen heute im Wys 150 Punkte.
 
-Auszug aus dem Reglement:
+## Fünf Jassarten
 
-1. Der Jass soll unter Freunden gespielt werden ohne jeden Streit und derart, dass kein Wort gesprochen wird, das irgendetwas vom Spiel verraten könnte.
+Das Reglement beschreibt den gewöhnlichen Jass, «jeder für sich», dazu Kreuz-Jass, Königs-Jass, Zuger-Jass und Schmaus-Jass.
 
-2. Personen, welche dem Spiel zuschauen, müssen das strengste Stillschweigen beobachten.
+## Vier Regeln für den Tisch
 
-3. Der Anstand erfordert es, dass man nicht in die Karten des Nachbars zu schauen trachtet.
+1. «Der Jass soll unter Freunden gespielt werden ohne jeden Streit und derart, dass kein Wort gesprochen wird, das irgendetwas vom Spiel verraten könnte.»
+2. «Personen, welche dem Spiel zuschauen, müssen das strengste Stillschweigen beobachten.»
+3. «Der Anstand erfordert es, dass man nicht in die Karten des Nachbars zu schauen trachtet.»
+4. «Es ist verboten, die Karten der Gegenpartei nachzusehen.»
 
-4. Es ist verboten, die Karten der Gegenpartei nachzusehen.
+Die Herausgeber wollten damit «jeden Streit unter den Spielern» vermeiden. 1936 gab der Wirteverein ein neues Reglement heraus. Der Grund: Streit um die Regeln.
 
-Bedeutung:
-Das Ramstein-Reglement ist der Anfang der geschriebenen Jassregeln in der Schweiz. Es war das erste systematische Regelwerk, das die verschiedenen Jassvarianten und Grundsätze dokumentierte und damit zur Standardisierung des Spiels beitrug. Die Prinzipien von Fairness, Anstand und Stillschweigen, die bereits 1895 festgehalten wurden, gelten bis heute am Jasstisch.
+## Quellen
+
+- André Stutz: [Das älteste Jassreglement der Schweiz](https://www.edjv.ch/Das_aelteste_Jassreglement_der_Schweiz.pdf), Eidgenössischer Differenzler-Jass-Verband, nach «Alli Trümpf» 1994. Vorwort, Jassarten und Regeln sind dort aus der Auflage von 1901 zitiert.
+- [Schweizerisches Idiotikon](https://archive.org/details/schweizerischesi03antiuoft), Band III, Spalte 69, «Jass», mit dem Hinweis auf die Zürcher Regeln von 1891.
+- Heinrich Koch: [Der Jass](https://doi.org/10.3931/e-rara-84819), St. Gallen 1891, Seite 51.
+- [Jassen](https://www.lebendige-traditionen.ch/de/jassen), Lebendige Traditionen der Schweiz, Bundesamt für Kultur (Reglement von 1936).
 
 **Häufige Fragen:**
-- **Wann wurde das älteste Jassreglement der Schweiz veröffentlicht?** Das älteste bekannte Jassreglement der Schweiz wurde im März 1895 von J.N. Ramstein und Leo Philipona in Freiburg veröffentlicht.
-- **Wer waren die Autoren des ersten Jassreglements?** Die Autoren waren J.N. Ramstein und Leo Philipona aus Freiburg. Sie veröffentlichten das Reglement in deutscher und französischer Sprache.
-- **Welche Jassarten wurden im ersten Reglement beschrieben?** Das Reglement beschreibt fünf Jassarten: Gewöhnlicher Jass (jeder für sich), Kreuz-Jass, Königs-Jass, Zuger-Jass und Schmaus-Jass.
-- **Welche Grundsätze wurden im ersten Jassreglement festgehalten?** Die vier Grundsätze waren: 1) Jass unter Freunden ohne Streit und ohne Worte, die das Spiel verraten, 2) Stillschweigen für Zuschauer, 3) Anstand beim Spiel (nicht in Nachbars Karten schauen), 4) Verbot, Karten der Gegenpartei nachzusehen.
+- **Wann erschien das Jassreglement von Ramstein und Philipona?** Die erste Auflage erschien im März 1895 auf Deutsch und Französisch. Im Juli 1901 folgte in Freiburg eine neue Auflage.
+- **Welche Jassarten beschreibt das Reglement von Ramstein und Philipona?** Fünf: den gewöhnlichen Jass, den Kreuz-Jass, den Königs-Jass, den Zuger-Jass und den Schmaus-Jass. So steht es in der Auflage von 1901.
 
 *Keywords: ramstein, philipona, jassreglement, reglement, geschichte*
 
@@ -163,7 +160,7 @@ Hinter JassGuru steht der [Jassverband Schweiz](https://jassverband.ch). Er betr
 - **Rechnet die Jasstafel von JassGuru automatisch?** Ja. Ein Tipp auf «Schreiben» öffnet den Rechner, das Gegenresultat rechnet die Tafel selbst aus. Der Knopf neben «Schreiben» zeigt die Restpunkte zu Berg und Sieg.
 - **Kann man mit JassGuru Turniere durchführen?** Ja. Der Turniermodus führt Live-Ranglisten, aufgeschlüsselt bis zur einzelnen Passe.
 
-*Keywords: jassguru, online jassen, online-jass, schieber, jass-ki*
+*Keywords: jassguru, jassapp, jassapps, jass-app, jass app*
 
 ---
 
@@ -222,7 +219,7 @@ Diese Werte gelten für das Jassen. Kartenspiele, die nur dasselbe Blatt benutze
 
 ## Welches Blatt wo?
 
-Welches Blatt auf den Tisch kommt, hängt von der Region ab. Die Grenze verläuft mitten durch die Deutschschweiz, entlang der Brünig-Napf-Reuss-Linie: Westlich davon, in der Romandie, in Bern, Solothurn, beiden Basel, im Wallis und im westlichen Aargau, liegen französische Karten auf dem Tisch, östlich davon, in der Zentralschweiz, in Zürich und in der Ostschweiz, Deutschschweizer Karten. Der Aargau ist entlang der Reuss geteilt. Französische Karten liegen zudem im Tessin, in Teilen Graubündens und nach Walter Haas auch im Thurgau auf dem Tisch. Die Sprachgrenze zwischen Deutsch und Französisch, der Röstigraben, liegt 50 bis 100 Kilometer weiter westlich. Mehr dazu im Artikel Jass-Regionen.
+Welches Blatt auf den Tisch kommt, hängt von der Region ab. Die Grenze verläuft mitten durch die Deutschschweiz, entlang der Brünig-Napf-Reuss-Linie: Westlich davon, in der Romandie, in Bern, Solothurn, beiden Basel, im Wallis und im westlichen Aargau, liegen französische Karten auf dem Tisch, östlich davon, in der Zentralschweiz, in Zürich und in der Ostschweiz, Deutschschweizer Karten. Der Aargau ist entlang der Reuss geteilt. Französische Karten liegen zudem im Tessin, in Teilen Graubündens und nach Walter Haas auch im Thurgau auf dem Tisch. Die Sprachgrenze zwischen Deutsch und Französisch, der Röstigraben, liegt 50 bis 100 Kilometer weiter westlich. Mehr dazu steht unter Kartengrenze der Schweiz.
 
 ## Wie sich das Schweizer Kartenbild entwickelt hat
 
@@ -285,22 +282,37 @@ Quellen / Hinweise:
 
 **Kategorie:** Geschichte > Die erste urkundliche Erwähnung
 
-Historischer Kontext:
-Die erste bekannte schriftliche Erwähnung des Jass stammt aus dem Jahr 1796 in der Schweiz.
+Ausgerechnet die Kirche hat dem Jass sein ältestes Zeugnis ausgestellt: eine Klage. 1796 müssen sich Bauern aus Siblingen im Kanton Schaffhausen vor dem Rat verantworten. Der Vorwurf: Spielsucht. Sie geben zu, «damals bey Nachtzeit, als sie beysamen um ein Glas Wein ein Spiel welches man das Jassen nenne, zur kurzweil gemacht zu haben». Nacht, Wein und Karten: So sieht ein Jassabend bis heute aus.
 
-Bedeutung für die Jassgeschichte:
-Um 1796 war der Jass in der Schweiz also schon so verbreitet, dass man ihn im Wirtshaus antraf, und beim Namen nannte.
+Auf den Nebensatz kommt es an. «Welches man das Jassen nenne»: So erklärt man dem Rat ein Wort, das im Dorf schon die Runde macht. Einen älteren Beleg dafür kennt man bis heute nicht.
 
-Dokumentation:
-Der älteste Beleg stammt aus Schaffhausen: 1796 verklagten zwei Pfarrer zwei Bauern, die «um ein Glas Wein» spielten, mit einem Spiel, «welches man das Jassen nenne».
+## Mit den Söldnern aus Holland
+
+Laut dem Historiker Peter F. Kopp stammt der Jass aus Holland und kam durch Söldner in die Schweiz. Im Namen steckt das niederländische «jas», der Bauer im Kartenspiel. In Siblingen standen also Bauern vor dem Rat wegen eines Spiels, das den Bauern im Namen trägt. Am Jasstisch heisst er Puur und ist der höchste Trumpf.
+
+## Verbote seit 1367
+
+Die erste Erwähnung des Kartenspiels in Europa ist laut Kopp ein Verbot: Bern, 1367. Zehn Jahre später beschrieb der Dominikaner Johannes von Rheinfelden ein neues Kartenspiel. Verbote folgten viele. Durchsetzen liessen sie sich nur in den reformierten Ständen, zeitweise und einigermassen. Im 18. Jahrhundert gerieten sie ausser Gebrauch. In Siblingen sprach sich das offenbar langsam herum.
+
+## Über 50 Regeln und ein frommer Wunsch
+
+Im 19. Jahrhundert wurde der Jass laut Kopp das beliebteste Kartenspiel der Schweiz, mit über 50 verschiedenen Regeln. 1891 erschien in St. Gallen ein ganzes Buch über ihn. Heinrich Koch schreibt darin, es wäre «eine unverzeihliche Beleidigung für den Leser», ihm zu erklären, dass zum Jassen 36 Karten gehören. Fünfundneunzig Jahre vorher musste man dem Rat noch das Wort erklären. Alle Regeln will Koch in einem Handbuch sammeln, «kirchlich und staatlich approbirt». Ein frommer Wunsch.
+
+Wie die Klage von Siblingen ausging, ist uns nicht bekannt. Wer das Glas Wein gewann, leider auch nicht.
+
+## Quellen
+
+- Ratsprotokoll der Stadt Schaffhausen, 1796. Wortlaut nach dem Museum zu Allerheiligen Schaffhausen, Ausstellung «Lust auf ein Spiel?».
+- Die Klage eines Pfarrers: [schweizerjass.ch](https://schweizerjass.ch/geschichte-der-spielkarten/).
+- Zum Wort «jas»: Schweizerisches Idiotikon, Band III, Artikel «Jass».
+- Peter F. Kopp: [Kartenspiele](https://hls-dhs-dss.ch/de/articles/027460/), Historisches Lexikon der Schweiz.
+- Heinrich Koch: [Der Jass. Freunden und Feinden des edeln Spiels gewidmet](https://doi.org/10.3931/e-rara-84819), St. Gallen 1891, Seiten 2 und 51.
 
 **Häufige Fragen:**
-- **Wo steht die erste Erwähnung des Jassens?** Die erste bekannte schriftliche Erwähnung des Jass stammt aus dem Jahr 1796 in der Schweiz.
-- **Wann wurde der Jass erstmals schriftlich erwähnt?** Die erste bekannte schriftliche Erwähnung stammt aus dem Jahr 1796 in der Schweiz.
-- **Was bedeutet diese frühe Erwähnung?** Sie zeigt, dass das Jassen 1796 in der Schweiz schon so verbreitet war, dass man es im Wirtshaus antraf und beim Namen nannte.
-- **Warum ist das Jahr 1796 wichtig für die Jassgeschichte?** Es markiert den ersten dokumentierten Beleg für das Jassen in der Schweiz und ist somit ein wichtiger Meilenstein in der Geschichte des Spiels.
+- **Wann wurde das Jassen zum ersten Mal erwähnt?** 1796 in Siblingen im Kanton Schaffhausen. Bauern mussten sich wegen Spielsucht vor dem Rat verantworten. Ihr Spiel hiess schon damals «das Jassen».
+- **Woher kommt der Jass?** Laut dem Historischen Lexikon der Schweiz aus Holland. Söldner brachten ihn in die Schweiz.
 
-*Keywords: 1796, schaffhausen, ratsprotokoll, erste erwähnung, verbot*
+*Keywords: 1796, siblingen, schaffhausen, ratsprotokoll, erste erwähnung*
 
 ---
 
@@ -563,32 +575,50 @@ Jassen lernt man am schnellsten mit dem Schieber, der häufigsten Jassart der Sc
 
 ## 1. Die Karten kennen
 
-Gejasst wird mit 36 Karten in vier Farben. Die Deutschschweizer Karten zeigen Eichel, Rosen, Schellen und Schilten, die französischen Karten Ecke, Herz, Kreuz und Schaufel. Jede Farbe hat neun Karten, vom Sechser bis zum Ass. Beide Kartenbilder zeigt der Artikel Jasskarten.
+Gejasst wird mit 36 Karten in vier Farben. Die Deutschschweizer Karten zeigen Eichel, Rosen, Schellen und Schilten, die französischen Karten Ecke, Herz, Kreuz und Schaufel. Jede Farbe hat neun Karten, vom Sechser bis zum Ass. Der Zehner heisst Banner. Im französischen Blatt heisst der Ober Dame und der Under Bube. Beide Kartenbilder zeigt der Artikel Jasskarten.
 
 ## 2. Farbe angeben
 
-Vier Personen spielen der Reihe nach je eine Karte. Diese vier Karten sind ein Stich. Wer die ausgespielte Farbe hat, muss sie spielen. Das heisst Farbe angeben und ist die erste der Grundregeln.
+Vier Personen legen der Reihe nach je eine Karte. Diese vier Karten sind ein Stich. Gespielt wird im Gegenuhrzeigersinn: Auf jede Person folgt die Person zu ihrer Rechten. Die erste Karte bestimmt die Farbe des Stichs. Wer die ausgespielte Farbe hat, muss sie spielen. Das heisst Farbe angeben und ist die erste der Grundregeln. Wer die Farbe nicht hat, darf eine beliebige Karte spielen.
 
 ## 3. Den Stich gewinnen
 
-Den Stich gewinnt die höchste Karte der ausgespielten Farbe. Wer den Stich macht, spielt die nächste Karte aus. Nach neun Stichen ist das Spiel fertig.
+Den Stich gewinnt die höchste Karte der ausgespielten Farbe. Die Reihenfolge, von der höchsten Karte bis zur tiefsten:
+
+**Ass, König, Ober, Under, Banner, Neuner, Achter, Siebner, Sechser**
+
+Wer den Stich macht, spielt die nächste Karte aus. Nach neun Stichen ist das Spiel fertig.
 
 ## 4. Den Trumpf verstehen
 
-Vor dem ersten Stich wird eine Farbe zum Trumpf. Jede Trumpfkarte sticht jede Karte einer anderen Farbe. Der höchste Trumpf ist der Under, er heisst Puur. Der zweithöchste ist der Neuner, das Nell. Mit einem Trumpf darf man jederzeit abstechen, auch mit der ausgespielten Farbe in der Hand.
+Vor dem ersten Stich wird eine Farbe zum Trumpf. Jede Trumpfkarte sticht jede Karte einer anderen Farbe. In der Trumpffarbe gilt eine eigene Reihenfolge: Der Under ist die höchste Karte und heisst Puur. Der Neuner ist die zweithöchste und heisst Nell.
+
+**Puur, Nell, Ass, König, Ober, Banner, Achter, Siebner, Sechser**
+
+Dazu kommen zwei Regeln:
+
+- **Abstechen:** Ist eine andere Farbe als Trumpf ausgespielt, darf man mit einem Trumpf abstechen, auch wenn man diese Farbe noch hat. Liegt schon ein Trumpf im Stich, muss der eigene höher sein. Tiefer trumpfen heisst untertrumpfen und ist erlaubt, wenn man nur noch Trumpf in der Hand hat.
+- **Puur behalten:** Ist Trumpf ausgespielt, muss man Trumpf angeben. Einzig den Puur darf man in der Hand behalten.
 
 ## 5. Punkte zählen
 
-Jede Karte hat einen Punktwert: Ass 11, Banner 10, König 4, Ober 3, Under 2. Die Karten vom Sechser bis zum Neuner zählen 0. In der Trumpffarbe zählt der Puur 20 und das Nell 14. Der letzte Stich bringt 5 Punkte dazu. So zählt ein Spiel 157 Punkte. Die ganze Tabelle steht im Artikel Kartenwerte.
+Jede Karte hat einen Punktwert: Ass 11, Banner 10, König 4, Ober 3, Under 2. Die Karten vom Sechser bis zum Neuner zählen 0. In der Trumpffarbe zählt der Puur 20 und das Nell 14. Der letzte Stich bringt 5 Punkte dazu. So zählt ein Spiel 157 Punkte. Alle Werte stehen im Artikel Kartenwerte.
 
 ## 6. Zu viert spielen: der Schieber
 
-Beim Schieber spielen zwei Teams gegeneinander, die Partner sitzen sich gegenüber. Vorhand sagt den Trumpf an oder schiebt die Wahl dem Partner zu. Die Partie endet, sobald ein Team die vereinbarte Punktzahl erreicht hat und sich bedankt. Wer geübt ist, rechnet mit 18 Karten: den eigenen neun und den neun des Partners.
+Beim Schieber spielen zwei Teams gegeneinander, die Partner sitzen sich gegenüber. Jede Person erhält neun Karten. So läuft ein Spiel:
+
+1. **Ansagen:** Die Person rechts vom Kartengeber heisst Vorhand. Sie sagt an, was gespielt wird: eine Trumpffarbe, Obenabe oder Undenufe. Obenabe und Undenufe spielt man ohne Trumpf, bei Undenufe gewinnt die tiefste Karte. Die Punktwerte für beide stehen im Artikel Kartenwerte.
+2. **Schieben:** Passt ihr Blatt zu keiner Ansage, schiebt Vorhand die Wahl dem Partner zu. Dann sagt der Partner an.
+3. **Ausspielen:** Vorhand spielt die erste Karte aus, auch wenn sie geschoben hat.
+4. **Zählen:** Nach neun Stichen zählt jedes Team seine Punkte. Macht ein Team alle neun Stiche, ist das ein Matsch. Er bringt 100 Punkte dazu.
+
+Eine Partie besteht aus mehreren Spielen. Sie endet, sobald ein Team die vereinbarte Punktzahl erreicht hat und sich bedankt.
 
 ## Üben
 
 - **Jass des Tages:** Jeden Tag liegt auf jassguru.ch ein Blatt mit neun Karten und einem Ziel. Um 19 Uhr löst ein Jasscoach das Blatt im Video. Mehr dazu auf der Seite [Jass des Tages](/jass-des-tages/).
-- **Online jassen:** In der Arena von JassGuru jasst man Schieber mit der Jass-KI Albis 001 als Partner und als Gegner, auch als Gast. Alle Wege zeigt die Seite [Online jassen](https://jassguru.ch/online-jassen/) auf jassguru.ch.
+- **Online jassen:** In der Arena von JassGuru jasst man Schieber mit der Jass-KI Albis 001 als Partner, auch als Gast. Alle Wege zeigt die Seite [Online jassen](https://jassguru.ch/online-jassen/) auf jassguru.ch.
 
 ## Wie es weitergeht
 
@@ -600,83 +630,44 @@ Wer die Regeln kennt, lernt das Zusammenspiel mit dem Partner: Verwerfen, Anzieh
 - **Welche Jassart lernt man zuerst?** Den Schieber. Er ist die häufigste Jassart der Schweiz und wird in der ganzen Schweiz nach denselben Regeln gejasst.
 - **Kann man das Jassen allein üben?** Ja. Der Jass des Tages stellt jeden Tag eine Aufgabe mit neun Karten. In der Arena von JassGuru jasst man als Gast sofort mit der Jass-KI Albis 001.
 - **Wie viele Karten braucht man zum Jassen?** 36 Karten in vier Farben, neun Karten je Farbe.
+- **Welche Karte ist beim Jassen die höchste?** In der Trumpffarbe ist es der Under, er heisst dann Puur. Danach folgen das Nell (der Neuner der Trumpffarbe) und das Ass. In den anderen Farben ist das Ass die höchste Karte, dann folgen König, Ober, Under und Banner.
 
 *Keywords: jassen lernen, jassen für anfänger, jass lernen, jassen anfänger, jassen lernen online*
 
 ---
 
-### Woher kommen Spielkarten? {#history_origin}
+### Woher kommt der Jass? {#history_origin}
 
 **Kategorie:** Geschichte > Woher kommen Spielkarten?
 
-Woher der Jass kommt:
-Der Ursprung des Jass liegt in den Niederlanden. Von dort aus verbreitete sich das Spiel zunächst nach Frankreich und gelangte schliesslich in die Schweiz.
+Das Schweizer Nationalspiel ist ein Import. Der Jass kommt aus den Niederlanden. Schweizer Söldner in holländischen Diensten brachten ihn wohl nach Hause. So sehen es das Historische Lexikon der Schweiz, der Duden und das Schweizerische Idiotikon. Das war vermutlich im letzten Drittel des 18. Jahrhunderts.
 
-Verbreitungsweg:
-• **Niederlande (17. Jahrhundert):** Entstehung der ersten Vorläuferformen
-• **Frankreich (18. Jahrhundert):** Weiterentwicklung und Anpassung an lokale Spielgewohnheiten
-• **Schweiz (spätes 18. Jahrhundert):** Der Jass fasst Fuss und wird zum Schweizer Nationalspiel
+## Die Spur der Wörter
 
-Kulturelle Transformation:
-In der Schweiz entwickelte sich das Spiel zu einer eigenständigen Tradition mit zahlreichen regionalen Varianten und wurde zu einem wichtigen Bestandteil der Schweizer Identität.
+Der beste Beleg liegt auf der Zunge. «Jas» heisst auf Niederländisch der Bauer im Kartenspiel, «nel» die Trumpfneun. Beide Wörter kamen mit. In Flandern zählte die Neun 14 Punkte, genau wie unser Nell. Auch gespielt wurde dort auf zwei Arten, die laut Idiotikon unserem Kreuz-Jass und unserem Schmaus-Jass entsprechen. Was dem Bauern mit seinem Namen passiert ist, steht unter Woher kommt das Wort Jass?.
 
-**Häufige Fragen:**
-- **Was ist Woher kommen Spielkarten??** Der Ursprung des Jass liegt in den Niederlanden. Von dort aus verbreitete sich das Spiel zunächst nach Frankreich und gelangte schliesslich in die Schweiz.
-- **Wo hat der Jass seinen Ursprung?** Der Jass hat seinen Ursprung in den Niederlanden und verbreitete sich von dort nach Frankreich und schliesslich in die Schweiz.
-- **Wann kam der Jass in die Schweiz?** Der Jass kam im späten 18. Jahrhundert in die Schweiz.
-- **Wie wurde der Jass zum Schweizer Nationalspiel?** In der Schweiz entwickelte sich das Spiel zu einer eigenständigen Tradition mit zahlreichen regionalen Varianten und wurde zu einem wichtigen Bestandteil der Schweizer Identität.
+## Oder doch den Rhein hinauf?
 
-*Keywords: seidenstrasse, china, indien, persien, mittelalter*
+Das Idiotikon lässt eine zweite Möglichkeit offen. Spiel und Name kannte man auch am Rhein. Beide könnten darum «die alte Handelsstrasse rheinaufwärts gewandert sein». Händler statt Söldner also. Beweisen lässt sich keiner der beiden Wege. Einen Zollschein für den Jass hat bisher niemand gefunden.
 
----
+## Was vor dem Jass auf dem Tisch lag
 
-### Die Liste der lebendigen Traditionen {#history_unesco}
+Karten gespielt wurde in der Schweiz längst. In der Innerschweiz kaiserte man, dort sticht der Under den König bis heute. Tarock ist seit 1572 belegt. Beide hat der Jass auf wenige Gebiete zurückgedrängt. Gekaisert wird vor allem noch in Nidwalden, Tarock spielt man in Visperterminen und in der Surselva.
 
-**Kategorie:** Geschichte > Kulturelle Bedeutung
+Schriftlich taucht der Jass 1796 zum ersten Mal auf, gleich vor dem Rat.
 
-Die Liste der lebendigen Traditionen in der Schweiz:
-2011 wurde das Jassen in die «Liste der lebendigen Traditionen in der Schweiz» aufgenommen. Diese Liste wurde vom Bundesamt für Kultur (BAK) in Zusammenarbeit mit den kantonalen Kulturstellen erstellt. Das Bundesamt für Kultur (BAK) ist die zuständige Bundesbehörde für die Erstellung und Pflege dieser Liste.
+## Quellen
 
-Grundlage:
-Die Liste basiert auf dem UNESCO-Übereinkommen zur Bewahrung des immateriellen Kulturerbes, dem die Schweiz 2008 beigetreten ist. Mit dem Beitritt verpflichtete sich die Schweiz, ein Inventar der lebendigen Traditionen zu erarbeiten und periodisch zu aktualisieren.
-
-Auswahlprozess:
-Die Erstellung der Liste erfolgte in einem mehrstufigen Verfahren unter der Koordination des Bundesamtes für Kultur (BAK):
-• **Kantonale Vorschläge:** Jeder Kanton sammelte Vorschläge für Traditionen aus seinem Gebiet
-• **Gremium:** Ein Gremium aus kantonalen Kulturbeauftragten, Vertretern des Bundes (BAK) sowie Experten wählte aus den Vorschlägen diejenigen Elemente aus, die in die Liste aufgenommen werden sollten
-• **Verabschiedung:** Die Auswahl wurde von den Kantonen verabschiedet
-• **Publikation:** Das Bundesamt für Kultur (BAK) publizierte die Liste im Herbst 2012 mit elementspezifischem Text-, Bild- oder Tonmaterial
-
-Kriterien für lebendige Traditionen:
-Folgende Eigenschaften kennzeichnen lebendige Traditionen:
-• Sie werden hier und jetzt in der Schweiz praktiziert
-• Sie sind Teil der kulturellen Vielfalt und Identität
-• Sie verändern sich und erfinden sich neu
-• Sie vermitteln zwischen den Generationen und fördern den Austausch
-
-Bedeutung der Aufnahme:
-• **Kulturelles Erbe:** Die Aufnahme unterstreicht die kulturelle Bedeutung des Jassens für die Schweizer Gesellschaft
-• **Bewahrung:** Die Liste trägt dazu bei, das Spiel und seine Traditionen für zukünftige Generationen zu bewahren
-• **Identitätsstiftend:** Der Jass wird als wichtiger Teil der Schweizer kulturellen Identität anerkannt
-• **Lebendige Tradition:** Das Jassen gilt als lebendige Tradition, die soziale Bindungen schafft und kulturelle Werte vermittelt
-
-Ziele der Liste:
-Die Liste soll repräsentative Elemente des immateriellen Kulturerbes aus allen Landesteilen darstellen und trägt dazu bei:
-• Die Öffentlichkeit für die Bedeutung der Praxis und der Vermittlung lebendiger Traditionen zu sensibilisieren
-• Die Anerkennung der Träger lebendiger Traditionen zu fördern
-• Eine Grundlage für weiterführende Initiativen und Partnerschaften zu schaffen, welche die Praxis der lebendigen Traditionen unterstützen
-
-Kontext:
-Die «Liste der lebendigen Traditionen in der Schweiz» dokumentiert über 200 Schweizer Traditionen aus allen Landesteilen, darunter Handwerkstechniken, Feste, gesellschaftliche Praktiken und mündlich überlieferte Ausdrucksformen. Die Aufnahme in die Liste hat keinen rechtlichen Schutz zur Folge, signalisiert aber die kulturhistorische Relevanz der jeweiligen Tradition. Die Liste wird periodisch aktualisiert.
+- Peter F. Kopp: [Kartenspiele](https://hls-dhs-dss.ch/de/articles/027460/), Historisches Lexikon der Schweiz.
+- [Schweizerisches Idiotikon](https://archive.org/details/schweizerischesi03antiuoft), Band III, Spalten 69 und 70, «Jass» sowie [Band IV](https://archive.org/details/schweizerischesi04antiuoft), Spalte 715, «Nell».
+- Duden, [Jass](https://www.duden.de/rechtschreibung/Jass).
+- [Geschichte der Spielkarten](https://schweizerjass.ch/geschichte-der-spielkarten/), schweizerjass.ch.
 
 **Häufige Fragen:**
-- **Ist der Jass ein UNESCO-Kulturerbe?** Der Jass steht auf der «Liste der lebendigen Traditionen in der Schweiz», die im Rahmen des UNESCO-Übereinkommens zur Bewahrung des immateriellen Kulturerbes erstellt wurde. Es handelt sich um eine nationale Liste, nicht um die internationale UNESCO-Liste des immateriellen Kulturerbes der Menschheit.
-- **Was bedeutet die Aufnahme in die Liste der lebendigen Traditionen für den Jass?** Die Aufnahme unterstreicht die kulturelle Bedeutung des Jassens für die Schweizer Gesellschaft und trägt dazu bei, das Spiel und seine Traditionen für zukünftige Generationen zu bewahren. Sie signalisiert die kulturhistorische Relevanz des Jassens als lebendige Tradition.
-- **Warum wurde der Jass in die Liste der lebendigen Traditionen aufgenommen?** Als lebendige Tradition: Der Jass schafft soziale Bindungen, vermittelt kulturelle Werte und gehört zur Schweizer Identität. Er wird heute in der ganzen Schweiz gespielt und ist Teil ihrer kulturellen Vielfalt.
-- **Was hat das Bundesamt für Kultur mit dem Jassen zu tun?** Das Bundesamt für Kultur (BAK) hat das Jassen 2011 in die «Liste der lebendigen Traditionen in der Schweiz» aufgenommen. Diese Aufnahme durch das BAK unterstreicht die kulturelle Bedeutung des Jassens für die Schweizer Gesellschaft und würdigt es als lebendige Tradition, die soziale Bindungen schafft und kulturelle Werte vermittelt.
-- **Welche Rolle hat das BAK bei der Anerkennung des Jassens?** Das Bundesamt für Kultur (BAK) hat das Jassen in die Liste der lebendigen Traditionen aufgenommen und damit seine kulturhistorische Relevanz anerkannt. Das BAK erstellt und pflegt diese Liste im Rahmen des UNESCO-Übereinkommens zur Bewahrung des immateriellen Kulturerbes.
+- **Kommt der Jass aus der Schweiz?** Nein, aus den Niederlanden. Schweizer Söldner in holländischen Diensten brachten ihn wohl im 18. Jahrhundert nach Hause.
+- **Was spielte man in der Schweiz vor dem Jass?** In der Innerschweiz das Kaiserspiel, dazu Tarock, das seit 1572 belegt ist. Beide hat der Jass auf wenige Gebiete zurückgedrängt.
 
-*Keywords: unesco, tradition, anerkennung, 2011, kulturerbe*
+*Keywords: woher kommt der jass, woher kommt jassen, geschichte des jassens, jass geschichte, niederlande*
 
 ---
 
@@ -684,24 +675,101 @@ Die «Liste der lebendigen Traditionen in der Schweiz» dokumentiert über 200 S
 
 **Kategorie:** Geschichte > Frühe Spielkarten in Europa
 
-Historische Einordnung:
-Die Wurzeln des Jass lassen sich möglicherweise bis ins Mittelalter zurückverfolgen.
+Spielkarten kamen im 14. Jahrhundert nach Europa. 1377 beschreibt der Dominikaner Johannes von Rheinfelden in Freiburg im Breisgau ein neues Spiel, den «ludus cartularum». Aus derselben Zeit stammen die ersten Erwähnungen von Kartenspielen in der Schweiz. Der Jass selbst ist erst 1796 belegt. Seine Karten sind älter: Die vier Farben des Deutschschweizer Blatts lagen schon im 16. Jahrhundert in der Innerschweiz auf dem Tisch.
 
-Entwicklung der Kartenspiele:
-• **Früheste Kartenspiele:** Kartenspiele tauchten erstmals im 14. Jahrhundert in Europa auf
-• **Vorläufer:** Es wird vermutet, dass frühe europäische Kartenspiele die Grundlage für das heutige Jassen bildeten
-• **Regionale Entwicklung:** Im Alpenraum entwickelten sich eigenständige Spieltraditionen
+## Der Fund von Stans
 
-Unsicherheit:
-Die genaue Verbindung zwischen mittelalterlichen Kartenspielen und dem modernen Jass bleibt jedoch spekulativ, da es an eindeutigen historischen Belegen fehlt.
+2011 fand eine Restauratorin im Staatsarchiv Nidwalden ein fast vollständiges Kartenspiel aus dem 16. Jahrhundert. Die Karten steckten in den Buchdeckeln eines Protokollbands des Nidwaldner Elfergerichts mit Urteilen von 1528 bis 1535. Papier war teuer, darum verstärkten Buchbinder ihre Einbände mit altem Papier. Hier waren es ausgediente Spielkarten. Wahrscheinlich kamen sie schon beim Binden in der ersten Hälfte des 16. Jahrhunderts in den Deckel, vielleicht auch erst bei einer späteren Neubindung, spätestens im frühen 17. Jahrhundert.
+
+Auf einen Blick:
+• Fundort: Staatsarchiv Nidwalden in Stans, im ältesten Protokoll einer Nidwaldner Kantonsbehörde
+• Alter: 16. Jahrhundert
+• Typ: «Basler Typ». Basel druckte damals Spielkarten in grosser Zahl und verkaufte sie im ganzen deutschen Sprachraum.
+• Farben: Schilten, Rosen, Eichel und Schellen, die Farben des heutigen Deutschschweizer Blatts
+• Bilder: Auf den Fotos des Staatsarchivs erkennt man den thronenden König, stehende Figuren und das Banner.
+• Besonderheit: Auf einigen Schilten-Karten ist das Basler Wappen zu sehen.
+
+Das Staatsarchiv nennt die Karten Jasskarten. Gespielt wurde mit ihnen lange vor dem ersten Jass. Ihre Farben aber sind die, mit denen die Deutschschweiz bis heute jasst.
+
+## Erlaubte Spiele in Nidwalden
+
+1572 erlaubte die Nidwaldner Landsgemeinde ausdrücklich drei Kartenspiele: «Trogen, Muntern und Keyssern». Das «Trogen», auch «Troggen», ist ein Tarockspiel. Laut Staatsarchiv ist das die älteste Erwähnung des Tarocks in der Schweiz. Das «Keyssern» lebt im Kaiserjass weiter. In Nidwalden wird er bis heute an jährlichen Meisterschaften gespielt.
+
+Alle übrigen Kartenspiele blieben verboten. Die Obrigkeit versuchte jahrhundertelang, das Kartenspiel einzudämmen. Das Staatsarchiv sieht darin eine Ironie der Geschichte: Die ältesten erhaltenen Spielkarten der Innerschweiz verstärkten ausgerechnet ein Gerichtsprotokoll.
+
+## Quelle
+
+Staatsarchiv Nidwalden: [Seltener Fund im Staatsarchiv: Jasskarten aus dem 16. Jahrhundert](https://www.nw.ch/archiv/6478), Medieninformation vom 10. Mai 2011, mit drei Fotos der Karten.
 
 **Häufige Fragen:**
-- **Wann kamen die ersten Spielkarten nach Europa?** Die Wurzeln des Jass lassen sich möglicherweise bis ins Mittelalter zurückverfolgen.
-- **Gibt es mittelalterliche Wurzeln des Jass?** Die Wurzeln lassen sich möglicherweise bis ins Mittelalter zurückverfolgen, aber die genaue Verbindung bleibt spekulativ.
-- **Wann tauchten Kartenspiele erstmals in Europa auf?** Kartenspiele tauchten erstmals im 14. Jahrhundert in Europa auf.
-- **Wie entwickelte sich der Jass aus mittelalterlichen Spielen?** Es wird vermutet, dass frühe europäische Kartenspiele die Grundlage bildeten und sich im Alpenraum eigenständige Spieltraditionen entwickelten, aber eindeutige historische Belege fehlen.
+- **Wann kamen die ersten Spielkarten nach Europa?** Im 14. Jahrhundert. 1377 beschreibt Johannes von Rheinfelden in Freiburg im Breisgau ein neues Kartenspiel, den «ludus cartularum».
+- **Wie alt sind die ältesten erhaltenen Jasskarten der Innerschweiz?** Sie stammen aus dem 16. Jahrhundert. 2011 fand das Staatsarchiv Nidwalden ein fast vollständiges Spiel im Einband eines Gerichtsprotokolls von 1528 bis 1535.
+- **Hatten Spielkarten im 16. Jahrhundert schon die Farben des Deutschschweizer Blatts?** Ja. Die Karten aus Stans zeigen Schilten, Rosen, Eichel und Schellen. Sie sind vom «Basler Typ», einige Schilten-Karten tragen das Basler Wappen.
+- **Seit wann gibt es den Jass?** Der Jass ist erst 1796 schriftlich belegt. Die Karten, mit denen er gespielt wird, sind älter.
 
-*Keywords: johannes von rheinfelden, ludus cartularum, mittelalter, florenz, hofkarten*
+*Keywords: frühe spielkarten, alte jasskarten, jasskarten 16. jahrhundert, staatsarchiv nidwalden, stans*
+
+---
+
+### Heinrich Kochs Jassbuch von 1891 {#history_koch_1891}
+
+**Kategorie:** Geschichte > Heinrich Kochs Jassbuch von 1891
+
+Rekruten legen eine Prüfung im Jassen ab. Wer durchfällt, darf ein Jahr lang nicht abstimmen. So will es Heinrich Koch 1891, in einer Petition an den Bundesrat mit zwölf Punkten. Er fordert darin auch einen Bundesjassmeister mit Sitz in Basel und alle zwei Jahre ein eidgenössisches Jassfest. Dem Jasskönig überreicht der Bundespräsident «die goldene Verdienstmedaille». Vereine, die den Jass nicht in den Statuten haben, werden «sofort» aufgelöst.
+
+Die Petition steht am Schluss eines Buchs: «Der Jass. Freunden und Feinden des edeln Spiels gewidmet», 53 Seiten mit 47 Illustrationen, gezeichnet und verlegt von J. Stauffacher in St. Gallen. Ernst gemeint ist davon wenig. Am Jasstisch stimmt vieles bis heute.
+
+## Streit mit Krügen und Literflaschen
+
+Der Jass einige das Schweizervolk immer mehr, schreibt Koch. Trotzdem gebe es häufig Streit, in dem sogar «mit Krügen, Gläsern und Literflaschen bewiesen wurde». Das liege einzig an der «Unsicherheit der Jaßgesetze». Hier gelte «Stöck, Stich, Wise», dort «Stich, Stöck, Wise». Dazu komme: «im Adler ist das Untertrumpfen erlaubt, im Bären ist es verboten». Koch fragt besorgt: «Soll es etwa deswegen noch zum blutigen Bürgerkrieg kommen?»
+
+Was heute gilt, steht unter Untertrumpfen. Der Bundesrat hat sich noch nicht gemeldet.
+
+## Schachspieler unter Verdacht
+
+Im Jass ist der Bauer «die letzte und höchste Instanz». Koch findet das «echt republikanisch, echt volkstümlich, gut schweizerisch». Das Schach dagegen stelle «unreife Laufburschen, Haustiere und Gebäude über den Bauer». Alle müssten sich für einen schwerfälligen König opfern. Den Sicherheitsbehörden rät er darum, «ein wachsames Auge zu haben auf Schachvereine und Schachfreunde».
+
+Die französischen Karten soll der Bund beschlagnahmen. Auch sei es «anstößig, wenn Jünglinge schon mit Herzen spielen».
+
+## Zwei Jasser, die man heute noch kennt
+
+Der Choleriker haut seine Trümpfe auf den Tisch: «Wie die Gläser hüpfen und die Flaschen wackeln!» Der Phlegmatiker sitzt daneben. «Er ißt nicht und trinkt nicht, er pfeift nicht und singt nicht, er flucht nicht und schwatzt nicht, er raucht nur.» Laut Koch gewinnt er weit mehr, als er verliert. Kommt er spät in der Nacht heim, erklärt er seiner Frau: «Du, Alti, sie hend mi weder emol müese verhalte do im Sterne hine.»
+
+## Das Nell macht Karriere
+
+Ist seine Farbe nicht Trumpf, zählt der Neuner nichts. Wird sie Trumpf, macht er «riesig schnell Carriere und rückt an die zweithöchste Stelle». Bekannt sei von ihm einzig, «daß er sehr reich sei». Weil er im Amt «die gleiche geistige ‹Null› bleibt wie zuvor», heisse er jetzt Nell.
+
+## Jassen gegen Zahnweh
+
+Der Steffenhannes ist mit Zahnweh auf dem Weg zum Zahnarzt. Im Hirschen trinkt er noch einen halben Liter, damit er «Guraschi» bekommt. Da lädt man ihn zu einem Jass ein. Er verliert und die Schmerzen wachsen. Vor dem letzten Spiel fehlen den anderen noch zehn Punkte, ihm 179. Da nimmt er vier Bauern auf. Er springt vom Stuhl, der Kopfverband fliegt auf den Boden und das Zahnweh ist weg. Er geht heim «und läßt den Doktor Doktor sein».
+
+![Zwei Holzstiche: links Steffenhannes mit verbundener Backe, rechts derselbe Mann lachend mit vier Undern](/bilder/geschichte/koch-1891-steffenhannes.webp "Steffenhannes im Pech und im Glück, gezeichnet von J. Stauffacher")
+
+## Jasserinnen von 1891
+
+Frauen sitzen «hie und da» zu dritt oder zu viert beim Jass, schreibt Koch. Mutige Wirtinnen setzen sich zu den Männern. Er spottet auch hier, dann ruft er: «Hut ab vor solchen Schweizerinnen!» Wenig später empfiehlt er der Tochter für den Ball das «Schellenunderkleid».
+
+## Kochs Forderungen und der Stand heute
+
+Schweizer Meisterschaften im Jassen gibt es laut dem Historischen Lexikon der Schweiz seit 1969.
+
+| Koch fordert 1891 | Heute |
+|---|---|
+| Ein Handbuch mit allen Jassarten, Gesetzen und Redensarten, «kirchlich und staatlich approbirt» | Das JassWiki mit über 200 Artikeln. Die kirchliche Genehmigung fehlt. |
+| Ein eidgenössisches Jassfest, alle zwei Jahre | Das erste JassMasters fand am 31. Oktober 2026 in Zürich statt. |
+| An den Universitäten «jassologische Seminare» | Die Fachhochschule Nordwestschweiz forscht an der Jass-KI. |
+| Den Jass im Rechenunterricht | Der Jassverband Schweiz baut eine Jassschule auf. |
+| Einen Bundesjassmeister in Basel | Die Stelle ist offen. |
+
+## Quelle
+
+Heinrich Koch: [Der Jass. Freunden und Feinden des edeln Spiels gewidmet](https://doi.org/10.3931/e-rara-84819), St. Gallen 1891. Zentralbibliothek Zürich, frei zugänglich auf e-rara.
+
+**Häufige Fragen:**
+- **Was ist «Der Jass» von Heinrich Koch?** Ein satirisches Buch über das Jassen, 1891 in St. Gallen erschienen, 53 Seiten mit 47 Illustrationen. Auf e-rara ist es frei zugänglich.
+- **Was forderte Heinrich Koch vom Bundesrat?** Unter anderem ein Handbuch der Jasskunst, eine Jassprüfung für Rekruten, alle zwei Jahre ein eidgenössisches Jassfest und einen Bundesjassmeister in Basel. Ernst gemeint war davon wenig.
+
+*Keywords: heinrich koch, der jass 1891, jassbuch, altes jassbuch, st. gallen*
 
 ---
 
@@ -745,31 +813,32 @@ Alle Angebote zum Online-Jassen stehen in der Übersicht [Online-Jass](/jassapps
 
 ---
 
-### Jassen im europäischen Vergleich {#general_european_context}
+### Jassen auf der Liste der lebendigen Traditionen {#history_unesco}
 
-**Kategorie:** Grundlagen & Kultur > Jassen im europäischen Vergleich
+**Kategorie:** Geschichte > Kulturelle Bedeutung
 
-Der Jass in Europa:
-Der Jass ist Teil einer grösseren Familie europäischer Kartenspiele.
+Das Jassen steht auf derselben Liste wie die Basler Fasnacht und das Schwingen: auf der Liste der lebendigen Traditionen in der Schweiz. Das Bundesamt für Kultur führt sie zusammen mit den Kantonen.
 
-Verwandte Spiele:
-• **Belote (Frankreich):** Wird ähnlich gespielt, auch mit Trumpf
-• **Klaverjas (Niederlande):** Der nächste Verwandte des Schweizer Jass, viele Regeln sind gleich
-• **Briscola (Italien):** Verwandtes Stichspiel mit unterschiedlicher Struktur
+## Wie das Jassen auf die Liste kam
 
-Gemeinsame Wurzeln:
-Alle stammen aus derselben Familie und haben sich in ihrer Gegend eigen weiterentwickelt.
+2008 trat die Schweiz dem UNESCO-Übereinkommen zur Bewahrung des immateriellen Kulturerbes bei. Damit verpflichtete sie sich, ihre Traditionen zu erfassen. Am 5. September 2011 wurde die Auswahl verabschiedet. Hinter den meisten Traditionen stehen ein oder mehrere Kantone, hinter «Jassen» steht «CH». Das Spiel gehört allen. Seit 2012 steht die Liste mit Texten und Bildern im Netz.
 
-Schweizer Besonderheit:
-Trotz dieser Verwandtschaft hat der Jass in der Schweiz eine einzigartige kulturelle Bedeutung und Vielfalt an Varianten entwickelt.
+## Was der Eintrag bedeutet
+
+Der Bund hält damit fest, dass das Jassen zur gelebten Kultur der Schweiz gehört. Vorschriften macht die Liste keine, niemand muss jassen. Es ist eine Schweizer Liste. Auf einer Liste der UNESCO steht das Jassen nicht.
+
+Das Bundesamt beschreibt das Spiel mit Zuneigung. Die Jasskarten seien «mit dem magischen Duft gemütlicher Geselligkeit aufgeladen», am Stammtisch oder zu Hause, «wenn es draussen Bindfäden regnet und Katzen hagelt». Wer ein altes Kartenspiel aus der Beiz in der Hand hatte, kennt den Duft.
+
+## Quellen
+
+- [Jassen](https://www.lebendige-traditionen.ch/de/jassen), Lebendige Traditionen der Schweiz, Bundesamt für Kultur.
+- [Finalisierte Auswahl](https://www.lebendige-traditionen.ch/dam/en/sd-web/gKVWtgAPsq2q/finalisierte_auswahlfuerdielistederlebendigentraditionenindersch.pdf) für die Liste, 5. September 2011.
 
 **Häufige Fragen:**
-- **Mit welchen europäischen Kartenspielen ist der Jass verwandt?** Der Jass ist Teil einer grösseren Familie europäischer Kartenspiele.
-- **Gibt es ähnliche Spiele wie Jass in anderen Ländern?** Ja, verwandte Spiele sind Belote in Frankreich, Klaverjas in den Niederlanden und Briscola in Italien.
-- **Was haben diese Spiele gemeinsam?** Sie teilen historische und spielmechanische Gemeinsamkeiten wie ähnliche Trumpfsysteme und Spielmechaniken.
-- **Was macht den Schweizer Jass besonders?** Trotz der Verwandtschaft zu anderen europäischen Kartenspielen hat der Jass in der Schweiz eine einzigartige kulturelle Bedeutung und eine besondere Vielfalt an Varianten entwickelt.
+- **Ist das Jassen UNESCO-Kulturerbe?** Nein. Es steht auf der Liste der lebendigen Traditionen in der Schweiz, die das Bundesamt für Kultur mit den Kantonen führt. Grundlage dieser Liste ist ein UNESCO-Übereinkommen.
+- **Seit wann steht das Jassen auf der Liste der lebendigen Traditionen?** Die Auswahl wurde am 5. September 2011 verabschiedet. Seit 2012 steht die Liste mit Texten und Bildern im Netz.
 
-*Keywords: europa, international, vergleich, unterschiede, spielrichtung*
+*Keywords: lebendige traditionen, bundesamt für kultur, bak, unesco, immaterielles kulturerbe*
 
 ---
 
@@ -862,34 +931,85 @@ Schieber, die häufigste Jassart der Schweiz, jasst man online in der Arena von 
 
 ---
 
-### Verbreitung und gesellschaftliche Bedeutung {#history_social_significance}
+### Verwandte des Jass {#general_european_context}
+
+**Kategorie:** Grundlagen & Kultur > Verwandte des Jass
+
+Wer in Amsterdam Klaverjassen spielt, sticht am liebsten mit Boer und Nel. Der Boer ist der Bauer und zählt 20 Punkte, die Nel ist die Trumpfneun und zählt 14. Das kommt einem bekannt vor.
+
+## Woran man die Verwandten erkennt
+
+Puur und Nell sind das Familienzeichen. Wo der Trumpf-Bube mit 20 Punkten und die Trumpfneun mit 14 Punkten zuoberst stehen, sitzt ein Verwandter am Tisch:
+
+- **Niederlande:** Klaverjassen
+- **Frankreich:** Belote und Coinche
+- **Deutschland:** Klaberjass
+- **Ungarn:** Alsós
+- **Zypern:** Pilotta
+- **Saudi-Arabien und Kuwait:** Baloot
+- **USA:** Clabber
+
+Entstanden ist die Familie in den Niederlanden. Von dort kam auch der Jass in die Schweiz. Am weitesten gereist ist Clabber: Gespielt wird es in Evansville im Bundesstaat Indiana.
+
+## Wo anders gezählt wird
+
+Der Jass hat 36 Karten. Belote und Klaverjassen lassen die Sechser weg und kommen mit 32 aus. Der Sechser zählt beim Trumpfspiel nichts, darum liegen hier wie dort 152 Punkte in den Karten. Den Unterschied macht der letzte Stich: Beim Jass bringt er 5 Punkte, bei Belote und Klaverjassen 10. Bei uns geht die Rechnung auf 157 auf, dort auf 162.
+
+König und Ober der Trumpffarbe, unsere Stöck, zählen auch bei den beiden 20. In Frankreich sagt man dazu «Belote» und «Rebelote», in den Niederlanden «Stuk».
+
+## Wo man trumpfen muss
+
+Wer bei der Belote die ausgespielte Farbe nicht hat, muss trumpfen, ausser der Partner liegt vorn. Beim Jass darf man. Ob man hätte sollen, erfährt man nach dem Spiel.
+
+## Gejasst wird auch nebenan
+
+Der Jass selbst hat es ebenfalls über die Grenze geschafft. Liechtenstein spielt mit Deutschschweizer Karten, Vorarlberg mit Herz, Schellen, Laub und Eichel.
+
+## Quellen
+
+- John McLeod: [Jass Group](https://www.pagat.com/jass/), [Belote](https://www.pagat.com/jass/belote.html), [Klaverjassen](https://www.pagat.com/jass/klaverjassen.html) und [Swiss Jass](https://www.pagat.com/jass/swjass.html), pagat.com.
+
+**Häufige Fragen:**
+- **Mit welchen Kartenspielen ist der Jass verwandt?** Mit Klaverjassen in den Niederlanden, Belote in Frankreich, Klaberjass in Deutschland und weiteren. Überall ist der Trumpf-Bube mit 20 Punkten die höchste Karte, gefolgt von der Trumpfneun mit 14.
+- **Was ist der Unterschied zwischen Jass und Belote?** Der Jass hat 36 Karten und 157 Punkte, die Belote 32 Karten und 162 Punkte. Bei der Belote muss trumpfen, wer die ausgespielte Farbe nicht hat, ausser der Partner liegt vorn. Beim Jass darf man.
+
+*Keywords: belote, klaverjassen, klaberjass, coinche, clabber*
+
+---
+
+### Wer jasst in der Schweiz? {#history_social_significance}
 
 **Kategorie:** Geschichte > Kulturelle Bedeutung
 
-Gesellschaftliche Rolle:
-Der Jass gilt als Nationalspiel der Schweiz.
+«Der Häfelischüler so gut wie der Gymnasiast, der Bundesrat wie der Gemeindsweibel, der Universitätsprofessor wie der gewöhnliche Schulmeister, der Millionär wie der Straßenkehrer»: So zählt Heinrich Koch 1891 die Jasser auf, kurz «alles im lieben Schweizerland, was Hosen trägt». Das Bundesamt für Kultur hat die Liste ergänzt: «Ob Grossvater oder Enkelin, Bauer oder Bischof, Hebamme oder Gemeindepräsidentin», am Kartentisch seien «alle gleich». Die Hosen sind inzwischen freiwillig.
 
-Soziale Funktionen:
-• **Generationenübergreifend:** Das Spiel verbindet Jung und Alt und wird in Familien von Generation zu Generation weitergegeben
-• **Gemeinschaftsfördernd:** Jassen schafft soziale Bindungen und fördert den Austausch in Vereinen, Gasthäusern und privaten Runden
-• **Identitätsstiftend:** Der Jass ist ein Symbol der Schweizer Identität und wird als Teil des immateriellen Kulturerbes geschätzt
+## Drei Millionen
 
-Moderne Bedeutung:
-Heute wird auch am Handy gejasst. Apps und Online-Turniere bringen jüngere Spieler an den Tisch.
+Das Bundesamt schätzt, dass in der Schweiz drei Millionen Jasserinnen und Jasser regelmässig spielen. Es führt das Jassen auf der Liste der lebendigen Traditionen. Gejasst werde am Stammtisch, in der warmen Stube und unterwegs in der Bahn.
 
-**Historischer Kontext:**
-Die Verbreitung des Jassens ist eng mit der Schweizer Kulturgeschichte verbunden. Das Bundesamt für Kultur führt das Jassen als lebendige Tradition. Es verbindet die Generationen und ist fester Bestandteil des gesellschaftlichen Lebens. In den letzten Jahren haben Jass-Apps und Online-Turniere dazu beigetragen, das traditionelle Spiel auch ins digitale Zeitalter zu überführen und für jüngere Generationen attraktiv zu halten.
+## Im Parlament
 
-**Regionale Besonderheiten:**
-Während der Jass in der ganzen Schweiz gespielt wird, gibt es deutliche regionale Unterschiede («Jassgraben»). In der Deutschschweiz spielt man Schieber mit deutschschweizer Karten, während in der Westschweiz und im Tessin teilweise mit französischen Karten und anderen Varianten gespielt wird. Diese Vielfalt trägt zur lebendigen Jasskultur bei.
+Am Parlamentsjass spielen politische Gegner im selben Team. Die Partner werden zugelost. «Das ist der beste Anlass des parlamentarischen Jahres», sagt Nationalrat Damien Cottier. Nationalrätin Jacqueline Badran gewann 2020 als erste Frau. Ihr Befund: «Jassen ist zu 70 Prozent Glück.» Die meisten Punkte holte 2026 ein Ersatzjasser.
+
+## Im Fernsehen
+
+Seit 1968 jasst auch das Schweizer Fernsehen, heute im Samschtig-Jass. Das Bundesamt zählt die Sendung zu den ältesten Unterhaltungssendungen im deutschsprachigen Raum, die noch laufen. Es braucht dazu bis heute einen Tisch und 36 Karten.
+
+## Ein Land, zwei Blätter
+
+Die Schweiz jasst mit zwei Kartenbildern und die Grenze läuft mitten durch die Deutschschweiz. In Zürich liegen Schilten auf dem Tisch, in Bern Schaufeln. Am Parlamentsjass gibt es für Tische, die sich nicht einigen können, eigene Karten mit beiden Bildern. Ein Kompromiss auf 36 Karten: So wird in Bern regiert.
+
+## Quellen
+
+- Heinrich Koch: [Der Jass](https://doi.org/10.3931/e-rara-84819), St. Gallen 1891, Seite 16.
+- [Jassen](https://www.lebendige-traditionen.ch/de/jassen), Lebendige Traditionen der Schweiz, Bundesamt für Kultur, Detailbeschreibung vom März 2024.
+- SRF 1: [Parlamentsjass](https://www.srf.ch/radio-srf-1/parlamentsjass-das-ist-der-beste-anlass-des-parlamentarischen-jahres), 11. März 2026.
 
 **Häufige Fragen:**
-- **Welche Rolle spielt der Jass in der Schweiz?** Der Jass spielt eine zentrale Rolle in der Schweizer Gesellschaft und Kultur.
-- **Welche soziale Bedeutung hat der Jass in der Schweiz?** Der Jass verbindet Generationen, fördert Gemeinschaft in Vereinen und Gasthäusern und ist ein Symbol der Schweizer Identität.
-- **Wird Jass nur von älteren Menschen gespielt?** Nein, das Spiel ist generationenübergreifend und verbindet Jung und Alt, wird in Familien weitergegeben.
-- **Hat der Jass auch im digitalen Zeitalter noch Bedeutung?** Ja. Apps und Online-Turniere bringen jüngere Spieler an den Tisch, gespielt wird dasselbe Spiel.
+- **Wie viele Leute jassen in der Schweiz?** Das Bundesamt für Kultur schätzt, dass drei Millionen Jasserinnen und Jasser regelmässig spielen.
+- **Was ist der Parlamentsjass?** Ein Jassturnier für Mitglieder des Bundesparlaments. Die Partner werden zugelost, so spielen politische Gegner im selben Team.
 
-*Keywords: gesellschaft, tradition, verbreitung, soziales, generationen*
+*Keywords: wie viele leute jassen, jasser schweiz, parlamentsjass, nationalspiel, drei millionen*
 
 ---
 
@@ -897,23 +1017,36 @@ Während der Jass in der ganzen Schweiz gespielt wird, gibt es deutliche regiona
 
 **Kategorie:** Geschichte > Wortherkunft
 
-Definition:
-Die Etymologie des Wortes «Jass» ist nicht eindeutig geklärt. Es existieren verschiedene Theorien zur Herkunft des Namens.
+Der Jass heisst nach dem Bauern. «Jas» ist im Niederländischen der Bauer im Kartenspiel, die höchste Trumpfkarte. Schweizer Söldner brachten Spiel und Wort wohl aus Holland mit. Darin sind sich Duden und Schweizerisches Idiotikon einig.
 
-Theorien zur Wortherkunft:
-• **Niederländische Herkunft:** Mögliche Ableitung vom niederländischen Wort «Jas» (Jacke), das auf die Trumpfkarte Trumpf-Bauer (Puur ) hinweisen könnte
-• **Lateinische Wurzeln:** Herleitung vom lateinischen «Iocus» (Spiel, Scherz), was auf die gesellige Natur des Spiels hindeuten würde
-• **Französischer Einfluss:** Verbindung zum französischen «Jasser» (schwatzen, plaudern), was zum Reden am Jasstisch passt
+## Vom Jas zum Puur
 
-Linguistische Bedeutung:
-Die verschiedenen Theorien spiegeln die vielfältigen kulturellen Einflüsse wider, die das Jassen geprägt haben.
+In der Schweiz ging der Name von der Karte auf das ganze Spiel über. Die Karte selbst heisst bei uns Puur, auf Schweizerdeutsch wieder Bauer. Der Bauer hat dem Spiel also seinen Namen gegeben und dafür denselben noch einmal bekommen.
+
+Im Kaiserspiel trägt der Under der Trumpffarbe ebenfalls einen eigenen Namen. Dort heisst er laut Idiotikon «Jos».
+
+## Das Nell und sein zweiter Platz
+
+Auch das Nell ist zugewandert. «Nel» heisst im Niederländischen die Trumpfneun. Dahinter steckt laut Idiotikon sehr wahrscheinlich «manille», die zweithöchste Trumpfkarte im L'Hombre. Den zweiten Platz hat das Nell über alle Grenzen verteidigt.
+
+Wer sich die Reihenfolge schlecht merkt, lernt den Spruch, den das Idiotikon überliefert. In heutiger Schreibung:
+
+> Der Puur sticht s Nell und s Nell sticht s Ass, wo s guet und schnell hergoht im Jass.
+
+## Ohne Beleg: «iocus» und «jaser»
+
+Oft liest man, das Wort stamme vom lateinischen «iocus» (Scherz) oder vom französischen «jaser» (plaudern). Gescherzt und geplaudert wird am Jasstisch tatsächlich. Im Duden und im Idiotikon steht davon nichts.
+
+## Quellen
+
+- [Schweizerisches Idiotikon](https://archive.org/details/schweizerischesi03antiuoft), Band III, Spalten 69 und 70, «Jass», Spalte 514, «chaisere», sowie [Band IV](https://archive.org/details/schweizerischesi04antiuoft), Spalte 715, «Nell».
+- Duden, [Jass](https://www.duden.de/rechtschreibung/Jass).
 
 **Häufige Fragen:**
-- **Woher kommt das Wort «Jass»?** Die Herkunft ist nicht eindeutig geklärt. Es gibt Theorien zur niederländischen Herkunft («Jas»), lateinischen Wurzeln («Iocus») oder französischen Einfluss («Jasser»).
-- **Was bedeutet «Jassen»?** Je nach Theorie könnte es sich auf die Trumpfkarte (niederländisch «Jas» für Jacke/Bauer), auf Spiel/Scherz (lateinisch «Iocus») oder auf schwatzen/plaudern (französisch «Jasser») beziehen.
-- **Welche Theorie zur Wortherkunft ist am wahrscheinlichsten?** Es gibt keine eindeutige Antwort - alle drei Theorien (niederländisch, lateinisch, französisch) sind möglich und spiegeln die vielfältigen kulturellen Einflüsse wider.
+- **Was bedeutet das Wort Jass?** Bauer. «Jas» heisst im Niederländischen der Bauer im Kartenspiel, die höchste Trumpfkarte. In der Schweiz ging der Name auf das ganze Spiel über.
+- **Woher kommt das Wort Nell?** Aus dem Niederländischen: «Nel» heisst dort die Trumpfneun. Laut Idiotikon geht es sehr wahrscheinlich auf «manille» zurück, die zweithöchste Trumpfkarte im L'Hombre.
 
-*Keywords: etymologie, niederlande, söldner, sprache, geschichte*
+*Keywords: jass bedeutung, woher kommt das wort jass, jas, puur, nell*
 
 ---
 
@@ -960,29 +1093,39 @@ Alle Angebote zum Online-Jassen stehen in der Übersicht [Online-Jass](/jassapps
 
 **Kategorie:** Geschichte > Schweizer Kartenmacher
 
-Schweizer Kartenherstellung:
-Die Produktion von Jasskarten hat in der Schweiz eine lange Tradition.
+Das Geheimnis der Schweizer Jasskarten steckte in einem Kübel. Heinrich Müller führte die Kartenfabrik in Schaffhausen. Den Lack mischte er zu Hause und trug ihn selbst in die Fabrik. Der Lack gab den Karten Glanz und liess sie gleiten. 1928 verkaufte Müller 80'000 Dutzend Kartenspiele, fast eine Million.
 
-Historische Entwicklung:
-• **19. Jahrhundert:** Beginn der industriellen Kartenproduktion in Schweizer Manufakturen
-• **Lokale Hersteller:** Etablierung renommierter Schweizer Kartenproduzenten wie AG Müller
-• **Standardisierung:** Entwicklung des typischen Schweizer Kartensystems mit den charakteristischen Schweizer Farben
-• **Moderne Neuinterpretationen:** Ein aktuelles Beispiel ist [schweizerjass.ch](https://schweizerjass.ch/) von Jens Riedweg, ein neu gezeichnetes Schweizer Kartenbild. Gedruckt wird gemäss Anbieter in der Schweiz.
+## Basel druckt zuerst
 
-Qualität und Tradition:
-Schweizer Jasskarten zeichnen sich durch hochwertige Verarbeitung und traditionelles Design aus, das die regionale Kultur widerspiegelt.
+Die erste Schweizer Stadt der Spielkarten war Basel. 1424 nahm die Safranzunft den Kartenmacher Mathis auf. Der Maler Jakob Lips zahlte 1457 einen Teil seiner Aufnahmegebühr gleich in Ware: fünf Dutzend Kartenspiele.
 
-Moderne Produktion:
-Auch heute werden Jasskarten in der Schweiz produziert und weltweit exportiert, wobei traditionelle Designs mit modernen Drucktechniken kombiniert werden. Ein Beispiel für diese moderne Entwicklung ist [schweizerjass.ch](https://schweizerjass.ch/) (Jens Riedweg), wo Tradition und zeitgemässe Gestaltung zusammenkommen, gemäss Anbieter mit Druck in der Schweiz.
+Viele dieser Karten kennen wir, weil sie ausgedient hatten. Buchbinder verstärkten mit alten Bogen ihre Buchdeckel. Auch in Stans kamen so Karten zum Vorschein.
+
+## Mümliswil, Solothurn, Schaffhausen
+
+Im 18. Jahrhundert zog das Gewerbe in den Kanton Solothurn. Aus Mümliswil kamen Karten für die Ostschweiz und bis in den Schwarzwald. In Schaffhausen druckte David Hurter kurz vor 1800 seine ersten Karten. 1828 richtete dort Johann Bernhard Zündel eine Werkstatt ein. Er war, wie der Jass, aus holländischen Diensten heimgekehrt.
+
+Bei Zündel begann 1830 der 16-jährige Johannes Müller die Lehre. 1838 kaufte der frühere Lehrling die Fabrik, die inzwischen in Diessenhofen stand. Sein Sohn zog 1876 nach Schaffhausen. Um 1890 hatte Müller in der Schweiz praktisch das Monopol.
+
+## Der Krimi von Hasle
+
+Die Figuren des Deutschschweizer Blatts gehen auf Jakob Peyer zurück. Er zeichnete sie um 1880 in einer Fabrik in Hasle bei Burgdorf. Auf seinem Schilten-Ass und seinem Eichel-Ass prangten Schweineköpfe, auf dem Schellen-Ass zwei Schweine mit Pfeife.
+
+Schlagzeilen machte die Fabrik mit etwas anderem. Neue Inhaber druckten französische Karten unter dem Namen einer französischen Firma und schmuggelten sie nach Frankreich. 1886 durchsuchten zwei französische Beamte die Fabrik, ohne dazu befugt zu sein. Es kam zum Prozess und die Inhaber mussten ins Gefängnis. 1889 übernahm Müller die Fabrik. In den 1920er Jahren druckte er Peyers Figuren doppelköpfig. So sehen die Karten im Grunde bis heute aus. Die Schweine sind weg.
+
+## Und heute
+
+1999 ging die Produktion von Müller an einen internationalen Konzern, gedruckt wird in Belgien. 2017 hat Jens Riedweg das Deutschschweizer Bild für [schweizerjass.ch](https://schweizerjass.ch/) neu gezeichnet. Diese Karten entstehen nach Angaben des Anbieters in der Schweiz.
+
+## Quelle
+
+[Geschichte der Spielkarten](https://schweizerjass.ch/geschichte-der-spielkarten/), schweizerjass.ch, nach Ruedi Manser: «Schweizer Jasskarten vom 19. bis 21. Jahrhundert».
 
 **Häufige Fragen:**
-- **Wer stellt in der Schweiz Jasskarten her?** Die industrielle Kartenproduktion begann im 19. Jahrhundert in Schweizer Manufakturen, aus denen Häuser wie AG Müller hervorgingen. Damals setzte sich auch das typische Schweizer Kartenbild durch. Heute kommen neben den klassischen Herstellern moderne Neuinterpretationen dazu, etwa schweizerjass.ch von Jens Riedweg.
-- **Wann begann die industrielle Kartenproduktion in der Schweiz?** Die industrielle Kartenproduktion begann im 19. Jahrhundert in Schweizer Manufakturen.
-- **Welche Schweizer Kartenhersteller sind bekannt?** Zu den renommierten Herstellern gehört AG Müller, die für hochwertige Jasskarten bekannt ist.
-- **Was zeichnet Schweizer Jasskarten aus?** Sie zeichnen sich durch hochwertige Verarbeitung, traditionelles Design und das charakteristische Schweizer Kartensystem mit typischen Schweizer Farben aus.
-- **Werden Jasskarten heute noch in der Schweiz produziert?** Ja, auch heute werden Jasskarten in der Schweiz produziert. Ein aktuelles Beispiel ist schweizerjass.ch von Jens Riedweg, wo gemäss Anbieter die Karten komplett in der Schweiz gedruckt werden.
+- **Wer hat die Deutschschweizer Jasskarten gezeichnet?** Die Figuren gehen auf Jakob Peyer zurück. Er zeichnete sie um 1880 in Hasle bei Burgdorf. Müller druckte sie ab den 1920er Jahren doppelköpfig.
+- **Wo werden Jasskarten heute gedruckt?** Die Karten von Müller kommen seit 1999 aus Belgien. Die Karten von schweizerjass.ch entstehen nach Angaben des Anbieters in der Schweiz.
 
-*Keywords: schweiz, jass, spiel, tradition, entwicklung*
+*Keywords: kartenmacher, jasskarten hersteller, ag müller, schaffhausen, diessenhofen*
 
 ---
 
@@ -1028,91 +1171,247 @@ Alle Angebote zum Online-Jassen stehen in der Übersicht [Online-Jass](/jassapps
 
 ---
 
-### UNESCO-Übereinkommen {#history_unesco_convention}
+### UNESCO-Übereinkommen und Jassen {#history_unesco_convention}
 
 **Kategorie:** Geschichte > Kulturelle Bedeutung
 
-Das UNESCO-Übereinkommen zur Bewahrung des immateriellen Kulturerbes:
-Das Übereinkommen zur Bewahrung des immateriellen Kulturerbes wurde am 17. Oktober 2003 von der UNESCO-Generalkonferenz verabschiedet und trat am 20. April 2006 in Kraft. Es bildet die Grundlage für die «Liste der lebendigen Traditionen in der Schweiz», auf der auch das Jassen aufgeführt ist.
+Eine Burg steht auch, wenn niemand hinschaut. Ein Schieber braucht vier Leute, die sich hinsetzen. Für alles, was nur lebt, solange es jemand macht, hat die UNESCO 2003 ein eigenes Übereinkommen beschlossen.
 
-Relevanz für das Jassen:
-Das Jassen als gesellschaftliche Praxis und lebendige Tradition fällt unter den Schutzbereich des Übereinkommens. Die Aufnahme des Jassens in die Liste der lebendigen Traditionen erfolgte im Rahmen dieses internationalen Übereinkommens, das immaterielles Kulturerbe wie gesellschaftliche Praktiken, Rituale und mündlich überlieferte Ausdrucksformen schützt.
+## Burgen hier, Bräuche dort
 
-Zweck des Übereinkommens:
-Das Übereinkommen ergänzt das UNESCO-Übereinkommen zum Schutz des Kultur- und Naturgutes der Welt von 1972, welches materielles, unbewegliches Erbe zum Gegenstand hat. Es ist komplementär zum 2005 verabschiedeten UNESCO-Übereinkommen zum Schutz und zur Förderung der Vielfalt kultureller Ausdrucksformen, da kulturelle Vielfalt massgeblich auf dem Reichtum des immateriellen Kulturerbes gründet.
+Das Übereinkommen von 1972 gilt dem Welterbe, das man besichtigen kann. Das Übereinkommen vom 17. Oktober 2003 gilt dem immateriellen Kulturerbe: Erzählungen, Musik und Theater, Bräuche und Feste, Wissen über die Natur, altes Handwerk. In Kraft ist es seit dem 20. April 2006.
 
-Wichtigste Elemente:
-• **Verpflichtung der Vertragsstaaten:** Auf nationaler Ebene und im Rahmen internationaler Zusammenarbeit günstige Rahmenbedingungen für die Praxis und Überlieferung des immateriellen Kulturerbes zu schaffen
-• **Anerkennung der Träger:** Gemeinschaften, Gruppen und Individuen, die das immaterielle Kulturerbe schaffen, pflegen und weitergeben, werden anerkannt
-• **Repräsentative Liste:** Schaffung einer «Repräsentativen Liste des immateriellen Kulturerbes der Menschheit»
-• **Liste des dringend bewahrungsbedürftigen Kulturerbes:** Eine weitere Liste für besonders gefährdete Traditionen
-• **Fonds:** Errichtung eines Fonds für die Bewahrung des immateriellen Kulturerbes, der Vertragsstaaten bei der Umsetzung der Bewahrungsmassnahmen finanziell und technisch unterstützt
+## Wie das Jassen dazukam
 
-Schweizer Beitritt und Auswirkungen auf das Jassen:
-Die Schweiz ist dem Übereinkommen am 16. Oktober 2008 beigetreten. Mit dem Beitritt verpflichtete sie sich, ein Inventar der lebendigen Traditionen in der Schweiz zu erarbeiten und periodisch zu aktualisieren. Dies führte zur Erstellung der «Liste der lebendigen Traditionen in der Schweiz», auf der das Jassen steht. Die Aufnahme des Jassens in diese Liste unterstreicht seine Bedeutung als immaterielles Kulturerbe und trägt zu seiner Bewahrung und Weitergabe bei.
+Wer beitritt, führt ein Verzeichnis der Traditionen im eigenen Land und hält es aktuell. Die Schweiz trat 2008 bei. So entstand die Liste der lebendigen Traditionen mit heute 228 Einträgen. Einer davon heisst «Jassen». Sein Text stammt in der heutigen Fassung vom März 2024.
 
-Internationale Bedeutung:
-Bis heute sind über 120 Staaten dem Übereinkommen beigetreten. Es schafft einen internationalen Rahmen für den Schutz und die Förderung von immateriellem Kulturerbe wie mündlichen Überlieferungen, darstellenden Künsten, gesellschaftlichen Praktiken (wie dem Jassen), Ritualen und Festen, Wissen und Praktiken in Bezug auf die Natur und das Universum sowie traditionelle Handwerkstechniken.
+Lebendig halten die Tradition ohnehin andere. Das Bundesamt für Kultur schätzt, dass in der Schweiz drei Millionen Jasserinnen und Jasser regelmässig spielen. So viele Denkmalpfleger hat keine Burg.
+
+## Quellen
+
+- [Übereinkommen zur Bewahrung des immateriellen Kulturerbes](https://ich.unesco.org/en/convention), UNESCO, Paris 2003, Artikel 2 und 12.
+- [Lebendige Traditionen der Schweiz](https://www.lebendige-traditionen.ch/de), Bundesamt für Kultur.
 
 **Häufige Fragen:**
-- **Was ist UNESCO-Übereinkommen?** Das UNESCO-Übereinkommen zur Bewahrung des immateriellen Kulturerbes:
-Das Übereinkommen zur Bewahrung des immateriellen Kulturerbes wurde am 17.
-- **Was ist das UNESCO-Übereinkommen zur Bewahrung des immateriellen Kulturerbes?** Es ist ein internationales Übereinkommen, das 2003 verabschiedet wurde und 2006 in Kraft trat. Es schafft einen Rahmen für den Schutz und die Förderung von immateriellem Kulturerbe wie Traditionen, Bräuchen, Handwerkstechniken und gesellschaftlichen Praktiken. Es bildet die Grundlage für die «Liste der lebendigen Traditionen in der Schweiz», auf der auch das Jassen aufgeführt ist.
-- **Was hat das UNESCO-Übereinkommen mit dem Jassen zu tun?** Das Jassen fällt als gesellschaftliche Praxis und lebendige Tradition unter den Schutzbereich des Übereinkommens. Die Aufnahme des Jassens in die Liste der lebendigen Traditionen erfolgte im Rahmen dieses Übereinkommens, das die Schweiz 2008 ratifiziert hat.
-- **Wann ist die Schweiz dem UNESCO-Übereinkommen beigetreten?** Die Schweiz ist dem Übereinkommen am 16. Oktober 2008 beigetreten und verpflichtete sich damit, ein Inventar der lebendigen Traditionen zu erarbeiten. Dies führte zur Aufnahme des Jassens in die Liste.
-- **Was sind die wichtigsten Elemente des UNESCO-Übereinkommens?** Die wichtigsten Elemente sind die Verpflichtung der Vertragsstaaten, günstige Rahmenbedingungen zu schaffen, die Anerkennung der Träger des Kulturerbes, die Schaffung von Listen des immateriellen Kulturerbes und die Errichtung eines Fonds zur Unterstützung der Bewahrungsmassnahmen.
+- **Was hat das UNESCO-Übereinkommen mit dem Jassen zu tun?** Wer dem Übereinkommen von 2003 beitritt, führt ein Verzeichnis seiner lebendigen Traditionen. Die Schweiz trat 2008 bei. Auf ihrer Liste steht auch das Jassen.
 
 *Keywords: unesco, übereinkommen, immaterielles kulturerbe, 2003, 2006*
 
 ---
 
-### Vom Luxusgut zur Massenware {#history_industrialization}
+### Wie der Jass die Schweiz eroberte {#history_industrialization}
 
 **Kategorie:** Geschichte > Vom Luxusgut zur Massenware
 
-Historischer Wendepunkt:
-Die Industrialisierung im 19. Jahrhundert hatte einen massiven Einfluss auf die Verbreitung des Jass in der Schweiz.
+1796 muss man dem Rat in Schaffhausen noch erklären, was Jassen ist. Rund hundert Jahre später hat das Spiel laut Idiotikon «nachgerade alle anderen Kartenspiele fast gänzlich verdrängt».
 
-Wie sich der Jass ausbreitete:
-• **Urbanisierung:** Die Menschen zogen in die Städte und brachten das Spiel mit, wodurch es sich über regionale Grenzen hinweg ausbreitete
-• **Arbeiterkultur:** In Fabriken und Gasthäusern wurde der Jass zum beliebten Freizeitvergnügen der Arbeiterklasse
-• **Mobilität:** Verbesserte Verkehrswege ermöglichten den Austausch verschiedener Varianten zwischen den Regionen
+## Zuerst der Osten
 
-Soziale Bedeutung:
-Der Jass entwickelte sich vom regionalen Zeitvertreib zu einem schweizweiten Kulturgut, das alle Gesellschaftsschichten verband.
+In der Ostschweiz ging es schnell. Rund um Zürich hatte der Jass bis um 1850 fast alle anderen Kartenspiele verdrängt. Auch das Kaiserspiel musste ihm Platz machen, das Nachbarn besonders an Winterabenden gespielt hatten.
+
+Einen guten Ruf hatte Zurzach. An den grossen Messen dort fand man so geübte Spieler, dass ein Könner im Zürichbiet noch lange danach Zurzach-Jasser hiess: einer, der das Jassen «aus dem Fundament versteht».
+
+## Der Westen lässt sich Zeit
+
+In einer Aufzählung der Neuenburger Kartenspiele von 1890 fehlt der Jass. Die Romandie gewann er erst kurz vor und während des Ersten Weltkriegs. Im Aktivdienst gab es viel Grenze und viel Zeit.
+
+## Eine Revolution wegen 36 Karten
+
+Heinrich Koch sieht 1891 ein Volk, das «mit allen Fasern seines Herzens» mit dem Jass verwachsen ist. Wollte jemand das Spiel verbieten, bräche eine Revolution aus. Die französische wäre dagegen «nur ein Kinderspiel». Vergleichbar sei höchstens der Aufruhr in München, «wenn die Maß Bier einen Pfennig aufschlägt». Kochs Jassbuch ist Satire. Sie zeigt, wie weit es der Jass gebracht hatte: Man konnte Witze über ihn machen und alle verstanden sie.
+
+## Zuerst das Jassreglement, dann das Strafgesetzbuch
+
+Jede Region hielt ihre eigenen Regeln hoch. 1936 gab der Wirteverein darum ein «Schweizerisches Jass-Reglement» heraus. Das Bundesamt für Kultur bescheinigt ihm, es habe unter den jassenden Eidgenossen «Ruhe und Ordnung» gestiftet. Das Schweizerische Strafgesetzbuch trat erst 1942 in Kraft. Das Land wusste, was dringender war.
+
+## Quellen
+
+- [Schweizerisches Idiotikon](https://archive.org/details/schweizerischesi03antiuoft), Band III, Spalten 69 und 70, «Jass» und «Zurzach-Jasser», Spalte 514, «chaisere».
+- [Geschichte der Spielkarten](https://schweizerjass.ch/geschichte-der-spielkarten/), schweizerjass.ch (Zürich um 1850, Neuenburg 1890, Aktivdienst).
+- Heinrich Koch: [Der Jass](https://doi.org/10.3931/e-rara-84819), St. Gallen 1891, Seite 20.
+- [Jassen](https://www.lebendige-traditionen.ch/de/jassen), Lebendige Traditionen der Schweiz, Bundesamt für Kultur (Reglement von 1936).
 
 **Häufige Fragen:**
-- **Was änderte die Industrialisierung für den Jass?** Die Industrialisierung im 19. Jahrhundert hatte einen massiven Einfluss auf die Verbreitung des Jass in der Schweiz.
-- **Wie beeinflusste die Industrialisierung den Jass?** Die Industrialisierung führte zur Urbanisierung, wodurch Menschen das Spiel in die Städte brachten und es sich über regionale Grenzen hinweg ausbreitete.
-- **Warum wurde Jass in der Industrialisierung beliebter?** In Fabriken und Gasthäusern wurde der Jass zum beliebten Freizeitvergnügen der Arbeiterklasse, und verbesserte Verkehrswege ermöglichten den Austausch zwischen Regionen.
-- **Welche soziale Bedeutung hatte die Industrialisierung für den Jass?** Der Jass entwickelte sich vom regionalen Zeitvertreib zu einem schweizweiten Kulturgut, das alle Gesellschaftsschichten verband.
+- **Seit wann jasst man in der Romandie?** Seit kurz vor und während des Ersten Weltkriegs. In einer Aufzählung der Neuenburger Kartenspiele von 1890 fehlt der Jass noch.
+- **Was ist ein Zurzach-Jasser?** Ein Könner. So nannte man im Zürichbiet einen, der das Jassen «aus dem Fundament versteht». An den Messen in Zurzach traf man einst besonders geübte Spieler.
 
-*Keywords: industrie, produktion, technik, entwicklung, standardisierung*
+*Keywords: jass geschichte, 19. jahrhundert, romandie, aktivdienst, zurzach*
 
 ---
 
-### Die Sprache rund um den Jasstisch {#history_linguistics}
+### Alte Jasswörter {#history_linguistics}
 
 **Kategorie:** Geschichte > Die Sprache rund um den Jasstisch
 
-Sprachliche Vielfalt:
-Wie man beim Jassen redet, hängt davon ab, wo man jasst.
+Wer zum Jass einlädt, verliert. So will es der Volksglaube, den das Schweizerische Idiotikon vor über hundert Jahren notiert hat. Das Wörterbuch der schweizerdeutschen Sprache hat am Jasstisch auch sonst gut zugehört.
 
-Sprachliche Schichten:
-• **Deutsche Basis:** Viele grundlegende Begriffe stammen aus dem Schweizerdeutschen
-• **Niederländische Wurzeln:** Der Jass kam aus den Niederlanden in die Schweiz. Der Jas (Bauer) und die Trumpfneun (Nell) erinnern bis heute daran
-• **Regionale Variationen:** Unterschiedliche Bezeichnungen für dieselben Karten oder Spielaktionen in verschiedenen Schweizer Regionen
+## Zebedäus-Jass
 
-Kulturelle Bedeutung:
-So hört man am Jasstisch, aus welcher Ecke der Schweiz einer kommt.
+Fehlt für den Kreuz-Jass der vierte Spieler, springt Zebedäus ein. Neun Karten liegen offen auf dem Tisch, das ist sein Blatt. Die drei anderen spielen der Reihe nach mit ihm zusammen. Der Name kommt aus der Bibel: Im Matthäusevangelium treten die Söhne und die Frau des Zebedäus auf, er selbst bleibt stumm. Für manche der ideale Partner.
+
+## Zurzach-Jasser
+
+So hiess im Zürichbiet einer, der das Jassen «aus dem Fundament versteht». In Zurzach fanden die grossen Messen statt, dort traf man die geübten Spieler.
+
+## Stallknechte-Jass
+
+Im Handjass spielt jeder für sich. Kreuz-Jass und kritischer Jass galten als feiner und schwieriger. Spötter nannten den Handjass darum Stallknechte-Jass.
+
+## Kritischer Jass
+
+Einer sagt Trumpf an und nimmt es allein mit allen anderen auf. Er muss mindestens so viele Punkte machen wie seine Gegner zusammen. Kritisch wird es für ihn also von der ersten Karte an.
+
+## Hindersi-Jass
+
+Wer am wenigsten Punkte macht, gewinnt. Das Idiotikon kennt ihn schon, gejasst wird hindersi bis heute.
+
+## Schellen-Jass
+
+Er sei «ganz vergessen», meldet das Idiotikon. Einen Schellenjass gibt es auch heute. Sogar ein Wörterbuch kann sich zu früh bedanken.
+
+## Quelle
+
+[Schweizerisches Idiotikon](https://archive.org/details/schweizerischesi03antiuoft), Band III, Spalten 69 und 70.
 
 **Häufige Fragen:**
-- **Woher kommen die Jass-Ausdrücke?** Die Terminologie des Jass ist stark durch regionale Dialekte und sprachliche Einflüsse geprägt.
-- **Welche Sprachen haben die Jass-Terminologie beeinflusst?** Der Jass kam aus den Niederlanden, daran erinnern der Jas (Bauer) und das Nell. Geredet wird am Tisch schweizerdeutsch, in der Westschweiz französisch.
-- **Warum gibt es so viele verschiedene Begriffe beim Jassen?** Die sprachliche Vielfalt spiegelt die verschiedenen Dialekte und Sprachregionen der Schweiz wider, wodurch unterschiedliche Bezeichnungen für dieselben Karten oder Spielaktionen entstanden sind.
-- **Was zeigt die sprachliche Vielfalt des Jass?** Man hört am Jasstisch, aus welcher Ecke der Schweiz einer kommt.
+- **Was ist der Zebedäus-Jass?** Ein Kreuz-Jass zu dritt. Neun Karten liegen offen auf dem Tisch, sie gehören dem stummen Zebedäus. Die drei Spieler haben ihn der Reihe nach als Partner.
+- **Was ist ein kritischer Jass?** Einer sagt Trumpf an und spielt allein gegen alle anderen. Er muss mindestens so viele Punkte machen wie seine Gegner zusammen.
 
-*Keywords: sprache, dialekt, begriffe, entwicklung, regional*
+*Keywords: jasswörter, alte jassarten, idiotikon, zebedäus-jass, zurzach-jasser*
+
+---
+
+### Chasch Jasse? {#jassapps_chasch_jasse}
+
+**Kategorie:** Jassapps > Online-Jass
+
+«Chasch Jasse?» ist eine Jass-App von Michael Zihlmann für iPhone, iPad und den Browser. Man jasst gegen Computerfiguren, in einem Abenteuer quer durch die Schweiz oder online mit Freunden. Die App braucht kein Konto und zeigt keine Werbung. Stand: Dezember 2026.
+
+## Jassarten und Spiele
+
+Nach Angaben des Anbieters umfasst die App 19 Spiele:
+• 11 Jassarten: Schieber, Schieber zu zweit, Entlebucher, Coiffeur, Differenzler, Bieter, Sidi Barrani, Molotow, Sackjass, Schellenjass und Chräbele
+• 2 Turnierformen: Einzel- und Partnerschieber mit Rangliste
+• 4 Kartenspiele ohne Stiche: Hose abe, Tschau Sepp, Arschlöchle und Quartett
+• 2 Spiele zum Zeitvertreib: Solitaire und Nani-Jass
+
+Wys, Stöck, Slalom, Misère, Multiplikatoren und Zielpunkte stellt man selbst ein.
+
+## Abenteuer «Das grosse Grau»
+
+Mit Heidi, dem Alpöhi oder dem Geissenpeter reist man von Maienfeld aus quer durch die Schweiz. Jede Region bringt einen eigenen Jass und neue Figuren aus der Gegend.
+
+## Computerfiguren und Jass-Schule
+
+Im freien Spiel hat jede Figur ihre Eigenheiten. Eine Figur schiebt bei jedem schwachen Blatt, eine andere spielt auf Risiko. Auf Höchstniveau merken sich die Figuren jede gespielte Karte. In Alpöhis Jass-Schule lernen Anfänger jede Variante Schritt für Schritt.
+
+## Online mit Freunden
+
+Online setzt man sich an den öffentlichen Stammtisch oder eröffnet einen privaten Tisch. Den Raumcode schickt man den Freunden. Freie Plätze übernehmen Computerfiguren auf Höchstniveau.
+
+## Android im Betatest
+
+Die Android-App ist im geschlossenen Betatest. Wer mittesten möchte, meldet sich über den Hinweis auf chaschjasse.ch an.
+
+## Auf einen Blick
+
+| Merkmal | Angabe |
+|---|---|
+| Anbieter | Michael Zihlmann |
+| Plattformen | iPhone und iPad im App Store, Browser, Android im Betatest |
+| Spiele | 11 Jassarten, 2 Turnierformen, 4 Kartenspiele ohne Stiche, 2 Spiele zum Zeitvertreib |
+| Gegner | Computerfiguren auf normalem Niveau oder Höchstniveau, Freunde online |
+| Konto und Werbung | ohne Konto, ohne Werbung |
+| Adresse | chaschjasse.ch |
+
+Alle Angebote zum Online-Jassen stehen in der Übersicht [Online-Jass](/jassapps/online-jass/).
+
+**Häufige Fragen:**
+- **Was ist Chasch Jasse?** Eine Jass-App von Michael Zihlmann für iPhone, iPad und den Browser. Man jasst 19 Jass- und Kartenspiele gegen Computerfiguren, in einem Abenteuer quer durch die Schweiz oder online mit Freunden.
+- **Welche Jassarten bietet Chasch Jasse?** Schieber, Schieber zu zweit, Entlebucher, Coiffeur, Differenzler, Bieter, Sidi Barrani, Molotow, Sackjass, Schellenjass und Chräbele, dazu zwei Turnierformen und vier Kartenspiele ohne Stiche.
+- **Gibt es Chasch Jasse für Android?** Die Android-App ist im geschlossenen Betatest. Wer mittesten möchte, meldet sich über den Hinweis auf chaschjasse.ch an.
+
+*Keywords: chasch jasse, chaschjasse, chaschjasse.ch, heidi jass, alpöhi*
+
+---
+
+### jass-app.ch {#jassapps_jass_fuer_windows}
+
+**Kategorie:** Jassapps > Online-Jass
+
+jass-app.ch ist eine Jass-App für Windows 11. Man jasst Schieber und Coiffeur mit einer Computerspielerin als Partnerin und zwei Computergegnern. Das Deutschschweizer Kartenblatt ist handgemalt. Die App richtet sich an Jasserinnen und Jasser, die die Regeln schon kennen. Stand: Dezember 2026.
+
+## Jassarten
+
+Der Schieber kennt die vier Trümpfe, Obenabe und Undenufe, wahlweise auch Guschti, Slalom und Misère. Das Punkteziel liegt zwischen 500 und 3000 Punkten. Dazu kommt der Coiffeur.
+
+## Funktionen
+
+- Beim Verwerfen wählt man zwischen dem klassischen Verwerfen und dem Querverwerfen
+- Einen fragwürdigen Spielzug meldet man direkt an den Entwickler
+- Die App gibt es auch auf Französisch und Englisch
+
+## Tischjass im Browser
+
+Auf der Website jass-app.ch läuft auch Tischjass im Browser, auf dem Computer und auf dem Handy. Das Angebot ist kostenlos, die Anmeldung entfällt. Tischjass ist eine Variante für zwei. Man spielt gegen die Computergegnerin Olga. Wer das höchste Gebot abgibt, bestimmt den Trumpf und versucht, die gebotene Punktzahl zu erreichen.
+
+## Auf einen Blick
+
+| Merkmal | Angabe |
+|---|---|
+| Plattformen | Windows 11, Microsoft Store |
+| Jassarten | Schieber, Coiffeur |
+| Mitspieler | Eine Computerspielerin als Partnerin, zwei Computergegner |
+| Karten | Handgemaltes Deutschschweizer Blatt |
+| Adresse | jass-app.ch |
+
+Alle Angebote zum Online-Jassen stehen in der Übersicht [Online-Jass](/jassapps/online-jass/).
+
+**Häufige Fragen:**
+- **Was ist jass-app.ch?** Eine Jass-App für Windows 11. Man jasst Schieber und Coiffeur mit einer Computerspielerin als Partnerin und zwei Computergegnern.
+- **Für wen ist jass-app.ch gedacht?** Für Jasserinnen und Jasser, die die Regeln schon kennen.
+- **Was ist der Tischjass auf jass-app.ch?** Eine Variante für zwei im Browser gegen die Computergegnerin Olga. Wer das höchste Gebot abgibt, bestimmt den Trumpf und versucht, die gebotene Punktzahl zu erreichen.
+
+*Keywords: jass-app.ch, jass-app, windows, jass für windows, computergegner*
+
+---
+
+### Jassstube {#jassapps_jassstube}
+
+**Kategorie:** Jassapps > Online-Jass
+
+Die Jassstube ist eine Website zum Jassen. Man jasst Schieber und Coiffeur im Browser mit drei Computerspielern. Die Seite ist kostenlos und werbefrei. Konto und Installation entfallen. Stand: Dezember 2026.
+
+## Jassarten
+
+Der Schieber kennt Wys, Stöck und Matsch, Multiplikatoren je Farbe und den Slalom. Der Coiffeur hat eine Tafel mit 8 oder 10 Spielarten. Gespielt wird mit Deutschschweizer oder französischen Karten, wahlweise mit den Originalkarten von AG Müller.
+
+## Funktionen
+
+- Drei Computerspieler, die vor jedem Zug mögliche Kartenverteilungen durchspielen
+- «Partie exportieren»: Wer einen fragwürdigen Zug sieht, schickt die Partie an den Entwickler
+- Läuft auf Computer, Laptop und Tablet
+
+Laut Fahrplan folgen der Differenzler, Jassen zu viert mit Freunden und Apps.
+
+## Auf einen Blick
+
+| Merkmal | Angabe |
+|---|---|
+| Plattformen | Browser |
+| Jassarten | Schieber, Coiffeur |
+| Mitspieler | Drei Computerspieler |
+| Konto | entfällt |
+| Kosten | kostenlos, werbefrei |
+| Adresse | jassstube.ch |
+
+Alle Angebote zum Online-Jassen stehen in der Übersicht [Online-Jass](/jassapps/online-jass/).
+
+**Häufige Fragen:**
+- **Was ist die Jassstube?** Eine Website zum Jassen im Browser. Man jasst Schieber und Coiffeur mit drei Computerspielern.
+- **Braucht man für die Jassstube ein Konto?** Nein. Die Jassstube läuft direkt im Browser, Konto und Installation entfallen.
+- **Mit welchen Karten jasst man in der Jassstube?** Mit Deutschschweizer oder französischen Karten, wahlweise mit den Originalkarten von AG Müller.
+
+*Keywords: jassstube, online-jass, browser, computergegner, schieber*
 
 ---
 

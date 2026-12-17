@@ -3,8 +3,8 @@ title: "JassWiki.ch - Taktiken & Strategien"
 description: "Fortgeschrittene Spieltaktiken für erfahrene Jasser"
 module_type: "knowledge_fragment"
 parent: "https://jasswiki.ch/llms.txt"
-entries_count: 11
-last_updated: 2026-11-30
+entries_count: 13
+last_updated: 2026-12-17
 format: "markdown"
 encoding: "utf-8"
 ---
@@ -31,6 +31,8 @@ Für den vollständigen Index siehe: https://jasswiki.ch/llms.txt
 - [Verwerfen bei Quer](#schieber_taktiken_verwerfen_quer)
 - [Verwerfen beim Slalom](#schieber_taktiken_verwerfen_slalom)
 - [Austrumpfen: hoch oder tief](#schieber_taktiken_hoch_tief)
+- [Differenzler-Taktik](#differenzler_taktik)
+- [Schieben, ansagen, austrumpfen](#schieber_studie_schieben_ansagen_austrumpfen)
 
 ---
 
@@ -382,145 +384,462 @@ Ebenfalls wichtig: Ob ein Slalom hoch oder tief beginnt, ist gerade in der Defen
 
 **Kategorie:** Taktiken und Strategien > Kommunikation & Signale
 
-Schon im ersten Stich zeigt der Partner des Trumpfansagers, wie viele Trümpfe er in der Hand hält. Diese Signalsprache ist die wichtigste im Trumpfspiel überhaupt.
+Im ersten Trumpfstich zeigt der Partner des Trumpfansagers, wie viele Trümpfe er hält. Der Ansager weiss damit, ob einmal Austrumpfen reicht oder ob er ein zweites Mal austrumpfen muss. Daran hängt der Matsch.
 
-Sie beantwortet dem Ansager die Frage, an der der Matsch hängt: Reicht einmal Austrumpfen, oder braucht es ein zweites Mal?
+## Hoch-tief und tief-höher
 
-## Hoch-tief und tief-höher: das Signal
+**Hoch-tief** heisst: Der Partner spielt zuerst den höheren Trumpf, dann den tieferen. Er hält genau zwei. **Tief-höher** heisst: Er beginnt mit seinem tiefsten Trumpf. Er hält drei oder mehr.
 
-**Hoch-tief** heisst: Der Partner spielt zuerst den hohen Trumpf, dann den tiefen. Er hält genau zwei. **Tief-höher** heisst: Er beginnt mit seinem tiefsten Trumpf. Er hält drei oder mehr.
-
-**Tief-höher macht den Matsch, hoch-tief nicht.** Wer drei Trümpfe zeigt, sagt dem Ansager, dass er aufhören kann, und genau das lässt dem Partner die Trümpfe, die den Matsch holen.
+Zeigt der Partner drei oder mehr, kann der Ansager aufhören, sobald seine Rechnung aufgeht. So behält der Partner seine Trümpfe für den Matsch.
 
 
 
-Den ersten dieser Trümpfe spielt der Partner im ersten Trumpfstich, den zweiten im nächsten. Zwingend ist allein der erste. Bei drei und mehr Trümpfen muss er der tiefste sein, sonst stimmt die Auskunft nicht. Der zweite darf irgendein höherer sein, denn schon der Sprung nach oben sagt alles. Daher der Name: tief-höher.
+Den ersten dieser Trümpfe spielt der Partner im ersten Trumpfstich, den zweiten im nächsten. Zwingend ist allein der erste: Bei drei und mehr Trümpfen muss er der tiefste sein. Der zweite darf irgendein höherer sein, der Sprung nach oben genügt. Daher kommt der Name tief-höher.
 
-Das Signal setzt immer der Partner des Trumpfansagers, und immer im ersten Trumpfstich. Ob vorher geschoben wurde, ändert daran nichts.
+Das Signal setzt immer der Partner des Trumpfansagers, auch wenn vorher geschoben wurde.
 
-Entscheidend ist dabei, in wessen Hand Puur und Nell liegen. **Hält der Ansager sie selbst, gilt die Konvention weiter.** Hält sein Partner die beiden, ruht die Konvention, und wie dann gespielt wird, steht im Abschnitt «Wenn ich Puur oder Nell halte».
+**Die Konvention ruht allein, wenn der Partner den Puur oder das Nell hält.**
 
-## Weshalb die Konvention wichtig ist
+## Einmal oder zweimal austrumpfen
 
 Austrumpfen nimmt den Gegnern die Trümpfe, mit denen sie sonst Stiche machen. Darum lautet die Faustregel: **zweimal austrumpfen.**
 
-Beim Austrumpfen zieht man aber auch die Trümpfe des eigenen Partners aus, und das kann den Matsch kosten. Darum diese Konvention. Liegen die Karten günstig, ist schon nach dem ersten Stich klar, dass man aufhören kann.
+Beim Austrumpfen zieht man aber auch die Trümpfe des eigenen Partners aus. Das kann den Matsch kosten. Liegen die Karten günstig, weiss der Ansager dank der Konvention schon nach dem ersten Trumpfstich, dass er aufhören kann.
 
-In den folgenden Beispielen ist Eichel Trumpf. Wo nichts anderes steht, hält der Ansager Puur, Nell, König und den Siebner und spielt das Nell aus, weil er auch den Puur hält. So will es die Konvention Nell-vor-Puur.
+In den Beispielen ist Eichel Trumpf. Wo nichts anderes steht, hält der Ansager Puur, Nell, König und den Siebner und spielt das Nell aus, weil er auch den Puur hält. So will es die Konvention Nell-vor-Puur.
 
-## Ich bin der Partner: ich zeige, wie viele Trümpfe ich habe
+## Als Partner: das Signal setzen
 
-Mein Partner hat Trumpf angesagt und spielt das Nell aus. Ich bin an der Reihe, und meine Karte sagt ihm die Zahl.
+Mein Partner hat Trumpf angesagt und spielt das Nell aus. Meine Karte sagt ihm, wie viele Trümpfe ich halte.
 
-### Ich halte drei Trümpfe: ich lege die tiefste
+### Drei Trümpfe: den tiefsten zuerst
 
 
-Der Sechser ist mein tiefster Trumpf. Damit weiss mein Partner: drei oder mehr. Er rechnet nach und hört auf.
+Der Sechser sagt meinem Partner: drei oder mehr. Er rechnet nach und hört auf.
 
 Das Banner zählt zehn Punkte. Es kommt trotzdem erst später, denn die Auskunft ist mehr wert.
 
-### Ich halte zwei Trümpfe: ich lege die hohe
+### Zwei Trümpfe: den höheren zuerst
 
 
-Das Ass ist die höhere meiner beiden. Damit weiss mein Partner: genau zwei, also liegt noch ein Trumpf bei den Gegnern. Er trumpft ein zweites Mal aus, und dann kommt mein Achter.
+Das Ass sagt meinem Partner: genau zwei. Also liegt noch ein Trumpf bei den Gegnern. Er trumpft ein zweites Mal aus, dann kommt mein Achter.
 
-### Der Fehler, der die Auskunft verdirbt
+### Fehler: zuerst das Banner
 
 
-Wer mit dem Banner anfängt, hat aus der Sicht des Ansagers hoch gespielt. Der rechnet dann mit zwei Trümpfen bei mir und trumpft ein zweites Mal aus, obwohl er aufhören könnte. So kostet man den Matsch für zehn Punkte.
+Mein Partner rechnet dann mit zwei Trümpfen bei mir und trumpft ein zweites Mal aus, obwohl er aufhören könnte. So setze ich für zehn Punkte den Matsch aufs Spiel.
 
 ### Wenn ich Puur oder Nell halte
 
-Halte ich als Partner den Puur oder das Nell, so sagt meine Reihenfolge nichts über die Anzahl. Mit einem zweiten Trumpf dazu spiele ich den Puur im ersten Stich oder das Nell im zweiten, und damit ist ohnehin zweimal ausgetrumpft, wie es die Faustregel will. Ein drittes Mal fällt weg. Den blutten Puur behandelt der letzte Fall.
+Halte ich als Partner den Puur oder das Nell, sagt meine Reihenfolge nichts über die Anzahl. Wie ich sie spiele, hängt von der Karte meines Partners ab.
 
 **Mein Partner spielt den Puur, ich halte Nell und König.**
 
 
-Ich spiele den **König**. Das Nell bleibt liegen, obwohl es die höhere der beiden ist, denn es ist mein Bock im Trumpf.
+Ich spiele den **König**. Das Nell behalte ich, obwohl es der höhere Trumpf ist: Es ist mein Bock.
 
-Er trumpft ein zweites Mal aus, und jetzt kommt mein Nell und macht den Stich.
+Trumpft mein Partner ein zweites Mal aus, macht mein Nell den Stich.
 
-**Mein Partner spielt das Ass, ich halte den Puur und einen Trumpf.**
+**Mein Partner spielt das Ass, ich halte den Puur zu zweit.**
 
-Ein Trumpf-Ass als Ausspiel sagt: **Mein Partner hat den Puur nicht.** Hätte er ihn, hätte er ihn gespielt. Hätte er Nell und Puur, wäre das Nell gekommen. Das Nell allein behält er zurück, weil er sonst den Puur mit andeuten würde.
+Ein Trumpf-Ass als Ausspiel sagt: **Mein Partner hat den Puur nicht.** Hätte er ihn, hätte er ihn gespielt. Hätte er Nell und Puur, wäre das Nell gekommen. Das Nell ohne den Puur behält er zurück, denn ausgespielt würde es den Puur andeuten. Hält er das Nell, ist sein Ass sicher.
 
 
-Ich spiele den **Puur** und mache den Stich. Danach trumpfe ich selbst nochmals aus.
+Ich gebe den **Achter** und behalte den Puur. Stäche ich mit ihm, fiele er in einen Stich, der uns schon gehört. Später macht er einen eigenen Stich mit mehr Punkten.
+
+Halte ich den Puur zu dritt, steche ich. Mit Puur und Nell gebe ich klein. Liegt das Nell schon im Stich, steche ich in jedem Fall.
+
+Der Jassverband Schweiz hat diese Lage mit Albis 001 an Tausenden Verteilungen durchgerechnet. Mit dem Puur zu zweit kostet das Stechen im Schnitt 11 Punkte. Hält mein Partner das Nell, sind es 37. Mit dem Puur zu dritt bringt das Stechen im Schnitt 16 Punkte.
 
 **Ich halte den Puur blutt.**
 
-Der Puur ist der einzige Trumpf in meiner Hand. Dann darf ich ihn behalten, und genau das nutze ich.
+Ist der Puur mein einziger Trumpf, darf ich ihn behalten.
 
 
-Mein Partner macht den Stich und wagt darauf im zweiten Stich das Nell, um die Gegner auszutrumpfen. Mein Puur bleibt eine Waffe für das weitere Spiel.
+Mein Partner macht den Stich und wagt darauf im zweiten Stich das Nell, um die Gegner auszutrumpfen. Mein Puur bleibt mir für später.
 
-Diese Freiheit gilt allein für den blutten Puur. Liegt ein zweiter Trumpf in der Hand, gilt der Farbzwang, und ich muss farben.
+Diese Freiheit gilt allein für den blutten Puur. Mit einem zweiten Trumpf in der Hand muss ich farben.
 
-## Ich bin der Trumpfansager: ich lese das Signal
+### Wenn ich keinen Trumpf habe
 
-Jetzt sitze ich auf der anderen Seite. Ich habe Trumpf angesagt, halte Puur, Nell, König und den Siebner und spiele das Nell aus. Was mein Partner darauf legt, sagt mir, ob ich nochmals austrumpfe.
+Habe ich keinen Trumpf, verwerfe ich eine Karte vom Banner an aufwärts. Das ist das abgemachte Zeichen: Ich habe keinen Trumpf.
+
+
+So hält mein Partner die beiden Fälle auseinander. Ein Brättli heisst: Ich habe den blutten Puur. Eine Karte vom Banner an aufwärts heisst: Ich habe keinen Trumpf. Alle Trümpfe liegen dann bei ihm und den Gegnern. Danach rechnet er.
+
+## Als Ansager: das Signal lesen
+
+Ich habe Trumpf angesagt, halte Puur, Nell, König und den Siebner und spiele das Nell aus. Was mein Partner darauf legt, sagt mir, ob ich nochmals austrumpfe.
 
 ### Mein Partner spielt tief: ich höre auf
 
 
 Ich rechne: Gespielt sind Nell, Sechser, Ass und Achter, das sind vier. In meiner Hand liegen Puur, König und Siebner, das sind drei. Von neun bleiben **zwei** übrig, der Ober und das Banner.
 
-Mein Partner hat mit dem Sechser seinen tiefsten Trumpf gespielt, also hält er drei oder mehr. Eine davon ist gespielt, mindestens zwei hat er noch. Genau zwei sind übrig, also liegen beide bei ihm.
+Mein Partner hat mit dem Sechser seinen tiefsten Trumpf gespielt, also hält er drei oder mehr. Einer davon ist gespielt, mindestens zwei hat er noch. Genau zwei sind übrig, also liegen beide bei ihm.
 
-**Die Gegner sind ausgetrumpft, ich höre auf.** Und zwar, weil genau zwei Trümpfe übrig bleiben: Wären es drei, trumpfte ich nochmals aus.
+**Die Gegner sind ausgetrumpft, ich höre auf.** Blieben drei übrig, würde ich nochmals austrumpfen.
 
 ### Mein Partner spielt hoch: ich trumpfe nochmals aus
 
 
 Gespielt sind Nell, Ass, Ober und Banner, das sind vier. Ich halte Puur, König und Siebner. Übrig bleiben **zwei**: der Achter und der Sechser.
 
-Mein Partner hat hoch gespielt, also hält er genau zwei. Eine ist gespielt, eine bleibt ihm. Die andere liegt beim Gegner.
+Mein Partner hat hoch gespielt, also hält er genau zwei. Einen davon hat er gespielt. Von Achter und Sechser hält er den einen, ein Gegner den anderen.
 
-**Ich trumpfe nochmals aus**, wie es die Faustregel will. Ich spiele den Puur, mein Partner spielt seine letzte, der eine Gegner die seine, der andere hat keinen Trumpf mehr. Danach halte ich König und Siebner und bin der Einzige am Tisch mit Trumpf.
+**Ich trumpfe nochmals aus**, wie es die Faustregel will. Ich spiele den Puur, mein Partner seinen letzten Trumpf, der eine Gegner seinen. Der andere hat keinen mehr. Danach halte ich König und Siebner und bin der Einzige am Tisch mit Trumpf.
 
-### Ein Gegner hat keinen Trumpf: es braucht zwei Stiche
+### Ein Gegner hat keinen Trumpf mehr
 
 
 Gespielt sind drei Trümpfe. Ich halte drei. Übrig bleiben **drei**: Ass, Ober und Banner. Mein Partner hat tief gespielt, hält also mindestens zwei davon. Höchstens einer liegt beim Gegner, der noch Trumpf hat. Für diesen einen trumpfe ich nochmals aus.
 
 
-Jetzt sind sechs Trümpfe gespielt. Ich halte König und Siebner, und übrig bleibt genau einer: der Ober. Mein Partner zeigte drei oder mehr und hat erst zwei gespielt, also gehört der Ober ihm.
+Jetzt sind sechs Trümpfe gespielt. Ich halte König und Siebner. Übrig bleibt genau einer: der Ober. Mein Partner hat drei oder mehr gezeigt und erst zwei gespielt, also gehört der Ober ihm.
 
 **Nach dem zweiten Stich höre ich auf.** Ich habe zwei Trümpfe, mein Partner einen, die Gegner keinen.
 
-### Vom besten Fall ausgehen
+### Wenn der Sechser blutt war
 
-In all diesen Rechnungen bleibt eine Lücke: Mein Partner könnte den Sechser blutt gehabt haben, dann hat er nichts gezeigt, sondern nur seine einzige Karte gespielt.
+Mein Partner könnte den Sechser blutt gehabt haben. Dann hat er bloss seinen einzigen Trumpf gespielt.
 
-Trotzdem höre ich auf. Der Grund ist eine Rechnung über viele Partien: Hält mein Partner wirklich drei, winken die Matschprämie von 100 Punkten und beim Strichjassen ein Strich für den Matsch. Das wiegt schwerer als der eine Fall, in dem es schiefgeht. Darum gilt am Tisch: **Man geht vom besten Fall aus.** Geht es einmal daneben, war es Pech.
+Trotzdem höre ich auf. Hält mein Partner wirklich drei, ist der Matsch drin: die Matschprämie von 100 Punkten, beim Strichjassen dazu ein Strich. Über viele Partien wiegt das schwerer als der eine Fall, in dem es schiefgeht.
 
-### Zuletzt: Was tief aussieht, kann hoch sein
+### Wann der Achter hoch ist
 
-Hoch und tief sind keine festen Ränge. Ich lese sie aus meinem eigenen Blatt und den Karten, die schon gespielt sind. Diesmal halte ich Sechser, Nell, Puur und König.
+Ob eine Karte hoch oder tief ist, lese ich aus meinem Blatt und den Karten, die schon gespielt sind. Diesmal halte ich Sechser, Nell, Puur und König.
 
 
 Gespielt sind Nell, Ober, Achter und Banner. In meiner Hand liegen Sechser, Puur und König. Von neun bleiben **zwei** übrig, das Ass und der Siebner.
 
-Hielte mein Partner drei Trümpfe, so wäre der Siebner darunter, und den hätte er gespielt. Den Sechser halte ich selbst. Also hält er entweder den Achter blutt oder genau zwei, den Achter und den Siebner.
+Hielte mein Partner drei Trümpfe, wäre der Siebner darunter. Den hätte er als tiefsten gespielt, denn den Sechser halte ich. Also hält er den Achter blutt oder genau zwei, den Achter und den Siebner.
 
 **Der Achter war hier hoch. Ich trumpfe nochmals aus.**
 
-Wer die vier Fälle davor kennt, liest an dieser Stelle beides zugleich: die Karte auf dem Tisch und die Karten, die noch fehlen. Das ist der ganze Trick daran.
-
 **Häufige Fragen:**
-- **Wie zeigt mein Partner, wie viele Trümpfe er hat?** Mit der Reihenfolge, in der er sie legt. Im ersten Trumpfstich spielt er bei genau zwei Trümpfen zuerst den hohen, bei drei oder mehr zuerst den tiefsten. Puur und Nell stehen ausserhalb dieser Konvention.
-- **Ich habe zwei Trümpfe, welchen spiele ich zuerst?** Den hohen Trumpf, danach den tiefen. Hältst du zum Beispiel Ass und Achter, kommt zuerst das Ass. Für Puur und Nell gilt eine eigene Reihenfolge, sie steht im letzten Abschnitt des Artikels.
-- **Ich habe drei oder mehr Trümpfe, welchen spiele ich zuerst?** Zwingend den tiefsten. Hältst du Sechs, Banner und Ober, kommt zuerst die Sechs. Der zweite Trumpf darf irgendein höherer sein, schon der Sprung nach oben sagt deinem Partner alles.
-- **Wer setzt das Signal, wenn geschoben wurde?** Immer der Partner des Trumpfansagers, im ersten Trumpfstich. Ob vorher geschoben wurde, ändert daran nichts.
-- **Was passiert, wenn ich mit dem Banner beginne?** Dein Partner liest daraus, dass du nur zwei Trümpfe hältst, und trumpft ein zweites Mal aus. Die zehn Punkte des Banners bleiben dir, die Auskunft an deinen Partner ist dahin.
-- **Wann hört der Trumpfansager mit dem Austrumpfen auf?** Sobald seine Rechnung aufgeht. Neun Trümpfe gibt es: Er zählt seine eigenen, die schon gespielten und den Rest. Zeigt sein Partner mit der tiefsten Karte drei oder mehr und bleiben genau zwei übrig, so liegen beide bei ihm, und die Gegner sind ausgetrumpft. Bleiben drei übrig, trumpft er nochmals aus.
-- **Was gilt, wenn ich als Partner den Puur oder das Nell halte?** Dann sagt deine Reihenfolge nichts über die Anzahl. Mit einem zweiten Trumpf dazu spielst du den Puur im ersten Stich oder das Nell im zweiten, und damit ist ohnehin zweimal ausgetrumpft. Den blutten Puur behältst du und verwirfst ein Brättli. Hält umgekehrt der Trumpfansager Puur oder Nell, so gilt die Konvention für dich weiter.
-- **Was mache ich mit dem blutten Puur?** Du behältst ihn und verwirfst ein Brättli aus einer anderen Farbe. Das ist das vereinbarte Zeichen, dass du den Puur hältst. Er bleibt dir als Waffe für später. Diese Freiheit gilt allein für den blutten Puur, mit einem zweiten Trumpf in der Hand musst du farben.
-- **Ist Hoch-tief eine Regel?** Es ist eine Konvention, also eine Absprache am Tisch. Der Jassverband Schweiz empfiehlt sie, weil sie den häufigsten teuren Fehler im Schieber verhindert: ein zweites Mal austrumpfen, obwohl die Gegner ausgetrumpft sind.
+- **Wie zeigt mein Partner, wie viele Trümpfe er hat?** Mit der Reihenfolge, in der er sie spielt. Bei genau zwei Trümpfen kommt im ersten Trumpfstich der höhere, bei drei oder mehr der tiefste. Hält er Puur oder Nell, ruht die Konvention.
+- **Ich habe zwei Trümpfe, welchen spiele ich zuerst?** Den höheren, danach den tieferen. Hältst du Ass und Achter, kommt zuerst das Ass. Hältst du Puur oder Nell, richtest du dich nach der Karte deines Partners.
+- **Ich habe drei oder mehr Trümpfe, welchen spiele ich zuerst?** Zwingend den tiefsten. Hältst du Sechser, Banner und Ober, kommt zuerst der Sechser. Der zweite darf irgendein höherer sein, der Sprung nach oben genügt.
+- **Wer setzt das Signal, wenn geschoben wurde?** Wie immer der Partner des Trumpfansagers, im ersten Trumpfstich.
+- **Was passiert, wenn ich mit drei Trümpfen das Banner zuerst spiele?** Dein Partner schliesst daraus auf genau zwei Trümpfe und trumpft ein zweites Mal aus, obwohl er aufhören könnte. So setzt du für zehn Punkte den Matsch aufs Spiel.
+- **Wann hört der Trumpfansager mit dem Austrumpfen auf?** Sobald seine Rechnung aufgeht. Von neun Trümpfen zieht er seine eigenen und die gespielten ab. Zeigt sein Partner mit dem tiefsten Trumpf drei oder mehr und bleiben genau zwei übrig, liegen beide beim Partner. Die Gegner sind dann ausgetrumpft. Bleiben drei übrig, trumpft er nochmals aus.
+- **Was gilt, wenn ich als Partner den Puur oder das Nell halte?** Dann sagt deine Reihenfolge nichts über die Anzahl. Spielt dein Partner das Trumpf-Ass, gibst du mit dem Puur zu zweit den kleinen Trumpf und behältst den Puur. Mit dem Puur zu dritt stichst du. Den blutten Puur behältst du und verwirfst ein Brättli. Hält umgekehrt der Trumpfansager Puur oder Nell, gilt die Konvention für dich weiter.
+- **Was mache ich mit dem blutten Puur?** Du behältst ihn und verwirfst ein Brättli aus einer anderen Farbe. Das ist das abgemachte Zeichen, dass du den Puur hältst. Er bleibt dir für später. Mit einem zweiten Trumpf in der Hand musst du farben.
+- **Was spiele ich, wenn ich keinen Trumpf habe?** Du verwirfst eine Karte vom Banner an aufwärts. Das ist das abgemachte Zeichen: Ich habe keinen Trumpf. Ein Brättli zeigt dagegen den blutten Puur.
+- **Ist Hoch-tief eine Regel?** Es ist eine Konvention, also eine Absprache am Tisch. Der Jassverband Schweiz empfiehlt sie, weil sie einen teuren Fehler verhindert: ein zweites Mal austrumpfen, obwohl die Gegner ausgetrumpft sind.
 - **Was heisst tief-höher beim Jassen?** Der Partner des Trumpfansagers spielt im ersten Trumpfstich seinen tiefsten Trumpf. Damit zeigt er drei oder mehr Trümpfe. Beginnt er stattdessen hoch, hält er genau zwei, das ist hoch-tief.
-- **Woran erkennt der Trumpfansager, ob die Karte seines Partners hoch oder tief war?** An seinem eigenen Blatt und am Stich. Das Beispiel im Artikel: Übrig bleiben nur das Ass und der Siebner. Hielte der Partner drei Trümpfe, wäre der Siebner darunter, und den hätte er gespielt. Also war seine Karte hoch, und er hält höchstens zwei. Diese Rechnung geht auf, sobald nur noch zwei Trümpfe offen sind.
+- **Woran erkennt der Trumpfansager, ob die Karte seines Partners hoch oder tief war?** An seinem Blatt und an den gespielten Karten. Ein Beispiel: Der Ansager hält den Sechser, sein Partner legt den Achter, übrig sind allein Ass und Siebner. Mit drei Trümpfen hätte der Partner den Siebner gespielt. Also war der Achter hoch, der Partner hält höchstens zwei.
+- **Steche ich das Trumpf-Ass meines Partners mit dem Puur?** Mit dem Puur zu zweit gibst du den kleinen Trumpf und behältst den Puur. Mit dem Puur zu dritt stichst du. Hältst du auch das Nell, gibst du klein. Liegt das Nell schon im Stich, stichst du in jedem Fall.
 
 *Keywords: hoch, tief, kommunikation, signale, fortgeschritten*
+
+---
+
+### Differenzler-Taktik {#differenzler_taktik}
+
+**Kategorie:** Taktiken und Strategien > Differenzler
+
+Beim Differenzler entscheidet die Ansage. Zwei Faustregeln helfen beim Schätzen: die des Eidgenössischen Differenzler Jass Verbands (EDJV) und die von Jürg von Burg. Beide gehen über alle 36 Karten genau auf 157 Punkte auf. Der Jassverband Schweiz gibt sie hier mit Quelle wieder. Es sind Erfahrungswerte ihrer Verfasser. Die Spielregeln stehen im Artikel Differenzler.
+
+Auf einen Blick:
+• EDJV: Trumpfpunkte mal zwei, dazu 11 für jedes Ass einer anderen Farbe
+• Jürg von Burg: 15 Punkte je erwarteten Stich, dazu 13 für den Puur, 6 für das Nell und 3 für das Trumpf-Ass
+• Beide raten: Trumpf spielt man nur aus Not aus
+• Von Burg: Die ersten drei Stiche gehören den Farben
+
+## Die Faustregel des EDJV
+
+Quelle: [Faustregel zum Schätzen der Punktzahl](https://www.edjv.ch/mitgliedschaft/faustregel-zum-schaetzen-der-punktzahl/), Eidgenössischer Differenzler Jass Verband (EDJV). Der EDJV fördert den Differenzler und trägt jedes Jahr den Final im Differenzler mit verdeckter Ansage aus.
+
+So rechnet man:
+• Die Punkte der eigenen Trümpfe zählen doppelt
+• Jedes Ass einer anderen Farbe zählt 11
+• Über alle Karten geht die Regel auf: Die neun Trümpfe zählen 62 Punkte, doppelt sind das 124. Die drei übrigen Asse geben 33. Zusammen sind das 157.
+
+Die Regel trifft oft, aber nicht immer. Mit König, Ober, 8, 7 und 6 im Trumpf ergibt sie 14 Punkte. Der EDJV setzt für dieses Blatt rund 40 an.
+
+Weitere Hinweise des EDJV:
+• Das Nell oder das Trumpf-Ass gleich zu Beginn abzustechen, gilt als verpönt. Man lässt sie aus Ehrensache laufen. Wer das Nell hält, rechnet darum mit rund 28 Punkten, wer das Trumpf-Ass hält, mit rund 25.
+• Wer Trumpf ausspielt, zwingt die anderen, Trümpfe zu geben, mit denen sie später stechen wollten. Das endet meist mit grossen Differenzen. Ausnahme: Wer null angesagt hat und zwei Trümpfe hält, spielt früh Trumpf. So ist er seine Trümpfe vor dem Schluss los.
+• Gespielt wird auf die eigene Ansage hin. Eine zu tiefe Schätzung zwingt zum ständigen «Tauchen». Am Ende bleiben allein Karten in der Hand, die stechen.
+• Wer offensiv spielt, hat es leichter. Man holt die eigenen Punkte früh: Am Schluss hält ein Mitspieler vielleicht nur noch Trümpfe. Dann bleibt man ohne Stich.
+• Gelaufene Punkte und gespielte Trümpfe zählt man mit. Die eigenen Punkte darf man jederzeit nachzählen.
+• Stechen zu Beginn alle frisch, wurde eher zu viel angesagt. Tauchen alle, wurde zu wenig angesagt.
+
+## Die Faustregel von Jürg von Burg
+
+Quelle: Jürg von Burg, «Jassen, Schieber und Sidi Barrani», Handbuch zu seinem Jassprogramm auf jass.e-act.ch, Kapitel 9 «Der Samschtig-Jass (Differenzler)», Stand 17. November 2020. Von Burg hat die Regeln beim Bau seines Computerspielers aus Tausenden Runden gewonnen.
+
+Zuerst zählt man die Stiche:
+• Jeder Trumpf von der Zehn aufwärts ist ein Trumpfstich. Wer fünf oder mehr Trümpfe hält, rechnet mit mindestens vier. Die Trumpf-Zehn ist unsicher.
+• In einer Farbe ist ein Ass oder ein König allein oder zu zweit ein Stich. Ass und König zu zweit sind zwei Stiche, ebenso König und Ober.
+• Ass und König in einer Farbe mit vier Karten zählen null Stiche.
+
+Solche Wunschstiche ergeben zusammen schnell mehr als neun. Darum verrechnet man sie mit den Trümpfen: Jeder Trumpf kann einen Farbstich abstechen. Von Burgs Beispiel: Ober und König im Trumpf, Ass zu zweit und König zu zweit in zwei Farben, die vierte Farbe leer. Er rechnet mit drei Stichen.
+
+Dann rechnet man die Stiche in Punkte um:
+• Jeder Stich zählt 15 Punkte. Neun Stiche sind 135.
+• Dazu kommen 13 für den Puur, 6 für das Nell und 3 für das Trumpf-Ass. Mit diesen 22 Punkten geht auch diese Rechnung auf 157 auf.
+• Drei Stiche ohne diese Trümpfe ergeben 45 Punkte.
+
+Von Burg schreibt selbst, dass er die Zuschläge noch statistisch prüfen will. Wichtig ist ihm, dass alle am Tisch gleich rechnen.
+
+## Im Spiel nach Jürg von Burg
+
+• Die ersten drei Stiche gehören den Farben. Sticht dort jemand mit einem kleinen Trumpf unter der Zehn ab, gehört auch der nächste Stich noch den Farben. Das gilt höchstens einmal. In dieser Zeit lässt man die höchste und die zweithöchste Karte einer Farbe laufen. Danach respektiert man nur noch echte Böcke.
+• Die Verantwortung wächst mit dem Platz im Stich. An dritter Stelle sieht man einen leeren Stich kommen, an vierter weiss man es. Wer noch Trumpfstiche braucht, sticht hier ein.
+• Eingestochen wird mit dem kleinsten Trumpfstich. Wer 8, Zehn und Nell hält, nimmt zuerst die Zehn. Der höchste Trumpf bleibt für den letzten Stich, der zweithöchste für den zweitletzten. Frei in der Wahl ist allein, wer an vierter Stelle sitzt.
+• Man hält die Stiche schlank. Wer auf ein ausgespieltes Ass ein zweites Ass legt, macht den Stich dick. Dann will der Ausspieler plötzlich einen Stich weniger.
+• Sind noch so viele Trümpfe über der Zehn im Spiel, wie Stiche übrig sind, macht ein Farb-Ass sicher keinen Stich mehr.
+• Einen leeren Stich mit einem kleinen Trumpf zu nehmen, kostet wenig, auch bei einer Ansage von null. Von Burg nennt das «Winkelried spielen».
+• Trumpf spielt man nur aus Not aus. Hier sind sich der EDJV und von Burg einig.
+• Wer sieht, dass er die eigene Ansage sonst verfehlt, spielt für sich.
+
+**Häufige Fragen:**
+- **Wie schätzt man beim Differenzler die Punktzahl?** Nach der Faustregel des Eidgenössischen Differenzler Jass Verbands (EDJV) zählt man die Punkte der eigenen Trümpfe doppelt und jedes Ass einer anderen Farbe mit 11. Über alle Karten ergibt das genau 157.
+- **Was ist die Faustregel von Jürg von Burg?** Man zählt die erwarteten Stiche und rechnet jeden mit 15 Punkten. Dazu kommen 13 für den Puur, 6 für das Nell und 3 für das Trumpf-Ass.
+- **Soll man beim Differenzler Trumpf ausspielen?** Der EDJV und Jürg von Burg raten, Trumpf nur aus Not auszuspielen. Der EDJV nennt eine Ausnahme: Wer null angesagt hat und zwei Trümpfe hält, spielt früh Trumpf.
+
+*Keywords: differenzler taktik, differenzler schätzen, differenzler ansage, faustregel differenzler, punktzahl schätzen*
+
+---
+
+### Schieben, ansagen, austrumpfen {#schieber_studie_schieben_ansagen_austrumpfen}
+
+**Kategorie:** Taktiken und Strategien > Austrumpfen
+
+Jassverband Schweiz · Stand 08.12.2026 · Daten bis 07.12.2026
+
+## Wofür die Zahlen gelten
+
+- **Die Trumpfwahl (Teil A) gilt für den Schieber mit Faktoren, hier Klassiker genannt.** Eichel und Rosen zählen einfach, Schellen und Schilten doppelt, Obenabe und Undenufe dreifach. Slalom und Quer kommen im Klassiker nicht vor. Die Empfehlungen 1 und 2 folgen aus diesen Faktoren. Für den Schieber ohne Faktoren steht diese Rechnung noch aus.
+- **Das Austrumpfen (Teil B und C) gilt in jedem Schieber.** Dort ist der Trumpf schon gewählt. Ein Faktor vervielfacht alle Punkte gleich und ändert am besten Zug nichts. Gezählt sind die Punkte darum einfach.
+- **Gerechnet hat Albis 001**, die Jass-KI des Jassverbands Schweiz. Für jede Frage zieht er Tausende zufälliger Verteilungen. Jede Verteilung spielt er mit jeder Wahl zu Ende, an allen vier Plätzen. Jeder Platz sieht dabei allein seine eigenen Karten. Gezählt sind die Stichpunkte: 157 je Runde, 257 beim Matsch, ohne Wys und Stöck.
+
+**Begriffe.** Vorhand spielt zuerst aus. Schiebt sie, sagt ihr Partner an und heisst hier **Ansager**. Sagt sie selbst an, heisst er **Partner**. **Puur zu zweit** heisst: der Puur und ein weiterer Trumpf in derselben Hand. Zu dritt sind es drei Trümpfe mit dem Puur. Ein **kleiner Trumpf** ist der tiefste Trumpf in der Hand.
+
+## Die acht Empfehlungen
+
+#### Trumpfwahl im Klassiker
+
+1. **Mit einer guten Rosen- oder Eichelhand schiebt Vorhand.** Gut heisst: mindestens vier Karten mit dem Puur oder mit Nell und Ass, oder fünf Karten und mehr. Rosen und Eichel zählen einfach. Nach dem Schieben sagt der Partner in 87 Prozent der Runden etwas an, das doppelt oder dreifach zählt. Schieben bringt gegenüber der eigenen Ansage im Schnitt 58 Punkte mehr Abstand zum Gegner. Allein mit Puur und Nell zu viert bringen beide gleich viel.
+2. **Mit dem Puur und mindestens vier Schellen oder Schilten sagt Vorhand die Farbe an.** Die Farbe zählt doppelt, Obenabe und Undenufe zählen dreifach. Ohne das Nell bringt Obenabe mit drei Assen gegenüber der Farbe 61 Punkte mehr, Undenufe mit drei Sechsern 155. Mit Puur und Nell lohnt allein Undenufe mit drei Sechsern: 35 Punkte mehr als die Farbe.
+
+#### Austrumpfen nach dem Schieben
+
+3. **Mit dem Puur zu zweit spielt Vorhand zuerst den anderen Trumpf.** Den Puur zuerst zu spielen kostet gegenüber dem anderen Trumpf im Schnitt 16 Punkte.
+4. **Auf einen kleinen Trumpf von Vorhand gibt der Ansager das Nell, wenn er es hält.** Das Nell bringt gegenüber einem kleinen Trumpf 5 Punkte mehr, mit dem Ass in der Hand 15. Hält er das Ass ohne das Nell, gibt er einen kleinen Trumpf. Das Ass zu spielen kostet gegenüber einem kleinen Trumpf 2 Punkte.
+5. **Auf das Trumpf-Ass von Vorhand sticht der Ansager mit dem Puur, wenn ihm das Nell fehlt.** Der Puur bringt gegenüber einem kleinen Trumpf im Schnitt 3 Punkte mehr. Sitzt das Nell beim Gegner nach ihm, sind es 9.
+
+#### Austrumpfen nach eigener Ansage
+
+6. **Ohne den Puur spielt Vorhand mit Nell und Ass das Ass, mit dem Nell ohne das Ass das Nell. Ist das Ass ihr höchster Trumpf, spielt sie den tiefsten.** Ass und Nell bringen gleich viel. Mit dem Ass hält sich Vorhand an die Konvention «Nell vor Puur»: Wer mit dem Nell eröffnet, hält auch den Puur. Das Ass zeigt dem Partner darum: Vorhand fehlt der Puur. Mit dem Nell ohne das Ass bricht das Nell die Konvention, bringt aber gegenüber einem kleinen Trumpf 3 bis 12 Punkte mehr. Dass Vorhand der Puur fehlt, erfährt der Partner rasch. Ist das Ass der höchste Trumpf, kostet es gegenüber dem tiefsten Trumpf 7 Punkte.
+7. **Auf einen kleinen Trumpf von Vorhand spielt der Partner den Puur.** Hielte Vorhand das Nell, hätte sie es nach 6 gespielt. Fehlt es auch dem Partner, sitzt es beim Gegner. Der Puur bringt dann gegenüber einem kleinen Trumpf 11 Punkte mehr, wenn der Partner ihn zu zweit hält, zu dritt 52.
+8. **Auf das Trumpf-Ass von Vorhand gibt der Partner mit dem Puur zu zweit einen kleinen Trumpf. Ab dem Puur zu dritt sticht er.** Mit dem Puur zu stechen kostet gegenüber einem kleinen Trumpf zu zweit 11 Punkte und bringt zu dritt 16 mehr. Hält er auch das Nell, gibt er klein. Hat der Gegner vor ihm das Nell auf das Ass gelegt, sticht er immer.
+
+**5 und 8 im Vergleich.** In 5 sticht der Mitspieler das Trumpf-Ass von Vorhand mit dem Puur, in 8 mit dem Puur zu zweit gibt er klein. Den Unterschied machen die Trümpfe von Vorhand. In 5 hat der Ansager den Trumpf gewählt, Vorhand hält davon zwei. In 8 hat Vorhand den Trumpf selbst gewählt und hält vier und mehr. In fast der Hälfte dieser Runden hält sie auch das Nell. Dann ist ihr Ass sicher. Der Puur wäre in einem Stich verschenkt, der dem Team schon gehört.
+
+## Grundlage
+
+- **Abstand oder eigene Punkte.** Teil A zählt den Abstand der Stichpunkte zum Gegner, mal Faktor. Wer schiebt, bekommt oft eine Ansage mit höherem Faktor. Der höhere Faktor vervielfacht auch die Punkte des Gegners. Mit dem Schieben steigen die eigenen Punkte im Schnitt um 141, der Abstand um 58. Die Partie gewinnt, wer mehr Punkte schreibt als der Gegner. Darum zählt in Teil A der Abstand. In Teil B und C ist der Trumpf gewählt. Dort ergeben die eigenen Punkte den Abstand: Der Gegner hält den Rest von 157.
+- **«A statt B»** heisst: So viele Punkte bringt A im Schnitt je Runde mehr als B. Ein Minus heisst: B bringt mehr. **«Gleich»** heisst: Der Unterschied ist kleiner als zwei Standardfehler und kann Zufall sein.
+- **Runden** in den Tabellen von Teil A bis C sind gerechnete Verteilungen. Jede Empfehlung stützt sich auf Tausende davon, jede Tabellenzeile auf mindestens 100. Die genaue Zahl steht in der Spalte «Runden». Alle Werte sind auf ganze Punkte und ganze Prozent gerundet.
+- **Am Tisch** zeigt echte Partien: alle Online-Partien im Klassiker auf JassGuru (jassguru.ch) vom 24.08.2026 bis 07.12.2026, 22 778 Partien mit 186 823 Runden. Verglichen sind das oberste Fünftel nach Online-Elo (ab 99) und das unterste (bis −45). Ausgewertet sind allein Summen und Anteile je Gruppe. Albis 001 steht bei 203, der Prototyp, der ältere Jassbot der App, bei 73.
+
+---
+
+## Teil A: Trumpfwahl im Klassiker
+
+### 1. Rosen oder Eichel: ansagen oder schieben?
+
+Vorhand hält mindestens vier Rosen oder Eichel mit dem Puur oder mit Nell und Ass. Ebenso zählt jede Rosen- oder Eichelfarbe mit fünf und mehr Karten. Schellen und Schilten erfüllen diese Bedingung bei ihr nicht.
+
+**Empfehlung:** Vorhand schiebt. Schieben bringt gegenüber der Ansage der Farbe im Schnitt 58 Punkte mehr Abstand. Allein mit Puur und Nell zu viert bringen beide gleich viel.
+
+**Warum:** Rosen und Eichel zählen einfach. Nach dem Schieben sagt der Partner in 87 Prozent der Runden Obenabe, Undenufe, Schellen oder Schilten an. Diese Ansagen zählen doppelt oder dreifach. Allein mit Puur und Nell zu viert holt die eigene Ansage so viele Stiche, dass sie den kleineren Faktor ausgleicht. Ohne das Nell bringt Schieben 59 bis 73 Punkte mehr, ohne den Puur 93 bis 127.
+
+Albis 001 sagt mit solchen Händen in 2 Prozent die Farbe an. Er schiebt in 60 Prozent und sagt in 35 Prozent Obenabe oder Undenufe an. So holt er im Schnitt 41 Punkte mehr, als wenn er stets schöbe. Wann Obenabe oder Undenufe mehr bringen als Schieben, bleibt für eine nächste Rechnung.
+
+| Hand in Rosen oder Eichel | Runden | Schieben statt Ansage |
+|:---|---:|---:|
+| Puur und Nell, zu viert | 9 062 | gleich |
+| Puur und Nell, zu fünft und mehr | 4 027 | +9 |
+| Puur ohne Nell, zu viert | 14 817 | +59 |
+| Puur ohne Nell, zu fünft und mehr | 3 773 | +73 |
+| Nell und Ass ohne Puur, zu viert | 6 335 | +93 |
+| Nell und Ass ohne Puur, zu fünft und mehr | 2 220 | +117 |
+| übrige, zu fünft und mehr | 3 794 | +127 |
+| **alle** | **44 028** | **+58** |
+
+### 2. Schellen oder Schilten mit dem Puur: Farbe, Obenabe oder Undenufe?
+
+Vorhand hält den Puur und mindestens vier Schellen oder Schilten. Dazu hält sie mindestens zwei Asse oder zwei Sechser. Asse und Sechser zählen in allen Farben, auch in der Trumpffarbe. Verglichen sind die drei Ansagen Farbe, Obenabe und Undenufe.
+
+**Empfehlung:** Mit Puur und Nell sagt Vorhand die Farbe an. Allein mit drei Sechsern sagt sie Undenufe an: Das bringt gegenüber der Farbe 35 Punkte mehr. Fehlt ihr das Nell, sagt sie mit drei Assen Obenabe an (61 Punkte mehr als die Farbe) und mit drei Sechsern Undenufe (155 Punkte mehr). Mit zwei Assen bleibt sie bei der Farbe. Mit zwei Sechsern bringen Farbe und Undenufe gleich viel.
+
+**Warum:** Die Farbe zählt doppelt, Obenabe und Undenufe zählen dreifach. Der höhere Faktor lohnt sich erst mit genug sicheren Stichen. Drei Asse sind in Obenabe drei sichere Stiche: Vorhand spielt sie gleich zu Beginn aus. Ebenso drei Sechser in Undenufe. Mit Puur und Nell hält Vorhand die zwei höchsten Trümpfe und ist in der Farbe stark. Hier lohnen erst drei Sechser den Wechsel. Ohne das Nell sitzt ein hoher Trumpf beim Gegner. Dann bringen drei Asse oder drei Sechser mehr als die Farbe.
+
+Die Tabellen vergleichen jede Hand mit der Farbe derselben Hand. Drei Asse machen auch in der Farbe Stiche, drei Sechser allein in Undenufe. Mit drei Sechsern bringt die Farbe darum weniger und der Wechsel zu Undenufe mehr.
+
+| Hand | Runden | Obenabe statt Farbe | Albis 001 wählt Obenabe |
+|:---|---:|---:|---:|
+| Puur und Nell, 2 Asse | 2 250 | −111 | 10 % |
+| Puur und Nell, 3 Asse | 318 | gleich | 25 % |
+| Puur ohne Nell, 2 Asse | 4 228 | −12 | 29 % |
+| Puur ohne Nell, 3 Asse | 673 | +61 | 84 % |
+
+| Hand | Runden | Undenufe statt Farbe | Albis 001 wählt Undenufe |
+|:---|---:|---:|---:|
+| Puur und Nell, 2 Sechser | 2 194 | −64 | 21 % |
+| Puur und Nell, 3 Sechser | 313 | +35 | 78 % |
+| Puur ohne Nell, 2 Sechser | 4 165 | gleich | 41 % |
+| Puur ohne Nell, 3 Sechser | 607 | +155 | 91 % |
+
+### Am Tisch: Was Vorhand und Ansager wählen
+
+Diese Zahlen stammen aus echten Partien im Klassiker auf JassGuru. Verglichen sind die Spieler nach ihrer Spielstärke, gemessen an der Online-Elo. Das oberste Fünftel sind die stärksten 20 Prozent, das unterste die schwächsten. Albis 001 schiebt als Vorhand öfter als jede Gruppe am Tisch und sagt Rosen oder Eichel in weniger als 1 Prozent an. Das oberste Fünftel schiebt etwas öfter als das unterste. Es sagt Rosen und Eichel je in 3 Prozent an, das unterste je in 5. Sagt Vorhand selbst an, wählt das oberste Fünftel in 55 Prozent Obenabe oder Undenufe, das unterste in 46, Albis 001 in 63.
+
+| Vorhand | alle | oberstes Fünftel | unterstes Fünftel | Albis 001 | Prototyp |
+|:---|---:|---:|---:|---:|---:|
+| Entscheide | 27 358 | 7 973 | 7 235 | 54 243 | 81 921 |
+| **geschoben** | **52 %** | **52 %** | **49 %** | **63 %** | **35 %** |
+| Undenufe | 14 % | 16 % | 13 % | 14 % | 19 % |
+| Obenabe | 11 % | 11 % | 10 % | 10 % | 10 % |
+| Schellen | 8 % | 7 % | 10 % | 7 % | 14 % |
+| Schilten | 8 % | 8 % | 9 % | 7 % | 14 % |
+| Rosen | 4 % | 3 % | 5 % | unter 1 % | 4 % |
+| Eichel | 4 % | 3 % | 5 % | unter 1 % | 4 % |
+
+Nach dem Schieben wählen oberstes und unterstes Fünftel fast gleich. Albis 001 sagt öfter Obenabe oder Undenufe an (49 Prozent gegen 42 im obersten Fünftel) und seltener Rosen oder Eichel.
+
+| Ansager | alle | oberstes Fünftel | unterstes Fünftel | Albis 001 | Prototyp |
+|:---|---:|---:|---:|---:|---:|
+| Ansagen | 14 768 | 4 361 | 3 811 | 31 422 | 30 287 |
+| Undenufe | 23 % | 24 % | 24 % | 28 % | 22 % |
+| Obenabe | 17 % | 18 % | 17 % | 21 % | 14 % |
+| Schellen | 17 % | 17 % | 18 % | 17 % | 21 % |
+| Schilten | 17 % | 17 % | 18 % | 17 % | 21 % |
+| Rosen | 13 % | 13 % | 12 % | 9 % | 11 % |
+| Eichel | 12 % | 12 % | 12 % | 9 % | 11 % |
+
+---
+
+## Teil B: Austrumpfen nach dem Schieben
+
+Vorhand hat geschoben, der Ansager hat eine Farbe als Trumpf gewählt. Die Zahlen gelten in jedem Schieber.
+
+### 3. Puur zu zweit: Welchen Trumpf spielt Vorhand zuerst?
+
+Vorhand spielt Trumpf aus. Sie hält den Puur und einen weiteren Trumpf.
+
+**Empfehlung:** Sie spielt zuerst den anderen Trumpf und behält den Puur. Den Puur zuerst zu spielen kostet gegenüber dem anderen Trumpf im Schnitt 16 Punkte.
+
+**Warum:** Der Puur macht seinen Stich, wann immer er gespielt wird. Als einzige Karte muss er nicht gefarbt werden: Wird Trumpf ausgespielt, darf ihn sein Besitzer behalten. Wer den Puur hält, setzt ihn darum ein, wann er will. Das macht ihn später im Spiel viel mehr wert. Kommt der Puur zuerst, muss der Ansager einen Trumpf in einen Stich geben, der dem Team schon gehört. Behält Vorhand den Puur, gelingt der Matsch doppelt so oft: in 15 statt 7 Prozent der Runden.
+
+| Zweiter Trumpf von Vorhand | Runden | Puur statt zweiter Trumpf |
+|:---|---:|---:|
+| Ass | 367 | −23 |
+| Nell | 124 | −8 |
+| kleiner Trumpf | 1 847 | −15 |
+| **alle** | **2 338** | **−16** |
+
+### 4. Kleiner Trumpf von Vorhand: Was gibt der Ansager?
+
+Vorhand spielt einen kleinen Trumpf aus.
+
+**Empfehlung:** Hält der Ansager das Nell, gibt er das Nell. Das Nell bringt gegenüber einem kleinen Trumpf 5 Punkte mehr. Hält er auch das Ass, sind es 15. Hält er das Ass ohne das Nell, gibt er einen kleinen Trumpf. Das Ass zu spielen kostet gegenüber einem kleinen Trumpf 2 Punkte.
+
+**Warum:** Das Nell verliert einen Trumpfstich allein an den Puur, das Ass auch an das Nell. Ein Ass ohne das Nell behält der Ansager darum für später: Es macht seinen Stich, sobald Puur und Nell gespielt sind.
+
+| Hand des Ansagers | Runden | Nell statt klein | Ass statt klein |
+|:---|---:|---:|---:|
+| Nell und Ass | 1 176 | +15 | +14 |
+| Nell ohne Ass | 2 102 | +5 | |
+| Ass ohne Nell | 267 | | −2 |
+
+### 5. Trumpf-Ass von Vorhand: Sticht der Ansager mit dem Puur?
+
+Vorhand spielt das Trumpf-Ass aus. Sie hält es zu zweit, mit einem weiteren Trumpf. Der Ansager hält den Puur ohne das Nell.
+
+**Empfehlung:** Er sticht mit dem Puur. Der Puur bringt gegenüber einem kleinen Trumpf im Schnitt 3 Punkte mehr.
+
+**Warum:** Sitzt das Nell beim Gegner nach dem Ansager, sticht dieser Gegner damit das Ass. Der Puur kommt ihm zuvor und bringt in dieser Lage 9 Punkte mehr. Sitzt das Nell anderswo, bringen Puur und kleiner Trumpf gleich viel.
+
+| Wo das Nell sitzt | Runden | Puur statt kleiner Trumpf |
+|:---|---:|---:|
+| bei Vorhand | 615 | gleich |
+| beim Gegner vor dem Ansager | 1 050 | gleich |
+| beim Gegner nach dem Ansager | 1 096 | +9 |
+| **alle** | **2 761** | **+3** |
+
+---
+
+## Teil C: Austrumpfen nach eigener Ansage
+
+Vorhand hat selbst angesagt: ihre längste Farbe, mindestens vier Karten. Den Puur hält ein anderer Spieler. Die Zahlen gelten in jedem Schieber.
+
+### 6. Ohne Puur: Welchen Trumpf spielt Vorhand aus?
+
+**Empfehlung:** Mit Nell und Ass spielt sie das Ass. Ass und Nell bringen gleich viel. Mit dem Ass hält sich Vorhand also ohne Punkteverlust an die Konvention Nell vor Puur: Wer mit dem Nell eröffnet, hält auch den Puur. Das Ass zeigt dem Partner darum: Vorhand fehlt der Puur.
+
+Mit dem Nell ohne das Ass spielt sie das Nell. Ein kleiner Trumpf kostet gegenüber dem Nell 3 bis 12 Punkte. Das Nell bricht hier die Konvention, doch der Partner erfährt die Lage rasch. Hält er den Puur selbst, weiss er ohnehin Bescheid. Sticht ein Gegner das Nell mit dem Puur, ist es ebenso klar. Behält der Gegner den Puur, macht das Nell den Stich. Trumpft Vorhand danach mit einem anderen Trumpf aus, zeigt sie dem Partner: Ihr fehlt der Puur.
+
+Ist das Ass ihr höchster Trumpf, spielt sie den tiefsten. Das Ass kostet gegenüber dem tiefsten Trumpf 7 Punkte.
+
+**Warum:** Puur und Nell sind die zwei höchsten Trümpfe, das Ass ist der dritte. Hält Vorhand Nell und Ass, verlieren beide allein an den Puur. Darum bringen sie gleich viel. Ohne das Ass verliert das Nell ebenso allein an den Puur. Ohne das Nell verliert das Ass an Puur und Nell. Vorhand behält es dann: Es macht seinen Stich, sobald Puur und Nell gespielt sind.
+
+| Höchste Trümpfe | Trümpfe von Vorhand | Runden | zweithöchster statt höchster | tiefster statt höchster |
+|:---|:---|---:|---:|---:|
+| Nell und Ass | zu viert | 662 | gleich | −13 |
+| Nell und Ass | zu fünft | 906 | gleich | −17 |
+| Nell und Ass | zu sechst und mehr | 1 176 | gleich | −17 |
+| Nell ohne Ass | zu viert | 938 | −5 | −3 |
+| Nell ohne Ass | zu fünft | 694 | −12 | −11 |
+| Nell ohne Ass | zu sechst und mehr | 424 | −12 | −8 |
+| Ass ohne Nell | zu viert | 1 600 | +5 | +7 |
+| Ass ohne Nell | zu fünft | 1 600 | +4 | +7 |
+| Ass ohne Nell | zu sechst und mehr | 657 | +4 | +7 |
+
+### 7. Kleiner Trumpf von Vorhand: Spielt der Partner den Puur?
+
+Vorhand hält das Ass als höchsten Trumpf und spielt den tiefsten aus, wie in 6 empfohlen. Der Partner hält den Puur, ein Gegner das Nell. Der Partner kann das ablesen: Hielte Vorhand das Nell, hätte sie es nach 6 gespielt.
+
+**Empfehlung:** Der Partner spielt den Puur. Hält er ihn zu zweit, bringt der Puur gegenüber einem kleinen Trumpf im Schnitt 11 Punkte mehr. Zu dritt sind es 52, zu viert und mehr 107.
+
+**Warum:** In 40 Prozent dieser Runden hält der Gegner das Nell blutt. Dann muss er es auf den Trumpf geben und der Puur fängt es. Hält der Gegner weitere Trümpfe, behält er das Nell. Dann bringen Puur und kleiner Trumpf mit dem Puur zu zweit gleich viel, zu dritt bringt der Puur 15 Punkte mehr.
+
+| Puur beim Partner | Runden | Puur statt klein | Nell blutt | Nell mit weiteren Trümpfen |
+|:---|---:|---:|---:|---:|
+| zu zweit | 7 477 | +11 | +36 | gleich |
+| zu dritt | 3 045 | +52 | +80 | +15 |
+| zu viert und mehr | 311 | +107 | +107 | |
+
+### 8. Trumpf-Ass von Vorhand: Sticht der Partner mit dem Puur?
+
+Vorhand spielt das Trumpf-Ass aus. Der Partner hält den Puur.
+
+**Empfehlung:** Hält der Partner den Puur zu zweit, gibt er einen kleinen Trumpf. Mit dem Puur zu stechen kostet gegenüber einem kleinen Trumpf im Schnitt 11 Punkte. Hält er den Puur zu dritt, sticht er: Das bringt 16 Punkte mehr, zu viert und mehr 15. Hält er auch das Nell, gibt er klein. Hat der Gegner vor ihm das Nell auf das Ass gelegt, sticht er immer: Zu zweit bringt das 32 Punkte mehr, zu dritt 68.
+
+**Warum:** Das Ass verliert den Stich allein an ein Nell des Gegners. Hält Vorhand oder der Partner das Nell, ist das Ass sicher. Mit dem Puur sticht der Partner dann einen Stich, der dem Team schon gehört. Das ist häufig: Mit dem Puur zu zweit beim Partner hält Vorhand in fast der Hälfte der Runden auch das Nell. Mit dem Puur zu dritt bringt das Stechen auch dann 5 Punkte mehr.
+
+Puur statt kleiner Trumpf, nach dem Sitz des Nells:
+
+| Wo das Nell sitzt | Puur zu zweit | Puur zu dritt | Puur zu viert und mehr |
+|:---|---:|---:|---:|
+| bei Vorhand | −37 | +5 | gleich |
+| beim Partner | −11 | −2 | gleich |
+| beim Gegner vor dem Partner | +27 | +59 | +112 |
+| beim Gegner nach dem Partner | +14 | +49 | +113 |
+| **alle** | **−11** | **+16** | **+15** |
+| Runden | 18 816 | 11 337 | 2 614 |
+
+---
+
+**Grenzen:** Alle vier Plätze spielt Albis 001. Die Zahlen gelten für einen Tisch, an dem alle so spielen. Wo eine Konvention gilt, liest der Partner ein Ausspiel nach ihr. Gerechnet ist der Wert einer einzelnen Runde. Kurz vor Berg oder Sieg kann eine sichere Rosen- oder Eichelrunde mehr wert sein.
+
+**Zitiervorschlag:** Jassverband Schweiz (2026): Schieber: Wann schieben, was ansagen, wie austrumpfen. Stand 08.12.2026.
+
+*Keywords: schieben, trumpfwahl, ansagen, austrumpfen, puur*
 
 ---
 

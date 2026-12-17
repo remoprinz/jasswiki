@@ -4,7 +4,7 @@ description: "Vollständige Spielregeln inkl. Weis-Regeln und Sonderregeln"
 module_type: "knowledge_fragment"
 parent: "https://jasswiki.ch/llms.txt"
 entries_count: 51
-last_updated: 2026-11-30
+last_updated: 2026-12-17
 format: "markdown"
 encoding: "utf-8"
 ---
@@ -41,8 +41,8 @@ Für den vollständigen Index siehe: https://jasswiki.ch/llms.txt
 - [Fragen während Spiel](#fragen_waehrend_spiel)
 - [Grundregeln](#general_most_important_rules)
 - [Hingelegter Matsch](#hingelegter_matsch)
-- [Jass-Regionen](#general_geography_regions)
 - [Karte frühzeitig in die Hand nehmen](#karte_zu_frueh)
+- [Kartengrenze der Schweiz](#general_geography_regions)
 - [Kartenwerte](#general_card_values)
 - [Kartenwerte je Ansage](#matsch)
 - [Kontermatsch](#kontermatsch)
@@ -105,18 +105,13 @@ Am eigenen Tisch gilt, was die Runde abmacht. Die Tischregel geht jeder Regel hi
 
 **Kategorie:** Regeln > Fehler & Verstösse
 
-Definition:
-Verschlagen ist das absichtliche Nichtfarben, um die Regel auszunutzen. Eine falsch gespielte Karte verliert ihren Stechwert.
+Verschlagen ist absichtliches Nichtfarben: Man spielt die falsche Farbe, damit die Karte den Stechwert verliert. Ob das erlaubt ist, entscheidet die Tischregel.
 
-Situation:
-• Kommt vor, wenn ein Spieler einen blutten Bock hat und sein Partner den Rest
-• Der Spieler verschlägt den Bock absichtlich, damit der Partner den Rest der Stiche machen kann
-• Die Nichtfarben-Regel wird dabei bewusst missbraucht
+Dazu kommt es, wenn der Partner alle restlichen Stiche machen könnte und der eigene blutte Bock ihm im Weg steht. Ohne Stechwert ist das Hindernis weg. So wird aus einer Strafe ein Vorteil.
 
 **Häufige Fragen:**
-- **Was bedeutet Verschlagen beim Jassen?** Verschlagen ist das absichtliche Nichtfarben, um die Regel auszunutzen. Eine falsch gespielte Karte verliert ihren Stechwert.
-- **Wann wird verschlagen?** Verschlagen kommt vor, wenn ein Spieler einen blutten Bock hat und sein Partner den Rest: Der Spieler verschlägt den Bock absichtlich, damit der Partner die restlichen Stiche machen kann.
-- **Ist Verschlagen erlaubt?** Ob Verschlagen erlaubt ist, hängt von der Tischregel ab.
+- **Was bedeutet Verschlagen beim Jassen?** Absichtlich die falsche Farbe spielen, damit die eigene starke Karte den Stechwert verliert und der Partner die restlichen Stiche machen kann.
+- **Ist Verschlagen erlaubt?** Das entscheidet die Tischregel.
 
 *Keywords: nichtfarben, verschlagen, blutten bock, stechwert, regelwerk*
 
@@ -126,18 +121,19 @@ Situation:
 
 **Kategorie:** Regeln > Tischregel
 
-Definition:
-Wenn sich Jasser an einen Tisch setzen, können sie für ihre Runde spezielle Vereinbarungen treffen. Solche individuellen Abmachungen werden als Tischregeln bezeichnet.
+Eine Tischregel ist, was die Runde vor dem ersten Spiel abmacht. Sie gilt vor jeder anderen Regel, auch vor jener des Jassverbands Schweiz. An fremden Tischen lohnt sich darum die Frage: «Wie spielt ihr?»
 
-Vorrang:
-• Was am Tisch abgemacht wird, gilt vor jeder anderen Regel
-• Das gilt auch dann, wenn eine offizielle Regel etwas anderes sagt
+Drei Dinge gelten an vielen Tischen verschieden:
+
+- ob man den ersten Stich nochmals ansehen darf
+- welche Ausmachregel gilt, wenn beide Teams im selben Stich ans Ziel kommen
+- welche Ansagen neben Trumpf, Obenabe und Undenufe erlaubt sind
+
+Wer erst im neunten Stich fragt, bekommt die Antwort, die den anderen nützt.
 
 **Häufige Fragen:**
-- **Wie funktioniert Tischregel beim Jassen?** Wenn sich Jasser an einen Tisch setzen, können sie für ihre Runde spezielle Vereinbarungen treffen. Solche individuellen Abmachungen werden als Tischregeln bezeichnet.
-- **Was sind Tischregeln beim Jassen?** Tischregeln sind spezielle Vereinbarungen, die Jasser für ihre Runde treffen können. Sie sind individuelle Abmachungen für den jeweiligen Tisch.
-- **Haben Tischregeln Vorrang vor offiziellen Regeln?** Ja. Was am Tisch abgemacht wird, gilt vor jeder anderen Regel.
-- **Wann werden Tischregeln vereinbart?** Tischregeln werden vereinbart, wenn sich Jasser an einen Tisch setzen, bevor das Spiel beginnt.
+- **Was ist eine Tischregel beim Jassen?** Eine Abmachung, die eine Runde vor dem ersten Spiel trifft.
+- **Gilt die Tischregel vor den offiziellen Regeln?** Ja. Was die Runde abgemacht hat, gilt an ihrem Tisch.
 
 *Keywords: tischregel, hausregel, vereinbarung, vorrang, jassrunde*
 
@@ -147,23 +143,15 @@ Vorrang:
 
 **Kategorie:** Regeln > Spielende
 
-Definition:
-• Rest machen ermöglicht es, das Spiel zu verkürzen, wenn man alle restlichen Stiche erzielen kann
+Sind alle restlichen Stiche sicher, kann man das Spiel abkürzen. Man sagt «Rest» und legt die Karten offen hin. Das gilt auch, wenn man es nur zusammen mit dem Partner schafft.
 
-Ablauf:
-• Ein Spieler ist der Ansicht, alleine oder mit seinem Partner die restlichen Stiche zu erzielen
-• Mit «Rest» oder «Rest machen» kann das Spiel verkürzt werden
-• Die restlichen Karten können offen auf den Tisch gelegt und gezeigt werden
+Stimmt es nicht, gehen alle restlichen Stiche an die Gegner. Dafür genügt es, dass einer von ihnen theoretisch noch einen Stich machen könnte, zum Beispiel mit einer geklemmten Karte.
 
-Wenn ein Gegner doch noch einen Stich holt:
-• Kann ein Gegner noch einen Stich holen, gehen alle restlichen Stiche an die Gegner
-• Das gilt auch dann, wenn die Wahrscheinlichkeit nur sehr gering ist, dass einer der Gegner eine Karte klemmen kann (vgl. auch Hingelegter Matsch)
+Hat der Ansager schon vor dem ersten Stich alle neun sicher, ist das ein hingelegter Matsch. Dort ist die Strafe noch höher.
 
 **Häufige Fragen:**
-- **Wann darf man Rest machen?** Man darf Rest machen, wenn man der Ansicht ist, alleine oder mit seinem Partner alle restlichen Stiche erzielen zu können.
-- **Was passiert, wenn man fälschlicherweise Rest macht?** Dann gehen alle restlichen Stiche an die Gegner.
-- **Muss man die Karten zeigen beim Rest machen?** Die restlichen Karten können offen auf den Tisch gelegt und gezeigt werden.
-- **Was passiert, wenn der Rest nicht automatisch gemacht werden kann?** Kann ein Gegner noch einen Stich holen, gehen alle restlichen Stiche an die Gegner. Das gilt auch dann, wenn die Wahrscheinlichkeit nur sehr gering ist, dass einer der Gegner eine Karte klemmen kann.
+- **Wann darf man Rest machen?** Wenn alle restlichen Stiche sicher sind, allein oder zusammen mit dem Partner.
+- **Was passiert, wenn der Rest nicht stimmt?** Alle restlichen Stiche gehen an die Gegner, auch wenn ein Stich für sie unwahrscheinlich war.
 
 *Keywords: rest machen, stiche, spielende, karten zeigen, trumpf*
 
@@ -173,26 +161,30 @@ Wenn ein Gegner doch noch einen Stich holt:
 
 **Kategorie:** Regeln > Punktezählung
 
-Schneider bezeichnet die Situation, in der ein Team bis zum Spielende nicht die Hälfte des vereinbarten Ziels (oder den gemäss Tischregel festgelegten Wert) erreicht, während sich der Gegner bereits bedankt hat. Dieses Team ist «nicht aus dem Schneider».
+Im Schneider ist, wer am Schluss nicht einmal die Hälfte des Ziels erreicht hat. Verlieren ist schlimm genug. So verlieren kostet extra.
 
-Schneidergrenze:
-Die Schneidergrenze liegt bei der Hälfte des Spielziels, sofern keine andere Tischregel gilt. Bei einer Partie auf 2500 Punkte ist sie 1250. Wer beim Bedanken des Gegners darunter liegt, ist im Schneider.
+Wird auf 2500 Punkte gespielt, liegt die Grenze bei 1250. Es zählt der Moment, in dem sich der Gegner bedankt. Eine Runde kann vor dem ersten Spiel eine andere Grenze abmachen.
 
-Aus dem Schneider weisen:
-Das unterlegene Team kann sich aus dem Schneider retten. Wer nach der Ausmachregel weist, bevor die Gegner den siegbringenden Stich machen, kommt mit diesen Punkten noch über den Schneider. Die Stöck (20 Punkte) dürfen dabei jederzeit vorgewiesen werden, auch wenn die Karten noch nicht gespielt sind. Gilt Stöck-Stich-Wys, zählt der siegbringende Stich der Gegner vor dem Wys. Dann bleibt das unterlegene Team im Schneider. Erreichen die Gegner das Ziel mit den Stöck, schreibt das unterlegene Team weder Wys noch Kartenpunkte an und bleibt ebenfalls im Schneider.
+## Was er kostet
 
-Belohnung und Einsatz:
-Weil der Schneider selten ist, gewinnt das siegreiche Team zwei Striche. Geht es um Geld, zahlt das Team im Schneider den doppelten Einsatz.
+Der Sieger schreibt dafür 2 Striche. Wird um Geld gespielt, zahlt das Team im Schneider den doppelten Einsatz. Üblich ist der Schneider beim Schieber, beim Kreuzjass, beim Bieter und beim Sidi-Barrani.
 
-Varianten mit Schneider:
-Schieber, Kreuzjass, Bieter (Steiger) und Sidi-Barrani werden grundsätzlich mit Schneider gespielt.
+## Aus dem Schneider weisen
+
+Man kann sich noch herausweisen. Ein Wys zählt nur im ersten Stich, die Stöck darf man jederzeit weisen. Was davon noch reicht, sagt die Ausmachregel.
+
+| Abgemacht ist | Womit der Gegner gewinnt | Was den Verlierern hilft |
+|---|---|---|
+| Stöck, Wys, Stich | mit dem Stich | Stöck und Wys zählen noch |
+| Stöck, Stich, Wys | mit dem Stich | Nur die Stöck zählen noch, der Wys kommt zu spät |
+| das eine oder das andere | mit den Stöck | Nichts mehr |
+
+Die Stöck zählen 20 Punkte. König und Ober dürfen dabei noch in der Hand sein.
 
 **Häufige Fragen:**
-- **Was bedeutet Schneider beim Jassen?** Ein Team erreicht bis Spielende nicht die Hälfte des Ziels, während der Gegner schon gewonnen hat.
-- **Was ist die Schneidergrenze?** Die Hälfte des Spielziels, bei 2500 Punkten also 1250, sofern keine abweichende Tischregel gilt.
-- **Kann man sich aus dem Schneider retten?** Ja, indem man rechtzeitig genug weist oder die Stöck vorweist und so die Schneidergrenze noch überschreitet.
-- **Wie viele Striche gibt der Schneider?** Das siegreiche Team gewinnt zwei Striche.
-- **Bei welchen Varianten wird mit Schneider gespielt?** Schieber, Kreuzjass, Bieter und Sidi-Barrani.
+- **Was heisst Schneider beim Jassen?** Ein Team hat am Schluss nicht einmal die Hälfte des Ziels erreicht. Bei 2500 Punkten liegt die Grenze bei 1250.
+- **Wie viele Striche gibt der Schneider?** Der Sieger schreibt dafür 2 Striche.
+- **Kann man sich aus dem Schneider retten?** Ja, mit den Stöck oder im ersten Stich mit einem Wys. Ob es reicht, sagt die Ausmachregel.
 
 *Keywords: schneider, beschneidert, schneidergrenze, aus dem schneider, schneider jass*
 
@@ -202,15 +194,12 @@ Schieber, Kreuzjass, Bieter (Steiger) und Sidi-Barrani werden grundsätzlich mit
 
 **Kategorie:** Regeln > Spielende
 
-Definition:
-• Wird ein Spiel annulliert, etwa wegen Spielverrat, werden für das laufende Spiel keine Punkte geschrieben
-• Schon angeschriebene Weispunkte werden wieder gestrichen
-• Das Spiel wird wiederholt und die Karten werden vom selben Kartengeber nochmals verteilt
+Ein annulliertes Spiel hat es nie gegeben. Punkte daraus werden nicht geschrieben und Weispunkte, die schon auf der Tafel stehen, werden wieder gestrichen. Derselbe Geber gibt neu.
+
+Dazu kommt es zum Beispiel nach einem Spielverrat, wenn die Gegner es verlangen. Einigen sich beide Teams darauf, neu zu geben, heisst das Zusammenwerfen.
 
 **Häufige Fragen:**
-- **Was passiert, wenn ein Spiel annulliert wird?** Wird ein Spiel annulliert, werden für das laufende Spiel keine Punkte geschrieben. Schon angeschriebene Weispunkte werden wieder gestrichen. Das Spiel wird wiederholt und die Karten werden vom selben Kartengeber nochmals verteilt.
-- **Werden Weispunkte bei Annullierung storniert?** Ja, schon angeschriebene Weispunkte werden bei einer Annullierung wieder gestrichen.
-- **Wer verteilt die Karten nach einer Annullierung?** Nach einer Annullierung werden die Karten vom selben Kartengeber nochmals verteilt.
+- **Was passiert, wenn ein Spiel annulliert wird?** Es zählt nichts davon, auch geschriebene Weispunkte werden gestrichen. Derselbe Geber gibt neu.
 
 *Keywords: annullieren, spielverrat, punkte, weispunkte, wiederholen*
 
@@ -220,18 +209,14 @@ Definition:
 
 **Kategorie:** Regeln > Spielende
 
-Definition:
-• Bei einem Spielverlust (z.B. Zusammenwerfen der Karten, ein falscher Weis) gibt es keine Spielwiederholung
-• Der fehlbare Spieler beziehungsweise das fehlbare Team erhält keine Punkte
-• Der Gegner kann somit einen Matsch (siehe Abschnitt «Matsch und Matschprämie») schreiben
+Viele Fehler kosten einen Stich. Wer die Karten hinwirft, verliert das ganze Spiel.
+
+Wiederholt wird es nicht. Das fehlbare Team bekommt keine Punkte, die Gegner dürfen einen Matsch schreiben. Wer aus Ärger über ein schlechtes Blatt die Karten hinwirft, macht es also zum schlechtesten des Abends.
+
+Beim falschen Weis empfiehlt der Verband, allein den Weis zu streichen. Eine höhere Strafe macht die Runde vor der Partie ab.
 
 **Häufige Fragen:**
-- **Wie funktioniert Spielverlust beim Jassen?** Wer ein Spiel verliert, weil er die Karten zusammenwirft oder falsch weist, geht leer aus. Das Spiel wird ohne Wiederholung abgeschlossen, und die Gegenpartei schreibt den Matsch.
-- **Was ist ein Spielverlust?** Bei einem Spielverlust (z.B. Zusammenwerfen der Karten, ein falscher Weis) gibt es keine Spielwiederholung. Der fehlbare Spieler beziehungsweise das fehlbare Team erhält keine Punkte.
-- **Was passiert bei einem Spielverlust?** Der fehlbare Spieler beziehungsweise das fehlbare Team erhält keine Punkte. Der Gegner kann somit einen Matsch schreiben.
-- **Gibt es eine Spielwiederholung bei Spielverlust?** Nein, bei einem Spielverlust gibt es keine Spielwiederholung.
-- **Kann der Gegner bei Spielverlust einen Matsch schreiben?** Ja, der Gegner kann bei einem Spielverlust einen Matsch schreiben.
-- **Was sind Beispiele für Spielverlust?** Beispiele für Spielverlust sind das Zusammenwerfen der Karten oder ein falscher Weis.
+- **Wann verliert man beim Jassen das ganze Spiel?** Zum Beispiel, wenn man die Karten hinwirft. Das Team bekommt keine Punkte und die Gegner dürfen einen Matsch schreiben.
 
 *Keywords: spielverlust, zusammenwerfen, weis-deklaration, falsche weis, matsch*
 
@@ -241,33 +226,33 @@ Definition:
 
 **Kategorie:** Regeln > Sonderregeln
 
-Definition:
-• Alle Handlungen wie Klopfen oder Bemerkungen, die das Spiel verraten, sind verboten
-• Klopfen verrät etwas über die eigenen Karten und ist darum verboten
+Beim Jassen redet man mit den Karten. Alles andere, was etwas über sie verrät, ist Spielverrat.
 
-Beispiele:
-• Bemerkungen über gelaufene Karten
-• Andeutungen über Bockkarten, etwa Bock
-• Wiederholungen von angezogenen oder verworfenen Farben
-• Bemerkungen zu Taktiken
-• Kommentare über Punkte, die ein Gegner während des Spiels erzielt
-• Fragen, die das Spiel verraten, sind ebenso verboten wie die Antworten darauf, etwa auf «Wie viele Trümpfe sind gelaufen?» oder «Wem gehört dieser Stich?»
-• Zeichen ohne Worte: Blicke, Gesten, Mienenspiel
+## Was dazu gehört
 
-Konsequenzen bei Spielverrat:
-• Die Gegner können verlangen, dass das Spiel samt geschriebener Punkte annulliert wird
+- Bemerkungen über Karten, die schon gespielt sind
+- Andeutungen über starke Karten, auch ein leises Bock
+- Hinweise auf Farben, die jemand angezogen oder verworfen hat
+- Ratschläge zur Taktik
+- Kommentare zu den Punkten, die der Gegner in diesem Spiel gerade macht
+- Klopfen auf den Tisch
+- Blicke, Gesten und Mienenspiel
+- Fragen, die etwas verraten, etwa «Wem gehört dieser Stich?»
 
-Ausnahmen:
-• Erlaubt bleibt, was über Karten und Punkte nichts verrät
-• Beim Aucho gelten eigene Regeln für Bemerkungen
+Auch die Antwort auf eine solche Frage ist verboten. «Wie viele Trümpfe sind gelaufen?» bringt also gleich zwei in Schwierigkeiten.
+
+## Was es kostet
+
+Die Gegner dürfen verlangen, dass das Spiel samt den geschriebenen Punkten annulliert wird.
+
+## Was erlaubt ist
+
+Alles, was über Karten und Punkte dieses Spiels nichts verrät. Das gilt auch für Fragen. Beim Aucho gelten eigene Regeln für Bemerkungen.
 
 **Häufige Fragen:**
-- **Was ist Spielverrat beim Jassen?** Spielverrat sind alle Handlungen wie Klopfen oder Bemerkungen, welche das Spiel verraten. Diese sind verboten.
-- **Was sind Beispiele für Spielverrat?** Beispiele für Spielverrat sind Bemerkungen über gelaufene Karten, Andeutungen über Bock-Karten, Wiederholungen von angezogenen oder verworfenen Farben, Bemerkungen zu Taktiken, Fragen, die das Spiel verraten, und Zeichen ohne Worte wie Blicke oder Gesten.
-- **Was sind die Konsequenzen bei Spielverrat?** Die Gegner können verlangen, dass das Spiel, inklusive bereits geschriebener Punkte, annulliert wird.
-- **Sind auch Zeichen ohne Worte verboten?** Ja, auch Zeichen ohne Worte wie Blicke oder Gesten, die das Spiel verraten, sind verboten.
-- **Ist Klopfen beim Jassen erlaubt?** Klopfen verrät etwas über die eigenen Karten und gilt darum als Spielverrat. Es ist verboten.
-- **Was ist Schnorren beim Jassen?** Schnorren heisst, während des Spiels etwas über die Karten zu sagen. Das ist Spielverrat, ebenso Andeutungen, Gesten und Antworten auf Fragen wie «Wie viele Trümpfe sind gelaufen?».
+- **Was ist Spielverrat beim Jassen?** Jede Bemerkung und jedes Zeichen, das etwas über die Karten verrät. Auch Klopfen, Blicke und Gesten gehören dazu.
+- **Was passiert bei Spielverrat?** Die Gegner dürfen verlangen, dass das Spiel samt den geschriebenen Punkten annulliert wird.
+- **Ist Klopfen beim Jassen erlaubt?** Nein. Es verrät etwas über die eigenen Karten und gilt als Spielverrat.
 
 *Keywords: spielverrat, klopfen, bemerkungen, schnorren, gestik*
 
@@ -277,26 +262,37 @@ Ausnahmen:
 
 **Kategorie:** Regeln > Fehler & Verstösse
 
-Definition:
-• Unter bestimmten Voraussetzungen verliert eine Karte den Stechwert, behält aber den Zählwert (siehe Abschnitte Falscher Spieler spielt aus, Nichtfarben, Vorspielen, Zwei Karten spielen)
-• Eine Karte ohne Stechwert kann dem Partner geschmiert werden, falls keine Karte der ausgespielten Farbe mehr vorhanden ist
+Es kann sogar den Puur treffen: Nach manchen Fehlern sticht eine Karte nicht mehr. Ihre Punkte behält sie.
 
-Regel für Karten ohne Stechwert:
-• Mit einer Karte ohne Stechwert darf ausschliesslich der letzte Stich eröffnet werden
-• Die Farbe bestimmt der Spieler rechts vom fehlbaren Spieler: Seine Karte gilt als die ausgespielte Farbe
-• Der Partner des fehlbaren Spielers kann den Stich dennoch mit einer Trumpfkarte oder einer höheren Karte der gültigen Farbe gewinnen
+## Wann das passiert
 
-Spezialfall Trumpf-Bauer:
-• Der Trumpf-Bauer verliert den Stechwert, wenn er versehentlich ausgespielt wird, in einer überflüssigen Weismeldung enthalten ist, gleichzeitig mit einer anderen Karte gespielt wird oder weil er nicht gefarbt hat und die Karte darum getauscht wird
-• Nach Verlust des Stechwerts kann der Trumpf-Bauer wie jede andere Karte ohne Stechwert dem Partner geschmiert werden, sofern keine Karte der ausgespielten Farbe mehr vorhanden ist
+Zum Beispiel bei diesen Fehlern:
+
+- Der Falsche spielt aus
+- Falsche Farbe gespielt
+- Zwei Karten aufs Mal
+- Karte aus der Hand gefallen
+
+## Was man mit ihr noch darf
+
+- Schmieren: Hat man die ausgespielte Farbe nicht mehr, darf man die Karte dem Partner in den Stich legen.
+- **Den letzten Stich eröffnen:** Ausspielen darf man sie erst zum letzten Stich. Dann bestimmt der Spieler rechts mit seiner Karte die Farbe. Der Partner kann den Stich trotzdem holen, mit Trumpf oder mit einer höheren Karte dieser Farbe.
+
+## Puur ohne Stechwert
+
+Auch der Puur verliert den Stechwert, zum Beispiel so:
+
+- Man spielt ihn aus Versehen aus.
+- Man spielt ihn zusammen mit einer zweiten Karte.
+- Man muss ihn beim Nichtfarben tauschen.
+- Man zeigt ihn in einem unnötigen Wys vor.
+
+Seine 20 Punkte bleiben ihm. Schmieren darf man ihn wie jede andere Karte ohne Stechwert.
 
 **Häufige Fragen:**
-- **Was bedeutet es, wenn eine Karte den Stechwert verliert?** Wenn eine Karte den Stechwert verliert, behält sie weiterhin den Zählwert. Zum Stechen taugt sie dann nicht mehr, dem Partner schmieren darf man sie weiterhin.
-- **Wann verliert eine Karte den Stechwert?** Eine Karte verliert den Stechwert unter bestimmten Voraussetzungen, wie z.B. bei Falscher Spieler spielt aus, Nichtfarben, Vorspielen oder wenn zwei Karten gleichzeitig gespielt werden.
-- **Darf man mit einer Karte ohne Stechwert einen Stich eröffnen?** Mit einer Karte ohne Stechwert darf nur der letzte Stich eröffnet werden.
-- **Was passiert mit dem Trumpf-Bauer, wenn er den Stechwert verliert?** Hat der Trumpf-Bauer den Stechwert verloren, kann er wie jede andere Karte ohne Stechwert dem Partner geschmiert werden, sofern keine Karte der ausgespielten Farbe mehr vorhanden ist.
-- **Kann der Partner den Stich noch holen, wenn eine Karte ohne Stechwert ausgespielt wurde?** Ja, der Partner kann den Stich trotzdem noch mit einer Trumpfkarte oder einer höheren Karte der gültigen Farbe gewinnen.
-- **Wann verliert der Trumpf-Bauer den Stechwert?** Der Trumpf-Bauer verliert den Stechwert, wenn er versehentlich ausgespielt wird, in einer überflüssigen Weismeldung enthalten ist, gleichzeitig mit einer anderen Karte gespielt wird oder weil er nicht gefarbt hat und die Karte darum getauscht wird.
+- **Was heisst es, wenn eine Karte den Stechwert verliert?** Sie kann keinen Stich mehr machen. Ihre Punkte behält sie.
+- **Darf man mit einer Karte ohne Stechwert ausspielen?** Nur zum letzten Stich. Die Farbe bestimmt dann der Spieler rechts mit seiner Karte.
+- **Kann auch der Puur den Stechwert verlieren?** Ja. Seine 20 Punkte behält er.
 
 *Keywords: stechwert, stechwert verlieren, zählwert, entwertete karte, schmieren*
 
@@ -306,30 +302,20 @@ Spezialfall Trumpf-Bauer:
 
 **Kategorie:** Regeln > Spielablauf
 
-Regel:
-• Bei Jassarten mit Trumpfansage gilt die zuerst genannte Ansage (Trumpffarbe, Obenabe oder Undenufe). Was zuerst gesagt ist, steht
+Beim Ansagen gilt das erste Wort. Wer «Eichel» sagt und «Schilten» gemeint hat, spielt Eichel. Verbessert er sich im selben Atemzug, lassen faire Gegner das gelten.
 
-Hinweis zur Praxis:
-• Wird ein Versprecher beim Ansagen im selben Atemzug korrigiert, lassen das faire Gegner gelten
+## Wenn niemand etwas sagt
 
-Fehlende Ansage:
-• Wenn keine Trumpfansage gemacht wurde, zeigt beim Schieber die von Vorhand ausgespielte erste Karte die Trumpffarbe an
-• Werden Obenabe, Undenufe, Slalom etc. angesagt, muss das ausdrücklich erwähnt werden
-• Wird ein Ass oder ein Sechser ohne Ansage ausgespielt, ist die betreffende Farbe Trumpf
+Auch das ist eine Ansage. Spielt Vorhand beim Schieber wortlos aus, ist die Farbe ihrer ersten Karte Trumpf. Das gilt sogar für ein Ass oder einen Sechser. Wer Obenabe, Undenufe oder Slalom spielen will, muss es also sagen. Gedacht genügt nicht.
 
-Rechte von Vorhand:
-• Vorhand kann entscheiden, ob sie selber Trumpf ansagen will oder schieben will
+## Der Partner wartet
 
-Regel für Partner:
-• Solange Vorhand nicht angesagt oder geschoben hat, darf ihr Partner die Karten nicht in die Hand nehmen, um Spielverrat zu vermeiden
+Solange Vorhand weder angesagt noch geschoben hat, lässt ihr Partner seine Karten auf dem Tisch liegen. Wer sein Blatt noch nicht kennt, kann auch nichts verraten.
 
 **Häufige Fragen:**
-- **Ist eine Trumpfansage korrigierbar?** Nein. Es gilt die zuerst genannte Ansage: Trumpffarbe, Obenabe oder Undenufe. Was zuerst gesagt ist, steht.
-- **Was passiert bei einem Versprecher beim Ansagen?** Wird ein Versprecher beim Ansagen im selben Atemzug korrigiert, lassen das faire Gegner gelten.
-- **Was passiert, wenn keine Trumpfansage gemacht wurde?** Beim Schieber zeigt die von Vorhand ausgespielte erste Karte die Trumpffarbe an.
-- **Müssen Obenabe, Undenufe oder Slalom angesagt werden?** Ja, Obenabe, Undenufe, Slalom etc. müssen ausdrücklich angesagt werden. Wird ein Ass oder Sechser ohne Ansage ausgespielt, ist die betreffende Farbe Trumpf.
-- **Was darf Vorhand entscheiden?** Vorhand kann entscheiden, ob sie selber Trumpf ansagen will oder schieben will.
-- **Darf der Partner die Karten vor der Ansage in die Hand nehmen?** Nein, solange Vorhand nicht angesagt oder geschoben hat, darf ihr Partner die Karten nicht in die Hand nehmen, um Spielverrat zu vermeiden.
+- **Kann man eine Ansage beim Jassen korrigieren?** Es gilt, was zuerst gesagt ist. Einen Versprecher, den man im selben Atemzug verbessert, lassen faire Gegner gelten.
+- **Was gilt, wenn man beim Schieber die Ansage vergisst?** Die Farbe der ersten ausgespielten Karte ist Trumpf, auch bei einem Ass oder einem Sechser.
+- **Wann darf der Partner seine Karten aufnehmen?** Sobald Vorhand angesagt oder geschoben hat.
 
 *Keywords: trumpfansage, trumpffarbe, ansage, vorhand, schieben*
 
@@ -339,21 +325,20 @@ Regel für Partner:
 
 **Kategorie:** Regeln > Kartenverteilung
 
-Definition:
-Beim Abheben teilt der links vom Kartengeber sitzende Spieler den gemischten Kartenstapel. Vor dem Abheben hat der Kartengeber die Karten gründlich durchgemischt und den Stapel verdeckt auf den Tisch gelegt.
+Abheben ist in jeder Jassart Pflicht. Es ist die billigste Versicherung gegen einen Geber, der zu gut mischt.
 
-Abhebregeln:
-• Bei jeder Jassart ist das Abheben Pflicht
-• Der Spieler muss mindestens drei Karten vom Stapel nehmen
-• Die maximale Anzahl ist so begrenzt, dass auf dem Tisch mindestens eine Karte zurückbleibt
-• Der untere Teil des Stapels kommt nach oben, der obere darunter
+So geht es:
+
+- Der Geber mischt und legt den Stapel verdeckt hin.
+- Wer links von ihm sitzt, nimmt einen Teil ab. Mindestens drei Karten müssen es sein, mindestens eine bleibt liegen.
+- Der untere Teil kommt auf den oberen. Dann wird gegeben.
+
+Am Tisch heisst das Abheben auch Ablupf.
 
 **Häufige Fragen:**
-- **Was bedeutet Abheben beim Jassen?** Abheben (auch Ablupfen genannt) bezeichnet das Teilen des gemischten Kartenstapels durch den links vom Kartengeber sitzenden Spieler.
-- **Ist Abheben Pflicht?** Ja, bei jeder Jassart ist das Abheben Pflicht.
-- **Wie viele Karten müssen beim Abheben genommen werden?** Es sind mindestens drei Karten zu nehmen, maximal jedoch so viele, dass auf dem Tisch noch mindestens eine Karte verbleibt.
-- **Wer hebt die Karten ab?** Der Spieler, der links neben dem Kartengeber sitzt, führt das Abheben durch.
-- **Wie funktioniert das Abheben?** Der untere Teil des Stapels wird auf den oberen Teil gelegt. Zuvor hat der Kartengeber die Karten durchgemischt und den Stapel verdeckt auf den Tisch platziert.
+- **Wer hebt beim Jassen ab?** Der Spieler links vom Geber.
+- **Wie viele Karten muss man abheben?** Mindestens drei. Auf dem Tisch muss mindestens eine Karte liegen bleiben.
+- **Muss man beim Jassen abheben?** Ja, in jeder Jassart.
 
 *Keywords: abheben, ablupfen, mischen, stapel, karten*
 
@@ -363,32 +348,32 @@ Abhebregeln:
 
 **Kategorie:** Regeln > Ausmachregel
 
-Erreichen beide Teams im selben Stich das Ziel, entscheidet die Ausmachregel. Ist nichts anderes abgemacht, gilt Stöck vor Wys, Wys vor Stich. Das Ziel ist das Schlussziel oder der Bergpreis. Auch beim Schneider gilt die Regel.
+Zwei Teams kommen im selben Stich ans Ziel. Beide sind überzeugt, gewonnen zu haben. Für genau diesen Moment gibt es die Ausmachregel. Ist nichts anderes abgemacht und am Ort nichts anderes üblich, gilt: Stöck vor Wys, Wys vor Stich.
 
-Rangfolge Stöck, Weis, Stich:
-Erreichen beide Teams gleichzeitig das Ziel, entscheidet, über welche der drei Kategorien ein Team es erreicht:
-• Erreicht ein Team das Ziel mit den Stöck, gewinnt es, auch wenn die Gegner einen regulären Weis haben oder den Stich machen. Wichtig: Die Stöck können in diesem speziellen Fall jederzeit gewiesen werden, also schon im ersten Stich.
-• Hat kein Team die Stöck, gewinnt das Team, das mit dem Weis ans Ziel kommt.
-• Erst zuletzt zählt der Stich.
+## Die Reihenfolge
 
-Beispiel:
-Gespielt wird auf 1000 Punkte, vor dem letzten Spiel steht es 982 zu 975. Im ersten Stich macht das zurückliegende Team genug Stichpunkte für 1001. Das andere Team weist gleichzeitig die Stöck und kommt mit den 20 Punkten ebenfalls über 1000. Beide sind im ersten Stich am Ziel. Weil Stöck vor Stich steht, gewinnt das Team mit den Stöck.
+1. **Stöck:** Wer mit den Stöck ans Ziel kommt, gewinnt. In diesem Fall darf man sie sofort weisen, auch im ersten Stich.
+2. **Wys:** Hat niemand die Stöck, gewinnt das Team, das mit seinem Wys ans Ziel kommt.
+3. **Stich:** Die Kartenpunkte kommen zuletzt dran.
 
-Wann sie gilt:
-Wys zählen allein im ersten Stich. Die Stöck dürfen beim Ausmachen sofort gewiesen werden. Darum entscheidet die Rangfolge im ersten Stich. Ab dem zweiten Stich gewinnt, wer sich zuerst mit genügend Punkten bedankt.
+## Ein Beispiel
 
-Auch beim Schneider entscheidend:
-Hier bestimmt die Rangfolge sogar, ob ein Team beschneidert wird. Ein zurückliegendes Team kann sich aus dem Schneider weisen. Unter Stöck-Weis-Stich wird sein Weis vor dem siegbringenden Stich der Gegner gewertet, das Team erreicht die Hälfte der Punktzahl rechtzeitig und ist aus dem Schneider.
+Gespielt wird auf 1000 Punkte. Es steht 982 zu 975. Im ersten Stich holt das Team mit 975 Punkten 26 dazu und steht bei 1001. Das andere Team weist die Stöck mit 20 Punkten und steht bei 1002. Beide sind am Ziel. Es gewinnt das Team mit den Stöck, weil Stöck vor Stich kommt. Dass es auch einen Punkt mehr hat, spielt keine Rolle.
 
-Varianten:
-Weil es eine Ausmachregel ist, wird sie vor dem Spiel vereinbart. Neben Stöck-Weis-Stich ist Stöck-Stich-Weis verbreitet, sofern vorher abgemacht. In Vorarlberg gilt oft Stich-Stöck-Weis. Fehlt eine Abmachung und ist keine ortsübliche Regel bekannt, gilt Stöck-Weis-Stich.
+## Wann sie gilt
+
+Sie entscheidet im ersten Stich, denn nur dort zählt ein Wys. Ab dem zweiten Stich gewinnt, wer sich zuerst bedankt und genug Punkte hat.
+
+Dieselbe Reihenfolge gilt für den Berg und für den Schneider.
+
+## Andere Reihenfolgen
+
+Verbreitet ist auch Stöck, Stich, Wys. In Vorarlberg heisst es oft Stich, Stöck, Wys. Wer so spielen will, sagt es vor dem ersten Spiel. Danach glaubt es ihm niemand mehr.
 
 **Häufige Fragen:**
-- **Was ist die Ausmachregel?** Sie entscheidet, wer gewinnt, wenn beide Teams im ersten Stich gleichzeitig das Ziel erreichen.
-- **In welcher Reihenfolge gilt Stöck, Weis, Stich?** Stöck schlägt Weis, Weis schlägt Stich.
-- **Wann gilt die Regel?** Nur im ersten Stich. Danach gewinnt, wer sich zuerst bedankt.
-- **Kann man sich aus dem Schneider weisen?** Ja. Unter Stöck-Weis-Stich wird der Weis vor dem siegbringenden Stich gewertet.
-- **Was gilt, wenn nichts vereinbart wurde?** Stöck-Weis-Stich.
+- **Was ist die Ausmachregel beim Jassen?** Sie entscheidet, wer gewinnt, wenn beide Teams im selben Stich ans Ziel kommen. Stöck kommt vor Wys, Wys vor Stich.
+- **Wann gilt Stöck, Wys, Stich?** Im ersten Stich. Danach gewinnt, wer sich zuerst bedankt und genug Punkte hat.
+- **Was gilt, wenn nichts abgemacht wurde?** Stöck vor Wys, Wys vor Stich. Eine andere Reihenfolge gilt, wenn sie am Ort üblich ist.
 
 *Keywords: ausmachregel, stöck wys stich, stöck weis stich, stöck stich weis, reihenfolge zählen*
 
@@ -398,33 +383,29 @@ Weil es eine Ausmachregel ist, wird sie vor dem Spiel vereinbart. Neben Stöck-W
 
 **Kategorie:** Regeln > Spielablauf
 
-Definition:
-Ausspiel ist das Legen der ersten Karte zum ersten Stich einer Runde. Alle Spieler haben bereits Karten aufgenommen und der Trumpf ist bestimmt.
+Vor dem ersten Stich fragt fast immer jemand: «Wer spielt aus?» Die Antwort hängt von der Jassart ab.
 
-Grundregel:
-• Vorhand (Spieler rechts vom Kartengeber) spielt zum ersten Stich aus
+| Jassart | Wer spielt die erste Karte? |
+|---|---|
+| Schieber | Vorhand, auch wenn sie geschoben hat |
+| Coiffeur | Wer die Variante gewählt hat |
+| Sidi-Barrani | Wer das Spiel übernommen hat |
+| Pandur | Wer das Spiel übernommen hat |
 
-Beim Schieber:
-• Vorhand spielt aus, auch wenn sie geschoben hat und ihr Partner den Trumpf bestimmt
-• Das gilt in jeder Spielart, auch bei Guschti, Slalom und Trio
+Beim Schieber gilt das in jeder Spielart, auch bei Slalom, Guschti und Trio.
 
-Beim Coiffeur-Schieber:
-• Zum ersten Stich spielt aus, wer die Variante gewählt hat
+## Was man ausspielen darf
 
-Sonderregel Pandur/Misère:
-• Beim Pandur zeigt bei einer Punktansage die erste Karte des Spielübernehmers die Trumpffarbe an, wenn er sie ohne Bemerkung spielt. Will er eine andere Farbe als Trumpf, sagt er sie beim Ausspiel an. Beim Pandur mit Trumpf und beim Misère mit Trumpf ist die Farbe der ersten Karte der Trumpf
+Erlaubt ist jede Karte der eigenen Hand. Wer die ausgespielte Farbe hat, muss sie angeben oder trumpfen. Den nächsten Stich eröffnet, wer den vorigen gemacht hat.
 
-Kartenwahl und Spielablauf:
-• Wer ausspielt, darf jede Karte seiner Hand spielen
-• Wer vorherigen Stich gewann, spielt als Nächstes aus
-• Andere Spieler müssen gespielte Farbe bedienen, sofern vorhanden
-• Kann Spieler Farbe nicht bedienen, darf andere Karte gewählt werden (Nichtfarben)
+## Wenn die erste Karte den Trumpf bestimmt
+
+Beim Pandur kann die erste Karte zugleich die Ansage sein. Hat jemand das Spiel mit einer Punktzahl übernommen und legt die Karte wortlos hin, ist ihre Farbe Trumpf. Will er eine andere, muss er es beim Ausspielen sagen. Bei den Ansagen «Pandur mit Trumpf» und «Misère mit Trumpf» gilt immer die Farbe der ersten Karte.
 
 **Häufige Fragen:**
-- **Was bedeutet Ausspiel beim Jassen?** Ausspiel ist das Legen der ersten Karte zum ersten Stich einer Runde.
-- **Wer spielt zum ersten Stich aus?** Vorhand (Spieler rechts vom Kartengeber) spielt zum ersten Stich aus. Beim Schieber gilt das in jeder Spielart, auch wenn Vorhand geschoben hat.
-- **Welche Karte darf beim Ausspiel gewählt werden?** Wer ausspielt, darf jede Karte seiner Hand spielen. Beim Pandur mit Trumpf und beim Misère mit Trumpf zeigt seine erste Karte den Trumpf an.
-- **Wer spielt beim Schieber zum ersten Stich aus?** Beim Schieber spielt Vorhand zum ersten Stich aus. Schiebt sie, bestimmt ihr Partner den Trumpf. Das Ausspiel bleibt bei Vorhand. Beim Coiffeur-Schieber spielt aus, wer die Variante gewählt hat.
+- **Wer spielt beim Schieber die erste Karte?** Vorhand, also der Spieler rechts vom Geber. Das gilt auch, wenn geschoben wurde.
+- **Wer spielt beim Coiffeur aus?** Wer die Variante gewählt hat.
+- **Welche Karte darf man ausspielen?** Jede Karte der eigenen Hand.
 
 *Keywords: ausspiel, vorhand, erster stich, coiffeur-schieber, varianten-schieber*
 
@@ -434,22 +415,20 @@ Kartenwahl und Spielablauf:
 
 **Kategorie:** Regeln > Bergpreis
 
-Der Bergpreis (auch Berg genannt) ist eine Zusatzprämie für das Team, das als Erstes die Hälfte des vereinbarten Spielziels erreicht. Bei einer Partie auf 2000 Punkte liegt er also bei 1000.
+Wer den Berg hat, hat noch nichts gewonnen, ausser einem Strich und guter Laune. Der Bergpreis geht an das Team, das zuerst die Hälfte des Ziels erreicht. Wird auf 2000 Punkte gespielt, liegt der Berg bei 1000.
 
-So gewinnt man den Bergpreis:
-Das Team, das als Erstes die Hälfte des Ziels erreicht, bedankt sich für den «Berg» und erhält einen Strich. Der Bergpreis wird separat notiert und zählt am Schluss mit.
+## So holt man ihn
 
-Sonderfall erster Stich:
-Erreichen beide Teams im ersten Stich gleichzeitig den Bergpreis, eines durch Weis, das andere durch Kartenpunkte, entscheidet die Ausmachregel Stöck-Weis-Stich. Die Stöck dürfen dabei vorgewiesen werden.
+Man bedankt sich für den Berg und schreibt einen Strich. Die Partie geht weiter und der Strich zählt am Schluss mit.
 
-Falsches Bedanken:
-Wer sich fälschlich für den Bergpreis bedankt, ohne die Punktzahl erreicht zu haben, verliert ihn an den Gegner.
+## Zwei Streitfälle
+
+- **Beide zugleich:** Erreichen beide Teams den Berg im ersten Stich, entscheidet die Ausmachregel, also Stöck vor Wys, Wys vor Stich. Die Stöck darf man dafür sofort weisen.
+- **Zu früh bedankt:** Fehlen noch Punkte, gehört der Berg den Gegnern.
 
 **Häufige Fragen:**
-- **Was ist der Bergpreis beim Jassen?** Eine Zusatzprämie für das Team, das als Erstes die Hälfte des Spielziels erreicht. Bei Ziel 2000 also bei 1000.
-- **Wie viele Striche gibt der Bergpreis?** Einen Strich.
-- **Wie gewinnt man den Bergpreis?** Indem man als Erstes die Hälfte des Ziels erreicht und sich für den «Berg» bedankt.
-- **Gilt die Ausmachregel auch beim Bergpreis?** Ja. Erreichen beide Teams im ersten Stich gleichzeitig den Bergpreis, entscheidet Stöck-Weis-Stich.
+- **Was ist der Bergpreis beim Jassen?** Ein Strich für das Team, das zuerst die Hälfte des Ziels erreicht. Bei einer Partie auf 2000 Punkte liegt der Berg bei 1000.
+- **Was passiert, wenn man sich zu früh für den Berg bedankt?** Der Berg gehört den Gegnern.
 
 *Keywords: bergpreis, berg, berg jass, halbes ziel, zusatzprämie*
 
@@ -459,22 +438,15 @@ Wer sich fälschlich für den Bergpreis bedankt, ohne die Punktzahl erreicht zu 
 
 **Kategorie:** Regeln > Spielablauf
 
-Definition:
-Bodentrumpf ist die unterste Karte nach dem Abheben des Stapels, die die Trumpffarbe für dieses Spiel bestimmt. Alle spielen mit demselben Trumpf, den keiner gewählt hat.
+Beim Bodentrumpf sagt niemand an. Nach dem Abheben bestimmt die unterste Karte des Stapels den Trumpf. Alle müssen damit leben und niemand ist schuld.
 
-Regeln zum Auslegen:
-• Die Karte wird beim Verteilen offen auf den Tisch gelegt
-• Die Trumpfkarte bleibt offen liegen, bis Vorhand zum ersten Stich ausspielt
+Beim Geben wird sie offen auf den Tisch gelegt. Dort bleibt sie, bis Vorhand die erste Karte ausspielt. Danach muss man sich den Trumpf merken.
 
-Konsequenz bei Fehler:
-• Liegt sie verdeckt, werden die Karten neu verteilt
+Liegt sie verdeckt, wird neu gegeben. In einigen Jassarten darf man sie rauben.
 
 **Häufige Fragen:**
-- **Welche Karte bestimmt beim Jassen den Bodentrumpf?** Bodentrumpf ist die unterste Karte nach dem Abheben des Stapels, die die Trumpffarbe für die Runde bestimmt.
-- **Was ist der Bodentrumpf?** Der Bodentrumpf ist die unterste Karte nach dem Abheben des Stapels, die die Trumpffarbe für dieses Spiel bestimmt.
-- **Wie lange bleibt die Bodentrumpf-Karte offen liegen?** Die Trumpfkarte bleibt offen liegen, bis Vorhand zum ersten Stich ausspielt.
-- **Was passiert, wenn der Bodentrumpf nicht sichtbar gelegt wird?** Wenn der Bodentrumpf nicht sichtbar gelegt wird, müssen die Karten neu verteilt werden.
-- **Bei welchen Jassarten spielt man mit Bodentrumpf?** Unter anderem beim Handjass, beim Hindersi und beim Schafhauser. Dort bestimmt die unterste Karte die Trumpffarbe.
+- **Was ist der Bodentrumpf?** Die unterste Karte des Stapels nach dem Abheben. Ihre Farbe ist in diesem Spiel Trumpf.
+- **Was gilt, wenn die Trumpfkarte verdeckt liegt?** Es wird neu gegeben.
 
 *Keywords: bodentrumpf, trumpf, karten, verteilen, vorhand*
 
@@ -484,28 +456,23 @@ Konsequenz bei Fehler:
 
 **Kategorie:** Regeln > Fehler & Verstösse
 
-Definition:
-Falscher Spieler spielt aus bedeutet, dass jemand zu einem Stich die erste Karte ausspielt, obwohl ein anderer Spieler an der Reihe gewesen wäre (beim ersten Stich oder wenn der Gewinner des vorherigen Stichs hätte ausspielen müssen).
+Hat der Falsche ausgespielt, nimmt er die Karte zurück in die Hand. Dann spielt aus, wer an der Reihe war. So etwas kommt vor, meist nach einem guten Witz.
 
-Grundregeln bei Fehler:
-• Die irrtümlich gespielte Karte muss wieder zurückgenommen werden
-• Diese Karte verliert den Stechwert, aber nicht den Zählwert
-• Der Spieler, der eigentlich an der Reihe gewesen wäre, spielt nun zum Stich aus
-• Der Zählwert dieses Stichs gehört dem nicht fehlbaren Gegner
+## Was es kostet
 
-Nächster Stich:
-• Zum nächsten Stich spielt der Jasser rechts vom fehlbaren Spieler aus
-• Ausnahme: Wenn ein Spieler vom nicht fehlbaren Team bereits im Stich ist und der Spieler rechts von ihm falsch ausgespielt hat, dann bleibt der betreffende Spieler weiterhin im Stich
+- Die zurückgenommene Karte verliert den Stechwert und behält ihre Punkte.
+- Die Punkte dieses Stichs gehören den Gegnern des fehlbaren Spielers.
+- Den nächsten Stich spielt aus, wer rechts vom fehlbaren Spieler sitzt.
 
-Ausnahme hindersi-Spiele:
-• Beim Differenzler, Hindersi, Molotow, Schellenjass und so weiter, also bei allen Jassarten, bei denen es dem fehlbaren Spieler nützt, wenn seine Karten den Stechwert verlieren, gilt die Regel betreffend Stechwert verlieren nicht
-• Die Gegner dürfen überdies entscheiden, ob der fehlbare Spieler beim nächsten Stich ausspielen muss oder ob der Spieler rechts vom fehlbaren Spieler an der Reihe ist
+Einen Sonderfall gibt es: Ein Spieler des anderen Teams ist bereits im Stich und der Spieler rechts von ihm hat falsch ausgespielt. Dann bleibt der Spieler des anderen Teams im Stich.
+
+## Wo es anders ist
+
+In manchen Jassarten wäre eine Karte ohne Stechwert ein Vorteil. Dort behält sie ihn: beim Differenzler, beim Schellenjass und in den Hindersi-Jassarten wie Molotow. Dafür entscheiden die Gegner, ob der fehlbare Spieler den nächsten Stich ausspielen muss oder der Spieler rechts von ihm.
 
 **Häufige Fragen:**
-- **Was bedeutet «Falscher Spieler spielt aus»?** Das bedeutet, dass jemand die erste Karte eines Stichs ausspielt, obwohl ein anderer Spieler an der Reihe gewesen wäre.
-- **Was passiert, wenn der falsche Spieler ausspielt?** Die irrtümlich gespielte Karte muss zurückgenommen werden und verliert den Stechwert (aber nicht den Zählwert). Der richtige Spieler spielt dann aus.
-- **Gilt die Regel bei hindersi-Spielen gleich?** Nein, bei hindersi-Spielen (Differenzler, Hindersi, Molotow, etc.) gilt die Regel betreffend Stechwert verlieren nicht, da es dem Spieler dort nützt, wenn seine Karten den Stechwert verlieren.
-- **Wer spielt nach einem falschen Ausspiel korrekt weiter?** Der eigentlich an der Reihe gewesene Spieler spielt aus. Die falsch gespielte Karte verliert ihren Stechwert, ihren Zählwert behält sie. Beim nächsten Stich spielt der rechts vom fehlerhaften Spieler.
+- **Was passiert, wenn der falsche Spieler ausspielt?** Die Karte geht zurück in die Hand und verliert den Stechwert. Danach spielt aus, wer an der Reihe war. Die Punkte des Stichs gehören den Gegnern des fehlbaren Spielers.
+- **Was gilt beim Differenzler, wenn der Falsche ausspielt?** Dort behält die Karte den Stechwert, weil der Verlust ein Vorteil wäre. Die Gegner entscheiden, ob der fehlbare Spieler den nächsten Stich ausspielt oder der Spieler rechts von ihm.
 
 *Keywords: falscher spieler, stechwert, zählwert, stich, regelverstoss*
 
@@ -515,42 +482,39 @@ Ausnahme hindersi-Spiele:
 
 **Kategorie:** Regeln > Fehler & Verstösse
 
-Wer die ausgespielte Farbe hat, muss sie spielen. Am Tisch heisst das farben, Farbe angeben oder Farben halten, auch Leih halten. Mit einer Trumpfkarte darf man die ausgespielte Farbe immer abstechen, ausser beim Untertrumpfen. Den Puur darf man zurückbehalten, auch wenn Trumpf ausgespielt ist. Wer die Farbe nicht hat, darf eine beliebige Karte spielen.
+Wer die ausgespielte Farbe hat, muss sie spielen oder trumpfen. Wer etwas anderes legt, begeht ein Nichtfarben. Das kostet mindestens den Stich. Meist ist eine Karte schuld, die sich hinter einer anderen versteckt hat.
 
-Wer die Farbe hat und trotzdem eine Karte einer anderen Farbe spielt, ausgenommen Trumpf, begeht ein Nichtfarben.
+Die Farbe zu spielen heisst am Tisch farben, Farbe angeben oder Leih halten.
 
-## Fehler im laufenden Stich
+## Was erlaubt ist
 
-Fällt der Fehler auf, bevor die Karten gekehrt sind, gilt:
-- Der laufende Stich geht an die Gegner.
-- Die falsch gespielte Karte wird gegen die korrekte Karte ausgetauscht.
-- Beide Karten verlieren den Stechwert. Der Zählwert bleibt erhalten.
+- **Trumpfen:** Einen Trumpf darf man in den meisten Jassarten auch spielen, wenn man die Farbe hat. Die Grenze setzt das Untertrumpfen.
+- **Den Puur behalten:** Wird Trumpf ausgespielt, darf der Puur in der Hand bleiben.
+- **Beliebig spielen:** Wer die Farbe nicht hat, legt, was er will. Die Grenze beim Untertrumpfen gilt auch hier.
 
-**Mehrere Karten:** Hält der fehlbare Spieler noch mehrere Karten der ausgespielten Farbe in der Hand, muss er die höchste abgeben. Ausgenommen ist der Puur, den man immer zurückbehalten darf.
+## Was es kostet
 
-**Nächster Stich:** Folgt noch ein Stich, spielt ihn aus, wer rechts vom fehlbaren Spieler sitzt. Ist der Spieler links vom fehlbaren Spieler bereits im Stich, spielt dieser normal weiter.
+| Bemerkt | Was gilt |
+|---|---|
+| bevor der Stich gekehrt ist | Der Stich geht an die Gegner. Die falsche Karte wird gegen die richtige getauscht. Beide verlieren den Stechwert und behalten ihre Punkte |
+| nachdem der Stich gekehrt ist | Dieser Stich und alle weiteren gehen an die Gegner, auch wenn daraus ein Matsch oder Kontermatsch wird |
 
-## Fehler nach dem Kehren
+Hat der Spieler mehrere Karten der richtigen Farbe, muss er beim Tauschen die höchste geben. Ausgenommen ist der Puur.
 
-Fällt das Nichtfarben erst auf, wenn die Karten gekehrt sind, gehen dieser Stich und alle weiteren an die Gegner, auch wenn das einen Matsch oder Kontermatsch bedeutet.
+Den nächsten Stich spielt aus, wer rechts vom fehlbaren Spieler sitzt. Ist der Spieler links von ihm schon im Stich, spielt dieser weiter.
 
-## Ausnahmen
+## Wo die Strafe entfällt
 
-Bei Spielarten wie Misère nützt es dem fehlbaren Spieler, wenn seine Karten den Stechwert verlieren. Dort entfällt die Regel.
+Bei Spielarten wie der Misère will man keinen Stich machen. Eine Karte ohne Stechwert wäre ein Geschenk. Darum entfällt diese Regel.
 
-## Praxis am Tisch
+## Wie streng man ist
 
-Viele Runden nehmen es weniger streng: Beide Karten verlieren zwar den Stechwert, aber die Stiche nach dem Fehler bleiben dort, wo sie gewonnen wurden.
+Viele Runden nehmen es lockerer: Die beiden Karten verlieren den Stechwert, aber die späteren Stiche bleiben dort, wo sie gewonnen wurden.
 
 **Häufige Fragen:**
-- **Muss man die ausgespielte Farbe bedienen?** Wer Karten der ausgespielten Farbe besitzt, muss diese bekennen.
-- **Was bedeutet Nichtfarben?** Nichtfarben bedeutet, dass ein Spieler die ausgespielte Farbe nicht bedient, obwohl er sie noch besitzt. Mit einer Trumpfkarte darf die ausgespielte Farbe immer abgestochen werden, ausser bei Untertrumpfen.
-- **Was passiert bei Nichtfarben, wenn der Fehler während des Stiches festgestellt wird?** Der laufende Stich geht an die Gegner, die falsch gespielte Karte wird gegen die korrekte Karte ausgetauscht und beide Karten verlieren den Stechwert, während der Zählwert erhalten bleibt.
-- **Was passiert, wenn der fehlbare Spieler mehrere nicht gefarbte Karten hat?** Er muss die höchste abgeben, ausser den Puur, da dieser sowieso nicht ausgespielt werden muss.
-- **Was passiert, wenn Nichtfarben zu spät entdeckt wird?** Dieser Stich und alle weiteren gehen an die Gegenpartei, auch wenn das einen Matsch oder Kontermatsch bedeutet.
-- **Gilt die Nichtfarben-Regel auch bei Misère?** Nein, bei Spielarten wie Misère, bei denen es dem fehlbaren Spieler nützt, wenn seine Karten den Stechwert verlieren, wird die Regel nicht angewendet.
-- **Können Gegner beim Nichtfarben kulant sein?** Ja, oft zeigen sich die Gegner kulant. Beide Karten verlieren dann den Stechwert, aber die Stiche nach dem Fehler bleiben dort, wo sie gewonnen wurden.
-- **Was darf man spielen, wenn man die Farbe nicht hat?** Eine beliebige Karte, auch einen Trumpf.
+- **Muss man beim Jassen die Farbe angeben?** Ja, wer die ausgespielte Farbe hat, muss sie spielen oder mit Trumpf stechen.
+- **Was passiert beim Nichtfarben?** Wird es vor dem Kehren bemerkt, geht der Stich an die Gegner und die Karte wird getauscht. Bemerkt man es erst nach dem Kehren, gehen dieser und alle weiteren Stiche an die Gegner.
+- **Muss man den Puur geben, wenn Trumpf ausgespielt wird?** Nein, er darf in der Hand bleiben.
 
 *Keywords: nichtfarben, nicht farben, nicht angeben, nicht angegeben, angeben*
 
@@ -560,22 +524,21 @@ Viele Runden nehmen es weniger streng: Beide Karten verlieren zwar den Stechwert
 
 **Kategorie:** Regeln > Fehler & Verstösse
 
-Regel:
-Wird während eines Spiels bemerkt, dass eine Karte fehlt, entscheiden die Gegner des betroffenen Spielers über das weitere Vorgehen.
+Zuerst schaut man unter den Tisch. Bleibt die Karte verschwunden, zählt der Zeitpunkt: Vor dem ersten Stich wird neu gegeben, danach haben die Gegner die Wahl.
 
-Zwei Wege sind üblich:
-• Möglichkeit 1: Die Runde wird annulliert und neu gestartet
-• Möglichkeit 2: Das Spiel wird ohne fehlende Karte zu Ende gespielt, wobei die Karte ihren Stechwert verloren hat
+## Vor dem ersten Stich
 
-Vor Spielbeginn:
-Fehlt nach dem Verteilen eine Karte oder ist eine beschädigt, wird das Kartenspiel ersetzt. Danach gibt derselbe Kartengeber neu.
+Das Kartenspiel wird ersetzt und derselbe Geber gibt neu. Dasselbe gilt, wenn eine Karte beschädigt ist.
+
+## Mitten im Spiel
+
+Die Gegner des Spielers, dem die Karte fehlt, wählen:
+
+- Das Spiel wird annulliert und neu gegeben.
+- Das Spiel wird fertig gespielt. Die fehlende Karte hat dann keinen Stechwert mehr.
 
 **Häufige Fragen:**
-- **Wie funktioniert Fehlende Karte beim Jassen?** Wird während eines Spiels bemerkt, dass eine Karte fehlt, entscheiden die Gegner des betroffenen Spielers über das weitere Vorgehen.
-- **Was passiert, wenn eine Karte fehlt?** Wenn während eines Spiels bemerkt wird, dass eine Karte fehlt, entscheiden die Gegner des betroffenen Spielers über das weitere Vorgehen.
-- **Welche Möglichkeiten gibt es bei fehlender Karte?** Möglichkeit 1: Die Runde wird annulliert und neu gestartet. Möglichkeit 2: Das Spiel wird ohne fehlende Karte zu Ende gespielt, wobei die Karte ihren Stechwert verloren hat.
-- **Wer entscheidet bei fehlender Karte?** Die Gegner des betroffenen Spielers entscheiden über das weitere Vorgehen.
-- **Was gilt, wenn vor Spielbeginn eine Karte fehlt oder beschädigt ist?** Das Kartenspiel wird ersetzt, danach gibt derselbe Kartengeber neu.
+- **Was gilt, wenn beim Jassen eine Karte fehlt?** Vor dem ersten Stich wird das Kartenspiel ersetzt und derselbe Geber gibt neu. Mitten im Spiel entscheiden die Gegner des betroffenen Spielers, ob neu gegeben oder fertig gespielt wird.
 
 *Keywords: fehlende karte, stechwert, annullieren, runde, spiel*
 
@@ -585,24 +548,18 @@ Fehlt nach dem Verteilen eine Karte oder ist eine beschädigt, wird das Kartensp
 
 **Kategorie:** Regeln > Sonderregeln
 
-Grundregel:
-Während einer laufenden Runde dürfen Spieler keine Fragen zu bereits gespielten Stichen stellen.
+Fragen darf man, solange die Antwort nichts über die Karten verrät.
 
-Beispiele verbotener Fragen:
-• Ist Schellen schon mal gelaufen?
-• Ist das Ass schon gegangen?
+| Erlaubt | Verboten |
+|---|---|
+| «Wer ist an der Reihe?» | «Ist das Ass schon gegangen?» |
+| «Wie steht es auf der Tafel?» | «Ist Schellen schon mal gelaufen?» |
 
-Erlaubte Fragen:
-• Allgemeine Fragen zum Spiel, solange die Antwort nichts über die Karten verrät
-
-Beispiele erlaubter Fragen:
-• Wer ist an der Reihe?
-• Wie viel Punkte haben wir?
+Was in den Stichen lag, muss jeder selbst im Kopf haben. Wer danach fragt, begeht Spielverrat. Wer antwortet, ebenso.
 
 **Häufige Fragen:**
-- **Darf man während des Spiels Fragen zu bereits gespielten Stichen stellen?** Nein, während einer laufenden Runde dürfen Spieler keine Fragen zu bereits gespielten Stichen stellen.
-- **Welche Fragen sind verboten?** Verboten sind Fragen wie «Ist Schellen schon mal gelaufen?» oder «Ist das Ass schon gegangen?». Diese stellen Spielverrat dar.
-- **Welche Fragen sind erlaubt?** Grundsätzliche Fragen zum Spiel, welche keinen Spielverrat darstellen, sind erlaubt, z.B. «Wer ist an der Reihe?» oder «Wie viel Punkte haben wir?»
+- **Was darf man während des Spiels fragen?** Alles, was nichts über die Karten verrät, zum Beispiel wer an der Reihe ist oder wie es auf der Tafel steht.
+- **Darf man fragen, ob eine Karte schon gespielt ist?** Nein. Die Frage ist Spielverrat und die Antwort auch.
 
 *Keywords: fragen, spielverrat, regelverstoss, kommunikation, stiche*
 
@@ -649,79 +606,15 @@ Wer gegen eine dieser Regeln verstösst, verliert je nach Fall den Stechwert sei
 
 **Kategorie:** Regeln > Punktezählung
 
-Definition:
-• Ein hingelegter Matsch bezeichnet ein Blatt, bei dem der trumpfansagende Spieler garantiert neun Stiche macht, also sein Blatt hinlegen kann, ohne dass die Runde ausgespielt werden muss (vgl. auch Rest machen).
+Es gibt Blätter, die spielen sich von selbst. Hat der Ansager neun sichere Stiche in der Hand, legt er die Karten offen auf den Tisch und sagt «hingelegt!». Das Spiel ist vorbei und der Matsch gemacht.
 
-Ablauf:
-• Der Spieler legt in diesem Fall sein Blatt offen auf den Tisch und sagt «hingelegt!»
-
-Konsequenz falls nicht «hingelegt»:
-• Wird festgestellt, dass es sich nicht um neun sichere Bock-Karten handelt, kassiert das fehlbare Team einen Kontermatsch
-• Das gilt auch dann, wenn die Wahrscheinlichkeit sehr gering ist, eine Karte theoretisch halten zu können
+Sicher müssen alle neun sein. Könnte ein Gegner auch nur im unwahrscheinlichsten Fall einen Stich machen, schreiben die Gegner einen Kontermatsch. Vor dem grossen Auftritt schaut man besser zweimal hin.
 
 **Häufige Fragen:**
-- **Was ist ein hingelegter Matsch?** Ein hingelegter Matsch bezeichnet ein Blatt, bei dem der trumpfansagende Spieler garantiert neun Stiche macht und sein Blatt hinlegen kann, ohne dass die Runde ausgespielt werden muss.
-- **Wie funktioniert ein hingelegter Matsch?** Der Spieler legt sein Blatt offen auf den Tisch und sagt «hingelegt!». Die Runde muss nicht ausgespielt werden.
-- **Was passiert, wenn ein hingelegter Matsch nicht korrekt ist?** Wird festgestellt, dass es sich nicht um neun sichere Bock-Karten handelt, kassiert das fehlbare Team einen Kontermatsch. Das gilt auch dann, wenn die Wahrscheinlichkeit sehr gering ist, eine Karte theoretisch halten zu können.
-- **Was ist der Unterschied zwischen hingelegtem Matsch und Rest machen?** Beim hingelegten Matsch legt der trumpfansagende Spieler sein Blatt hin, wenn er garantiert neun Stiche macht. Rest machen ist eine allgemeinere Regel, bei der man die restlichen Stiche zeigen kann.
+- **Was ist ein hingelegter Matsch?** Der Ansager hat neun sichere Stiche, legt sein Blatt offen hin und sagt «hingelegt!». Das Spiel wird nicht ausgespielt.
+- **Was passiert, wenn der hingelegte Matsch nicht sicher ist?** Die Gegner schreiben einen Kontermatsch, auch wenn ein Stich für sie sehr unwahrscheinlich war.
 
 *Keywords: hingelegter matsch, hingelegt, matsch, blatt, hinlegen*
-
----
-
-### Jass-Regionen {#general_geography_regions}
-
-**Kategorie:** Regeln > Kartenverteilung
-
-Übersicht:
-• Der Begriff 'Schweizer Karten' umfasst die beiden in der Schweiz gebräuchlichen Kartensysteme, die in Aufbau und Punktwertung nahezu identisch sind. Mit beiden Blättern wird eine grosse Zahl von Jassarten gespielt.
-• Jass wird auch in angrenzenden Regionen Deutschlands, Österreichs und Frankreichs gespielt.
-
-Spielarten:
-• Mit «Tschau-Sepp» und weiteren Varianten existieren rund 70 verschiedene Jassarten
-• Als Königsdisziplin gilt der Differenzler, gefolgt von Schieber und Bieter
-• Beim Differenzler spielt jeder Spieler für sich allein
-• Beim Schieber spielt man zu zweit gegen zwei
-• Der Bieter passt, wenn man zu dritt oder zu fünft ist
-
-Regionale Kartenverteilung (die Kartengrenze, die Sprachgrenze «Röstigraben» liegt 50 bis 100 Kilometer weiter westlich):
-• Die historisch gewachsene Grenze zwischen den Kartensystemen verläuft entlang der Brünig-Napf-Reuss-Linie:
-
-Französische Karten:
-• Romandie
-• Bern
-• Solothurn
-• Beide Basel
-• Wallis
-• Westlicher Aargau (westlich der Reuss)
-• Dazu, südlich und östlich der Linie: Tessin, Teile Graubündens und nach Walter Haas der Thurgau
-
-Deutschschweizer Karten:
-• Zentralschweiz mit Luzern und Zug
-• Zürich
-• Glarus
-• Ostschweiz mit St. Gallen, beiden Appenzell und Schaffhausen
-• Östlicher Aargau (Bezirk Baden östlich der Reuss, östlich der Aare gelegene Gemeinden des Zurzibiets)
-
-Sonderfall Aargau und Thurgau:
-• Diese Kantone sind durch die Trennlinie geteilt
-• Die Kartenverteilung folgt geografischen Grenzen (Flüsse Reuss und Aare)
-
-Kartentypen:
-• Französische Karten: Ecken, Herz, Schaufel, Kreuz
-• Deutschschweizer Karten: Eicheln, Rosen, Schilten, Schellen
-
-**Häufige Fragen:**
-- **Was sind Schweizer Karten?** Der Begriff 'Schweizer Karten' umfasst die beiden in der Schweiz gebräuchlichen Kartensysteme, die in Aufbau und Punktwertung nahezu identisch sind.
-- **Wo verläuft die Kartengrenze?** Entlang der Brünig-Napf-Reuss-Linie mitten durch die Deutschschweiz: westlich davon französische Karten, östlich davon Deutschschweizer Karten. Der Röstigraben, die Sprachgrenze, liegt 50 bis 100 Kilometer weiter westlich.
-- **Wo wird mit welchen Karten gespielt?** Französische Karten in der Romandie, in Bern, Solothurn, beiden Basel, im Wallis und im westlichen Aargau, dazu im Tessin, in Teilen Graubündens und nach Walter Haas im Thurgau. Deutschschweizer Karten in der Zentralschweiz, in Zürich und in der Ostschweiz.
-- **Welche Karten werden in der Innerschweiz verwendet?** In der Zentralschweiz mit Luzern und Zug, in Zürich, Glarus und der Ostschweiz mit St. Gallen, beiden Appenzell und Schaffhausen werden Deutschschweizer Karten (Eichel, Rosen, Schellen, Schilten) verwendet.
-- **Warum ist der Aargau ein Sonderfall?** Der Aargau ist entlang der Reuss geteilt: westlich davon französische Karten, östlich davon Deutschschweizer Karten. Der Thurgau liegt östlich der Linie und jasst nach Walter Haas mit französischen Karten.
-- **Wie viele verschiedene Jassarten gibt es?** Rechnet man Varianten wie 'Tschau-Sepp' dazu, existieren rund 70 verschiedene Jassarten.
-- **Welche Jassart gilt als Königsdisziplin?** Der Differenzler gilt als Königsdisziplin, gefolgt vom Schieber und vom Bieter.
-- **Wird Jass auch ausserhalb der Schweiz gespielt?** Ja, auch in angrenzenden Regionen Deutschlands, Österreichs und Frankreichs.
-
-*Keywords: französisch, deutschschweizer, karten, region, röschtigraben*
 
 ---
 
@@ -729,21 +622,57 @@ Kartentypen:
 
 **Kategorie:** Regeln > Fehler & Verstösse
 
-Regel:
-Es gelten folgende Anweisungen:
+Die nächste Karte bleibt im Blatt, bis der neue Stich begonnen hat. Sie vorher in die Hand zu nehmen ist verboten. Wer es tut, zeigt allen, dass er nicht mehr überlegen muss.
 
-Verbot:
-• Karten in die Hand zu nehmen, bevor ein neuer Stich begonnen hat, ist untersagt
-
-Erlaubnis:
-• Während eines laufenden Stichs darf eine Karte schon in die Hand genommen werden, solange damit keine Zeichen gegeben werden
+Läuft der Stich bereits, darf man seine Karte bereithalten, solange daraus kein Zeichen wird. Sonst ist es Spielverrat.
 
 **Häufige Fragen:**
-- **Darf man Karten vor einem neuen Stich in die Hand nehmen?** Nein, Karten in die Hand zu nehmen, bevor ein neuer Stich begonnen hat, ist untersagt.
-- **Darf man während eines laufenden Stichs eine Karte in die Hand nehmen?** Ja, während eines laufenden Stichs darf eine Karte schon in die Hand genommen werden, solange damit keine Zeichen gegeben werden.
-- **Was passiert, wenn man beim Nehmen einer Karte Zeichen gibt?** Während eines laufenden Stichs darf man eine Karte in die Hand nehmen. Wer dabei ein Zeichen gibt, verrät das Spiel.
+- **Darf man seine Karte schon vorher in die Hand nehmen?** Während eines laufenden Stichs ja, solange es kein Zeichen ist. Bevor der neue Stich begonnen hat, ist es verboten.
 
 *Keywords: karte, hand, stich, frühzeitig, spielverrat*
+
+---
+
+### Kartengrenze der Schweiz {#general_geography_regions}
+
+**Kategorie:** Regeln > Kartenverteilung
+
+Wer von Bern nach Luzern fährt, wechselt unterwegs das Kartenspiel. In Bern liegen Herz und Schaufel auf dem Tisch, in Luzern Rosen und Schilten. Gejasst wird hier wie dort nach denselben Regeln.
+
+## Wo die Grenze verläuft
+
+Die Kartengrenze verläuft mitten durch die Deutschschweiz. Sie folgt der Ostgrenze des Kantons Bern, läuft zwischen Luzern und dem Aargau weiter und dann der Reuss und der Aare nach. Volkskundler nennen sie Brünig-Napf-Reuss-Linie. Der Röstigraben liegt 50 bis 100 Kilometer weiter westlich.
+
+## Wer mit welchen Karten jasst
+
+| Deutschschweizer Karten | Französische Karten |
+|---|---|
+| Zentralschweiz mit Luzern und Zug | Romandie |
+| Zürich | Bern, Solothurn und beide Basel |
+| Glarus | Wallis und Tessin |
+| Schaffhausen | Thurgau |
+| St. Gallen und beide Appenzell | grosse Teile Graubündens |
+| Aargau östlich der Reuss | Aargau westlich der Reuss |
+
+Der Aargau konnte sich nicht entscheiden. Der Thurgau dagegen weiss genau, was er will: Er liegt tief im Osten zwischen Rosen und Schilten und spielt mit Herz und Schaufel.
+
+## Warum gerade dort
+
+Das Bundesamt für Kultur sieht hier eine alte Grenze: auf der einen Seite das reformierte Bernbiet, auf der anderen die katholische Innerschweiz. Der Sprachwissenschaftler Walter Haas kommt auf ein jüngeres Datum. Das heutige französische Kartenbild kam nach ihm vermutlich um 1860 in die Schweiz und setzte sich erst um 1900 als Jasskarte durch. Als Kartengrenze wäre die alte Linie damit jünger als die Schweizer Eisenbahn.
+
+Wie man von einem Blatt ins andere übersetzt, steht bei den Jasskarten.
+
+## Quellen
+
+- [Jassen](https://www.lebendige-traditionen.ch/de/jassen), Lebendige Traditionen der Schweiz, Bundesamt für Kultur, Detailbeschreibung vom März 2024.
+- Walter Haas: «Die ‹französischen Jasskarten›. Über den Wandel von Objekten der Alltagskultur», Schweizerisches Archiv für Volkskunde 109 (2013), S. 133 bis 148.
+
+**Häufige Fragen:**
+- **In welchen Kantonen jasst man mit Deutschschweizer Karten?** In der Zentralschweiz mit Luzern und Zug, in Zürich, Glarus, Schaffhausen, St. Gallen, beiden Appenzell und im Aargau östlich der Reuss.
+- **In welchen Kantonen jasst man mit französischen Karten?** In der Romandie, in Bern, Solothurn, beiden Basel, im Wallis, im Tessin, im Thurgau, in grossen Teilen Graubündens und im Aargau westlich der Reuss.
+- **Wo verläuft die Kartengrenze in der Schweiz?** Entlang der Brünig-Napf-Reuss-Linie mitten durch die Deutschschweiz. Der Röstigraben liegt 50 bis 100 Kilometer weiter westlich.
+
+*Keywords: kartengrenze, deutschschweizer karten, französische karten, brünig-napf-reuss-linie, röstigraben*
 
 ---
 
@@ -751,29 +680,36 @@ Erlaubnis:
 
 **Kategorie:** Regeln > Kartenwerte
 
-Beim Jassen hat jede Karte einen festen Punktwert. Eine Farbe umfasst neun Karten, und je nach Spielart ändern sich einige Werte. Pro Spiel sind 157 Punkte zu vergeben: 152 aus den Karten und 5 für den letzten Stich.
+Beim Obenabe verliert das Banner gegen Under, Ober und König. Trotzdem zählt es mehr als alle drei zusammen. Stärke und Punkte sind beim Jassen zwei verschiedene Dinge.
 
-Grundwerte (ohne Trumpf):
-• Ass: 11 Punkte
-• Banner (Zehner): 10 Punkte
-• König: 4 Punkte
-• Ober (Dame): 3 Punkte
-• Under: 2 Punkte
-• Neuner, Achter, Siebner, Sechser: 0 Punkte
+| Karte | Trumpffarbe | Andere Farben | Obenabe | Undenufe |
+|---|---|---|---|---|
+| Ass | 11 | 11 | 11 | 0 |
+| König | 4 | 4 | 4 | 4 |
+| Ober | 3 | 3 | 3 | 3 |
+| Under | 20 (Puur) | 2 | 2 | 2 |
+| Banner | 10 | 10 | 10 | 10 |
+| Neuner | 14 (Nell) | 0 | 0 | 0 |
+| Achter | 0 | 0 | 8 | 8 |
+| Siebner | 0 | 0 | 0 | 0 |
+| Sechser | 0 | 0 | 0 | 11 |
 
-Im Trumpf:
-In der Trumpffarbe erhalten zwei Karten einen Sonderwert. Der Under wird zum Puur und zählt 20 Punkte, der Neuner wird zum Nell und zählt 14 Punkte. Puur und Nell sind die zwei höchsten Trümpfe. Die übrigen Trumpfkarten behalten ihre Grundwerte.
+Im französischen Blatt heissen Ober, Under und Banner Dame, Bube und Zehn. Die Werte sind dieselben.
 
-Obenabe und Undenufe:
-In Obenabe und Undenufe gibt es keinen Trumpf, also weder Puur noch Nell. Stattdessen zählt der Achter 8 Punkte. In Undenufe ist die Reihenfolge umgekehrt, der Sechser ist die höchste Karte und übernimmt die 11 Punkte. Die vier Achter ersetzen die 32 Punkte, die ohne Puur und Nell fehlen. So bleibt das Total bei 157.
+## Im Trumpf
+
+Zwei Karten machen Karriere: Der Under wird zum Puur und zählt 20 Punkte statt 2. Der Neuner wird zum Nell und zählt 14 statt nichts.
+
+## Ohne Trumpf
+
+Beim Obenabe und beim Undenufe gibt es weder Puur noch Nell. Damit fehlen 32 Punkte. Die vier Achter zu 8 Punkten bringen sie zurück. Beim Undenufe bekommt zudem der Sechser als stärkste Karte die 11 Punkte des Asses.
+
+So bleibt es immer bei 152 Punkten aus den Karten. Mit 5 für den letzten Stich sind es 157.
 
 **Häufige Fragen:**
-- **Was sind die Kartenwerte beim Jassen?** Ohne Trumpf zählt das Ass 11, das Banner (Zehner) 10, der König 4, der Ober 3 und der Under 2 Punkte. Neuner, Achter, Siebner und Sechser zählen null. In der Trumpffarbe wird der Under zum Puur (20 Punkte) und der Neuner zum Nell (14 Punkte). Pro Spiel sind 157 Punkte zu vergeben: 152 aus den Karten und 5 für den letzten Stich.
-- **Wie viele Punkte zählt das Ass?** 11 Punkte. In Undenufe zählt dafür der Sechser 11, er ist dort die höchste Karte.
-- **Wie viele Punkte zählt der Puur?** 20 Punkte, die höchste Karte im Trumpf. Das Nell folgt mit 14.
-- **Wie viele Punkte hat ein Jass-Spiel insgesamt?** 157: 152 aus den Karten plus 5 für den letzten Stich.
-- **Welche Karten zählen null Punkte?** Ohne Trumpf der Neuner, Achter, Siebner und Sechser. Im Trumpf wird der Neuner zum Nell, in Obenabe und Undenufe zählt der Achter 8.
-- **Warum zählt der Achter bei Obenabe und Undenufe 8 Punkte?** Weil Puur und Nell wegfallen. Die vier Achter gleichen die fehlenden 32 Punkte aus, damit das Total 157 bleibt.
+- **Was zählen die Karten beim Jassen?** Ass 11, Banner 10, König 4, Ober 3, Under 2. Im Trumpf zählt der Under als Puur 20 und der Neuner als Nell 14.
+- **Warum zählt der Achter ohne Trumpf 8 Punkte?** Ohne Trumpf fehlen Puur und Nell und damit 32 Punkte. Die vier Achter bringen sie zurück.
+- **Was zählt der Sechser beim Undenufe?** Er zählt 11 Punkte und ist die stärkste Karte. Das Ass zählt 0.
 
 *Keywords: kartenwerte, jass kartenwerte, punktewerte, kartenpunkte, 157 punkte*
 
@@ -833,22 +769,13 @@ Je Ansage im Einzelnen:
 
 **Kategorie:** Regeln > Punktezählung
 
-Definition:
-Kontermatsch ist ein Matsch, bei dem das nicht trumpfmachende Team sämtliche Stiche erzielt.
+Ein Team sagt Trumpf an und macht keinen einzigen Stich. Das andere macht alle neun. Das heisst Kontermatsch. Er kommt selten vor. Wer ihn kassiert, erzählt noch seltener davon.
 
-Wertung Punkte:
-• Wird wie ein Matsch mit 257 Punkten gewertet
-• Die Matschprämie von 100 Punkten geht an das Team, das alle Stiche gemacht hat
-
-Wertung Striche:
-• Ein Kontermatsch ist selten, darum zählt er 2 Striche
+In Punkten zählt er wie jeder Matsch: 157 plus 100 Prämie, also 257. In Strichen zählt er doppelt: 2 statt 1.
 
 **Häufige Fragen:**
-- **Wie funktioniert Kontermatsch beim Jassen?** Kontermatsch ist ein Matsch, bei dem das nicht trumpfmachende Team sämtliche Stiche erzielt.
-- **Was ist ein Kontermatsch?** Ein Kontermatsch ist ein Matsch, bei dem das nicht trumpfmachende Team alle Stiche erzielt.
-- **Wie viele Striche gibt ein Kontermatsch?** Ein Kontermatsch gibt 2 Striche.
-- **Wie viele Punkte gibt ein Kontermatsch?** Ein Kontermatsch wird wie ein Matsch mit 257 Punkten gewertet.
-- **Warum gibt Kontermatsch mehr Striche als Matsch?** Weil er selten ist: Das Team, das den Trumpf nicht bestimmt hat, macht alle Stiche.
+- **Was ist ein Kontermatsch?** Das Team, das den Trumpf nicht bestimmt hat, macht alle neun Stiche.
+- **Wie viel zählt ein Kontermatsch?** 257 Punkte wie ein Matsch, in Strichen 2 statt 1.
 
 *Keywords: kontermatsch, matsch, stiche, trumpf, wertung*
 
@@ -858,17 +785,12 @@ Wertung Striche:
 
 **Kategorie:** Regeln > Sonderregeln
 
-Definition:
-Wer einen Stich macht, kehrt ihn sofort zu sich. Bleibt er offen liegen, bis der nächste Stich fertig ist, gehören die Karten der Gegenpartei.
+Wer einen Stich macht, nimmt ihn zu sich und kehrt ihn sofort. Liegt er noch offen da, wenn der nächste Stich fertig ist, gehören die Karten den Gegnern.
 
-Regeln:
-• Stiche müssen umgehend gekehrt werden
-• Werden Stiche solange offen liegengelassen, bis der nachfolgende Stich beendet ist, gehen die liegengelassenen Karten an den Gegner
+Das klingt streng. Aber ein offener Stich ist ein Spickzettel für den ganzen Tisch.
 
 **Häufige Fragen:**
-- **Was sind liegengelassene Stiche?** Liegengelassene Stiche sind Stiche, die nicht sofort nach dem Gewinnen an sich genommen werden.
-- **Müssen Stiche sofort gekehrt werden?** Ja, Stiche müssen umgehend gekehrt werden.
-- **Was passiert, wenn Stiche zu lange offen liegen bleiben?** Werden Stiche solange offen liegengelassen, bis der nachfolgende Stich beendet ist, gehen die liegengelassenen Karten an den Gegner.
+- **Was passiert, wenn man einen Stich liegen lässt?** Ist der nächste Stich fertig und der alte liegt noch offen, gehen dessen Karten an die Gegner.
 
 *Keywords: stiche, kehren, liegenlassen, verlust, spielfehler*
 
@@ -878,20 +800,13 @@ Regeln:
 
 **Kategorie:** Regeln > Kartenverteilung
 
-Grundregel:
-Vor jeder Runde müssen die Karten gründlich gemischt werden.
+Vor jedem Spiel mischt der Geber die Karten gründlich. Jeder am Tisch darf verlangen, dass er nochmals mischt, auch sein Partner.
 
-Regeln zum Mischen:
-• Der Kartengeber mischt
-• Jeder am Tisch, auch der Partner, darf vom Kartengeber verlangen, dass er besser mischelt
-• Nach dem Abheben gilt das Mischen als akzeptiert
+Reklamieren muss man vor dem Abheben. Danach gilt das Mischen als angenommen, so schlecht das eigene Blatt auch sein mag.
 
 **Häufige Fragen:**
-- **Wie werden die Karten gemischt?** Vor jeder Runde müssen die Karten gründlich gemischt werden.
-- **Wer ist für das Mischen verantwortlich?** Der Kartengeber mischt.
-- **Muss vor jeder Runde gemischt werden?** Ja, vor jeder Runde müssen die Karten gründlich gemischt werden.
-- **Können Mitspieler ein besseres Mischen verlangen?** Ja. Jeder am Tisch, auch der Partner, darf vom Kartengeber verlangen, dass er besser mischelt.
-- **Wann gilt das Mischen als akzeptiert?** Nach dem Abheben gilt das Mischen als akzeptiert.
+- **Wer mischt beim Jassen?** Der Geber, vor jedem Spiel.
+- **Darf man verlangen, dass nochmals gemischt wird?** Ja, jeder am Tisch darf das, auch der Partner des Gebers. Nach dem Abheben ist es zu spät.
 
 *Keywords: mischen, karten, spielgeber, kartengeber, abheben*
 
@@ -901,23 +816,16 @@ Regeln zum Mischen:
 
 **Kategorie:** Regeln > Sonderregeln
 
-Grundregel:
-Bereits gekehrte Stiche dürfen während des laufenden Spiels nicht mehr angeschaut werden.
+Gekehrt ist gekehrt. Wer während des Spiels in einen gekehrten Stich schaut, verliert die Punkte dieser Karten an die Gegner. Ein Matsch entsteht daraus nicht.
 
-Was es kostet:
-• Die Punkte der gekehrten Karten gehen an den Gegner. Ein Matsch entsteht dadurch aber nicht.
+Zwei Ausnahmen gibt es:
 
-Ausnahme:
-• Beim Differenzler darf jeder seine eigenen Stiche anschauen
-
-Tischregel:
-• Eine verbreitete Tischregel ist, dass der erste Stich jederzeit eingesehen werden darf
+- **Differenzler:** Dort darf jeder seine eigenen Stiche anschauen. Er muss wissen, wie viele Punkte ihm zur Ansage noch fehlen.
+- **Der erste Stich:** An vielen Tischen darf man ihn jederzeit ansehen. Das ist eine Tischregel und wird vor dem Spiel abgemacht.
 
 **Häufige Fragen:**
-- **Darf man gekehrte Stiche während dem Spiel anschauen?** Nein, bereits gekehrte Stiche dürfen während des laufenden Spiels nicht mehr angeschaut werden.
-- **Was passiert, wenn man gekehrte Stiche anschaut?** Die Punkte der gekehrten Karten gehen an den Gegner. Das hat aber keine Matsch-Konsequenz.
-- **Gibt es Ausnahmen beim Nachschauen gekehrter Stiche?** Beim Differenzler darf jeder seine eigenen Stiche anschauen.
-- **Gibt es eine Tischregel zum Nachschauen von Stichen?** Eine verbreitete Tischregel ist, dass der erste Stich jederzeit eingesehen werden darf.
+- **Darf man gekehrte Stiche anschauen?** Nein. Wer es tut, verliert die Punkte dieser Karten an die Gegner. Beim Differenzler darf man die eigenen Stiche anschauen.
+- **Darf man den ersten Stich nochmals ansehen?** An vielen Tischen ja. Das ist eine Tischregel, die man vor dem Spiel abmacht.
 
 *Keywords: stiche, nachschauen, einsehen, gekehrt, differenzler*
 
@@ -927,18 +835,12 @@ Tischregel:
 
 **Kategorie:** Regeln > Punktezählung
 
-Regel:
-Ist ein Spiel fertig und die Karten sind schon zusammengelegt, ohne dass jemand gezählt hat, gilt Folgendes.
+Hat niemand gezählt und die Karten sind schon zusammengelegt, schätzt jedes Team seine Punkte. Dann einigt man sich auf eine Zahl. Wiederholt wird das Spiel nicht, so schön es auch war.
 
-Vorgehensweise:
-• Eine Wiederholung des Spiels erfolgt nicht
-• Jedes Team schätzt seine Punkte
-• Die beiden Teams einigen sich auf eine Zahl
+Beim Schätzen hilft eine Rechnung: Beide Zahlen zusammen ergeben 157. Wer 110 für sich beansprucht, lässt den anderen 47.
 
 **Häufige Fragen:**
-- **Was passiert, wenn Punkte nicht gezählt wurden?** Wenn nach Beendigung eines Spiels die Punkte nicht gezählt wurden und die Karten bereits beiseitegelegt sind, muss eine ungefähre Punktezahl pro Team ermittelt werden und die Teams müssen sich einigen.
-- **Wird das Spiel wiederholt, wenn Punkte vergessen wurden?** Nein, eine Wiederholung des Spiels erfolgt nicht. Die Teams müssen sich auf eine ungefähre Punktezahl einigen.
-- **Wie wird vorgegangen, wenn Punkte nicht gezählt wurden?** Es muss eine ungefähre Punktezahl pro Team ermittelt werden und die Teams müssen sich verständigen und eine Einigung finden.
+- **Was gilt, wenn niemand die Punkte gezählt hat?** Das Spiel wird nicht wiederholt. Beide Teams schätzen ihre Punkte und einigen sich. Zusammen müssen es 157 sein.
 
 *Keywords: punkte, zählen, vergessen, spiel, karten*
 
@@ -948,26 +850,28 @@ Vorgehensweise:
 
 **Kategorie:** Regeln > Punktezählung
 
-Ein Spiel zählt 157 Punkte: 152 Kartenpunkte und 5 Punkte für den letzten Stich. Was die einzelnen Karten zählen, hängt von der Ansage ab.
+Die wichtigste Zahl beim Jassen ist 157. So viele Punkte gibt es in jedem Spiel: 152 in den Karten und 5 für den letzten Stich. Wer seine eigenen gezählt hat, kennt darum auch die der Gegner. Er muss nur noch abziehen können.
 
-## Was zu den Kartenpunkten dazukommt
+Was jede Karte zählt, steht bei den Kartenwerten.
 
-- **Letzter Stich:** Der letzte Stich eines Spiels zählt zusätzlich 5 Punkte. Sie stecken schon in den 157 Punkten. Ausnahmen sind Cinq Cents und Doppelkart-Spiele.
-- **Wys:** Kartenfolgen ab drei Karten und vier Gleiche zählen zusätzlich.
-- **Stöck:** König und Ober der Trumpffarbe zählen 20 Punkte.
-- **Matsch:** Wer alle neun Stiche macht, schreibt 100 Punkte Matschprämie dazu.
+## Was dazukommen kann
 
-## Stechregeln
+| Wofür | Punkte |
+|---|---|
+| Wys: drei oder mehr Karten einer Farbe in Folge oder vier gleiche | ab 20 |
+| Stöck: König und Ober der Trumpffarbe in einer Hand | 20 |
+| Matsch: alle neun Stiche | 100 |
 
-- Bei Trumpf sticht jede Trumpfkarte jede Karte einer anderen Farbe.
-- Bei Obenabe und Undenufe gewinnt die stärkste Karte der ausgespielten Farbe den Stich: bei Obenabe die höchste, bei Undenufe die tiefste.
+Diese Punkte kommen zu den 157 dazu. Die 5 für den letzten Stich sind dagegen schon drin. Anders rechnen Cinq Cents und Jassarten mit doppeltem Kartenspiel.
+
+## Wem der Stich gehört
+
+Liegt Trumpf im Stich, gewinnt der höchste Trumpf. Sonst gewinnt die stärkste Karte der ausgespielten Farbe: beim Obenabe die höchste, beim Undenufe die tiefste. Ein Ass einer anderen Farbe sticht dann nicht.
 
 **Häufige Fragen:**
-- **Wie zählt man die Punkte beim Jassen?** Ein Spiel zählt 157 Punkte: 152 Kartenpunkte und 5 für den letzten Stich. Dazu kommen Wys, Stöck und bei einem Matsch 100 Punkte Matschprämie.
-- **Wie viele Punkte zählt der letzte Stich?** Der letzte Stich zählt zusätzlich 5 Punkte (ausser bei Cinq Cents und Doppelkart).
-- **Wie viele Punkte hat ein komplettes Jass-Spiel?** Ein komplettes Spiel zählt insgesamt 157 Punkte.
-- **Können beim Obenabe Karten über alle Farben stechen?** Nein. Bei Obenabe und Undenufe gewinnt den Stich nur, wer dieselbe Farbe legt. Nur im Trumpf sticht eine Karte über die Farben hinweg.
-- **Zählen die 5 Punkte für den letzten Stich zu den 157 Punkten?** Ja. Sie gehören zu den Kartenpunkten dazu und stecken in den 157 Punkten eines Spiels.
+- **Wie viele Punkte hat ein Jass?** Jedes Spiel hat 157 Punkte: 152 aus den Karten und 5 für den letzten Stich.
+- **Was zählt der letzte Stich?** Er zählt 5 Punkte. Sie sind in den 157 schon drin.
+- **Was kommt zu den 157 Punkten dazu?** Wys, Stöck mit 20 Punkten und bei einem Matsch 100 Punkte.
 
 *Keywords: punkte, letzter stich, stechen, gesamtpunkte, trumpf*
 
@@ -977,30 +881,25 @@ Ein Spiel zählt 157 Punkte: 152 Kartenpunkte und 5 Punkte für den letzten Stic
 
 **Kategorie:** Regeln > Punktezählung
 
-Definition:
-Schreiben bezeichnet das Notieren der erzielten Kartenpunkte nach einem beendeten Spiel.
+Die Kreide hat beim Jassen mehr Macht als der Puur. Was auf der Tafel steht, gilt, bis jemand rechtzeitig reklamiert.
 
-Grundregeln:
-• Direkt nach einem beendeten Spiel werden die Punkte übersichtlich notiert
-• Der Schreiber darf diese Punkte notieren, bis er an der Reihe ist, eine Karte zum ersten Stich des neuen Spiels zu geben
+## Wann man schreibt
 
-Tafelregeln:
-• Auf der rechten Tafelseite darf jeweils nur eine gültige (arabische) Zahl geschrieben sein
-• Alle Spieler können eine übersichtliche Darstellung der Striche und/oder Zahlen verlangen
+Geschrieben wird gleich nach dem Spiel. Zeit hat der Schreiber, bis er im neuen Spiel seine erste Karte legen muss. Danach ist es zu spät.
 
-Sonderregeln und Korrekturen:
-• Bei Jassarten mit nur einem Schreiber (z.B. Coiffeur-Schieber, Pandur, Handjass) gelten spezielle Korrekturregeln
-• Bei Unstimmigkeiten können alle Spieler während dem gesamten Ablauf des folgenden Spiels Korrekturen verlangen
+## Wann man reklamiert
 
-Moderne Zählapps:
-• Auf jassguru.ch schreibt die App jede Runde mit
-• Jeder am Tisch sieht den Stand und kann jede Runde einzeln nachschauen
+Schreibt nur einer, etwa beim Coiffeur, beim Pandur oder beim Handjass, darf jeder während des ganzen nächsten Spiels eine Korrektur verlangen.
+
+## Wie die Tafel aussieht
+
+Alle müssen sie lesen können. Jeder darf das verlangen. Wohin die Striche kommen, steht unter Schreibweise. Was auf die rechte Seite gehört, steht unter Rechte Tafelseite.
+
+Auf jassguru.ch schreibt man mit dem Handy statt mit der Kreide. Jeder am Tisch sieht den Stand.
 
 **Häufige Fragen:**
-- **Was bedeutet Schreiben beim Jassen?** Schreiben bezeichnet das Notieren der erzielten Kartenpunkte nach einem beendeten Spiel.
-- **Bis wann darf der Schreiber die Punkte notieren?** Der Schreiber darf die Punkte notieren, bis er an der Reihe ist, eine Karte zum ersten Stich des neuen Spiels zu geben.
-- **Wie viele Zahlen dürfen auf der rechten Tafelseite stehen?** Auf der rechten Tafelseite darf jeweils nur eine gültige (arabische) Zahl geschrieben sein.
-- **Können Korrekturen verlangt werden?** Ja, bei Unstimmigkeiten können alle Spieler während dem gesamten Ablauf des folgenden Spiels Korrekturen verlangen.
+- **Bis wann darf man beim Jassen schreiben?** Bis man im neuen Spiel seine erste Karte legen muss.
+- **Wie lange darf man eine Korrektur verlangen?** Schreibt nur einer, während des ganzen nächsten Spiels.
 
 *Keywords: schreiben, punkte, tafel, korrekturen, schreiber*
 
@@ -1010,22 +909,25 @@ Moderne Zählapps:
 
 **Kategorie:** Regeln > Schreiben
 
-Grundregel:
-Das erzielte Resultat eines Spieles (Kartenpunkte) wird nach Beendigung sofort notiert. Schreiben ist erlaubt bis zum ersten Stich des neuen Spieles. Der Schreiber muss die Punkte jederzeit übersichtlich notieren.
+Auf der Jasstafel ist nicht jeder Strich gleich viel wert. Es kommt darauf an, wo er steht.
 
-Schreibweise auf der Tafelseite:
-• Striche für 100 Punkte: Oben von links nach rechts
-• Striche für 50 Punkte: Mitte der Tafelseite
-• Striche für 20 Punkte: Unten von links nach rechts
+| Wo auf der Tafel | Ein Strich zählt |
+|---|---|
+| Oben | 100 Punkte |
+| In der Mitte | 50 Punkte |
+| Unten | 20 Punkte |
 
-Vorteile von Apps:
-Eine Jass-App rechnet mit, zeigt beiden Teams den Stand und erspart das Nachzählen. So bleibt mehr Zeit zum Jassen.
+Oben und unten schreibt man von links nach rechts. Was sich mit Strichen nicht schreiben lässt, kommt als Zahl auf die rechte Seite.
+
+## Ein Beispiel
+
+Ein Team hat 97 Punkte gemacht. Das sind ein Strich in der Mitte für 50, zwei Striche unten für 40 und rechts die Zahl 7.
+
+Geschrieben wird gleich nach dem Spiel. Alle müssen es lesen können.
 
 **Häufige Fragen:**
-- **Wie schreibt man die Punkte auf die Jasstafel?** Das erzielte Resultat eines Spieles (Kartenpunkte) wird nach Beendigung sofort notiert. Schreiben ist erlaubt bis zum ersten Stich des neuen Spieles.
-- **Wann müssen die Punkte notiert werden?** Das erzielte Resultat wird nach Beendigung sofort notiert. Schreiben ist erlaubt bis zum ersten Stich des neuen Spieles.
-- **Wie werden Punkte auf der Tafel notiert?** Striche für 100 Punkte oben von links nach rechts, für 50 Punkte in der Mitte, für 20 Punkte unten von links nach rechts.
-- **Was sind die Vorteile von Jass-Apps?** Apps sind schneller und präziser, rechnen automatisch für beide Teams, vermeiden Fehler und lassen mehr Zeit zum Jassen.
+- **Wie schreibt man die Punkte auf die Jasstafel?** Mit Strichen: oben 100 Punkte, in der Mitte 50, unten 20. Der Rest kommt als Zahl auf die rechte Seite.
+- **Wie schreibt man 97 Punkte?** Ein Strich in der Mitte, zwei unten und rechts die Zahl 7.
 
 *Keywords: notation, schreiben, punkte, tafel, striche*
 
@@ -1035,54 +937,41 @@ Eine Jass-App rechnet mit, zeigt beiden Teams den Stand und erspart das Nachzäh
 
 **Kategorie:** Regeln > Kartenverteilung
 
-Definition:
-• Das Spiel geben umfasst die ganze Kartenverteilung: vom Bestimmen des ersten Kartengebers bis zu dem Moment, in dem alle Mitspieler ihre Karten haben
+Zum Geben muss sich niemand freiwillig melden. Nach jedem Spiel ist der Nächste rechts an der Reihe.
 
-Bestimmung des ersten Kartengebers:
-• Die Methode zur Ermittlung des ersten Kartengebers variiert je nach Jassart
-• Detaillierte Erläuterungen finden sich in den Beschreibungen der jeweiligen Jassarten (siehe Kapitel «Jassarten»)
+## Der Ablauf
 
-Ablauf des Verteilens:
-• Nach sorgfältigem Mischen und Abheben erfolgt die Kartenverteilung
-• Die Karten werden vom Stapel von oben entnommen
-• Der Spieler links vom Kartengeber hebt ab
-• Die Verteilung erfolgt im Gegenuhrzeigersinn, was der Spielrichtung entspricht. Der Kartengeber beginnt beim Spieler rechts von sich, bei Vorhand
-• Das ist eine Schweizer Eigenheit. In der übrigen Welt wird meist im Uhrzeigersinn gespielt. Am Tisch heisst die Richtung «immer der Ohrfeige nach»
-• Während der Verteilung müssen die Kartenbilder verdeckt bleiben (siehe Abschnitt «Spielverrat»)
+1. Der Geber mischt.
+2. Der Spieler links von ihm hebt ab.
+3. Der Geber gibt von oben, gegen den Uhrzeigersinn, zuerst dem Spieler rechts von sich. Das ist Vorhand.
+4. Die Karten bleiben dabei verdeckt.
 
-Verteilmethoden nach Kartenanzahl:
-• 12 Karten je Spieler: Entweder 4 × 3 Karten oder 3 × 4 Karten
-• 10 Karten je Spieler: 2 × 5 Karten
-• 9 Karten je Spieler: 3 × 3 Karten
-• 8 Karten je Spieler: 2 × 4 Karten
-• 7 Karten je Spieler: 1 × 4 Karten und 1 × 3 Karten
+## Wie viele aufs Mal
 
-Wechsel des Kartengebers:
-• Nach Beendigung eines Spiels wechselt das Geben zum nächsten Spieler
-• Die Reihenfolge der Kartengeber orientiert sich an der Spielrichtung im Gegenuhrzeigersinn
-• Nach Abschluss einer Partie bestimmen die Verlierer den nächsten Kartengeber
+| Karten je Spieler | Gegeben werden |
+|---|---|
+| 12 | dreimal 4 oder viermal 3 |
+| 10 | zweimal 5 |
+| 9 | dreimal 3 |
+| 8 | zweimal 4 |
+| 7 | einmal 4, einmal 3 |
 
-Einspruchsmöglichkeit:
-• Wird nicht in der vorgegebenen Reihenfolge verteilt, kann jeder Spieler Einspruch erheben
-• Dies ist möglich bis zum Ausspiel der eigenen Karte
-• Nach Einspruch verteilt der Spieler, der an der Reihe gewesen wäre, die Karten neu
-• Nach dem Kehren des ersten Stichs ist kein Einspruch mehr möglich
+## Wer beginnt
 
-Kontrolle bei Stock-Spielen:
-• Bei Jassarten, bei denen die restlichen Karten den Stock bilden, kontrolliert der Kartengeber die Kartenanzahl
-• Es muss überprüft werden, ob sämtliche 36 Karten (oder die entsprechende Anzahl je nach Jassart) vorhanden sind
-• Wird mit zu vielen oder zu wenigen Karten gespielt, bleiben jene Spiele gültig, bei denen der erste Stich bereits gekehrt worden ist
+Wer das allererste Spiel gibt, regelt jede Jassart selbst. Nach einer fertigen Partie bestimmen die Verlierer, wer als Nächster gibt. Ein kleiner Trost.
+
+## Wenn der Falsche gibt
+
+Wird in der falschen Reihenfolge gegeben, darf jeder Einspruch erheben, bis er seine erste Karte spielt. Dann gibt neu, wer an der Reihe gewesen wäre. Ist der erste Stich gekehrt, bleibt es, wie es ist.
+
+## Wenn Karten übrig bleiben
+
+Bilden die restlichen Karten einen Stock, zählt der Geber nach, ob alle da sind. Merkt man erst später, dass eine Karte fehlt oder zu viel ist, bleiben die Spiele gültig, in denen der erste Stich schon gekehrt war. Mehr dazu steht unter Fehlende Karte.
 
 **Häufige Fragen:**
-- **Was bedeutet Spiel geben beim Jassen?** Spiel geben umfasst die ganze Kartenverteilung: vom Bestimmen des ersten Kartengebers bis zu dem Moment, in dem alle Mitspieler ihre Karten haben.
-- **In welche Richtung werden die Karten verteilt?** Die Karten werden im Gegenuhrzeigersinn verteilt, was der Spielrichtung entspricht.
-- **Wie werden 12 Karten je Spieler verteilt?** Bei 12 Karten je Spieler gibt es zwei Möglichkeiten: Entweder 4 × 3 Karten oder 3 × 4 Karten.
-- **Wer gibt nach einem beendeten Spiel?** Nach Beendigung eines Spiels wechselt das Geben zum nächsten Spieler in der Spielrichtung (Gegenuhrzeigersinn).
-- **Wer bestimmt den nächsten Kartengeber nach einer Partie?** Nach Abschluss einer Partie bestimmen die Verlierer den nächsten Kartengeber.
-- **Bis wann kann Einspruch gegen die Verteilung erhoben werden?** Einspruch kann bis zum Ausspiel der eigenen Karte erhoben werden. Nach dem Kehren des ersten Stichs ist kein Einspruch mehr möglich.
-- **Was passiert bei falscher Kartenanzahl bei Stock-Spielen?** Wird mit zu vielen oder zu wenigen Karten gespielt, bleiben jene Spiele gültig, bei denen der erste Stich bereits gekehrt worden ist.
-- **Wie viele Karten erhält jeder Spieler beim Jassen?** Zu viert erhält jeder Spieler 9 Karten, gegeben dreimal drei.
-- **Wer hebt beim Jassen ab?** Der Spieler links vom Kartengeber.
+- **Wer gibt beim Jassen?** Nach jedem Spiel der nächste Spieler nach rechts. Nach einer fertigen Partie bestimmen die Verlierer, wer gibt.
+- **Wie viele Karten gibt man aufs Mal?** Bei 9 Karten je Spieler dreimal 3, bei 12 dreimal 4 oder viermal 3.
+- **Was gilt, wenn der Falsche gegeben hat?** Jeder darf Einspruch erheben, bis er seine erste Karte spielt. Ist der erste Stich gekehrt, bleibt es dabei.
 
 *Keywords: spiel geben, kartenverteilung, spielgeber, kartengeber, mischen*
 
@@ -1092,26 +981,18 @@ Kontrolle bei Stock-Spielen:
 
 **Kategorie:** Regeln > Kartenverteilung
 
-Definition:
-• Ein Spiel gilt als vergeben, wenn bei der Kartenverteilung bestimmte Fehler auftreten
-• In diesem Fall muss das Spiel neu verteilt werden
+Ein Spiel ist vergeben, wenn beim Geben etwas schiefging. Dann wird neu gegeben. Ob auch dem Geber vergeben wird, entscheidet der Tisch.
 
-Gründe für ein vergebenes Spiel:
-• Ungleiche Kartenanzahl: Nicht jeder Spieler erhält die gleiche Anzahl Karten
-• Sichtbares Kartenbild: Während des Verteilens wird ein Kartenbild sichtbar (siehe Abschnitt «Spielverrat»)
-• Fehlende Karte: Am Ende des Verteilens fehlt eine Karte
+Drei Fehler zählen:
 
-Neuverteilung:
-• Wer neu verteilt, ist je nach Jassart verschieden, das steht bei der jeweiligen Jassart (siehe Kapitel «Jassarten»)
+- Die Spieler haben ungleich viele Karten bekommen.
+- Beim Geben war das Bild einer Karte zu sehen.
+- Nach dem Geben fehlt eine Karte.
 
-Karte fällt herunter:
-• Fällt beim Verteilen eine Karte herunter, gilt die Regel Karte fällt runter
+Wer neu gibt, derselbe oder der Nächste, steht bei der jeweiligen Jassart. Fehlt eine Karte ganz, wird zuerst das Kartenspiel ersetzt und derselbe Geber gibt nochmals.
 
 **Häufige Fragen:**
-- **Wann gilt ein Spiel als vergeben?** Ein Spiel gilt als vergeben, wenn nicht jeder Spieler gleich viele Karten erhält, ein Kartenbild beim Verteilen sichtbar ist oder am Schluss des Verteilens eine Karte fehlt.
-- **Was passiert, wenn ein Spiel vergeben ist?** Wenn ein Spiel vergeben ist, muss es neu verteilt werden. Ob der gleiche oder der nächste Spieler neu verteilt, ist je nach Jassart unterschiedlich geregelt.
-- **Was sind die Gründe für ein vergebenes Spiel?** Die Gründe sind: Ungleiche Kartenanzahl pro Spieler, ein sichtbares Kartenbild beim Verteilen oder eine fehlende Karte am Ende des Verteilens.
-- **Wer verteilt neu, wenn ein Spiel vergeben ist?** Ob der gleiche Spieler oder der nächste Spieler neu verteilt, ist je nach Jassart unterschiedlich geregelt. Die genauen Bestimmungen finden sich in den Beschreibungen der jeweiligen Jassarten.
+- **Wann muss beim Jassen neu gegeben werden?** Wenn jemand zu viele oder zu wenige Karten hat, wenn beim Geben ein Bild zu sehen war oder wenn eine Karte fehlt.
 
 *Keywords: spiel vergeben, vergeben, kartenverteilung, fehler, ungleiche kartenanzahl*
 
@@ -1121,25 +1002,20 @@ Karte fällt herunter:
 
 **Kategorie:** Regeln > Spielende
 
-Regel:
-Ein Jass endet in drei Fällen:
-• Ein Team hat die Zielpunktzahl erreicht und bedankt sich
-• Beide Teams werfen zusammen (Einigung auf Neustart)
-• Das Spiel wird annulliert (z.B. wegen schwerer Regelverstösse)
+Eine Partie kann mitten in einem Spiel zu Ende sein: sobald ein Team das Ziel erreicht hat und sich bedankt. Sonst spielt man alle neun Stiche. Dann wird gezählt, geschrieben und neu gegeben.
 
-Nach Spielende:
-• Die Punkte werden gezählt und notiert
-• Ist die Zielpunktzahl erreicht, ist die Partie vorbei
-• Ansonsten beginnt eine neue Runde
+## Wenn ein Spiel früher endet
 
-Plätze tauschen:
-• Die Plätze bleiben, bis die Partie fertig ist. Getauscht wird zwischen zwei Partien.
+- Zusammenwerfen: Beide Teams sind sich einig, dass man dieses Spiel vergisst. Es wird neu gegeben.
+- Annullieren: Nach einem schweren Regelverstoss wird das Spiel gestrichen.
+
+## Plätze tauschen
+
+Getauscht wird zwischen zwei Partien. Wer vorher aufsteht, um dem schlechten Platz zu entkommen, muss sich wieder hinsetzen.
 
 **Häufige Fragen:**
-- **Wann endet ein Jass?** Ein Jass endet, wenn ein Team die Zielpunktzahl erreicht und sich bedankt, wenn beide Teams zusammenwerfen oder wenn das Spiel annulliert wird.
-- **Was passiert nach dem Spielende?** Nach dem Spielende werden die Punkte gezählt und notiert. Bei Erreichen der Gesamtpunktzahl ist die Partie vorbei, ansonsten beginnt eine neue Runde.
-- **Können beide Teams ein Spiel beenden?** Ja, beide Teams können sich darauf einigen, zusammenzuwerfen und das Spiel neu zu beginnen.
-- **Wann darf man die Plätze tauschen?** Zwischen zwei Partien. Während einer Partie bleiben die Plätze, wie sie sind.
+- **Wann ist eine Partie beim Jassen zu Ende?** Wenn ein Team das Ziel erreicht hat und sich bedankt.
+- **Wann darf man beim Jassen die Plätze tauschen?** Zwischen zwei Partien.
 
 *Keywords: ende, punkte, match, schneider, zählen*
 
@@ -1241,21 +1117,21 @@ Diese Reihenfolge gilt allein im ersten Stich. Sobald zum zweiten Stich ausgespi
 
 **Kategorie:** Regeln > Spielablauf
 
-Definition:
-Untertrumpfen bedeutet, einen tieferen Trumpf zu spielen als den höheren, der schon liegt.
+Eine Farbe ist ausgespielt, jemand hat schon getrumpft und man legt selbst einen tieferen Trumpf dazu. Das heisst Untertrumpfen. Beim Schieber darf das nur, wer nichts als Trumpf in der Hand hat.
 
-Regel:
-Bei Jassarten, bei denen möglichst viele Punkte zu machen sind, darf untertrumpfen, wer nur noch Trumpfkarten hat.
-Beispiele: Schieber, Kreuzjass, Handjass, Zuger, Bieter.
+| Jassart | Wann man untertrumpfen darf |
+|---|---|
+| Schieber, Kreuzjass, Handjass, Zuger, Bieter | Wenn man nur noch Trumpf in der Hand hat |
+| Differenzler, Misère, Hindersi, Molotow, Mittlere | Auch dann, wenn man die ausgespielte Farbe nicht hat |
 
-Regel bei Hindersi-Spielen:
-Bei den Hindersi-Spielen, bei denen möglichst wenige Punkte zu machen sind, darf auch untertrumpfen, wer die ausgespielte Farbe nicht bedienen kann.
-Beispiele: Differenzler, Misère, Hindersi-Jass, Molotow, Mittlere.
+In der zweiten Gruppe will man möglichst wenig Punkte oder genau die angesagten. Dort gehört das Loswerden zum Spiel.
+
+Ist Trumpf ausgespielt, gibt es kein Untertrumpfen. Dann muss man Trumpf angeben, ob hoch oder tief. Einzig der Puur darf in der Hand bleiben.
 
 **Häufige Fragen:**
-- **Was bedeutet Untertrumpfen beim Jassen?** Untertrumpfen heisst, einen niedrigeren Trumpf zu spielen als ein bereits gespielter höherer Trumpf.
-- **Wann darf man untertrumpfen?** Bei Vorwärts-Spielen (z.B. Schieber) nur, wenn man nur noch Trümpfe hat. Bei Hindersi-Spielen (z.B. Differenzler, Misère) auch dann, wenn man die ausgespielte Farbe nicht bedienen kann.
-- **Bei welchen Jassarten ist Untertrumpfen erlaubt?** Besonders bei den Hindersi-Spielen wie Differenzler, Misère, Hindersi-Jass, Molotow und Mittlere, bei denen möglichst wenige Punkte zu machen sind.
+- **Was bedeutet Untertrumpfen beim Jassen?** Jemand hat schon getrumpft und man legt selbst einen tieferen Trumpf dazu.
+- **Darf man beim Schieber untertrumpfen?** Nur wer nichts als Trumpf in der Hand hat.
+- **Darf man beim Differenzler untertrumpfen?** Ja, sobald man die ausgespielte Farbe nicht hat.
 
 *Keywords: untertrumpfen, trumpf, stechen, Hindersi, spielregeln*
 
@@ -1265,24 +1141,21 @@ Beispiele: Differenzler, Misère, Hindersi-Jass, Molotow, Mittlere.
 
 **Kategorie:** Regeln > Spielablauf
 
-Definition:
-Vorspielen heisst, eine Karte zu legen, bevor der Hintermann gelegt hat. Auf Mundart sagt man auch vorgeben. Die zu früh abgelegte Karte kann nicht mehr zurückgenommen werden.
+Wer seine Karte legt, bevor er an der Reihe ist, spielt vor. Die Karte bleibt liegen, zurücknehmen darf man sie nicht. Wer noch vor ihm an der Reihe ist, kennt sie jetzt schon. Das ist Strafe genug.
 
-Ausnahme bei Nichtfarben:
-• Falls der Spieler nicht gefarbt hat, gelten die Regeln des Nichtfarbens: Der Stich geht an den Gegner und die vorgespielte Karte wird mit der eigentlich zu spielenden Karte ausgetauscht
+Auf Mundart sagt man auch vorgeben.
 
-Konsequenzen:
-• Sowohl die vorgespielte als auch die nachträglich ausgetauschte Karte verlieren ihren Stechwert, behalten aber den Zählwert
-• Zum nächsten Stich spielt aus, wer rechts vom fehlbaren Spieler sitzt
+## Wenn es auch noch die falsche Farbe war
 
-Ausnahme letzter Stich:
-• Beim letzten Stich hat Vorspielen keine Folgen und ist daher erlaubt
+Dann gelten die Regeln fürs Nichtfarben: Der Stich geht an die Gegner, die Karte wird gegen die richtige getauscht. Beide Karten verlieren den Stechwert und behalten ihre Punkte. Den nächsten Stich spielt aus, wer rechts vom fehlbaren Spieler sitzt.
+
+## Beim letzten Stich
+
+Hier ist Vorspielen erlaubt. Jeder hat nur noch eine Karte, die Reihenfolge ändert nichts mehr.
 
 **Häufige Fragen:**
-- **Was bedeutet Vorspielen beim Jassen?** Vorspielen ist ein Regelverstoss, bei dem eine Karte zu früh abgelegt wird, bevor der links sitzende Spieler seine Karte gelegt hat.
-- **Kann man eine vorgespielte Karte zurücknehmen?** Nein, die zu früh abgelegte Karte kann nicht mehr zurückgenommen werden.
-- **Was passiert beim Vorspielen?** Beide Karten (die vorgespielte und die nachträglich ausgetauschte) verlieren ihren Stechwert, behalten aber den Zählwert. Zum nächsten Stich spielt aus, wer rechts vom fehlbaren Spieler sitzt.
-- **Ist Vorspielen beim letzten Stich erlaubt?** Ja, beim letzten Stich hat Vorspielen keine Folgen und ist daher erlaubt.
+- **Was bedeutet Vorspielen beim Jassen?** Eine Karte legen, bevor man an der Reihe ist. Sie bleibt liegen.
+- **Darf man beim letzten Stich vorspielen?** Ja. Jeder hat nur noch eine Karte, darum hat es keine Folgen.
 
 *Keywords: vorspielen, zu früh, stechwert, zählwert, nichtfarben*
 
@@ -1437,25 +1310,25 @@ Der Verband hat dazu kein Reglement und empfiehlt: Der Weis wird gestrichen. Ein
 
 **Kategorie:** Regeln > Punktezählung
 
-Definition:
-• Im Verlauf einer Partie oder bei entsprechenden Turnierformaten gewinnen die Teams bei bestimmten Ereignissen Striche
-• Gezählt wird nach Strichen statt nach Punkten: Es gewinnt, wer über die Partie oder das Turnier am meisten Striche sammelt
+Beim Schieber kann man eine Partie verlieren und trotzdem mit Strichen nach Hause gehen. Es gibt sie nämlich auch unterwegs.
 
-Zählweise:
-• Berg gibt 1 Strich
-• Sieg gibt 2 Striche
-• Matsch gibt 1 Strich
-• Schneider gibt 2 Striche
-• Kontermatsch gibt 2 Striche
+| Wofür | Striche |
+|---|---|
+| Sieg | 2 |
+| Berg | 1 |
+| Matsch | 1 |
+| Schneider | 2 |
+| Kontermatsch | 2 |
 
-Bemerkung:
-• Alte Jassregeln zählen für Schneider und Kontermatsch 1 Strich
-• Schneider und Kontermatsch sind selten. Darum geben sie nach dem JassWiki-Regelwerk je 2 Striche
+Am Schluss zählt man alle Striche zusammen. Ein Beispiel: Team A holt den Berg und gewinnt die Partie, das sind 3 Striche. Team B hat unterwegs zwei Matsche gemacht, das sind 2. Team A liegt einen Strich vorn.
+
+## Warum Schneider und Kontermatsch 2 geben
+
+Ältere Regeln geben für beide nur 1 Strich. Der Jassverband Schweiz gibt 2, weil beides selten gelingt. Wer es anders halten will, macht es vor dem ersten Spiel ab.
 
 **Häufige Fragen:**
-- **Wie funktioniert die Zählweise mit Strichen?** Im Verlauf einer Partie oder bei Turnierformaten gewinnen die Teams bei bestimmten Ereignissen Striche. Beim Strichformat gewinnt, wer am meisten Striche sammelt.
-- **Wie viele Striche gibt es für verschiedene Ereignisse?** Berg gibt 1 Strich, Sieg gibt 2 Striche, Matsch gibt 1 Strich, Schneider gibt 2 Striche, Kontermatsch gibt 2 Striche.
-- **Warum geben Schneider und Kontermatsch 2 Striche?** Schneider und Kontermatsch sind selten. Darum geben sie nach dem JassWiki-Regelwerk je 2 Striche, ältere Jassregeln zählen 1.
+- **Wofür gibt es beim Schieber Striche?** Für den Sieg 2, für den Berg 1, für einen Matsch 1, für Schneider und Kontermatsch je 2.
+- **Warum geben Schneider und Kontermatsch 2 Striche?** Weil beides selten gelingt. Ältere Regeln geben dafür nur 1 Strich.
 
 *Keywords: zählweise striche, striche, strichformat, punktformat, berg*
 
@@ -1465,24 +1338,13 @@ Bemerkung:
 
 **Kategorie:** Regeln > Spielende
 
-Definition:
-Zusammenwerfen bedeutet, dass sich beide Teams darauf einigen, das aktuelle Spiel abzubrechen und neu zu beginnen.
+Zusammenwerfen heisst: Beide Teams sind sich einig, dass man dieses Spiel besser vergisst. Vielleicht ging beim Geben etwas schief, vielleicht sind die Karten so ungünstig verteilt, dass niemand Freude daran hat. Es gibt keine Punkte, es wird neu gemischt und neu gegeben.
 
-Gründe für Zusammenwerfen:
-• Fehler beim Verteilen
-• Einigung, dass die Karten ungünstig verteilt sind
-• Einigkeit, dass es sich so nicht spielen lässt
-
-Voraussetzung und Ablauf:
-• Beide Teams müssen zustimmen
-• Keine Punkte werden vergeben
-• Es wird neu gemischt und ausgeteilt
+Nötig ist das Ja von beiden Teams. Wer allein die Karten hinwirft, hat das Spiel verloren.
 
 **Häufige Fragen:**
-- **Was bedeutet Zusammenwerfen?** Zusammenwerfen bedeutet, dass sich beide Teams darauf einigen, das aktuelle Spiel abzubrechen und neu zu beginnen.
-- **Wann kann man zusammenwerfen?** Man kann zusammenwerfen bei Fehlern beim Verteilen, wenn die Karten ungünstig verteilt sind oder wenn sich alle einig sind, dass es sich so nicht spielen lässt.
-- **Müssen beide Teams zustimmen?** Ja, beide Teams müssen dem Zusammenwerfen zustimmen.
-- **Zählen die Punkte beim Zusammenwerfen?** Nein, beim Zusammenwerfen werden keine Punkte vergeben, es wird neu gemischt und ausgeteilt.
+- **Was bedeutet Zusammenwerfen beim Jassen?** Beide Teams einigen sich, das Spiel abzubrechen. Es gibt keine Punkte und es wird neu gegeben.
+- **Kann ein Team allein zusammenwerfen?** Nein, beide müssen einverstanden sein. Wer allein die Karten hinwirft, hat das Spiel verloren.
 
 *Keywords: zusammenwerfen, karten zeigen, spielverlust, matsch, regelverstoss*
 
@@ -1492,18 +1354,12 @@ Voraussetzung und Ablauf:
 
 **Kategorie:** Regeln > Fehler & Verstösse
 
-Definition:
-Wer zwei Karten aufs Mal legt, sodass beide Kartenbilder zu sehen sind, macht einen Fehler.
+Manchmal kleben zwei Karten zusammen. Liegen beide mit dem Bild nach oben auf dem Tisch, suchen sich die Gegner aus, welche im Stich gilt. Die andere kommt zurück in die Hand.
 
-Konsequenzen:
-• Beide Karten verlieren ihren Stechwert (Zählwert bleibt erhalten)
-• Die Gegner sagen, welche der beiden Karten im Stich gilt
+Beide Karten verlieren den Stechwert, ihre Punkte behalten sie.
 
 **Häufige Fragen:**
-- **Was passiert, wenn jemand zwei Karten aufs Mal legt?** Legt jemand zwei Karten aufs Mal mit sichtbarem Bild, verlieren beide ihren Stechwert, der Zählwert bleibt. Die Gegner bestimmen, welche der beiden zum Stich zählt.
-- **Was passiert, wenn man zwei Karten gleichzeitig spielt?** Beide Karten verlieren ihren Stechwert (Zählwert bleibt) und die Gegner bestimmen, welche Karte dem Stich zugeordnet wird.
-- **Verlieren zwei gleichzeitig gespielte Karten ihren Wert?** Ja, beide Karten verlieren ihren Stechwert, behalten aber den Zählwert.
-- **Wer entscheidet, welche Karte gilt?** Die Gegner sagen, welche der beiden Karten im Stich gilt.
+- **Was passiert, wenn man zwei Karten gleichzeitig spielt?** Die Gegner sagen, welche im Stich gilt. Beide Karten verlieren den Stechwert, ihre Punkte zählen weiterhin.
 
 *Keywords: zwei karten, stechwert, zählwert, regelverstoss, stich*
 
@@ -1513,30 +1369,27 @@ Konsequenzen:
 
 **Kategorie:** Regeln > Kartenverteilung
 
-**Schweizer Besonderheit: gegen den Uhrzeigersinn**
+Anderswo gibt man Karten meist im Uhrzeigersinn. In der Schweiz gibt man gegen den Uhrzeigersinn und spielt auch so. Wer sich das nicht merken kann, dem hilft der Spruch: «Immer der Ohrfeige nach.» Das gilt für Rechtshänder.
 
-Eine typisch schweizerische Eigenheit beim Jassen ist die Verteilrichtung:
-• Während in der ganzen Welt Karten im Uhrzeigersinn ausgegeben werden, geben die Schweizer **gegen den Uhrzeigersinn** aus und spielen auch gegen den Uhrzeigersinn
-• «Immer der Ohrfeige nach», wie es so schön heisst, das gilt zumindest für die meisten Rechtshänder
+## So geht es beim Schieber
 
-**Standard-Verteilmethode (3×3):**
+1. Der Geber beginnt rechts von sich, bei Vorhand.
+2. Jeder bekommt drei Karten.
+3. Das macht der Geber dreimal. Am Schluss hat jeder neun Karten und alle 36 sind verteilt.
 
-Die häufigste Methode beim Schieber:
-• Der Kartengeber verteilt jedem Spieler dreimal 3 Karten
-• Gegen den Uhrzeigersinn, beginnend rechts vom Geber (Vorhand)
-• Total: 9 Karten pro Spieler
+## Wo es anders ist
 
-**Es gibt aber auch Ausnahmen. Zum Beispiel:**
-• Bei Varianten wie Tschau Sepp kommt nur ein Teil der 36 Karten auf die Hand
-• Beim Bieter zu dritt, wo im ersten Spiel zweimal 5 Karten je Spieler gegeben werden und sechs auf dem Tisch liegen
-• Beim Molotow, wo meistens mehr als vier Spieler teilnehmen
+| Jassart | Wie gegeben wird |
+|---|---|
+| Bieter zu dritt, erstes Spiel | zweimal fünf, sechs Karten bleiben auf dem Tisch |
+| Bieter zu dritt, ab dem zweiten Spiel | dreimal vier |
+| Schnüffler | dreimal vier, zwölf Karten bleiben im Stock |
 
-Die 3×3-Methode gegen den Uhrzeigersinn ist aber die klassische Schweizer Variante.
+Alles Weitere, vom Mischen bis zum Einspruch, steht unter Spiel geben.
 
 **Häufige Fragen:**
-- **Wie werden Karten beim Jassen verteilt?** Die klassische Schweizer Methode ist 3×3 gegen den Uhrzeigersinn, beginnend rechts vom Geber (Vorhand). Der Kartengeber verteilt jedem Spieler dreimal 3 Karten.
-- **Warum verteilt man beim Jassen gegen den Uhrzeigersinn?** Das ist eine typisch schweizerische Eigenheit. Während weltweit im Uhrzeigersinn gespielt wird, geben und spielen die Schweizer gegen den Uhrzeigersinn, «Immer der Ohrfeige nach».
-- **Gibt es Ausnahmen bei der Kartenverteilung?** Ja, bei Varianten wie Tschau Sepp, Bieter (2×5 Karten bei erster Runde) oder Molotow (mehr als 4 Spieler) wird anders verteilt.
+- **In welche Richtung gibt man beim Jassen?** Gegen den Uhrzeigersinn. Der Geber beginnt beim Spieler rechts von sich.
+- **Wie viele Karten gibt man beim Schieber aufs Mal?** Drei. Nach drei Runden hat jeder neun.
 
 *Keywords: verteilen, methoden, kartenanzahl, spielarten, verteilregeln*
 
@@ -1546,23 +1399,16 @@ Die 3×3-Methode gegen den Uhrzeigersinn ist aber die klassische Schweizer Varia
 
 **Kategorie:** Regeln > Schreiben
 
-Regel bei nur einem Schreiber:
-Schreibt nur einer, gilt eine besondere Regel.
+Schreibt beim Jassen nur einer, schauen ihm die anderen besser auf die Finger. Einen Fehler können sie während des ganzen nächsten Spiels korrigieren lassen.
 
-Korrekturmöglichkeiten:
-• Wer meint, es sei etwas falsch angeschrieben, sagt es
-• Korrekturwünsche sind möglich bei vermuteten Fehlern
-• Das geht das ganze nächste Spiel lang
+- **Wer:** Jeder, der einen Fehler vermutet, darf eine Korrektur verlangen.
+- **Wie lange:** Während des ganzen nächsten Spiels. Danach bleibt stehen, was steht.
+- **Die Tafel:** Alle Punkte von Anfang an müssen darauf ablesbar sein. Auch das darf jeder jederzeit verlangen.
 
-Recht auf übersichtliche Darstellung:
-• Jeder darf jederzeit verlangen, dass die Tafel übersichtlich geführt wird
-• Alle Punkte von Anfang an müssen darauf ablesbar sein
+Schreiben beide Teams, gilt die Regel für die rechte Tafelseite.
 
 **Häufige Fragen:**
-- **Wie lange kann man einen Eintrag auf der Tafel korrigieren?** Alle Mitspieler können während des ganzen nächsten Spiels einen Korrekturwunsch äussern, wenn sie einen Fehler vermuten. Die Gegner dürfen jederzeit eine übersichtliche Darstellung aller bisherigen Einträge verlangen.
-- **Wann kann man Korrekturen verlangen?** Alle Teilnehmer können im Verlauf des nächsten Spiels Korrekturwünsche äussern, wenn nur eine Person die Resultate einträgt.
-- **Wie lange gilt die Korrekturmöglichkeit?** Die Möglichkeit besteht während der kompletten Dauer der folgenden Runde.
-- **Kann man eine übersichtliche Darstellung verlangen?** Ja, Gegenspieler können jederzeit eine klar strukturierte Darstellung aller bisherigen Notierungen verlangen.
+- **Wie lange kann man beim Jassen einen Schreibfehler korrigieren?** Schreibt nur einer, während des ganzen nächsten Spiels.
 
 *Keywords: korrektur, unstimmigkeit, änderung, recht, übersichtlich*
 
@@ -1572,26 +1418,15 @@ Recht auf übersichtliche Darstellung:
 
 **Kategorie:** Regeln > Schreiben
 
-Grundregel:
-Die rechte Seite der Jass-Tafel ist ausschliesslich für eine einzige Zahl reserviert. Die Zahl kann positiv oder negativ sein (z.B. 8 oder -12).
+Rechts auf der Jasstafel hat genau eine Zahl Platz. Ändert sie sich, wird die alte weggewischt. Stünden zwei da, gäbe es auch zwei Meinungen.
 
-Nach Eintragung durch beide Schreiber:
-• Änderungen sind nur noch bei eindeutigen Beweisen möglich
-• So bleibt der Stand, wie ihn beide eingetragen haben
-• So steht am Schluss für beide dasselbe da
+Die Zahl ist der Rest, der sich mit Strichen nicht schreiben lässt. Sie darf positiv oder negativ sein, zum Beispiel 8 oder -12.
 
-Vorteile von Apps:
-• Rechen- und Schreibfehler sind ausgeschlossen (höchstens Tippfehler möglich)
-• Die App rechnet und schreibt
-• Resultate für jeden Umgang werden digital erfasst
-• Resultate können jederzeit überprüft werden
-• Bei Bedarf können Resultate korrigiert werden
+Haben beide Schreiber die Zahl eingetragen, gilt sie. Ändern darf man sie danach nur noch, wenn der Fehler eindeutig bewiesen ist.
 
 **Häufige Fragen:**
-- **Wie funktioniert Rechte Tafelseite beim Jassen?** Die rechte Seite der Jass-Tafel ist ausschliesslich für eine einzige Zahl reserviert. Die Zahl kann positiv oder negativ sein (z.B. 8 oder -12).
-- **Wofür ist die rechte Seite der Tafel?** Die rechte Seite der Jass-Tafel ist ausschliesslich für eine einzige Zahl (positiv oder negativ) reserviert.
-- **Kann man Zahlen nach Eintragung ändern?** Änderungen sind nach Eintragung durch beide Schreiber nur noch bei eindeutigen Beweisen möglich, um Manipulationen zu verhindern.
-- **Was sind die Vorteile von Apps beim Schreiben?** Apps schliessen Rechen- und Schreibfehler aus, erfassen Resultate digital und ermöglichen jederzeit Überprüfung und Korrektur.
+- **Was steht rechts auf der Jasstafel?** Eine einzige Zahl: der Rest, der sich mit Strichen nicht schreiben lässt. Sie darf auch negativ sein.
+- **Kann man die Zahl nachträglich ändern?** Haben beide Schreiber sie eingetragen, nur noch mit einem eindeutigen Beweis.
 
 *Keywords: zahlen, rechts, korrektur, beweise, notation*
 
@@ -1601,25 +1436,39 @@ Vorteile von Apps:
 
 **Kategorie:** Regeln > Fehler & Verstösse
 
-Übersicht:
-Beim Jassen können verschiedene Spielfehler auftreten, die unterschiedliche Konsequenzen haben.
+Auch guten Jassern fällt einmal eine Karte aus der Hand. Was dann gilt, klärt man am besten, bevor jemand laut wird.
 
-Häufige Spielfehler:
-• Zwei Karten gleichzeitig gespielt: Beide verlieren Stechwert, Gegner wählt eine Karte aus
-• Voreiliges Ausspielen: Karte kann nicht zurückgenommen werden
-• Falsche Farbe gespielt: Karte verliert Stechwert
-• Trumpf nicht bedient: Alle Trümpfe (ausser Puur ) verlieren Stechwert
+## Beim Spielen
 
-Schwerwiegende Verstösse:
-• Wer in bereits gekehrte Stiche schaut, verliert die Punkte an die Gegner
-• Kartenverrat durch Bemerkungen: Spiel kann annulliert werden
+| Was passiert ist | Was gilt |
+|---|---|
+| Falsche Farbe gespielt, vor dem Kehren bemerkt | Der Stich geht an die Gegner, die Karte wird getauscht, beide Karten verlieren den Stechwert |
+| Falsche Farbe gespielt, erst nach dem Kehren bemerkt | Dieser Stich und alle weiteren gehen an die Gegner |
+| Der Falsche spielt aus | Die Karte geht zurück in die Hand und verliert den Stechwert, der Richtige spielt aus, die Punkte des Stichs gehen an die Gegner |
+| Zu früh gespielt | Die Karte bleibt liegen |
+| Zwei Karten aufs Mal | Beide verlieren den Stechwert, die Gegner sagen, welche gilt |
+| Karte aus der Hand gefallen | Die Gegner entscheiden, wie es weitergeht |
+| Mitten im Spiel fehlt eine Karte | Die Gegner entscheiden: neu geben oder fertig spielen |
+
+## Bei den Stichen
+
+| Was passiert ist | Was gilt |
+|---|---|
+| In gekehrte Stiche geschaut | Die Punkte dieser Karten gehen an die Gegner |
+| Stich offen liegen gelassen | Sobald der nächste Stich fertig ist, gehört der alte den Gegnern |
+| Niemand hat gezählt | Beide Teams schätzen und einigen sich |
+
+## Beim Reden
+
+| Was passiert ist | Was gilt |
+|---|---|
+| Karten verraten | Die Gegner dürfen das Spiel annullieren lassen |
+
+Eine Karte, die den Stechwert verliert, kann keinen Stich mehr machen. Ihre Punkte zählen weiterhin. Und über allem steht die Tischregel: Was die Runde vor dem ersten Spiel abgemacht hat, gilt.
 
 **Häufige Fragen:**
-- **Welche Spielfehler gibt es beim Jassen?** Beim Jassen können verschiedene Spielfehler auftreten, die unterschiedliche Konsequenzen haben.
-- **Was passiert, wenn man zwei Karten gleichzeitig spielt?** Beide Karten verlieren ihren Stechwert und der Gegner wählt aus, welche Karte gezählt wird.
-- **Kann man eine voreilig ausgespielte Karte zurücknehmen?** Nein, eine voreilig ausgespielte Karte kann nicht zurückgenommen werden.
-- **Was passiert bei Kartenverrat?** Bei Kartenverrat durch Bemerkungen kann das Spiel annulliert werden.
-- **Welche Fehler kann man beim Jassen machen?** Häufige Fehler: nicht bedient, zwei Karten gleichzeitig gespielt, zu früh ausgespielt, falsche Farbe gespielt, in bereits gekehrte Stiche geschaut, Kartenverrat durch Bemerkungen. (Siehe Detailartikel für Konsequenzen.)
+- **Was passiert, wenn man beim Jassen die falsche Farbe spielt?** Der Stich geht an die Gegner. Die falsche Karte wird gegen die richtige getauscht und beide verlieren den Stechwert. Bemerkt man es erst nach dem Kehren, gehen dieser Stich und alle weiteren an die Gegner.
+- **Darf man eine gespielte Karte zurücknehmen?** Nein. Wer zu früh gespielt hat, lässt die Karte liegen. Zurück in die Hand muss sie, wenn der Falsche ausgespielt hat. Bei falscher Farbe wird sie getauscht.
 
 *Keywords: fehler, konsequenzen, regelverstoss, strafpunkte, kartenverrat*
 
@@ -1685,25 +1534,16 @@ Wer Höhe oder Farbe noch ändern will, tut das während des Bietens mit einem n
 
 **Kategorie:** Regeln > Fehler & Verstösse
 
-Definition:
-Fällt einem Spieler während des Spiels versehentlich eine Karte aus der Hand, sodass die anderen sie sehen, entscheidet die Gegenpartei, wie es weitergeht.
+Fällt während des Spiels eine Karte so aus der Hand, dass die anderen sie sehen, entscheiden die Gegner. Sie haben drei Möglichkeiten:
 
-Entscheidung durch Gegner:
-Die Gegner entscheiden, wie in dieser Situation verfahren wird:
+- **Weiterspielen:** Das Spiel geht normal weiter.
+- **Neu geben:** Das Spiel wird annulliert, derselbe Geber gibt neu.
+- **Den Stich verlangen:** Der laufende Stich geht an sie. Danach spielt aus, wer rechts vom Pechvogel sitzt, wie beim Nichtfarben.
 
-• Option 1 - Weiterspielen: Die Karte wird ignoriert und das Spiel wird normal fortgesetzt
-• Option 2 - Spiel annullieren: Das Spiel wird für ungültig erklärt und neu begonnen
-• Option 3 - Der Stich geht an die Gegenpartei: Die Karte verliert ihren Stechwert, und ausgespielt wird rechts vom fehlbaren Spieler, wie bei den Nichtfarben
-
-Konsequenz:
-• In jedem Fall verliert die heruntergefallene Karte ihren Stechwert
+In jedem Fall verliert die Karte, die aus der Hand gefallen ist, ihren Stechwert. War es der Puur, tut das besonders weh.
 
 **Häufige Fragen:**
-- **Was gilt, wenn einem eine Karte runterfällt?** Karte fällt runter ist ein versehentlicher Spielfehler, bei dem einem Spieler während eines laufenden Umgangs eine Karte aus der Hand fällt und für die Mitspieler sichtbar wird.
-- **Was passiert, wenn eine Karte runterfällt?** Die Gegner entscheiden, ob das Spiel normal fortgesetzt wird, annulliert wird oder der Stich an sie geht. In jedem Fall verliert die Karte ihren Stechwert.
-- **Wer entscheidet bei heruntergefallenen Karten?** Die Gegner des betroffenen Spielers entscheiden über das weitere Vorgehen.
-- **Verliert eine heruntergefallene Karte ihren Wert?** Ja, in jedem Fall verliert die heruntergefallene Karte ihren Stechwert.
-- **Was passiert, wenn eine Karte sichtbar herunterfällt?** Die Gegner entscheiden: weiterspielen, Spiel annullieren oder Stich an Gegner. In jedem Fall verliert die Karte ihren Stechwert.
+- **Was passiert, wenn beim Jassen eine Karte aus der Hand fällt?** Die Gegner entscheiden: weiterspielen, das Spiel annullieren oder den laufenden Stich verlangen. Die Karte verliert in jedem Fall den Stechwert.
 
 *Keywords: karte fällt runter, karte fallen, versehentlich, stechwert, spielfehler*
 
@@ -1742,15 +1582,20 @@ Der Kreuzweis gilt in jeder Spielart, die das Weisen zulässt. Manche Runden las
 
 **Kategorie:** Regeln > Kartenverteilung
 
-Sonderregeln bei der Kartenverteilung:
-• Abheben: Der Spieler links vom Kartengeber kann die Karten teilen
-• Vorspielen: Spezielle Regel für erstes Ausspiel
-• Schieber: Besondere Regeln beim Schieben des Trumpfs
-• Von Gegend zu Gegend wird unterschiedlich gegeben
+Beim Aucho zu viert gibt der Geber allen Karten, nur sich selbst nicht. Auch andere Jassarten haben fürs Geben ihre eigenen Regeln.
+
+| Jassart | Was beim Geben anders ist |
+|---|---|
+| Zwick-Jass | Wer abhebt, darf schlecken: bis zu fünf Karten von unten ansehen und die guten behalten |
+| Aucho zu viert | Der Geber gibt den drei anderen je neun Karten und sich selbst keine. Der Rest heisst Lukas |
+| Ramset | Jeder bekommt fünf Karten. Bis zu fünf Spielern liegt dazu ein Blinder auf dem Tisch |
+| Handjass zu dritt | Jeder bekommt neun Karten und drei verdeckte dazu, zum Bessern |
+
+Überall gleich ist der Anfang: Zuerst wird gemischt, dann abgehoben.
 
 **Häufige Fragen:**
-- **Gibt es Sonderregeln beim Kartenverteilen?** Ja, es gibt mehrere Sonderregeln wie das Abheben, spezielle Regeln für das erste Ausspiel und regionale Unterschiede.
-- **Was bedeutet Abheben beim Jassen?** Abheben bedeutet, dass der Spieler links vom Kartengeber die Karten teilen kann, bevor sie verteilt werden.
+- **Gibt es beim Jassen Sonderregeln fürs Geben?** Ja, je nach Jassart. Beim Aucho zu viert gibt der Geber sich selbst keine Karten, beim Ramset liegt ein Blinder auf dem Tisch.
+- **Muss man in jeder Jassart abheben?** Ja. Zuerst wird gemischt, dann abgehoben.
 
 *Keywords: sonderregeln, bodentrumpf, fehlende karte, platzwechsel, trumpffarbe*
 

@@ -4,7 +4,7 @@ description: "Alle 92 Jass-Begriffe von A-Z erklärt"
 module_type: "knowledge_fragment"
 parent: "https://jasswiki.ch/llms.txt"
 entries_count: 60
-last_updated: 2026-11-30
+last_updated: 2026-12-17
 format: "markdown"
 encoding: "utf-8"
 ---
@@ -89,24 +89,15 @@ Für den vollständigen Index siehe: https://jasswiki.ch/llms.txt
 
 **Kategorie:** Begriffe > Grundbegriffe
 
-Definition:
-• Als Ablupf wird einerseits der Akt des Abhebens bezeichnet wie auch das Resultat des Abhebens
+Ablupf heisst das Abheben der Karten und zugleich, was dabei herauskommt. Hat Vorhand ein gutes Blatt, war es ein guter Ablupf. Hat sie ein schlechtes, war es auch ein guter, aber für die Gegner.
 
-Regeln:
-• Siehe Artikel Abheben der Karten für die Regeln beim Ablupfen
+Abheben muss man in jeder Jassart. Das macht der Spieler links vom Geber. Er nimmt mindestens drei Karten weg.
 
-Beispiel:
-• Hat ein Spieler in Vorhand gute Karten, war der Ablupf gut
-
-Bemerkung:
-• Es gibt Spieler, die das Ablupfen als das Wichtigste beim Jassen überhaupt bezeichnen
-• Sie lupfen mit abergläubischem Eifer und theatralischen Ritualen ab, um das Kartenglück möglichst positiv zu beeinflussen
+Manche Jasser halten den Ablupf für das Wichtigste am ganzen Spiel. Sie lupfen mit abergläubischem Eifer und theatralischen Ritualen. Die Karten lassen sich davon nichts anmerken.
 
 **Häufige Fragen:**
-- **Was ist der Ablupf beim Jassen?** Als Ablupf wird einerseits der Akt des Abhebens bezeichnet wie auch das Resultat des Abhebens.
-- **Was bedeutet ein guter Ablupf?** Hat ein Spieler in Vorhand gute Karten, war der Ablupf gut.
-- **Warum ist der Ablupf für manche Spieler so wichtig?** Es gibt Spieler, die das Ablupfen als das Wichtigste beim Jassen überhaupt bezeichnen und mit abergläubischem Eifer und theatralischen Ritualen ablupfen, um das Kartenglück möglichst positiv zu beeinflussen.
-- **Wo finde ich die Regeln zum Ablupfen?** Die Regeln beim Ablupfen finden sich im Artikel «Abheben der Karten».
+- **Was ist der Ablupf beim Jassen?** Das Abheben der Karten und das Ergebnis davon. Hat Vorhand danach ein gutes Blatt, war es ein guter Ablupf.
+- **Wer macht den Ablupf?** Der Spieler links vom Geber. Er nimmt mindestens drei Karten weg.
 
 *Keywords: ablupf, abheben, ablupfen, kartenglück, vorhand*
 
@@ -116,16 +107,12 @@ Bemerkung:
 
 **Kategorie:** Begriffe > Grundbegriffe
 
-Definition:
-• Am Drücker ist das Team und der Spieler, der den Trumpf angesagt hat. Sein Partner spielt auf ihn: Der Ansager gibt vor, wie das Spiel läuft.
+Am Drücker ist das Team, das angesagt hat. Den Ton gibt der Ansager an. Sein Partner stellt die eigenen Pläne zurück und spielt ihm zu.
 
-Beispiel:
-• Sagt ein Spieler Vorhand Obe an und spielt als erste Karte Schellen Ass aus, kann das als Zeichen gewertet werden, dass dieser von der zuerst ausgespielten Farbe ein starkes Blatt hat.
+Dafür muss er lesen, was der Ansager zeigt. Sagt dieser Obenabe an und beginnt mit dem Schellen-Ass, ist er in Schellen vermutlich stark. Dann hilft jede Schelle, die man ihm später bringt.
 
 **Häufige Fragen:**
-- **Was bedeutet «am Drücker» beim Jassen?** Am Drücker ist das Team und der Spieler, der den Trumpf angesagt hat.
-- **Wie sollte sich der Partner verhalten, wenn sein Team am Drücker ist?** Der Partner vom Spieler, der am Drücker ist, sollte seine eigene Taktik dem Spieler unterordnen, der am Drücker ist.
-- **Was ist ein Beispiel für am Drücker sein?** Sagt ein Spieler Vorhand Obe an und spielt als erste Karte Schellen Ass aus, kann das als Zeichen gewertet werden, dass dieser von der zuerst ausgespielten Farbe ein starkes Blatt hat.
+- **Was bedeutet «am Drücker» beim Jassen?** Am Drücker ist das Team, das angesagt hat. Der Ansager gibt vor, wie das Spiel läuft, sein Partner spielt ihm zu.
 
 *Keywords: am drücker, drücker, trumpf ansagen, taktik, partner*
 
@@ -135,17 +122,14 @@ Beispiel:
 
 **Kategorie:** Begriffe > Kartenbezeichnungen
 
-Das Banner ist der Zehner (10) einer Farbe bei den Deutschschweizer Spielkarten. Bei den französischen Karten entspricht ihm die Zehn, die dort keinen eigenen Namen trägt.
+Das Banner ist der Zehner im Deutschschweizer Blatt. Es zählt 10 Punkte, mehr bringt in einer gewöhnlichen Farbe nur das Ass mit 11. Beim Stechen ist es Mittelmass: Ass, König, Ober und Under stehen über ihm.
 
-Mit 10 Punkten zählt das Banner nach dem Ass am meisten in einer Farbe. Im Stechen ist es hingegen keine hohe Karte: Ass, König, Ober und Under stehen über ihm, vier Karten stehen also über ihm.
 
-Das Banner bringt also viele Punkte, zählt aber nicht zu den hohen Stechkarten.
+Viel wert und schlecht geschützt: Darum legt man das Banner am liebsten in einen Stich, der dem Partner schon gehört. Das heisst Schmieren. Im französischen Blatt ist es die Zehn, dort hat sie keinen eigenen Namen.
 
 **Häufige Fragen:**
-- **Was ist ein Banner beim Jassen?** Das Banner ist der Zehner (10) einer Farbe bei den Deutschschweizer Spielkarten. Bei den französischen Karten ist es die Zehn.
-- **Wie viele Punkte zählt das Banner?** Das Banner zählt 10 Punkte und damit nach dem Ass am meisten in einer Farbe.
-- **Wie stark ist das Banner im Stechen?** Im Stechen ist das Banner keine hohe Karte. Ass, König, Ober und Under sind höher, vier Karten stehen über ihm.
-- **Welche Karte entspricht dem Banner bei französischen Karten?** Die Zehn. Bei den französischen Karten trägt sie keinen eigenen Namen.
+- **Was ist ein Banner beim Jassen?** Der Zehner im Deutschschweizer Blatt. Er zählt 10 Punkte.
+- **Wie stark ist das Banner im Stechen?** Mittel. Ass, König, Ober und Under stechen es, es selbst sticht Neuner, Achter, Siebner und Sechser.
 
 *Keywords: banner, Zehner*
 
@@ -155,33 +139,33 @@ Das Banner bringt also viele Punkte, zählt aber nicht zu den hohen Stechkarten.
 
 **Kategorie:** Begriffe > Spielaktionen
 
-Mit dem Bedanken beendet ein Team die Partie. Gewonnen hat, wer sich zuerst bedankt und das vereinbarte Punktziel erreicht hat.
+Beim Jassen gewinnt nicht, wer genug Punkte hat. Es gewinnt, wer genug Punkte hat und es zuerst sagt. Das heisst Bedanken.
 
-Formulierungen:
-Bindend ist jeder Satz, den die anderen als Bedanken verstehen: «Wir bedanken uns», «Wir sind draussen», «Wir haben genug», «Mir sind dusse».
+## Was man sagt
 
-Zeitpunkt:
-Jeder kann sich jederzeit bedanken, ob er an der Reihe ist oder nicht und unabhängig davon, wer gerade schreibt. Spielt ein Spieler mitten im Stich eine Bockkarte, darf er sich bedanken, sofern die Stechwerte aller in diesem Stich bereits gelegten Karten zum Sieg reichen. Noch nicht ausgespielte Karten zählen nicht mehr mit.
+«Wir bedanken uns», «Wir haben genug», «Mir sind dusse»: Es gilt jeder Satz, den alle als Bedanken verstehen. Er gilt sofort und auch für den Partner. Zurücknehmen lässt er sich nicht.
 
-Verbindlichkeit:
-Bedankt sich ein Spieler, gilt das auch für seinen Partner. Wer sich bedankt, obwohl das Ziel noch nicht erreicht ist, verliert die Partie automatisch.
+## Wann man es darf
 
-Bedanken und Matsch:
-Wer schon genug Punkte hat, muss sich nicht bedanken, sondern darf auf einen Matsch spielen. Das Team riskiert damit, die Partie zu verlieren, falls sich der Gegner zuerst bedankt. Umgekehrt darf man sich nicht zu früh bedanken, nur um dem Gegner die Chance auf den Matsch zu nehmen. Der Gegner darf die Runde zu Ende spielen, sofern er sich noch nicht bedankt hat, und sich anschliessend bedanken.
+Jederzeit, auch wenn man nicht an der Reihe ist und egal, wer gerade schreibt. Mitten im Stich geht es ebenfalls. Wer einen Bock spielt, darf sich bedanken, wenn die Karten reichen, die in diesem Stich schon liegen. Was die anderen noch spielen werden, zählt nicht mit.
 
-Zählen während des Spiels:
-Wer während des Spiels die Punkte zusammenzählt und sich dann bedankt, verliert die Partie, falls ihm noch Punkte zum Ziel fehlten. Die Regel verhindert, dass mitgezählt und nach weiteren Bockkarten gesucht wird.
+## Wer zu früh dran ist
 
-Falsch gespielte Karte des Gegners:
-Zählt ein Team beim Bedanken die Punkte einer Karte mit, die der Gegner versehentlich falsch gespielt hat, ist das Bedanken ungültig, wenn nach der Korrektur Punkte zum Ziel fehlen.
+Fehlt auch nur ein Punkt, ist die Partie verloren. Ein Rechenfehler ist keine Entschuldigung.
+
+Ein Sonderfall: Die Punkte reichten nur dank einer Karte, die der Gegner aus Versehen falsch gespielt hat. Fehlen nach der Korrektur Punkte, ist das Bedanken ungültig.
+
+## Bedanken oder Matsch?
+
+Wer genug hat, darf schweigen und auf einen Matsch spielen. Das ist mutig. Bedankt sich der Gegner in der Zwischenzeit zuerst, ist die Partie weg.
+
+Umgekehrt darf man dem Gegner einen Matsch nicht mit einem schnellen Bedanken verderben. Er darf die Runde zu Ende spielen und sich danach bedanken.
 
 **Häufige Fragen:**
-- **Was bedeutet Bedanken beim Jassen?** Eine verbindliche Aussage, mit der ein Team die Partie beendet. Wer sich zuerst bedankt und das Ziel erreicht hat, gewinnt.
-- **Welche Formulierungen zählen als Bedanken?** Jeder Satz, der als Sieg gemeint ist, etwa «Wir sind draussen», «Wir haben genug» oder «Mir sind dusse».
-- **Kann man sich während eines laufenden Stichs bedanken?** Ja, wenn die bereits gelegten Karten dieses Stichs zum Sieg reichen.
-- **Ist Bedanken für den Partner verbindlich?** Ja, es gilt automatisch auch für den Partner.
-- **Kann man das Bedanken zurücknehmen?** Nein, es ist verbindlich.
-- **Darf man während des Spiels die Punkte zusammenzählen?** Wer während des Spiels die Punkte zusammenzählt und sich dann bedankt, verliert die Partie, falls ihm noch Punkte zum Ziel fehlten.
+- **Was bedeutet Bedanken beim Jassen?** Mit dem Bedanken erklärt ein Team, dass es das Ziel erreicht hat. Wer das zuerst tut und genug Punkte hat, gewinnt die Partie.
+- **Was passiert, wenn man sich zu früh bedankt?** Fehlt auch nur ein Punkt, ist die Partie verloren.
+- **Kann man sich mitten im Stich bedanken?** Ja, wenn die Karten reichen, die in diesem Stich schon liegen.
+- **Gilt das Bedanken auch für den Partner?** Ja. Es gilt sofort für beide und lässt sich nicht zurücknehmen.
 
 *Keywords: bedanken, bedanken jass, partie beenden, mir sind dusse, spiel beenden*
 
@@ -191,14 +175,17 @@ Zählt ein Team beim Bedanken die Punkte einer Karte mit, die der Gegner versehe
 
 **Kategorie:** Begriffe > Kartenbezeichnungen
 
-Definition:
-• Belli bezeichnet den Schellen-Siebner oder Kreuz-Siebner als zweithöchste Stechkarte bei Ramset
-• Beim Zwick-Jass stehen alle vier Siebner gleich hinter dem Trumpf-Ass, auf den Rängen zwei bis fünf
+Der Siebner ist im Jass eine Karte, um die sich niemand streitet. Es sei denn, er heisst Belli.
+
+| Jassart | Wer ist Belli? | Rang |
+|---|---|---|
+| Ramset | der Schellen-Siebner, im französischen Blatt der Kreuz-Siebner | an zweiter Stelle, egal was Trumpf ist |
+| Zwick-Jass | alle vier Siebner | gleich nach dem Trumpf-Ass |
+
+Über den Bellis steht in beiden Jassarten nur das Trumpf-Ass.
 
 **Häufige Fragen:**
-- **Was ist der Belli beim Jassen?** Belli ist der Schellen-Siebner oder Kreuz-Siebner, der bei Ramset die zweithöchste Stechkarte ist.
-- **Bei welchen Jassvarianten ist der Belli wichtig?** Der Belli ist vor allem bei Ramset und Zwick-Jass von Bedeutung.
-- **Wie stark ist der Belli?** Bei Ramset ist der Belli die zweithöchste Stechkarte. Bei Zwick-Jass sind alle Siebner zweit- bis fünft-höchste Stechkarten.
+- **Was ist der Belli beim Jassen?** Beim Ramset der Schellen-Siebner oder Kreuz-Siebner, beim Zwick-Jass jeder der vier Siebner. Über ihnen steht nur das Trumpf-Ass.
 
 *Keywords: belli, siebner, schellen-siebner, kreuz-siebner*
 
@@ -208,17 +195,15 @@ Definition:
 
 **Kategorie:** Begriffe > Spielaktionen
 
-Definition:
-Bessern heisst: Man gibt schlechte Karten ab und zieht neue.
+Bessern heisst: Man legt schlechte Karten weg und nimmt neue. Ob sie besser sind, ist damit noch nicht gesagt. Das Wort ist eine Hoffnung.
 
-Charakteristik:
-• Diese taktische Spielaktion ist ein wichtiges Element in bestimmten Spielvarianten
-• Erfordert eine gute Einschätzung der eigenen Chancen
+Beim Handjass zu dritt liegen für jeden drei verdeckte Karten bereit. Man nimmt alle drei oder keine. Zuerst legt man drei eigene ab, dann schaut man die neuen an. Sind auch sie schlecht, darf man immer noch passen.
+
+Wer sich beim Ablegen verzählt, bekommt einen Sack. Die Gegner schreiben je einen Strich. Auch beim Handjass zu zweit wird gebessert.
 
 **Häufige Fragen:**
-- **Was bedeutet Bessern beim Jassen?** Bessern heisst: Man gibt schlechte Karten ab und zieht neue.
-- **In welchen Jassvarianten kann man bessern?** Das Bessern ist ein Element in bestimmten Spielvarianten, wie zum Beispiel beim Handjass.
-- **Wann sollte man bessern?** Das Bessern erfordert eine gute Einschätzung der eigenen Chancen - man sollte bessern, wenn man glaubt, dass die neuen Karten besser sein werden als die alten.
+- **Was bedeutet Bessern beim Jassen?** Schlechte Karten ablegen und dafür neue nehmen, zum Beispiel beim Handjass zu zweit oder zu dritt.
+- **Wie viele Karten tauscht man beim Bessern?** Beim Handjass zu dritt immer alle drei oder keine.
 
 *Keywords: bessern*
 
@@ -228,21 +213,14 @@ Charakteristik:
 
 **Kategorie:** Begriffe > Grundbegriffe
 
-Definition:
-• Als Blatt werden die Spielkarten bezeichnet
-• Karten sind mit französischen oder deutschschweizerischen Motiven gestaltet
+«Ich hatte kein Blatt» heisst am Jasstisch: Ich hatte neun Karten, aber die falschen. Das Wort hat drei Bedeutungen.
 
-Verwendung des Begriffs:
-• Das Wort steckt in den Weisnamen: Dreiblatt, Vierblatt, Fünfblatt
-• Beispiel: Dreiblatt (spezielle Kartenkombination)
-
-Im Spiel:
-• Das Blatt umfasst alle Karten, die ein Spieler in der Hand hält
+- **Das Kartenspiel:** Das Deutschschweizer und das französische Blatt haben je 36 Karten.
+- **Die Karten in der Hand:** So redet man von einem guten oder einem schlechten Blatt.
+- **Die Folge beim Weisen:** Dreiblatt, Vierblatt, Fünfblatt und weiter bis zum Neunblatt. Die Zahl nennt die Länge der Folge.
 
 **Häufige Fragen:**
-- **Was bedeutet «Blatt» beim Jassen?** Als Blatt werden die Spielkarten bezeichnet. Es kann auch die Karten in der Hand eines Spielers meinen.
-- **Wo wird der Begriff «Blatt» verwendet?** Das Wort steckt in den Weisnamen: Dreiblatt, Vierblatt, Fünfblatt.
-- **Welche Kartensysteme gibt es?** Es gibt französische und deutschschweizerische Spielkarten mit unterschiedlichen Motiven.
+- **Was bedeutet Blatt beim Jassen?** Das ganze Kartenspiel, die Karten in der eigenen Hand oder beim Weisen die Länge einer Folge, zum Beispiel Dreiblatt.
 
 *Keywords: blatt, spielkarten, dreiblatt*
 
@@ -252,18 +230,13 @@ Im Spiel:
 
 **Kategorie:** Begriffe > Grundbegriffe
 
-Definition:
-• Ein Blinder ist ein zusätzliches Blatt, das beim Austeilen auf den Tisch gelegt wird
+Der Blinde ist ein Blatt, das niemandem gehört. Es wird mit ausgeteilt und bleibt auf dem Tisch liegen. Wer mit seinen eigenen Karten unglücklich ist, darf sie dagegen tauschen.
 
-Bei der Jassart Schnüffler:
-• Diese Karten erhalten eine besondere Bedeutung
-• Sie müssen nicht getauscht werden, müssen aber von den Spielern erraten werden
-• Dies macht das Spiel zusätzlich spannend
+Beim Ramset darf Vorhand als Erste tauschen. Beim Handjass zu dritt liegen neun Karten im Blinden. Will Vorhand nicht, kommt der Zweite an die Reihe, dann der Dritte. Wer ihn nimmt, muss mitspielen. Zurücktauschen geht nicht.
 
 **Häufige Fragen:**
-- **Was ist ein Blinder beim Jassen?** Ein Blinder ist ein zusätzliches Blatt, das beim Austeilen auf den Tisch gelegt wird.
-- **Bei welcher Jassart sind Blinde wichtig?** Blinde gibt es beim Schnüffler.
-- **Was macht man mit dem Blinden beim Schnüffler?** Beim Schnüffler müssen die Spieler die Karten des Blinden erraten, ohne sie zu sehen.
+- **Was ist der Blinde beim Jassen?** Ein zusätzliches Blatt, das auf dem Tisch liegt. In einigen Jassarten darf man seine Karten dagegen tauschen.
+- **In welchen Jassarten gibt es den Blinden?** Beim Ramset und beim Handjass zu dritt mit Blindem.
 
 *Keywords: blinder, austauschblatt, schnüffler*
 
@@ -273,15 +246,26 @@ Bei der Jassart Schnüffler:
 
 **Kategorie:** Begriffe > Kartenbezeichnungen
 
-Definition:
-• Bock oder Bockkarte heisst die höchste Karte, die in einer Farbe noch im Spiel ist
-• In ihrer Farbe schlägt sie jede andere Karte, stechen kann sie nur ein Trumpf
+Der Bock, auch Bockkarte genannt, ist die höchste Karte, die in einer Farbe noch im Spiel ist. In seiner Farbe schlägt er jede andere Karte. Stechen kann ihn nur ein Trumpf.
+
+## Vom Ass bis zum Sechser
+
+Der Titel wird vererbt. Am Anfang ist das Ass der Bock. Ist es gespielt, übernimmt der König. Sind Ass, König und Ober gespielt, ist der Under an der Reihe. Die Erbfolge reicht bis zum Sechser: Sind die acht anderen Karten einer Farbe gespielt, ist sogar er ein Bock. Beim Undenufe läuft die Reihe umgekehrt: Dort ist der Sechser von Anfang an der Bock.
+
+
+In der Trumpffarbe stehen zwei andere zuoberst: der Puur und das Nell. Das Ass muss dort hinten anstehen.
+
+## Mitzählen
+
+Ob die eigene Karte ein Bock ist, verrät einem niemand, denn Absprachen und Zeichen sind am Tisch verboten. Es bleibt das Mitzählen. Jede Farbe hat neun Karten. Wer weiss, welche gespielt sind, kennt den Bock.
+
+## Zuerst austrumpfen
+
+Solange ein Gegner noch Trumpf hält, ist der Bock einer anderen Farbe ein Versprechen. Der Trumpf-Sechser genügt, um es zu brechen. Darum beginnt das Team des Ansagers mit Austrumpfen. Halten die Gegner keinen Trumpf mehr, wird aus dem Versprechen ein Stich.
 
 **Häufige Fragen:**
-- **Was ist ein Bock beim Jassen?** Ein Bock ist die höchste Karte, die in einer Farbe noch im Spiel ist. Nur ein Trumpf sticht sie.
-- **Wie kann ein Bock geschlagen werden?** Ein Bock kann nur durch Trumpfkarten oder durch eine höhere Karte der gleichen Farbe geschlagen werden.
-- **Wann hat man einen Bock?** Man hat einen Bock, wenn man die höchste Karte einer bestimmten Farbe hält, die im Spiel noch nicht gefallen ist.
-- **Was ist eine Bockkarte?** Die Bockkarte, kurz der Bock, ist die höchste Karte, die in einer Farbe noch im Spiel ist.
+- **Was ist ein Bock beim Jassen?** Die höchste Karte, die in einer Farbe noch im Spiel ist. Stechen kann sie nur ein Trumpf.
+- **Kann auch ein Sechser ein Bock sein?** Ja, sobald die acht anderen Karten seiner Farbe gespielt sind.
 
 *Keywords: bock, bockkarte, höchste karte*
 
@@ -291,14 +275,15 @@ Definition:
 
 **Kategorie:** Begriffe > Kartenbezeichnungen
 
-Definition:
-• Brättli heissen die Sechser, Siebner, Achter und Neuner
-• Sie zählen wenig und werden oft für taktische Spielzüge gebraucht, um höherwertige Karten zu schonen oder dem Partner zu signalisieren
+Brättli sind die vier tiefen Karten einer Farbe: Sechser, Siebner, Achter und Neuner. In einer gewöhnlichen Farbe zählen sie beim Trumpfspiel 0 Punkte.
+
+
+Drei von ihnen haben trotzdem ihren grossen Auftritt. Im Trumpf wird der Neuner zum Nell mit 14 Punkten. Beim Obenabe und beim Undenufe zählt der Achter 8 Punkte. Beim Undenufe ist der Sechser sogar die höchste Karte und zählt 11. Der Siebner wartet beim Schieber bis heute auf seinen.
+
+Gebraucht werden alle vier beim Verwerfen: Ein Brättli zeigt dem Partner etwas und kostet meistens keine Punkte.
 
 **Häufige Fragen:**
-- **Was sind Brättli beim Jassen?** Brättli sind die Sechser, Siebner, Achter und Neuner, die Karten mit geringem Punktwert.
-- **Wofür verwendet man Brättli?** Brättli werden oft für taktische Spielzüge verwendet, um höherwertige Karten zu schonen oder dem Partner zu signalisieren.
-- **Wie viele Punkte sind Brättli wert?** Brättli haben einen geringen oder gar keinen Punktwert, je nach Spielart. Bei Obenabe und Undenufe haben sie spezielle Werte.
+- **Was sind Brättli beim Jassen?** Die Sechser, Siebner, Achter und Neuner. Beim Trumpfspiel zählen sie 0 Punkte, einzig das Nell in der Trumpffarbe zählt 14.
 
 *Keywords: brättli, brett-karten, sechser, siebner, achter*
 
@@ -308,15 +293,13 @@ Definition:
 
 **Kategorie:** Begriffe > Grundbegriffe
 
-Grundkonzept:
-• Handkarten sind das Blatt oder die Karten, die ein Spieler gefächert in der Hand hält
-• Jeder Spieler sieht nur seine eigenen Handkarten
-• Sie entscheiden, was in dieser Partie möglich ist
+Handkarten sind die Karten, die man in der Hand hält. Beim Schieber sind es neun. Man fächert sie auf, sortiert sie und macht dazu ein Gesicht, das nichts verrät. Das Gesicht ist der schwierige Teil.
+
+Die eigenen Karten gehen die anderen nichts an, auch den Partner nicht. Wer sie zeigt oder über sie redet, begeht Spielverrat.
 
 **Häufige Fragen:**
-- **Was sind Handkarten beim Jassen?** Handkarten sind das Blatt oder die Karten, die ein Spieler gefächert in der Hand hält.
-- **Wie viele Handkarten hat man normalerweise?** Bei den meisten Jassvarianten erhält jeder Spieler 9 Handkarten.
-- **Darf man die Handkarten anderen zeigen?** Nein, die Handkarten müssen geheim gehalten werden und dürfen nicht anderen Spielern gezeigt werden.
+- **Wie viele Handkarten hat man beim Jassen?** Beim Schieber neun. Andere Jassarten geben mehr oder weniger.
+- **Darf der Partner die Handkarten sehen?** Nein. Sie zu zeigen oder darüber zu reden ist Spielverrat.
 
 *Keywords: handkarten*
 
@@ -326,21 +309,13 @@ Grundkonzept:
 
 **Kategorie:** Begriffe > Spielaktionen
 
-**Definition:**
-• Klemmen bedeutet, dass ein Spieler einen Bock bewusst nicht ausspielt, obwohl er damit den Stich machen könnte
+Klemmen heisst: Man könnte den Stich machen und tut es nicht. Die starke Karte, meist ein Bock, bleibt für einen besseren Moment in der Hand. Wer das Eichel-Ass klemmt, hofft auf einen Stich mit mehr Punkten oder will später den Partner ans Ausspielen bringen.
 
-**Taktischer Hintergrund:**
-• Der Spieler hält den Bock zurück («klemmt» ihn)
-• Ziel ist es, diese starke Karte zu einem späteren, günstigeren Zeitpunkt einzusetzen
-• Beispiel: Man klemmt das Eichel-Ass, um später damit einen wertvolleren Stich zu stechen oder den Partner ans Ausspiel zu bringen
-
-**Risiko:**
-• Wird der Bock zu lange geklemmt, kann er möglicherweise gar nicht mehr ausgespielt werden
+Das Warten hat seinen Preis. Spielt niemand mehr Eichel, kommt das Ass nie zum Zug und landet am Ende in einem fremden Stich. Elf Punkte gehen dann an die Geduld.
 
 **Häufige Fragen:**
-- **Was bedeutet Klemmen beim Jassen?** Klemmen bedeutet, dass ein Spieler einen Bock bewusst nicht ausspielt, obwohl er damit den Stich machen könnte, um ihn später besser zu brauchen.
-- **Warum klemmt man einen Bock?** Man klemmt einen Bock, um ihn zu einem günstigeren Zeitpunkt einzusetzen, z.B. um einen wertvolleren Stich zu stechen oder den Partner ans Ausspiel zu bringen.
-- **Was ist das Risiko beim Klemmen?** Wird der Bock zu lange geklemmt, kann es passieren, dass man ihn gar nicht mehr ausspielen kann und den Stich damit verschenkt.
+- **Was bedeutet Klemmen beim Jassen?** Eine starke Karte zurückhalten, obwohl sie den Stich machen würde, um sie später besser zu brauchen.
+- **Was ist das Risiko beim Klemmen?** Dass die Farbe nicht mehr ausgespielt wird. Dann landet die starke Karte in einem Stich der Gegner.
 
 *Keywords: klemmen, bock, zurückhalten, taktik, spielstrategie*
 
@@ -350,19 +325,17 @@ Grundkonzept:
 
 **Kategorie:** Begriffe > Spielaktionen
 
-Definition:
-Leih halten bedeutet, die ausgespielte Farbe zu bedienen, also eine Karte dieser Farbe zu spielen.
+Leih halten ist ein anderes Wort für farben: Wer die ausgespielte Farbe hat, spielt sie.
 
-Regel:
-Wer von der ausgespielten Farbe eine Karte hat, muss sie spielen. Das ist eine Grundregel des Jassens.
+Beim Schieber und in den meisten Jassarten gibt es dazu zwei Freiheiten. Man darf auch dann trumpfen, wenn man die Farbe hat. Und wird Trumpf ausgespielt, darf der Puur in der Hand bleiben. Er ist der Einzige, der sich diese Regel nicht gefallen lässt.
 
-Funktion:
-Sie hält den Stich lesbar: Wer eine Farbe nicht bedient, hat sie wirklich nicht.
+Strenger ist der Ramset: Dort darf man erst trumpfen, wenn man die Farbe nicht mehr hat.
+
+Wer Leih halten müsste und es nicht tut, begeht ein Nichtfarben.
 
 **Häufige Fragen:**
-- **Was bedeutet Leih halten beim Jassen?** Leih halten bedeutet, dass man eine Karte der ausgespielten Farbe spielen muss, sofern man eine besitzt.
-- **Muss man immer die ausgespielte Farbe bedienen?** Ja, wer eine Karte der angespielten Farbe besitzt, muss diese spielen. Nur wenn man keine Karte dieser Farbe hat, darf man trumpfen oder verwerfen.
-- **Was ist der Unterschied zwischen Leih halten und Farben halten?** Die Begriffe bedeuten dasselbe: Man muss die angespielte Farbe bedienen, wenn man kann.
+- **Was bedeutet Leih halten beim Jassen?** Wer die ausgespielte Farbe hat, spielt sie. Man sagt auch farben oder Farbe angeben.
+- **Darf man trumpfen, obwohl man die Farbe hat?** Beim Schieber und in den meisten Jassarten ja. Beim Ramset erst, wenn man die Farbe nicht mehr hat.
 
 *Keywords: leih halten, farbe bekennen*
 
@@ -372,14 +345,13 @@ Sie hält den Stich lesbar: Wer eine Farbe nicht bedient, hat sie wirklich nicht
 
 **Kategorie:** Begriffe > Kartenbezeichnungen
 
-Definition:
-• Als Lukas wird beim Jassen der Stock oder die nicht verteilten Karten bei der Jassart Aucho bezeichnet
-• Beim Kehr werden sie einzeln aufgedeckt
+Beim Aucho zu viert teilt der Geber nur den drei anderen aus. Die neun übrigen Karten bleiben als Stock auf dem Tisch. Dieser Stock heisst Lukas.
+
+Verlangt ein Spieler einen Kehr, deckt der Geber den Lukas Karte um Karte auf, bis jemandem die Farbe als Trumpf passt. Will niemand Trumpf machen und niemand einen Kehr, darf der Geber selbst mit dem Lukas antreten, allein gegen drei. Gewinnt er, schreibt er vier Striche. Verliert er, sind es zwei Härdöpfel.
 
 **Häufige Fragen:**
-- **Was ist der Lukas beim Jassen?** Der Lukas ist der Stock oder die nicht verteilten Karten bei der Jassart Aucho.
-- **Bei welcher Jassart gibt es den Lukas?** Der Lukas gehört zum Aucho.
-- **Was macht man mit dem Lukas?** Beim Kehr werden die Karten des Lukas einzeln aufgedeckt.
+- **Was ist der Lukas beim Jassen?** Der Stock beim Aucho: neun Karten, die nach dem Geben übrig bleiben.
+- **Was bringt ein Spiel mit dem Lukas?** Gewinnt der Geber, schreibt er vier Striche. Verliert er, bekommt er zwei Härdöpfel.
 
 *Keywords: lukas, stock, aucho*
 
@@ -389,25 +361,30 @@ Definition:
 
 **Kategorie:** Begriffe > Punktebegriffe
 
-Matsch heisst: Ein Team macht alle neun Stiche eines Spiels.
+Matsch heisst: Ein Team macht alle neun Stiche. Den Gegnern bleibt nichts, nicht einmal eine Ausrede.
 
-## Matschprämie
+## Was er zählt
 
-Wer einen Matsch macht, schreibt 100 Punkte zusätzlich. Diese 100 Punkte heissen am Tisch Matschprämie oder Matchbonus. Ein Matsch zählt damit 257 Punkte: 157 Punkte samt letztem Stich und 100 Prämie. Eine Runde kann vor der Partie eine andere Höhe abmachen. In anderen Jassarten fällt die Prämie unterschiedlich hoch aus.
+| | Punkte |
+|---|---|
+| Karten und letzter Stich | 157 |
+| Matschprämie | 100 |
+| Zusammen | 257 |
 
-Spielt die Runde mit einem Multiplikator, gilt er auch für die Prämie. Ein vierfacher Matsch bringt darum 157 Punkte plus 100 Prämie, mal vier gerechnet: 1028 Punkte.
+Die Prämie heisst am Tisch auch Matchbonus. Eine Runde kann vor der Partie eine andere Höhe abmachen. Andere Jassarten haben eigene Prämien.
 
-## Striche
+Wird mit einem Multiplikator gespielt, gilt er auch für die Prämie. Ein vierfacher Matsch bringt also viermal 257 Punkte, das sind 1028.
 
-Ein Matsch gibt 1 Strich. Macht das Team, das den Trumpf nicht angesagt hat, alle Stiche, ist das ein Kontermatsch. Er zählt 2 Striche.
+## In Strichen
+
+Ein Matsch gibt 1 Strich. Macht ihn das Team, das den Trumpf gar nicht angesagt hat, heisst er Kontermatsch und gibt 2 Striche.
 
 **Häufige Fragen:**
-- **Was ist ein Matsch beim Jassen?** Ein Matsch heisst: Ein Team macht alle neun Stiche eines Spiels.
-- **Wie viele Punkte gibt ein Matsch?** Ein Matsch gibt 257 Punkte (alle Kartenpunkte + 5 für letzten Stich + Matschprämie von 100 Punkten).
-- **Wie viele Striche gibt ein Matsch?** Ein Matsch gibt 1 Strich.
-- **Was ist der Unterschied zwischen Matsch und Kontermatsch?** Matsch: Das trumpfansagende Team macht alle Stiche (1 Strich). Kontermatsch: Das nicht-trumpfansagende Team macht alle Stiche (2 Striche).
-- **Was ist die Matschprämie?** Die Matschprämie, am Tisch auch Matchbonus genannt, sind 100 Punkte zusätzlich für das Team, das einen Matsch macht. Eine Runde kann vor der Partie eine andere Höhe abmachen.
-- **Wie viele Punkte gibt ein vierfacher Matsch mit Matschprämie?** Ein vierfacher Matsch gibt 157 Punkte plus 100 Matschprämie, mal vier gerechnet: zusammen 1028 Punkte.
+- **Was ist ein Matsch beim Jassen?** Ein Team macht alle neun Stiche eines Spiels.
+- **Wie viele Punkte gibt ein Matsch?** 257 Punkte. Das sind 157 aus Karten und letztem Stich, dazu 100 Matschprämie.
+- **Wie viele Striche gibt ein Matsch?** Ein Matsch gibt 1 Strich, ein Kontermatsch 2.
+- **Was ist der Unterschied zwischen Matsch und Kontermatsch?** Beim Kontermatsch macht das Team alle Stiche, das den Trumpf nicht angesagt hat.
+- **Wie viele Punkte gibt ein vierfacher Matsch?** Viermal 257 Punkte, also 1028. Der Multiplikator gilt auch für die Prämie.
 
 *Keywords: matsch, matschprämie*
 
@@ -417,15 +394,15 @@ Ein Matsch gibt 1 Strich. Macht das Team, das den Trumpf nicht angesagt hat, all
 
 **Kategorie:** Begriffe > Kartenbezeichnungen
 
-Das Nell ist der Neuner (9) der Trumpffarbe. Im Trumpf steigt der Neuner: Mit 14 Punkten und als zweithöchste Stechkarte ist das Nell nach dem Under (Puur) die wertvollste Trumpfkarte. Auch das Trumpf-Ass schlägt es nicht. Fallen Nell und Trumpf-Ass im selben Stich, gewinnt das Nell.
+Das Nell ist der Neuner der Trumpffarbe. Es zählt 14 Punkte und ist die zweithöchste Karte im Spiel. Stechen kann es allein der Puur. Das Trumpf-Ass verliert gegen das Nell.
 
 
-Das gilt allein in der Trumpffarbe. In einer Nebenfarbe ist die 9 eine gewöhnliche Karte ohne Punktwert und ohne Sonderrang.
+Die Beförderung gilt für ein Spiel. In den anderen Farben zählt der Neuner 0 Punkte und sticht nur Achter, Siebner und Sechser.
 
 **Häufige Fragen:**
-- **Welche Karte ist stärker als das Nell?** Nur der Puur ist stärker als das Nell.
-- **Ist das Nell die 9 oder die 10?** Das Nell ist immer die 9 (Neun) der Trumpffarbe, nicht die 10.
-- **Gibt es bei Obenabe, Undenufe, Quer oder Slalom ein Nell?** Nein. Diese Varianten werden ohne Trumpf gespielt, deshalb gibt es kein Nell. Der Neuner ist dort eine gewöhnliche Karte ohne Sonderwert.
+- **Ist das Nell die 9 oder die 10?** Der Neuner der Trumpffarbe. Der Zehner heisst Banner.
+- **Welche Karte sticht das Nell?** Nur der Puur. Das Trumpf-Ass ist tiefer als das Nell.
+- **Gibt es beim Obenabe ein Nell?** Nein. Ohne Trumpf ist der Neuner eine gewöhnliche Karte und zählt 0 Punkte.
 
 *Keywords: nell, trumpf-neuner*
 
@@ -435,19 +412,12 @@ Das gilt allein in der Trumpffarbe. In einer Nebenfarbe ist die 9 eine gewöhnli
 
 **Kategorie:** Begriffe > Punktebegriffe
 
-Definition:
-• Ein Nuller hebt einen Strich auf: Wer einen bekommt, streicht einen bereits geschriebenen Strich
+Ein Nuller ist ein Strich, den man zurückgeben muss. Wer einen bekommt, streicht einen Strich, den er schon hatte. Man bekommt ihn, wenn man ein Spiel ansagt und das Ziel verfehlt, zum Beispiel beim Aucho.
 
-Synonyme:
-• Dieser Begriff ist auch bekannt als Sack oder Härdöpfel
-
-Entstehung:
-• Wird verwendet, um Minuspunkte zu bezeichnen, die ein Spieler bei Differenz-Jassarten erhält, wenn er sein angesagtes Ziel nicht erreicht
+Am Tisch heisst der Nuller auch Sack oder Härdöpfel.
 
 **Häufige Fragen:**
-- **Was ist ein Nuller beim Jassen?** Ein Nuller hebt einen Strich auf: Wer einen bekommt, streicht einen bereits geschriebenen Strich.
-- **Wann bekommt man einen Nuller?** Man bekommt einen Nuller bei Differenz-Jassarten, wenn man sein angesagtes Ziel nicht erreicht.
-- **Welche anderen Begriffe gibt es für Nuller?** Nuller wird auch als Sack oder Härdöpfel bezeichnet.
+- **Was ist ein Nuller beim Jassen?** Er hebt einen Strich auf der Tafel auf. Man bekommt ihn, wenn man sein angesagtes Ziel verfehlt. Andere Namen sind Sack und Härdöpfel.
 
 *Keywords: nuller, minusstrich, sack, härdöpfel*
 
@@ -457,15 +427,12 @@ Entstehung:
 
 **Kategorie:** Begriffe > Grundbegriffe
 
-Grundkonzept:
-• Eine Partie setzt sich aus mehreren zusammengehörenden Spielen zusammen
-• Erst am Ende der Partie steht fest, welche Partei gewonnen hat
-• Über Sieg und Niederlage entscheidet die ganze Partie
+Ein Spiel dauert neun Stiche. Eine Partie besteht aus mehreren Spielen und läuft, bis ein Team das abgemachte Ziel erreicht hat. Beim Schieber sind das oft 1000 oder 2500 Punkte.
+
+Gewonnen wird allein die Partie. Wer drei Spiele verliert und danach einen Matsch macht, ist wieder dabei. Wer das Ziel erreicht hat, muss sich noch bedanken. Erst dann ist Schluss.
 
 **Häufige Fragen:**
-- **Was ist eine Partie beim Jassen?** Eine Partie ist eine Spielserie aus mehreren zusammengehörenden Spielen.
-- **Wann ist eine Partie zu Ende?** Eine Partie ist zu Ende, wenn ein Team das Spielziel erreicht hat, meist 1000 oder 2500 Punkte beim Schieber.
-- **Was ist der Unterschied zwischen Spiel und Partie?** Ein Spiel ist ein einzelner Durchgang, eine Partie besteht aus mehreren Spielen bis zum Erreichen des Spielziels.
+- **Was ist der Unterschied zwischen Spiel und Partie?** Ein Spiel dauert neun Stiche. Eine Partie läuft über mehrere Spiele, bis ein Team das Ziel erreicht hat, beim Schieber oft 1000 oder 2500 Punkte.
 
 *Keywords: partie*
 
@@ -475,15 +442,13 @@ Grundkonzept:
 
 **Kategorie:** Begriffe > Grundbegriffe
 
-Definition:
-• Eine Passe bezeichnet einen Durchgang aus mehreren Spielen innerhalb eines Turniers
-• Dieselben Spieler bleiben dabei am Tisch
-• Erst danach wird neu gemischt, wer mit wem spielt
+Eine Passe ist ein Durchgang an einem Jassturnier. Sie umfasst mehrere Spiele. Solange sie dauert, bleiben alle am selben Tisch, auch wenn man den Partner nach dem zweiten Spiel am liebsten eintauschen würde.
+
+Danach wird neu eingeteilt. Wie viele Spiele oder Minuten eine Passe dauert, steht in der Ausschreibung des Turniers.
 
 **Häufige Fragen:**
-- **Was ist eine Passe beim Jassen?** Eine Passe ist ein Durchgang aus mehreren Spielen innerhalb eines Turniers mit unveränderter Spielerzusammensetzung.
-- **Wie lange dauert eine Passe?** Das sagt die Turnierausschreibung: entweder eine feste Zahl Spiele oder eine feste Zeit.
-- **Was ist eine Streichpasse?** Eine Streichpasse ist die schlechteste Passe eines Teilnehmers, die bei der Turnierwertung nicht gezählt wird.
+- **Was ist eine Passe beim Jassen?** Ein Durchgang aus mehreren Spielen an einem Turnier. Am Tisch bleiben dabei dieselben Spieler.
+- **Wie lange dauert eine Passe?** Das steht in der Ausschreibung: eine feste Zahl Spiele oder eine feste Zeit.
 
 *Keywords: passe*
 
@@ -493,17 +458,12 @@ Definition:
 
 **Kategorie:** Begriffe > Grundbegriffe
 
-Definition:
-• Wer sicher ist, dass ihm alle restlichen Stiche gehören, legt die Karten hin und sagt «Rest»
+«Rest» sagt, wer alle restlichen Stiche sicher hat, allein oder mit dem Partner. Er legt die Karten offen hin und das Spiel ist vorbei. Das spart Zeit und sieht gut aus.
 
-Wichtiger Hinweis:
-• Diese Ansage ist in den meisten Spielvarianten nicht erlaubt
-• Sollte daher vor dem Spiel geklärt werden
+Voreilig gesagt wird es teuer: Könnte ein Gegner noch einen Stich machen, gehen alle restlichen Stiche an die Gegner. Die genaue Regel steht unter Rest machen.
 
 **Häufige Fragen:**
-- **Was bedeutet «Rest» beim Jassen?** «Rest» ist die Ankündigung eines Spielers, alle restlichen Stiche machen zu können.
-- **Ist «Rest» überall erlaubt?** Nein, die Ansage «Rest» ist in den meisten Spielvarianten nicht erlaubt und sollte vor dem Spiel geklärt werden.
-- **Wann darf man «Rest» sagen?** Die Regeln für «Rest machen» variieren je nach Spielvariante und Tischregel. In vielen Fällen muss man die Karten offen zeigen können.
+- **Was bedeutet «Rest» beim Jassen?** Die Ansage, dass man alle restlichen Stiche sicher hat. Dazu legt man die Karten offen hin. Stimmt es nicht, gehen diese Stiche an die Gegner.
 
 *Keywords: rest*
 
@@ -513,22 +473,10 @@ Wichtiger Hinweis:
 
 **Kategorie:** Begriffe > Punktebegriffe
 
-Definition:
-• Sack ist ein anderes Wort für einen Nuller
-
-Synonym:
-• Am selben Tisch heisst der Sack auch Härdöpfel
-
-Entstehung:
-• Bezeichnet Minuspunkte, die ein Spieler erhält, wenn er bei Differenz-Jassarten sein angesagtes Ziel nicht erreicht
-
-Ausgleich:
-• Wer einen Sack hat, muss ihn mit Punkten in den nächsten Spielen wieder aufholen
+Sack ist ein anderes Wort für den Nuller. Man bekommt ihn, wenn man sein angesagtes Ziel verfehlt. Getragen wird er, bis man ihn in einem der nächsten Spiele wieder aufholt. Wer zwei davon hat, weiss, woher das Wort kommt.
 
 **Häufige Fragen:**
-- **Was ist ein Sack beim Jassen?** Ein Sack ist ein anderes Wort für einen Nuller bei Differenz-Jassarten.
-- **Wann bekommt man einen Sack?** Man bekommt einen Sack, wenn man bei Differenz-Jassarten sein angesagtes Ziel nicht erreicht.
-- **Wie gleicht man einen Sack aus?** Wer einen Sack hat, muss ihn mit Punkten in den nächsten Spielen wieder aufholen.
+- **Was ist ein Sack beim Jassen?** Ein anderes Wort für einen Nuller. Man bekommt ihn, wenn man sein angesagtes Ziel verfehlt.
 
 *Keywords: sack, nuller, härdöpfel, minusstrich*
 
@@ -538,17 +486,17 @@ Ausgleich:
 
 **Kategorie:** Begriffe > Spielaktionen
 
-Definition:
-Das Schieben bedeutet, dass Vorhand die Entscheidung über den Trumpf einem anderen Spieler überlässt.
+Schieben heisst: Wer ansagen dürfte, überlässt es einem anderen. Beim Schieber ist das der Partner. Er muss dann ansagen, zurückschieben geht nicht. Das Spiel hat seinen Namen von diesem höflichen Moment.
 
-Beim Schieber:
-• Vorhand schiebt, der Partner sagt an
-• Vom Schieben hat der Schieber seinen Namen
+Gesagt wird dazu «geschoben» und sonst nichts. Wer anfügt, er habe halt gar nichts, begeht bereits Spielverrat.
+
+Beim Coiffeur nach den Regeln von Dani Müller wird im Kreis geschoben, also zuerst an einen Gegner. Schieben alle vier, ist Vorhand wieder dran und muss wählen.
+
+Wann sich das Schieben lohnt, zeigt unsere Studie zum Schieber.
 
 **Häufige Fragen:**
-- **Was bedeutet Schieben beim Jassen?** Schieben bedeutet, dass Vorhand die Entscheidung über den Trumpf einem anderen Spieler überlässt.
-- **Wer entscheidet beim Schieber über den Trumpf?** Beim Schieber überträgt Vorhand die Trumpf-Entscheidung ihrem Partner.
-- **Warum heisst der Schieber so?** Der Name «Schieber» kommt davon, dass Vorhand die Trumpf-Entscheidung zum Partner schiebt.
+- **Was bedeutet Schieben beim Jassen?** Vorhand überlässt die Ansage einem anderen. Beim Schieber ist das der Partner, beim Coiffeur der nächste Spieler im Kreis.
+- **Darf der Partner zurückschieben?** Nein. Beim Schieber muss er ansagen.
 
 *Keywords: schieben*
 
@@ -558,22 +506,13 @@ Beim Schieber:
 
 **Kategorie:** Begriffe > Spielaktionen
 
-**Definition:**
-• Schmieren bedeutet, dem Partner wertvolle Karten in seinen Stich zu spielen
+Schmieren ist am Jasstisch erlaubt und sogar erwünscht. Man legt dem Partner eine Karte mit vielen Punkten in den Stich, den er ohnehin macht. Am besten eignet sich das Banner: Es zählt 10 Punkte und gewinnt selbst selten etwas.
 
-**Beispiele:**
-• Partner sticht mit dem Trumpf-Ass → man gibt ihm das Banner (10 Punkte)
-• Partner hat sicheren Bock → man «schmiert» ihm ein Ass oder Zehner
-
-**Taktische Bedeutung:**
-• Schmieren ist eine wichtige Teamtaktik
-• So holt man aus einem sicheren Stich möglichst viele Punkte
-• Dazu muss man abschätzen, ob der Stich wirklich sicher ist
+Voraussetzung ist ein sicherer Stich. Sicher ist er, wenn man als Letzter legt und der Partner vorn liegt oder wenn er einen Bock gespielt hat und die Gegner keinen Trumpf mehr halten. In allen anderen Fällen schmiert man womöglich den Gegner.
 
 **Häufige Fragen:**
-- **Was bedeutet Schmieren beim Jassen?** Schmieren bedeutet, dass man seinem Partner punktemässig wertvolle Karten zu seinem Stich beigibt.
-- **Wann sollte man schmieren?** Man sollte schmieren, wenn der Partner einen Stich macht, um möglichst viele Punkte für das Team zu sammeln.
-- **Warum ist Schmieren wichtig?** Weil ein sicherer Stich des Partners so viel mehr Punkte bringt.
+- **Was bedeutet Schmieren beim Jassen?** Dem Partner eine Karte mit vielen Punkten in seinen Stich legen, zum Beispiel ein Banner mit 10 Punkten.
+- **Wann soll man schmieren?** Wenn der Stich dem Partner sicher ist, zum Beispiel weil man als Letzter legt und er vorn liegt.
 
 *Keywords: schmieren*
 
@@ -583,21 +522,15 @@ Beim Schieber:
 
 **Kategorie:** Begriffe > Grundbegriffe
 
-**Definition:**
-• Schnorren sind verbotene Bemerkungen während des Spiels, die etwas über die eigenen Karten oder die Taktik verraten
+Schnorren heisst: während des Spiels etwas sagen, das die Karten verrät. «Spiel mal Schellen» gehört dazu, «Ich habe einen guten Trumpf» ebenso. Auch ein tiefer Seufzer zählt und das lange Zögern vor einer Karte, die man ohnehin spielen musste.
 
-**Beispiele für verbotenes Schnorren:**
-• «Ich habe einen guten Trumpf»
-• «Spiel mal Schellen»
-• Seufzen oder übertriebenes Zögern
+Verboten ist es, weil nur eine Seite etwas davon hat. Schnorren ist Spielverrat: Die Gegner dürfen verlangen, dass das Spiel samt den geschriebenen Punkten annulliert wird.
 
-**Konsequenzen:**
-• Schnorren ist Spielverrat. Die Gegner können dann verlangen, dass das Spiel samt den geschriebenen Punkten annulliert wird
+Über das Wetter darf man reden, über die Wurst auch. Sobald es um Karten geht, wird geschwiegen.
 
 **Häufige Fragen:**
-- **Was bedeutet Schnorren beim Jassen?** Als Schnorren werden Bemerkungen während des Spiels bezeichnet, die etwas über die eigenen Karten oder die Taktik verraten. Schnorren ist daher grundsätzlich verboten.
-- **Ist Schnorren erlaubt?** Nein, Schnorren ist grundsätzlich verboten.
-- **Was sind Beispiele für Schnorren?** «Ich habe einen guten Trumpf», «Spiel mal Schellen», dazu Seufzen und übertriebenes Zögern.
+- **Was bedeutet Schnorren beim Jassen?** Bemerkungen oder Zeichen während des Spiels, die etwas über die Karten verraten. Das ist verboten und gilt als Spielverrat.
+- **Was passiert, wenn jemand schnorrt?** Die Gegner dürfen verlangen, dass das Spiel samt den geschriebenen Punkten annulliert wird.
 
 *Keywords: schnorren, bemerkungen, verboten, spielverrat, andeutungen*
 
@@ -607,17 +540,15 @@ Beim Schieber:
 
 **Kategorie:** Begriffe > Grundbegriffe
 
-Grundkonzept:
-• Der Stapel ist der Haufen, von dem gegeben wird. Bei manchen Jassarten werden daraus im Spiel noch Karten aufgenommen
+Der Stapel sind die gemischten Karten, bevor gegeben wird. Von ihm wird abgehoben. In einigen Jassarten zeigt seine unterste Karte den Trumpf an.
 
-Wichtiger Unterschied:
-• Der Stapel unterscheidet sich vom Stock: So heissen Karten, die aus dem Spiel bleiben, etwa die acht Karten beim Pandur zu zweit
-• Beide Begriffe werden manchmal ähnlich verwendet, sind aber nicht identisch
+Der Stock ist, was nach dem Geben übrig bleibt. Beim Schieber gibt es keinen, denn alle 36 Karten sind verteilt. Beim Schnüffler liegen zwölf Karten im Stock und werden nach und nach aufgenommen.
+
+Die Stöck haben mit beiden nichts zu tun. Das sind König und Ober der Trumpffarbe in einer Hand.
 
 **Häufige Fragen:**
-- **Was ist der Stapel beim Jassen?** Der Stapel ist der Haufen, von dem gegeben wird. Bei manchen Jassarten werden daraus im Spiel noch Karten aufgenommen.
-- **Was ist der Unterschied zwischen Stapel und Stock?** Der Stapel ist der Haufen, von dem gegeben wird. Der Stock sind Karten, die aus dem Spiel bleiben, etwa die acht Karten beim Pandur zu zweit. Die Stöck sind etwas anderes: König und Ober der Trumpffarbe, ein Weis.
-- **Wer nimmt Karten vom Stapel?** Der Spieler links vom Geber nimmt die Karten beim Abheben (Ablupf) vom Stapel.
+- **Was ist der Unterschied zwischen Stapel und Stock?** Der Stapel sind alle Karten vor dem Geben. Der Stock ist, was nach dem Geben übrig bleibt.
+- **Was sind dann die Stöck?** König und Ober der Trumpffarbe in einer Hand.
 
 *Keywords: stapel*
 
@@ -627,19 +558,12 @@ Wichtiger Unterschied:
 
 **Kategorie:** Begriffe > Kartenbezeichnungen
 
-Definition:
-• Eine Stechkarte ist eine Karte, die den laufenden Stich noch nehmen kann
+Eine Stechkarte ist eine Karte, mit der man einen Stich machen kann. Welche das sind, entscheidet die Ansage: Beim Trumpf ist es zuerst der Puur, beim Obenabe das Ass, beim Undenufe der Sechser.
 
-Bedeutung:
-• Mit diesen Karten kann man den Stich holen
-
-Hierarchie:
-• Wer weiss, welche Karte welche sticht, spielt besser
+Der Rang steht nicht für das ganze Spiel fest. Ist das Ass gespielt, rückt der König nach. Die höchste Karte, die in einer Farbe noch übrig ist, heisst Bock.
 
 **Häufige Fragen:**
-- **Was sind Stechkarten beim Jassen?** Eine Stechkarte ist eine Karte, die den laufenden Stich noch nehmen kann.
-- **Warum sind Stechkarten wichtig?** Mit Stechkarten kann man den Stich holen.
-- **Was ist die höchste Stechkarte?** Die höchste Stechkarte hängt von der Spielart ab. Bei Trumpf ist es der Trumpf-Bauer, bei anderen Farben normalerweise das Ass.
+- **Was sind Stechkarten beim Jassen?** Karten, mit denen man einen Stich machen kann. Welche das sind, hängt von der Ansage ab und davon, was schon gespielt ist.
 
 *Keywords: stechkarten, höhere karten*
 
@@ -649,16 +573,15 @@ Hierarchie:
 
 **Kategorie:** Begriffe > Grundbegriffe
 
-Definition:
-• Ein Stich entsteht, wenn jeder Spieler genau eine Karte in einem Umgang ausgespielt hat
-• Der Stich ist die grundlegende Einheit des Spiels
-• Bildet die Basis für die Punktezählung
-• Wer die höchste Karte legt, gewinnt den Stich
+Ein Stich ist eine Runde am Tisch: Einer spielt aus, die anderen legen je eine Karte dazu. Zu viert sind das vier Karten. Nach neun Stichen ist das Spiel vorbei.
+
+Den Stich gewinnt der höchste Trumpf. Liegt keiner, gewinnt die höchste Karte der ausgespielten Farbe. Wer den Stich macht, nimmt die Karten und spielt als Nächster aus. Dafür braucht er schon wieder eine gute Karte.
+
+Der letzte Stich bringt 5 zusätzliche Punkte. Wer alle neun macht, hat einen Matsch.
 
 **Häufige Fragen:**
-- **Was ist ein Stich beim Jassen?** Ein Stich entsteht, wenn jeder Spieler genau eine Karte in einem Umgang ausgespielt hat.
-- **Wer gewinnt den Stich?** Wer die höchste Karte legt (unter Berücksichtigung von Trumpf und Farbe), gewinnt den Stich.
-- **Wie viele Stiche gibt es in einem Spiel?** Bei den meisten Jassvarianten gibt es 9 Stiche pro Spiel, da jeder Spieler 9 Karten hat.
+- **Was ist ein Stich beim Jassen?** Die Karten einer Runde: Jeder legt eine. Wer die höchste gelegt hat, nimmt sie und spielt als Nächster aus.
+- **Wie viele Stiche hat ein Spiel?** Zu viert neun, weil jeder neun Karten hält. Der letzte bringt 5 zusätzliche Punkte.
 
 *Keywords: stich*
 
@@ -668,16 +591,12 @@ Definition:
 
 **Kategorie:** Begriffe > Grundbegriffe
 
-Definition:
-• Als Streichpasse wird jene Passe bezeichnet, die bei einem Turnier gestrichen wird
-• Gestrichen wird in der Regel die schlechteste Passe eines Spielers
-• Diese Passe geht nicht in die Wertung ein
-• So wirft eine einzelne misslungene Passe niemanden aus dem Rennen
+Die Streichpasse ist die freundlichste Erfindung des Turnierjassens. Eine Passe wird aus der Wertung gestrichen, in der Regel die schlechteste. Eine einzige verkorkste Stunde wirft so niemanden aus dem Rennen.
+
+Ob es sie gibt, steht in der Ausschreibung.
 
 **Häufige Fragen:**
-- **Was ist eine Streichpasse?** Eine Streichpasse ist die Passe, die bei einem Turnier gestrichen wird und nicht in die Wertung eingeht.
-- **Welche Passe wird gestrichen?** In der Regel wird die schlechteste Passe eines Teilnehmers gestrichen.
-- **Warum gibt es Streichpassen?** So wirft eine einzelne misslungene Passe niemanden aus dem Rennen.
+- **Was ist eine Streichpasse?** Eine Passe, die am Turnier aus der Wertung gestrichen wird, in der Regel die schlechteste.
 
 *Keywords: streichpasse*
 
@@ -687,21 +606,29 @@ Definition:
 
 **Kategorie:** Begriffe > Punktebegriffe
 
-Definition:
-• Beim Schieber wird meist mit Strichen geschrieben
-• Wer bei einer Partie über mehrere Spiele hinweg mehr Striche erzielt, gewinnt die Partie (vgl. auch Zählweise Striche)
+Ein Strich ist beim Jassen zweierlei: ein Preis und ein Zeichen auf der Tafel.
 
-Verbreitung:
-• In privaten Runden wird meist mit Strichen gejasst
-• Bei Turnieren wird meistens auf Punkte gejasst
+## Der Strich als Preis
+
+Gespielt wird beim Schieber auf Punkte, abgerechnet wird in Strichen.
+
+| Wofür | Striche |
+|---|---|
+| Sieg | 2 |
+| Berg | 1 |
+| Matsch | 1 |
+| Schneider | 2 |
+| Kontermatsch | 2 |
+
+Ältere Regeln geben für Schneider und Kontermatsch nur 1 Strich. Mehr dazu steht unter Zählweise Striche.
+
+## Der Strich auf der Tafel
+
+Auch die Punkte schreibt man mit Strichen. Da kommt es auf den Platz an: Oben steht ein Strich für 100 Punkte, in der Mitte für 50 und unten für 20.
 
 **Häufige Fragen:**
-- **Wie funktioniert die Strich-Wertung beim Jass?** Beim Schieber wird mit Strichen geschrieben. Wer am Ende einer Partie mehr Striche hat, gewinnt.
-- **Wie viele Striche gibt ein Matsch?** Ein Matsch gibt 1 Strich.
-- **Wie viele Striche gibt ein Kontermatsch?** Ein Kontermatsch gibt 2 Striche.
-- **Wie viele Striche gibt der Berg?** Der Bergpreis gibt 1 Strich.
-- **Wie viele Striche gibt der Sieg?** Der Sieg einer Partie gibt 2 Striche.
-- **Wie viele Striche gibt Schneider?** Schneider gibt 2 Striche.
+- **Wie viele Striche gibt es beim Schieber?** Für den Sieg 2, für den Berg 1, für einen Matsch 1, für Schneider und Kontermatsch je 2.
+- **Was bedeutet ein Strich auf der Jasstafel?** Das hängt vom Platz ab: oben 100 Punkte, in der Mitte 50, unten 20.
 
 *Keywords: strich, striche, wertungssystem, schieber, partie*
 
@@ -711,16 +638,15 @@ Verbreitung:
 
 **Kategorie:** Begriffe > Grundbegriffe
 
-Grundkonzept:
-• Ein Team besteht aus zwei oder drei Spielern
-• Die beiden spielen zusammen gegen die andere Partei
-• Die beiden Partner gewinnen zusammen oder gar nicht
-• Erfordert gutes Zusammenspiel und Taktik
+Beim Schieber bilden die zwei ein Team, die sich gegenübersitzen. Sie zählen ihre Stiche zusammen, gewinnen zusammen und verlieren zusammen.
+
+Die Schwierigkeit: Über die Karten dürfen sie kein Wort verlieren. Verständigen kann man sich einzig mit den Karten selbst, durch Anziehen und Verwerfen. Ob der Partner es verstanden hat, zeigt sich im nächsten Stich. Besprochen wird es nach dem Spiel, dafür meist ausführlich.
+
+In einigen Jassarten spielen auch drei gegen drei.
 
 **Häufige Fragen:**
-- **Wie viele Spieler hat ein Team beim Jassen?** Ein Team besteht normalerweise aus zwei Spielern, bei manchen Varianten auch aus drei Spielern.
-- **Kann beim Jassen ein Spieler allein gewinnen?** Die beiden Partner gewinnen zusammen oder gar nicht.
-- **Wer sitzt im Team zusammen?** Beim Schieber sitzen sich die beiden Partner gegenüber.
+- **Wer spielt beim Schieber zusammen?** Die zwei, die sich gegenübersitzen.
+- **Wie verständigt man sich mit dem Partner?** Mit den Karten, durch Anziehen und Verwerfen. Bemerkungen über die Karten sind verboten.
 
 *Keywords: team*
 
@@ -730,21 +656,18 @@ Grundkonzept:
 
 **Kategorie:** Begriffe > Kartenbezeichnungen
 
-Definition:
-• Der Trumpf-Bauer, auch Trumpf-Under oder Trumpf-Bube genannt, ist die höchste und zugleich die wertvollste Karte einer Trumpffarbe
-• Der Under der Trumpffarbe wird zum Puur, auch Buur oder Bauer genannt
+Der Puur ist der Under der Trumpffarbe, auch Buur, Trumpf-Bauer oder im französischen Blatt Trumpf-Bube. Er sticht jede andere Karte und zählt 20 Punkte. Ist eine andere Farbe Trumpf, zählt derselbe Under noch 2 Punkte. Es kommt eben darauf an, wo man gerade gebraucht wird.
 
-Besonderheit:
-• Der Trumpf Puur muss als einzige Karte nicht gefarbt werden, wenn Trumpf ausgespielt ist.
 
-Ausnahme beim Trio/3x3:
-• Bei der Trumpf-Variante Trio/3x3 muss der Puur während Obenabe oder Undenufe gespielt werden
+## Das Vorrecht des Puurs
+
+Wird Trumpf ausgespielt, muss jeder Trumpf geben, der einen hat. Der Puur ist die Ausnahme: Wer nur noch ihn hält, darf ihn behalten und eine beliebige Karte spielen. Die Gegner merken daran meistens, wo er sitzt.
+
+Eine Einschränkung gibt es beim Trio: In den Stichen obenabe und undenufe ist der Puur ein gewöhnlicher Under und muss mit.
 
 **Häufige Fragen:**
-- **Was ist der Trumpf-Bauer?** Der Trumpf-Bauer (Puur) ist die höchste Karte einer Trumpffarbe und die wertvollste Karte im Spiel.
-- **Wie viele Punkte ist der Trumpf-Bauer wert?** Der Trumpf-Bauer ist 20 Punkte wert.
-- **Kann der Trumpf-Bauer geschlagen werden?** Nein, der Trumpf-Bauer kann von keiner anderen Karte geschlagen werden.
-- **Muss ich den Trumpf-Puur spielen, wenn Trumpf verlangt ist?** Nein. Der Trumpf Puur ist die einzige Karte, die bei ausgespieltem Trumpf nicht gefarbt werden muss. Eine Ausnahme gilt bei Trio/3x3: Während Obenabe oder Undenufe muss der Puur gespielt werden.
+- **Was ist der Puur beim Jassen?** Der Under der Trumpffarbe. Er ist die höchste Karte und zählt 20 Punkte.
+- **Muss man den Puur spielen, wenn Trumpf ausgespielt wird?** Man darf ihn behalten. Das gilt einzig für den Puur, jeden anderen Trumpf muss man geben.
 
 *Keywords: trumpf-bauer, trumpf-under, trumpf-bube*
 
@@ -754,18 +677,15 @@ Ausnahme beim Trio/3x3:
 
 **Kategorie:** Begriffe > Grundbegriffe
 
-Definition:
-• Vorhand ist der Spieler, der rechts vom Geber sitzt
-• Sie spielt als Erste eine Karte aus
+Vorhand ist, wer rechts vom Geber sitzt. Gejasst wird im Gegenuhrzeigersinn, darum ist dieser Platz als Erster dran.
 
-Was Vorhand bringt:
-• Vorhand spielt die erste Karte und bestimmt damit die Farbe des ersten Stichs
-• Wer anzieht, gibt den anderen vor, was sie bedienen müssen
+Beim Schieber hat Vorhand zwei Aufgaben. Sie sagt an oder schiebt und überlässt die Wahl dem Partner. Danach spielt sie die erste Karte aus, auch wenn der Partner angesagt hat. Man darf die Verantwortung also abgeben, die erste Karte bleibt.
+
+Beim Coiffeur ist das anders: Dort spielt aus, wer die Variante gewählt hat.
 
 **Häufige Fragen:**
-- **Was ist Vorhand beim Jassen?** Vorhand ist der Spieler, der rechts vom Geber sitzt und als Erster eine Karte ausspielt.
-- **Welche Vorteile hat Vorhand?** Vorhand spielt die erste Karte und bestimmt damit die Farbe des ersten Stichs.
-- **Wer sitzt wo beim Schieber?** Vorhand sitzt rechts vom Geber. Ihr Partner sitzt ihr gegenüber, also links vom Geber. Die beiden Gegner sind der Geber selbst und der Spieler ihm gegenüber.
+- **Was ist Vorhand beim Jassen?** Der Spieler rechts vom Geber. Beim Schieber sagt er zuerst an oder schiebt, dann spielt er die erste Karte aus.
+- **Wer spielt aus, wenn Vorhand geschoben hat?** Beim Schieber trotzdem Vorhand. Beim Coiffeur spielt aus, wer die Variante gewählt hat.
 
 *Keywords: vorhand*
 
@@ -775,17 +695,13 @@ Was Vorhand bringt:
 
 **Kategorie:** Begriffe > Grundbegriffe
 
-Definition:
-Die Bauernpartei ist das gegnerische Team des Meistbietenden bei der Jassart Bieter (auch Steiger genannt).
+Beim Bieter wird König, wer am meisten bietet. Alle anderen sind Bauern. Zusammen bilden sie die Bauernpartei.
 
-Bedeutung:
-Die beiden Bauern spielen zusammen gegen den König und müssen ihn daran hindern, seine gebotene Punktzahl zu erreichen.
+Der König hat sein Ziel selbst gewählt, zu dritt und zu fünft mindestens 600 Punkte, zu viert mindestens 350. In der Innerschweiz beginnt man zu dritt schon bei 500. Die Bauern wurden nicht gefragt: Sie spielen immer auf 1000. Dafür sind sie in der Überzahl. Zu dritt stehen zwei Bauern gegen den König, zu viert drei. Zu fünft holt sich der König einen Partner. Dann steht es drei gegen zwei. Gewonnen hat, wer sein Ziel zuerst erreicht.
 
 **Häufige Fragen:**
-- **Was bedeutet Bauernpartei beim Jassen?** Die Bauernpartei ist das gegnerische Team des Meistbietenden bei der Jassart Bieter (auch Steiger genannt).
-- **Was ist die Bauernpartei?** Die Bauernpartei ist das gegnerische Team des Meistbietenden bei der Jassart Bieter.
-- **Welche Rolle hat die Bauernpartei?** Die Bauernpartei spielt gegen die Königspartei, die das Gebot gewonnen hat.
-- **Bei welcher Jassvariante gibt es die Bauernpartei?** Die Bauernpartei gibt es bei der Jassart Bieter (auch Steiger genannt).
+- **Was ist die Bauernpartei beim Jassen?** Beim Bieter alle Spieler, die gegen den König spielen, also gegen den Meistbietenden.
+- **Auf wie viele Punkte spielt die Bauernpartei?** In jeder Partie auf 1000.
 
 *Keywords: bauernpartei, bieter, steiger*
 
@@ -795,14 +711,19 @@ Die beiden Bauern spielen zusammen gegen den König und müssen ihn daran hinder
 
 **Kategorie:** Begriffe > Spielaktionen
 
-Fort ist die Ansage, mit der ein Spieler beim Bieten aussteigt: Er macht kein Gebot mehr. «Ich passe» heisst dasselbe.
+«Fort» sagt man beim Bieten, wenn es einem zu teuer wird. «Ich passe» heisst dasselbe.
 
-Die Ansage gibt es in allen Bietspielen: Sidi-Barrani, Pandur, Bieter und weitere. Was ein «fort» bewirkt, regelt jede Jassart selbst. Beim Pandur und beim Sidi-Barrani gilt es endgültig: Wer draussen ist, bleibt draussen. So empfiehlt es der Verband für das ganze Bieten. Beim Bieter bindet ein «fort» erst, wenn schon ein Gebot gefallen ist. Wer vorher passt, darf einsteigen, sobald jemand bietet.
+Wie endgültig das ist, hängt von der Jassart ab.
+
+| Jassart | Was «fort» bewirkt |
+|---|---|
+| Pandur | Wer draussen ist, bleibt draussen |
+| Sidi-Barrani | Ebenso. So empfiehlt es der Verband |
+| Bieter | Vor dem ersten Gebot bindet es nicht. Man darf noch einsteigen, sobald jemand bietet. In der Innerschweiz ist jedes «fort» endgültig |
 
 **Häufige Fragen:**
-- **Was bedeutet Fort beim Jassen?** Fort ist die Ansage, mit der ein Spieler beim Bieten aussteigt. «Ich passe» heisst dasselbe.
-- **Wann sagt man Fort?** Beim Bieten, sobald ein Spieler das laufende Gebot stehen lässt. Beim Pandur und nach Empfehlung des Verbands auch beim Sidi-Barrani gilt es für dieses Bieten endgültig, beim Bieter bindet es erst nach dem ersten Gebot.
-- **Ist Fort das gleiche wie Passen?** Ja, Fort und Passen bedeuten dasselbe beim Jassen.
+- **Was bedeutet «fort» beim Jassen?** Man steigt beim Bieten aus. «Ich passe» heisst dasselbe.
+- **Darf man nach «fort» noch einmal bieten?** Beim Pandur nicht, beim Sidi-Barrani nach Empfehlung des Verbands auch nicht. Beim Bieter schon, wenn vorher noch niemand geboten hat.
 
 *Keywords: fort, bieter, steiger*
 
@@ -812,16 +733,15 @@ Die Ansage gibt es in allen Bietspielen: Sidi-Barrani, Pandur, Bieter und weiter
 
 **Kategorie:** Begriffe > Grundbegriffe
 
-Definition:
-Hindersi sind Spielvarianten mit umgekehrter Punktezählung (z.B. Misère oder Molotow).
+Hindersi heisst rückwärts. So nennt man Jassarten, bei denen gewinnt, wer am wenigsten Punkte oder Stiche macht. Dazu gehören Molotow und Misère.
 
-Spielziel:
-Das Ziel ist es, möglichst wenige Kartenpunkte zu erreichen, Hohe Karten sind hier eine Last: Wer sticht, sammelt Punkte, die er nicht will. Wer am Schluss am wenigsten Punkte hat, gewinnt.
+Ein Ass ist hier eine Last: Es macht den Stich und bringt die Punkte gleich mit. Gefragt sind tiefe Karten und ein Nachbar, der stechen muss.
+
+Eine Regel ist grosszügiger als sonst. Untertrumpfen darf man bereits, wenn man die ausgespielte Farbe nicht hat.
 
 **Häufige Fragen:**
-- **Was bedeutet Hindersi beim Jassen?** Hindersi bezeichnet Spielvarianten mit umgekehrter Punktezählung, bei denen das Ziel ist, möglichst wenige Kartenpunkte zu sammeln.
-- **Bei welchen Jassarten muss man wenig Stiche machen?** Bei Hindersi-Varianten wie Misère oder Molotow muss man möglichst wenige Stiche bzw. Punkte machen. Hohe Karten sind hier eine Last: Wer sticht, sammelt Punkte, die er nicht will.
-- **Darf man bei Hindersi-Varianten untertrumpfen?** Ja, bei Hindersi-Varianten ist Untertrumpfen auch dann erlaubt, wenn man die ausgespielte Farbe nicht bedienen kann.
+- **Was bedeutet Hindersi beim Jassen?** Rückwärts: Es gewinnt, wer am wenigsten Punkte oder Stiche macht, zum Beispiel beim Molotow oder bei der Misère.
+- **Darf man bei Hindersi-Jassarten untertrumpfen?** Ja, sobald man die ausgespielte Farbe nicht hat.
 
 *Keywords: hindersi*
 
@@ -831,18 +751,17 @@ Das Ziel ist es, möglichst wenige Kartenpunkte zu erreichen, Hohe Karten sind h
 
 **Kategorie:** Begriffe > Grundbegriffe
 
-Definition:
-Der Joker (oder Knecht) ist der fünfte Spieler bei der Jassart Schieber zu fünft.
+Im Jassblatt gibt es keinen Joker. Am Jasstisch gibt es ihn trotzdem.
 
-Charakteristik:
-• Diese spezielle Position hat eigene Regeln und bringt eine interessante Dynamik in das sonst vierköpfige Spiel
-• Der Joker kann flexibel eingesetzt werden und muss sich taktisch anpassen
+Im Coiffeur heissen so die zwei letzten Varianten der Tafel. Sie zählen sieben- und achtfach. Das Team wählt frei: eine Trumpffarbe, Obenabe oder Undenufe. Jedes Team hat beide genau einmal.
+
+**Beim Schieber zu fünft** heisst so der fünfte Spieler, auch Knecht genannt. Eine einheitliche Regel dafür gibt es nicht. Wann er einspringt und für wen, macht die Runde vor der Partie ab.
+
+Beim Arschlöchle ist er eine Karte, die alles überbietet, sogar vier Asse. Im Jassblatt macht man eine Karte zum Joker, zum Beispiel den Rosen-Sechser.
 
 **Häufige Fragen:**
-- **Was bedeutet Joker/Knecht beim Jassen?** Der Joker (oder Knecht) ist der fünfte Spieler bei der Jassart Schieber zu fünft.
-- **Was ist der Joker beim Jassen?** Der Joker ist der fünfte Spieler bei der Jassart Schieber zu fünft.
-- **Welche Besonderheiten hat der Joker?** Der Joker hat eigene Regeln, kann flexibel eingesetzt werden und muss sich taktisch an die Spielsituation anpassen.
-- **Wie nennt man den Joker noch?** Der Joker wird auch Knecht genannt.
+- **Was ist der Joker beim Coiffeur?** Eine der zwei freien Varianten. Sie zählen sieben- und achtfach. Das Team wählt selbst: eine Trumpffarbe, Obenabe oder Undenufe.
+- **Wer ist der Knecht beim Jassen?** So heisst beim Schieber zu fünft der fünfte Spieler. Wie er eingesetzt wird, macht die Runde ab.
 
 *Keywords: joker, knecht*
 
@@ -852,17 +771,13 @@ Charakteristik:
 
 **Kategorie:** Begriffe > Grundbegriffe
 
-Definition:
-Die Königspartei besteht aus dem Meistbietenden und seinem Partner bei der Jassart Bieter (auch Steiger genannt), wenn mit fünf Spielern gespielt wird.
+Beim Bieter regiert der König allein. Erst zu fünft bekommt er Hilfe. Die beiden heissen dann Königspartei, die anderen drei sind die Bauernpartei.
 
-Bedeutung:
-Die Königspartei spielt gegen die drei übrigen Spieler, die Bauernpartei.
+Seinen Partner sucht der König nicht nach Sympathie aus. Er nennt eine Karte, die ihm fehlt. Wer sie hält, gehört für die ganze Partie zu ihm, ob er will oder nicht.
 
 **Häufige Fragen:**
-- **Was bedeutet Königspartei beim Jassen?** Die Königspartei besteht aus dem Meistbietenden und seinem Partner bei der Jassart Bieter (auch Steiger genannt), wenn mit fünf Spielern gespielt wird.
-- **Was ist die Königspartei?** Die Königspartei besteht aus dem Meistbietenden und seinem Partner bei der Jassart Bieter mit fünf Spielern.
-- **Gegen wen spielt die Königspartei?** Die Königspartei spielt gegen die Bauernpartei.
-- **Spielen die beiden Spieler der Königspartei zusammen?** Ja. Die beiden Spieler der Königspartei spielen als Team gegen die drei Spieler der Bauernpartei.
+- **Was ist die Königspartei beim Jassen?** Beim Bieter zu fünft der Meistbietende und sein Partner. Sie spielen gegen die drei übrigen Spieler.
+- **Wie findet der König seinen Partner?** Er nennt eine Karte. Wer sie hält, ist für die ganze Partie sein Partner.
 
 *Keywords: königspartei, bieter, steiger*
 
@@ -872,19 +787,21 @@ Die Königspartei spielt gegen die drei übrigen Spieler, die Bauernpartei.
 
 **Kategorie:** Begriffe > Punktebegriffe
 
-Definition:
-• Minuspunkte entstehen bei Differenz-Jassarten, wenn die angesagten Karten- und Weispunkte nicht erreicht werden
+Die meisten Jassarten kennen Punkte, die man will. Ein paar kennen auch die anderen.
 
-Synonyme:
-• Auch als Nuller, Sack oder Härdöpfel bezeichnet
+| Jassart | Wofür es Minuspunkte gibt |
+|---|---|
+| Zuger | Wer unter 21 Punkten bleibt, erhält 10 |
+| Schaufel-Dame | Wer die Schaufel-Dame im Stich hat, erhält 100 |
+| Schellenjass | Hier sind sie erfreulich: Wer alle neun Schellen macht, darf sich 9 abziehen |
 
-Ausgleich:
-• Wer Minuspunkte hat, muss sie in den nächsten Spielen wieder aufholen
+Beim Differenzler schreibt man stattdessen auf, wie weit man neben der eigenen Ansage lag. Zu viel ist dort genauso falsch wie zu wenig.
+
+Wer nach Strichen zählt, kennt statt der Minuspunkte den Nuller.
 
 **Häufige Fragen:**
-- **Was sind Minuspunkte beim Jassen?** Minuspunkte entstehen bei Differenz-Jassarten, wenn die angesagten Karten- und Weispunkte nicht erreicht werden.
-- **Welche anderen Begriffe gibt es für Minuspunkte?** Minuspunkte werden auch als Nuller, Sack oder Härdöpfel bezeichnet.
-- **Wie gleicht man Minuspunkte aus?** Wer Minuspunkte hat, muss sie in den nächsten Spielen wieder aufholen.
+- **Was sind Minuspunkte beim Jassen?** Punkte, die vom eigenen Stand abgezogen werden, zum Beispiel beim Zuger oder für die Schaufel-Dame.
+- **Was ist der Unterschied zwischen Minuspunkten und einem Nuller?** Der Nuller ist das Gegenstück beim Zählen nach Strichen. Wer einen bekommt, verliert einen Strich.
 
 *Keywords: minuspunkte, nuller, sack, härdöpfel*
 
@@ -894,19 +811,13 @@ Ausgleich:
 
 **Kategorie:** Begriffe > Punktebegriffe
 
-Definition:
-• Die offene Ansage ist die geschätzte Kartenpunktzahl bei der Jassart Differenzler
+Beim Differenzler mit offener Ansage sagt jeder laut, wie viele Punkte er machen wird. Danach wissen alle drei Gegner genau, womit sie einem die Rechnung verderben können.
 
-Wer was ansagt:
-• Angesagt wird offen, sodass jeder die Ansagen der anderen kennt
-
-Was das bringt:
-• Jeder hört die Ansagen der anderen und kann sich danach richten
+Vorhand beginnt, der Geber sagt als Letzter an. Er hat es am bequemsten: Er kennt die drei anderen Zahlen und weiss, dass in jedem Spiel 157 Punkte zu haben sind.
 
 **Häufige Fragen:**
-- **Was ist die offene Ansage beim Jassen?** Die offene Ansage ist die geschätzte Kartenpunktzahl beim Differenzler, die für alle Spieler sichtbar ist.
-- **Was ist der Unterschied zur verdeckten Ansage?** Bei der offenen Ansage kennen alle Spieler die Ansagen der anderen, bei der verdeckten Ansage bleiben sie geheim.
-- **Welche Strategie ermöglicht die offene Ansage?** Bei der offenen Ansage hört jeder die Ansagen der anderen und kann sich danach richten.
+- **Was ist die offene Ansage beim Jassen?** Beim Differenzler sagt jeder laut, wie viele Punkte er machen will. Alle kennen die Zahlen der anderen.
+- **Wer sagt beim offenen Differenzler zuerst an?** Vorhand. Der Geber sagt als Letzter an.
 
 *Keywords: offene ansage, differenzler*
 
@@ -916,17 +827,21 @@ Was das bringt:
 
 **Kategorie:** Begriffe > Spielaktionen
 
-Definition:
-Rauben heisst: Ein Spieler tauscht eine bestimmte eigene Karte gegen die aufgedeckte Trumpfkarte.
+Beim Jassen ist Rauben erlaubt, sogar vor Zeugen. Man nimmt die offene Trumpfkarte vom Tisch und legt dafür eine eigene hin. Meist ist das der Trumpf-Sechser, die tiefste Karte der Farbe.
 
-Wichtig:
-• Die genaue Regelung dieser Spielaktion variiert je nach gespielter Jassart
-• Sollte daher vor dem Spiel genau geklärt werden, um Missverständnisse zu vermeiden
+| Jassart | Wer raubt? |
+|---|---|
+| Schnüffler | Wer den Trumpf-Sechser hat, solange noch Karten im Stock sind |
+| Handjass mit Blindem | Wer den Trumpf-Sechser hat und mitspielt |
+| Aucho | Beim Kehr, wer den Sechser der aufgedeckten Farbe hat. Zu zweit, wer den Trumpf-Sechser hat |
+| Ramset | Der Geber |
+| Handjass zu viert, Differenzler, Hindersi | Niemand |
+
+In den anderen Jassarten klärt man es vor dem ersten Spiel.
 
 **Häufige Fragen:**
-- **Was bedeutet Rauben beim Jassen?** Rauben heisst: Ein Spieler tauscht eine bestimmte eigene Karte gegen die aufgedeckte Trumpfkarte.
-- **Ist das Rauben bei allen Jassvarianten gleich?** Nein, die genaue Regelung des Raubens variiert je nach gespielter Jassart.
-- **Was sollte man vor dem Spiel klären?** Man sollte vor dem Spiel genau klären, wie das Rauben gehandhabt wird, um Missverständnisse zu vermeiden.
+- **Was bedeutet Rauben beim Jassen?** Man tauscht eine eigene Karte, meist den Trumpf-Sechser, gegen die offene Trumpfkarte auf dem Tisch.
+- **Darf man in jeder Jassart rauben?** Nein. Beim Handjass zu viert, beim Differenzler und beim Hindersi geht es nicht.
 
 *Keywords: rauben*
 
@@ -936,14 +851,15 @@ Wichtig:
 
 **Kategorie:** Begriffe > Kartenbezeichnungen
 
-Eine Solokarte ist die einzige Karte einer Farbe im Blatt. Am Tisch heisst sie auch blutte Karte: «Er hat den Sechser blutt.»
+Eine Solokarte ist die einzige Karte einer Farbe in der Hand. Am Tisch sagt man, sie sei blutt, also nackt: Es ist keine zweite da, die sie schützt.
 
-Wer sie spielt, ist die Farbe los und kann von da an in dieser Farbe verwerfen. Solange sie in der Hand bleibt, muss er sie bedienen, sobald die Farbe kommt, und sie fällt dann oft ohne Nutzen. Reicht sie für einen Stich, lohnt sich das Warten, sonst geht sie besser früh weg.
+Wird ihre Farbe ausgespielt, muss sie auf den Tisch oder man sticht mit Trumpf. So geht ein bluttes Banner oft mit seinen 10 Punkten an den Gegner.
+
+Ein bluttes Ass behält man gern, es macht selbst einen Stich. Einen blutten Sechser ist man besser früh los. Danach darf man in dieser Farbe verwerfen oder abstechen.
 
 **Häufige Fragen:**
-- **Was ist eine Solokarte beim Jassen?** Eine Solokarte ist die einzige Karte einer Farbe im Blatt. Am Tisch heisst sie auch blutte Karte.
-- **Ist eine Solokarte gut oder schlecht?** Beides. Wer sie spielt, ist die Farbe los und kann darin verwerfen. Solange sie in der Hand bleibt, muss er sie bedienen, sobald die Farbe kommt.
-- **Wann spielt man eine Solokarte?** Reicht sie für einen Stich, lohnt sich das Warten. Sonst geht sie besser früh weg, damit er in dieser Farbe verwerfen kann.
+- **Was ist eine Solokarte beim Jassen?** Die einzige Karte einer Farbe in der Hand. Am Tisch heisst sie blutt.
+- **Wann spielt man eine blutte Karte?** Eine tiefe möglichst früh, damit man danach in dieser Farbe verwerfen oder abstechen kann. Eine, die selbst einen Stich macht, behält man.
 
 *Keywords: solokarte, einzelkarte*
 
@@ -990,19 +906,13 @@ Beim [Sidi-Barrani](/varianten/sidi-barrani/) hat jede dieser Zählungen ein fes
 
 **Kategorie:** Begriffe > Punktebegriffe
 
-Definition:
-• Die verdeckte Ansage ist die geschätzte Kartenpunktzahl bei der Jassart Differenzler
+Beim Differenzler mit verdeckter Ansage schreibt jeder auf einen Zettel, wie viele Punkte er machen will. Der Zettel kommt unter den Jassteppich und bleibt dort, bis das Spiel fertig ist.
 
-Geheimhaltung:
-• Sie wird für alle Spieler verdeckt angesagt, sodass kein Spieler die Ansagen der anderen kennt
-
-Strategie:
-• Wer verdeckt ansagt, muss seine Punkte einschätzen, ohne zu wissen, was die anderen angesagt haben
+Was die anderen vorhaben, muss man an ihren Karten ablesen. Wer ein Ass herschenkt, hat vermutlich schon genug. Oder er will, dass man das glaubt.
 
 **Häufige Fragen:**
-- **Was ist die verdeckte Ansage beim Jassen?** Die verdeckte Ansage ist die geschätzte Kartenpunktzahl beim Differenzler, die für alle Spieler geheim bleibt.
-- **Was ist der Unterschied zur offenen Ansage?** Bei der verdeckten Ansage kennen die Spieler die Ansagen der anderen nicht, bei der offenen Ansage sind sie für alle sichtbar.
-- **Welche Strategie erfordert die verdeckte Ansage?** Wer verdeckt ansagt, muss seine Punkte einschätzen, ohne zu wissen, was die anderen angesagt haben.
+- **Was ist die verdeckte Ansage beim Jassen?** Beim Differenzler schreibt jeder seine Punktzahl auf einen Zettel. Aufgedeckt wird erst nach dem Spiel.
+- **Was ist der Unterschied zur offenen Ansage?** Bei der offenen Ansage hört jeder die Zahlen der anderen. Bei der verdeckten erfährt man sie erst am Schluss.
 
 *Keywords: verdeckte ansage, differenzler, punktzahl*
 
@@ -1012,14 +922,13 @@ Strategie:
 
 **Kategorie:** Begriffe > Punktebegriffe
 
-Ein Vogel ist ein «V» auf der Tafel. Was er zählt, hängt von der Jassart ab.
+Ein Vogel ist ein «V» auf der Jasstafel. Er sieht aus wie ein Vogel, den ein Kind gezeichnet hat. Ob man sich über ihn freut, hängt von der Jassart ab.
 
-Beim Zwick-Jass steht ein Vogel für fünf Nuller, die abverdient werden müssen. Beim Schieber zählt er 500 Schreibpunkte.
+- Beim Schieber steht er für 500 Punkte.
+- Beim Zwick-Jass steht er für fünf Nuller. Man bekommt ihn, wenn man mitspielt und keinen einzigen Stich macht. Dann muss man ihn abverdienen.
 
 **Häufige Fragen:**
-- **Was ist ein Vogel beim Jassen?** Ein Vogel ist ein «V» auf der Tafel. Was er zählt, hängt von der Jassart ab.
-- **Was bedeutet ein Vogel beim Schieber?** Beim Schieber bedeutet ein Vogel 500 Schreibpunkte.
-- **Was bedeutet ein Vogel beim Zwick-Jass?** Beim Zwick-Jass entspricht ein Vogel fünf Nullern, die abverdient werden müssen.
+- **Was ist ein Vogel beim Jassen?** Ein «V» auf der Tafel. Beim Schieber steht es für 500 Punkte, beim Zwick-Jass für fünf Nuller.
 
 *Keywords: vogel, minusstriche, schreibpunkte*
 
@@ -1029,16 +938,12 @@ Beim Zwick-Jass steht ein Vogel für fünf Nuller, die abverdient werden müssen
 
 **Kategorie:** Begriffe > Spielaktionen
 
-Definition:
-Wenn ein Kartengeber nicht mitspielt, erhält er die vereinbarten Schreibpunkte. Dies wird als Erben bezeichnet.
+Beim Jassen kann man erben, ohne dass jemand stirbt. Beim Aucho zu viert gibt der Geber alle Karten weg und schaut dem Spiel zu. Gewinnt der Spieler, der das Spiel übernommen hat, bekommen beide je zwei Striche: der eine für die Arbeit, der andere für das Geben. Das heisst Erben.
 
-Zweck:
-So bekommt auch der Geber seine Punkte, wenn er einmal aussetzt.
+Zu dritt spielt der Geber selbst mit. Dann gibt es nichts zu erben.
 
 **Häufige Fragen:**
-- **Was bedeutet Erben beim Jassen?** Erben bedeutet, dass ein Kartengeber, der nicht mitspielt, trotzdem die vereinbarten Schreibpunkte erhält.
-- **Warum gibt es die Erben-Regelung?** Diese Regelung sorgt für eine faire Beteiligung, auch bei Spielern, die gerade nicht aktiv am Spiel teilnehmen.
-- **Wer erbt beim Jassen?** Der Kartengeber, also derjenige, der die Karten verteilt hat, erbt die vereinbarten Punkte, wenn er selbst nicht mitspielt.
+- **Was bedeutet Erben beim Jassen?** Beim Aucho zu viert bekommt der Geber zwei Striche, wenn der Spieler gewinnt, der das Spiel übernommen hat. Selber spielt er nicht mit.
 
 *Keywords: erben*
 
@@ -1048,14 +953,10 @@ So bekommt auch der Geber seine Punkte, wenn er einmal aussetzt.
 
 **Kategorie:** Begriffe > Punktebegriffe
 
-Definition:
-• Härdöpfel ist eine weitere Bezeichnung für Nuller oder Sack
-• Gemeint sind Minuspunkte, die ein Spieler bekommt, wenn er sein Ziel nicht erreicht
+Ein Härdöpfel ist ein Nuller, also ein Strich, der wieder weg muss. Der Name gehört vor allem zum Aucho. Dort schreibt einen Härdöpfel, wer sein Spiel verliert. Wer sogar das Spiel mit dem Lukas verliert, bekommt zwei. Satt wird davon niemand.
 
 **Häufige Fragen:**
-- **Was sind Härdöpfel beim Jassen?** Härdöpfel ist eine umgangssprachliche Bezeichnung für Minuspunkte (Nuller oder Sack).
-- **Wann bekommt man Härdöpfel?** Man bekommt Härdöpfel, wenn man bei Differenz-Jassarten sein angesagtes Ziel nicht erreicht.
-- **Ist Härdöpfel ein offizieller Begriff?** Nein, Härdöpfel ist die umgangssprachliche Bezeichnung. Auf der Tafel steht ein Nuller.
+- **Was sind Härdöpfel beim Jassen?** Nuller auf der Tafel. Beim Aucho bekommt einen, wer sein Spiel verliert. Wer das Spiel mit dem Lukas verliert, bekommt zwei.
 
 *Keywords: härdöpfel, haerdoepfel*
 
@@ -1065,16 +966,15 @@ Definition:
 
 **Kategorie:** Begriffe > Spielaktionen
 
-Definition:
-Der Kehr ist eine Spielübernahme bei der Jassart Aucho (oder Augen).
+Wer beim Aucho keinen Trumpf machen will, kann einen Kehr verlangen. Der Geber deckt dann den Lukas auf, Karte um Karte. Passt jemandem die Farbe, ruft er «Halt» und übernimmt das Spiel mit dieser Farbe als Trumpf.
 
-Ablauf:
-• Die Karten werden einzeln vom Lukas (Stock) aufgedeckt, bis die Trumpffarbe feststeht
+Jede aufgedeckte Karte ausser der letzten darf man mit dem Sechser derselben Farbe rauben.
+
+Ruft niemand, wird es für den teuer, der den Kehr verlangt hat: Er schreibt einen Härdöpfel, seine Gegner je einen Strich.
 
 **Häufige Fragen:**
-- **Was ist ein Kehr beim Jassen?** Der Kehr ist eine Spielübernahme bei der Jassart Aucho, bei der Karten einzeln aufgedeckt werden, bis die Trumpffarbe bestimmt ist.
-- **Bei welcher Jassvariante gibt es den Kehr?** Der Kehr kommt bei der Jassart Aucho (oder Augen) zum Einsatz.
-- **Was macht den Kehr besonders?** Beim Kehr werden die Karten einzeln vom Lukas aufgedeckt, was zusätzliche Spannung ins Spiel bringt.
+- **Was ist ein Kehr beim Aucho?** Der Geber deckt die Karten des Lukas einzeln auf, bis jemand «Halt» ruft. Diese Farbe ist dann Trumpf.
+- **Was passiert, wenn beim Kehr niemand übernimmt?** Wer den Kehr verlangt hat, schreibt einen Härdöpfel, seine Gegner schreiben je einen Strich.
 
 *Keywords: kehr*
 
@@ -1084,19 +984,12 @@ Ablauf:
 
 **Kategorie:** Begriffe > Punktebegriffe
 
-Definition:
-• Rampo ist ein Strich, der beim Schellenjass (auch Herzjass genannt) notiert wird
+Beim Schellenjass verliert, wer am meisten Schellen hat. Haben zwei oder mehr Spieler gleich viele und zugleich am meisten, zieht der Schreiber einen Querstrich auf der Tafel. Das ist der Rampo.
 
-Bedingung:
-• Dieser wird notiert, wenn mindestens zwei Spieler gleich viele Schellenkarten stechen müssen
-
-Bedeutung:
-• Der Rampo gehört zur Abrechnung des Spiels
+Entschieden ist damit noch nichts. Der Rampo bleibt stehen, bis ihn einer der Beteiligten im nächsten Spiel löst.
 
 **Häufige Fragen:**
-- **Was ist ein Rampo beim Jassen?** Rampo ist ein Strich, der beim Schellenjass (Herzjass) notiert wird, wenn mindestens zwei Spieler gleich viele Schellenkarten stechen.
-- **Wie funktioniert die Rampo-Regel?** Wenn mindestens zwei Spieler gleich viele Schellenkarten stechen müssen, wird ein Rampo (Querstrich) notiert, der die Spielabrechnung beeinflusst.
-- **Bei welcher Jassart gibt es Rampo?** Rampo gibt es beim Schellenjass, auch Herzjass genannt. Er gehört dort zur Abrechnung des Spiels.
+- **Was ist ein Rampo beim Jassen?** Ein Querstrich auf der Tafel beim Schellenjass. Er steht für einen Gleichstand unter den Spielern mit den meisten Schellen.
 
 *Keywords: rampo, schellenjass, herzjass*
 
@@ -1106,17 +999,12 @@ Bedeutung:
 
 **Kategorie:** Begriffe > Spielaktionen
 
-Definition:
-Beim Schlecken kann ein Spieler nach dem Ablupf bei der Jassart Zwick-Jass die unterste Karte des Stocks (Lukas) nehmen.
+Schlecken gehört zum Zwick-Jass. Wer abgehoben hat, schaut die unterste Karte seines Ablupfs an und behält sie, falls sie ihm gefällt. Bis zu fünf Karten darf er so schlecken. Verzichtet er ganz, kommt der Geber zum Zug.
 
-Vorteil:
-• Wer schleckt, bekommt eine Karte mehr zur Auswahl
-• Macht diese Variante besonders interessant
+Anderswo heisst das Spicken.
 
 **Häufige Fragen:**
-- **Was ist Schlecken beim Jassen?** Beim Schlecken kann ein Spieler nach dem Ablupf die unterste Karte des Stocks nehmen.
-- **Bei welcher Jassvariante gibt es das Schlecken?** Das Schlecken kommt bei der Jassart Zwick-Jass vor.
-- **Was ist der Vorteil des Schleckens?** Wer schleckt, bekommt eine Karte mehr zur Auswahl.
+- **Was ist Schlecken beim Jassen?** Beim Zwick-Jass darf der Spieler, der abgehoben hat, bis zu fünf Karten von unten anschauen und die guten behalten.
 
 *Keywords: schlecken*
 
@@ -1126,17 +1014,15 @@ Vorteil:
 
 **Kategorie:** Begriffe > Spielaktionen
 
-Definition:
-Beim Unterzug spielt man absichtlich eine tiefe Karte aus einer starken und langen Farbe, mit dem Ziel, den Stich nicht zu gewinnen.
+Beim Unterzug gibt man einen Stich her, obwohl man ihn haben könnte. Man hält eine starke, lange Farbe und spielt daraus eine tiefe Karte.
 
-Taktischer Zweck:
-• Man zieht unter, wenn man den Stich lieber dem Partner oder einem Gegner lässt
-• Hohe Karten werden für spätere entscheidende Stiche aufgehoben
+Das ist kein Versehen. Der Stich soll an den Partner gehen oder der Gegner soll seine hohe Karte dieser Farbe hergeben. Danach macht man mit den eigenen hohen Karten die Stiche.
+
+Erklären darf man es dem Partner erst nach dem Spiel.
 
 **Häufige Fragen:**
-- **Was ist ein Unterzug beim Jassen?** Beim Unterzug spielt man absichtlich eine niedrige Karte aus einer starken Farbe, um den Stich nicht zu gewinnen.
-- **Warum macht man einen Unterzug?** Man macht einen Unterzug, wenn man den Stich lieber dem Partner oder einem Gegner überlassen möchte und hohe Karten für später aufheben will.
-- **Wann ist ein Unterzug sinnvoll?** Ein Unterzug ist sinnvoll, wenn man eine starke, lange Farbe hat, aber den Stich absichtlich abgeben will.
+- **Was ist ein Unterzug beim Jassen?** Man spielt aus einer starken, langen Farbe absichtlich eine tiefe Karte und gibt den Stich ab.
+- **Wozu dient ein Unterzug?** Der Partner kommt zum Stich oder der Gegner gibt seine hohe Karte dieser Farbe her. Die eigenen hohen Karten bleiben für später.
 
 *Keywords: unterzug*
 
@@ -1146,34 +1032,34 @@ Taktischer Zweck:
 
 **Kategorie:** Begriffe > Spielaktionen
 
-Doppeln heisst: Ein Gegner hält das Gebot des Spielübernehmers für zu hoch und verdoppelt, was am Schluss geschrieben wird. Kontern ist die Antwort des trumpfmachenden Teams, das an seinem Gebot festhält. Beides erhöht, was am Schluss geschrieben wird. Die zu holenden Kartenpunkte bleiben dieselben.
+Doppeln ist die höfliche Art zu sagen: Das schafft ihr nie. Kontern ist die Antwort: Doch.
 
-## Was sich ändert
+Gedoppelt wird von den Gegnern, gekontert vom Team, das geboten hat. Beides erhöht, was am Schluss geschrieben wird. Das Ziel in Kartenpunkten bleibt, wie es geboten wurde. Erreicht das bietende Team sein Ziel, schreibt es den erhöhten Wert. Verfehlt es das Ziel, schreiben ihn die Gegner.
 
-Gedoppelt wird, was am Schluss geschrieben wird. Das Ziel in Kartenpunkten bleibt, wie es geboten wurde. Wer 120 geboten hat und gedoppelt wird, hat weiterhin 120 Kartenpunkte zu holen. Erreicht er sie, schreibt seine Seite den erhöhten Wert. Verfehlt er sie, schreibt ihn die Gegenseite.
+## Was es bringt
 
-Beim [Sidi-Barrani](/varianten/sidi-barrani/) heisst dieser Wert Zielpunkte, und jeder Schritt verdoppelt ihn: Aus 120 werden gedoppelt 240 und gekontert 480, zu holen bleiben 120 Kartenpunkte. Nach dem Kontern stehen die Zielpunkte fest.
+Beim Sidi-Barrani verdoppelt jeder Schritt die Zielpunkte. Ein Gebot von 120:
 
-## Wann gedoppelt wird
+| | Zu holen | Geschrieben werden |
+|---|---|---|
+| Geboten | 120 | 120 |
+| Gedoppelt | 120 | 240 |
+| Gekontert | 120 | 480 |
 
-Das Doppeln beendet das Bieten. Gespielt wird das zuletzt genannte Gebot. Gedoppelt wird das Gebot, das gerade steht, von jedem der beiden Gegner, sobald es gefallen ist und bis der nächste Spieler geboten oder «fort» gesagt hat. So empfiehlt es der Jassverband Schweiz, Genaueres steht beim Sidi-Barrani. Beim [Bolschewik](/varianten/bolschewik-4-spieler/) wird die erste Karte ausgespielt, sobald alle übrigen Spieler passen oder ein Gegner doppelt. Eine verbreitete Variante des Sidi-Barrani lässt das Doppeln auch noch beim Ausspielen der ersten Karte zu.
+Danach ist Schluss, höher geht es nicht.
 
-Bis wann das Doppeln offensteht, macht die Runde vor der Partie ab. Diese Abmachung gilt als [Tischregel](/regeln/tischregel/) für die ganze Partie.
+Beim Bolschewik legt das Doppeln den Wert des Matschs noch einmal dazu. Ein gebotener Matsch zählt 1028 Punkte, gedoppelt 1542.
 
-## Was das Doppeln wert ist, regelt jede Jassart
+## Wann man doppelt
 
-Der Sidi-Barrani verdoppelt die Zielpunkte mit jedem Schritt. Beim Bolschewik legt das Doppeln den Wert des Matschs noch einmal dazu: Der gebotene Matsch zählt 1028 Punkte, gedoppelt 1542.
+Das Doppeln beendet das Bieten. Gespielt wird das Gebot, das gerade steht. Doppeln darf jeder der beiden Gegner, bis der nächste Spieler geboten oder fort gesagt hat. So empfiehlt es der Jassverband Schweiz. In manchen Runden darf man noch doppeln, wenn die erste Karte ausgespielt wird. Das macht man vor der Partie ab.
 
-## Kontern und Kontermatsch
-
-Kontern verdoppelt die Zielpunkte ein zweites Mal. Der [Kontermatsch](/regeln/punktezaehlung/kontermatsch/) bezeichnet etwas anderes, nämlich den Fall, dass das nicht trumpfmachende Team sämtliche Stiche holt.
+Mit dem Kontermatsch hat das Kontern nur den Namen gemeinsam.
 
 **Häufige Fragen:**
-- **Was heisst doppeln beim Jassen?** Ein Gegner hält das Gebot des Spielübernehmers für zu hoch und verdoppelt, was am Schluss geschrieben wird. Das Doppeln beendet das Bieten, und was am Schluss geschrieben wird, steigt für beide Seiten.
-- **Ändert das Doppeln das Ziel in Kartenpunkten?** Zu holen bleibt die gebotene Punktzahl. Gedoppelt wird der Wert, den eine Seite am Schluss schreibt.
-- **Was heisst kontern?** Kontern ist die Antwort des trumpfmachenden Teams auf ein Doppeln: Der Spielübernehmer oder sein Partner hält am Gebot fest, und die Zielpunkte verdoppeln sich ein zweites Mal. Beim Sidi-Barrani werden aus einem Gebot von 120 auf diesem Weg 240 und schliesslich 480 Zielpunkte, zu holen bleiben 120 Kartenpunkte.
-- **Ist Kontern dasselbe wie ein Kontermatsch?** Kontern ist die Antwort auf ein Doppeln und verdoppelt die Zielpunkte ein zweites Mal. Der Kontermatsch bezeichnet den Fall, dass das nicht trumpfmachende Team sämtliche Stiche holt.
-- **Bis wann darf gedoppelt werden?** Solange das Gebot steht, also bis der nächste Spieler bietet oder «fort» sagt. So empfiehlt es der Jassverband Schweiz. Eine verbreitete Variante des Sidi-Barrani lässt das Doppeln zusätzlich beim Ausspielen der ersten Karte zu.
+- **Was bedeutet Doppeln beim Jassen?** Die Gegner trauen dem Gebot nicht. Was am Schluss geschrieben wird, verdoppelt sich beim Sidi-Barrani, das Ziel in Kartenpunkten bleibt.
+- **Was ist Kontern?** Die Antwort des Teams, das geboten hat. Aus 120 Zielpunkten werden beim Sidi-Barrani gedoppelt 240 und gekontert 480.
+- **Wann darf man doppeln?** Sobald ein Gebot steht und bis der nächste Spieler geboten oder «fort» gesagt hat. So empfiehlt es der Jassverband Schweiz.
 
 *Keywords: doppeln, kontern, gedoppelt, gekontert, zielpunkte*
 
@@ -1183,12 +1069,15 @@ Kontern verdoppelt die Zielpunkte ein zweites Mal. Der [Kontermatsch](/regeln/pu
 
 **Kategorie:** Begriffe > Kartenbezeichnungen
 
-Ecke heisst in der Schweiz die Farbe mit der roten Raute ♦ im französischen Blatt, französisch Carreau, in Deutschland Karo. Sie liegt überall dort auf dem Tisch, wo mit französischen Karten gejasst wird, westlich der Brünig-Napf-Reuss-Linie. Im Deutschschweizer Blatt heisst dieselbe Farbe [Eichel](/begriffe/kartenbezeichnungen/eichel/). Bei Trumpf Ecke zählt der Ecke-Bube als [Puur](/begriffe/kartenbezeichnungen/trumpf-bauer/) 20 Punkte und die Ecke-Neun als [Nell](/begriffe/kartenbezeichnungen/nell/) 14. Alle Karten beider Blätter zeigt der Artikel zu den [Jasskarten](/grundlagen-kultur/jasskarten/).
+In Deutschland heisst sie Karo, auf Französisch Carreau, am Schweizer Jasstisch Ecke: die Farbe mit der roten Raute ♦ im französischen Blatt.
+
+Im Deutschschweizer Blatt heisst dieselbe Farbe [Eichel](/begriffe/kartenbezeichnungen/eichel/). Der Ecke-König und der Eichel-König sind also dieselbe Karte, nur anders angezogen.
+
+**Als Trumpf:** Der Ecke-Bube wird zum Puur und zählt 20 Punkte, die Ecke-Neun wird zum Nell und zählt 14.
 
 **Häufige Fragen:**
-- **Heisst Ecke auch Karo?** Ja. Ecke ist das Schweizer Wort, in Deutschland heisst die Farbe Karo, auf Französisch Carreau.
-- **Wie heisst Ecke im Deutschschweizer Blatt?** Eichel. Der Ecke-König und der Eichel-König sind dieselbe Karte.
-- **Was gilt, wenn Ecke Trumpf ist?** Der Ecke-Bube zählt als Puur 20 Punkte, die Ecke-Neun als Nell 14. Der Puur sticht alles, das Nell alles ausser dem Puur.
+- **Wie heisst Ecke im Deutschschweizer Blatt?** Eichel.
+- **Ist Ecke dasselbe wie Karo?** Ja. In Deutschland sagt man Karo, auf Französisch Carreau, am Schweizer Jasstisch Ecke.
 
 *Keywords: ecke, karo, eichel, carreau, diamonds*
 
@@ -1198,12 +1087,18 @@ Ecke heisst in der Schweiz die Farbe mit der roten Raute ♦ im französischen B
 
 **Kategorie:** Begriffe > Kartenbezeichnungen
 
-Eichel ist eine der vier Farben des Deutschschweizer Blatts, ihr Zeichen ist die Eichel. Der Eichel-Under hält auf dem Kartenbild zwei Eichelzweige in den Händen. Im französischen Blatt heisst dieselbe Farbe [Ecke](/begriffe/kartenbezeichnungen/ecke/) (♦, französisch Carreau, in Deutschland Karo). Der Eichel-König und der Ecke-König sind dieselbe Karte in zwei Blättern. Ist Eichel Trumpf, wird der Eichel-Under zum [Puur](/begriffe/kartenbezeichnungen/trumpf-bauer/) mit 20 Punkten und die Eichel-Neun zum [Nell](/begriffe/kartenbezeichnungen/nell/) mit 14. Alle Karten beider Blätter zeigt der Artikel zu den [Jasskarten](/grundlagen-kultur/jasskarten/).
+Der Eichel-Under trägt in jeder Hand einen Eichelzweig, als müsste er beweisen, zu wem er gehört. Eichel ist eine der vier Farben des Deutschschweizer Blatts.
+
+
+**Als Trumpf:** Der Under wird zum Puur und zählt 20 Punkte, der Neuner wird zum Nell und zählt 14.
+
+**Im französischen Blatt** heisst dieselbe Farbe [Ecke](/begriffe/kartenbezeichnungen/ecke/), ihr Zeichen ist ♦.
+
+Im Coiffeur ist Eichel nach Dani Müller die bescheidenste Variante: Sie zählt einfach.
 
 **Häufige Fragen:**
-- **Wie heisst Eichel im französischen Blatt?** Ecke, mit dem Zeichen ♦, französisch Carreau. In Deutschland heisst die Farbe Karo.
-- **Was zeigt die Farbe Eichel?** Eine Eichel. Das Ass zeigt zwei, die Sechs bis Neun so viele, wie ihre Zahl sagt, das Banner eine Fahne mit dem Zeichen.
-- **Was gilt, wenn Eichel Trumpf ist?** Der Eichel-Under ist der Puur mit 20 Punkten und die Eichel-Neun das Nell mit 14, die beiden höchsten Karten im Spiel.
+- **Welche Farbe ist Eichel im französischen Blatt?** Ecke, mit dem Zeichen ♦.
+- **Was zählen Under und Neuner, wenn Eichel Trumpf ist?** Der Eichel-Under ist der Puur und zählt 20 Punkte, der Eichel-Neuner ist das Nell und zählt 14.
 
 *Keywords: eichel, ecke, karo, carreau, farbe*
 
@@ -1213,12 +1108,15 @@ Eichel ist eine der vier Farben des Deutschschweizer Blatts, ihr Zeichen ist die
 
 **Kategorie:** Begriffe > Kartenbezeichnungen
 
-Herz ist die rote Farbe mit dem Herz ♥ im französischen Blatt, französisch Cœur. Gejasst wird damit westlich der Brünig-Napf-Reuss-Linie. Im Deutschschweizer Blatt heisst dieselbe Farbe [Rosen](/begriffe/kartenbezeichnungen/rosen/). Wird Herz Trumpf, sind der Herz-Bube als [Puur](/begriffe/kartenbezeichnungen/trumpf-bauer/) mit 20 Punkten und die Herz-Neun als [Nell](/begriffe/kartenbezeichnungen/nell/) mit 14 die beiden höchsten Karten. Alle Karten beider Blätter zeigt der Artikel zu den [Jasskarten](/grundlagen-kultur/jasskarten/).
+Herz ist die Farbe mit dem ♥ im französischen Blatt, auf Französisch Cœur. Im Deutschschweizer Blatt heisst dieselbe Farbe [Rosen](/begriffe/kartenbezeichnungen/rosen/).
+
+**Als Trumpf:** Der Herz-Bube wird zum Puur und zählt 20 Punkte, die Herz-Neun wird zum Nell und zählt 14.
+
+**Beim Herzjass** ist es mit der Liebe vorbei. So heisst der Schellenjass mit französischen Karten: Verloren hat, wer am meisten Herz in seinen Stichen hat.
 
 **Häufige Fragen:**
-- **Wie heisst Herz im Deutschschweizer Blatt?** Rosen. Der Herz-König und der Rosen-König sind dieselbe Karte.
-- **Was zeigt die Farbe Herz?** Das rote Herz ♥, französisch Cœur.
-- **Was gilt, wenn Herz Trumpf ist?** Herz-Bube und Herz-Neun rücken an die Spitze: Puur 20 Punkte, Nell 14.
+- **Wie heisst Herz im Deutschschweizer Blatt?** Rosen.
+- **Was ist der Herzjass?** Der Schellenjass mit französischen Karten. Verloren hat, wer am meisten Herz in seinen Stichen hat.
 
 *Keywords: herz, rosen, cœur, coeur, hearts*
 
@@ -1228,12 +1126,17 @@ Herz ist die rote Farbe mit dem Herz ♥ im französischen Blatt, französisch C
 
 **Kategorie:** Begriffe > Kartenbezeichnungen
 
-Kreuz ist eine der vier Farben des französischen Blatts, das westlich der Brünig-Napf-Reuss-Linie gebräuchlich ist. Ihr Zeichen ist das schwarze Kreuz ♣, französisch Trèfle. Im Deutschschweizer Blatt heisst dieselbe Farbe [Schellen](/begriffe/kartenbezeichnungen/schellen/). Der Kreuz-König und der Schellen-König sind also dieselbe Karte. Ist Kreuz Trumpf, wird der Kreuz-Bube zum [Puur](/begriffe/kartenbezeichnungen/trumpf-bauer/) mit 20 Punkten und die Kreuz-Neun zum [Nell](/begriffe/kartenbezeichnungen/nell/) mit 14. Alle Karten beider Blätter zeigt der Artikel zu den [Jasskarten](/grundlagen-kultur/jasskarten/).
+Die Deutschschweizer sehen im schwarzen ♣ ein Kreuz, die Romands ein Kleeblatt: Auf Französisch heisst die Farbe Trèfle, also Klee. Sie ist eine der vier Farben des französischen Blatts.
+
+Im Deutschschweizer Blatt heisst dieselbe Farbe [Schellen](/begriffe/kartenbezeichnungen/schellen/).
+
+**Als Trumpf:** Der Kreuz-Bube wird zum Puur und zählt 20 Punkte, die Kreuz-Neun wird zum Nell und zählt 14.
+
+Beim Ramset hat der Kreuz-Siebner seinen grossen Auftritt. Er heisst Belli und wird nur vom Trumpf-Ass gestochen.
 
 **Häufige Fragen:**
-- **Wie heisst Kreuz im Deutschschweizer Blatt?** Schellen. Der Kreuz-König und der Schellen-König sind dieselbe Karte.
-- **Welches Zeichen hat Kreuz?** Das schwarze Kreuz ♣, französisch Trèfle.
-- **Was gilt, wenn Kreuz Trumpf ist?** Der Kreuz-Bube sticht als Puur alles und zählt 20, die Kreuz-Neun als Nell 14.
+- **Wie heisst Kreuz im Deutschschweizer Blatt?** Schellen.
+- **Was ist am Kreuz-Siebner besonders?** Beim Ramset ist er der Belli. Nur das Trumpf-Ass sticht ihn.
 
 *Keywords: kreuz, schellen, treff, trèfle, clubs*
 
@@ -1243,12 +1146,18 @@ Kreuz ist eine der vier Farben des französischen Blatts, das westlich der Brün
 
 **Kategorie:** Begriffe > Kartenbezeichnungen
 
-Rosen ist eine der vier Farben des Deutschschweizer Blatts. Ihr Zeichen ist die Rose, gelb mit roter Mitte, und der Rosen-Under hält auf dem Kartenbild eine Rose in der Hand und raucht Pfeife. Im französischen Blatt heisst dieselbe Farbe [Herz](/begriffe/kartenbezeichnungen/herz/) (♥, französisch Cœur). Wird Rosen Trumpf, sind der Rosen-Under als [Puur](/begriffe/kartenbezeichnungen/trumpf-bauer/) mit 20 Punkten und die Rosen-Neun als [Nell](/begriffe/kartenbezeichnungen/nell/) mit 14 die beiden höchsten Karten. Alle Karten beider Blätter zeigt der Artikel zu den [Jasskarten](/grundlagen-kultur/jasskarten/).
+Die Rose auf den Jasskarten ist gelb mit roter Mitte. Sie ist das Zeichen für Rosen, eine der vier Farben des Deutschschweizer Blatts. Der Rosen-Under hält eine in der Hand und raucht dazu Pfeife.
+
+
+**Als Trumpf:** Der Under wird zum Puur und zählt 20 Punkte, der Neuner wird zum Nell und zählt 14.
+
+**Im französischen Blatt** heisst dieselbe Farbe [Herz](/begriffe/kartenbezeichnungen/herz/), ihr Zeichen ist ♥.
+
+Im Coiffeur zählt Rosen zweifach.
 
 **Häufige Fragen:**
-- **Wie heisst Rosen im französischen Blatt?** Herz, mit dem Zeichen ♥, französisch Cœur.
-- **Wie sieht die Rose auf den Jasskarten aus?** Gelb mit roter Mitte, auf jeder Rosen-Karte des Deutschschweizer Blatts.
-- **Was gilt, wenn Rosen Trumpf ist?** Dann sind der Rosen-Under und die Rosen-Neun die beiden höchsten Karten im Spiel: der Puur mit 20 Punkten, das Nell mit 14.
+- **Welche Farbe ist Rosen im französischen Blatt?** Herz, mit dem Zeichen ♥.
+- **Was zählen Under und Neuner, wenn Rosen Trumpf ist?** Der Rosen-Under ist der Puur und zählt 20 Punkte, der Rosen-Neuner ist das Nell und zählt 14.
 
 *Keywords: rosen, herz, cœur, coeur, farbe*
 
@@ -1258,12 +1167,17 @@ Rosen ist eine der vier Farben des Deutschschweizer Blatts. Ihr Zeichen ist die 
 
 **Kategorie:** Begriffe > Kartenbezeichnungen
 
-Schaufel heisst in der Schweiz die schwarze Farbe mit dem Zeichen ♠ im französischen Blatt, französisch Pique, in Deutschland Pik. Im Deutschschweizer Blatt heisst dieselbe Farbe [Schilten](/begriffe/kartenbezeichnungen/schilten/), der Schaufel-König und der Schilten-König sind dieselbe Karte. Westlich der Brünig-Napf-Reuss-Linie liegt statt Schilten die Schaufel auf dem Tisch. Ist Schaufel Trumpf, wird der Schaufel-Bube zum [Puur](/begriffe/kartenbezeichnungen/trumpf-bauer/) mit 20 Punkten und die Schaufel-Neun zum [Nell](/begriffe/kartenbezeichnungen/nell/) mit 14. Alle Karten beider Blätter zeigt der Artikel zu den [Jasskarten](/grundlagen-kultur/jasskarten/).
+Das schwarze ♠ im französischen Blatt heisst in Deutschland Pik und auf Französisch Pique. Am Schweizer Jasstisch sieht man darin eine Schaufel und nennt es auch so.
+
+Im Deutschschweizer Blatt heisst dieselbe Farbe [Schilten](/begriffe/kartenbezeichnungen/schilten/).
+
+**Als Trumpf:** Der Schaufel-Bube wird zum Puur und zählt 20 Punkte, die Schaufel-Neun wird zum Nell und zählt 14.
+
+**Die Schaufel-Dame** hat einen eigenen Jass. Geehrt wird sie dort nicht: Wer sie in seinen Stichen hat, kassiert 100 Minuspunkte.
 
 **Häufige Fragen:**
-- **Heisst Schaufel auch Pik?** Ja. Schaufel ist das Schweizer Wort, in Deutschland heisst die Farbe Pik, auf Französisch Pique.
-- **Wie heisst Schaufel im Deutschschweizer Blatt?** Schilten. Der Schaufel-König und der Schilten-König sind dieselbe Karte.
-- **Was gilt, wenn Schaufel Trumpf ist?** Dann ist der Schaufel-Bube der Puur mit 20 Punkten und die Schaufel-Neun das Nell mit 14.
+- **Wie heisst Schaufel im Deutschschweizer Blatt?** Schilten.
+- **Ist Schaufel dasselbe wie Pik?** Ja. In Deutschland sagt man Pik, auf Französisch Pique, am Schweizer Jasstisch Schaufel.
 
 *Keywords: schaufel, pik, schilten, pique, spades*
 
@@ -1273,12 +1187,18 @@ Schaufel heisst in der Schweiz die schwarze Farbe mit dem Zeichen ♠ im franzö
 
 **Kategorie:** Begriffe > Kartenbezeichnungen
 
-Schellen ist eine der vier Farben des Deutschschweizer Blatts. Das Zeichen ist die Schelle, ein kleines Glöckchen, und der Schellen-Under ist der Narr des Blatts, mit Narrenkragen und Pfeife. Im französischen Blatt heisst dieselbe Farbe [Kreuz](/begriffe/kartenbezeichnungen/kreuz/) (♣, französisch Trèfle). Der Schellen-König und der Kreuz-König sind dieselbe Karte in zwei Blättern. Bei Trumpf Schellen zählt der Schellen-Under als [Puur](/begriffe/kartenbezeichnungen/trumpf-bauer/) 20 Punkte und die Schellen-Neun als [Nell](/begriffe/kartenbezeichnungen/nell/) 14. Alle Karten beider Blätter zeigt der Artikel zu den [Jasskarten](/grundlagen-kultur/jasskarten/).
+Schellen sind kleine Glöckchen, wie sie am Kragen eines Narren hängen. So heisst auch eine der vier Farben des Deutschschweizer Blatts. Den Narren dazu gibt es ebenfalls: Es ist der Schellen-Under. Wird Schellen Trumpf, ist der Narr die höchste Karte im Spiel.
+
+
+**Als Trumpf:** Der Under wird zum Puur und zählt 20 Punkte, der Neuner wird zum Nell und zählt 14.
+
+**Im französischen Blatt** heisst dieselbe Farbe [Kreuz](/begriffe/kartenbezeichnungen/kreuz/), ihr Zeichen ist ♣.
+
+Im Schellenjass will sie niemand haben. Dort verliert, wer am meisten Schellen in seinen Stichen hat. Alle neun auf einmal sind dagegen wieder ein Volltreffer.
 
 **Häufige Fragen:**
-- **Wie heisst Schellen im französischen Blatt?** Kreuz, mit dem Zeichen ♣, französisch Trèfle.
-- **Ist Schellen dasselbe wie Karo?** Schellen entspricht im französischen Blatt dem Kreuz ♣. Karo ♦ heisst in der Schweiz Ecke und entspricht Eichel.
-- **Was zeigt die Farbe Schellen?** Eine Schelle, also ein kleines Glöckchen.
+- **Welche Farbe ist Schellen im französischen Blatt?** Kreuz, mit dem Zeichen ♣.
+- **Was zählen Under und Neuner, wenn Schellen Trumpf ist?** Der Schellen-Under ist der Puur und zählt 20 Punkte, der Schellen-Neuner ist das Nell und zählt 14.
 
 *Keywords: schellen, kreuz, treff, trèfle, farbe*
 
@@ -1288,12 +1208,18 @@ Schellen ist eine der vier Farben des Deutschschweizer Blatts. Das Zeichen ist d
 
 **Kategorie:** Begriffe > Kartenbezeichnungen
 
-Schilten ist eine der vier Farben des Deutschschweizer Blatts, ihr Zeichen ist der Schild. Der Schilten-Under trägt auf dem Kartenbild einen Brief in der Hand. Im französischen Blatt heisst dieselbe Farbe [Schaufel](/begriffe/kartenbezeichnungen/schaufel/) (♠, französisch Pique), in Deutschland Pik, der Schilten-König und der Schaufel-König sind dieselbe Karte. Ist Schilten Trumpf, wird der Schilten-Under zum [Puur](/begriffe/kartenbezeichnungen/trumpf-bauer/) mit 20 Punkten und die Schilten-Neun zum [Nell](/begriffe/kartenbezeichnungen/nell/) mit 14. Alle Karten beider Blätter zeigt der Artikel zu den [Jasskarten](/grundlagen-kultur/jasskarten/).
+Schilten ist die Farbe mit dem Schild, eine von vieren im Deutschschweizer Blatt. Der Schilten-Under hält einen Brief in der Hand. Was darin steht, hat in all den Jahren noch niemand erfahren.
+
+
+**Als Trumpf:** Der Under wird zum Puur und zählt 20 Punkte, der Neuner wird zum Nell und zählt 14.
+
+**Im französischen Blatt** heisst dieselbe Farbe [Schaufel](/begriffe/kartenbezeichnungen/schaufel/), ihr Zeichen ist ♠.
+
+Im Coiffeur zählt Schilten nach Dani Müller vierfach, mehr als jede andere Farbe. Nach Göpf Egg zählt sie dreifach, dort sind die Schellen vierfach.
 
 **Häufige Fragen:**
-- **Wie heisst Schilten im französischen Blatt?** Schaufel, mit dem Zeichen ♠, französisch Pique. In Deutschland heisst die Farbe Pik.
-- **Ist Schilten dasselbe wie Pik?** Ja. Schilten im Deutschschweizer Blatt, Schaufel im französischen und Pik in Deutschland sind dieselbe Farbe.
-- **Was zeigt die Farbe Schilten?** Einen Schild, das Ass zeigt zwei.
+- **Welche Farbe ist Schilten im französischen Blatt?** Schaufel, mit dem Zeichen ♠.
+- **Was zählen Under und Neuner, wenn Schilten Trumpf ist?** Der Schilten-Under ist der Puur und zählt 20 Punkte, der Schilten-Neuner ist das Nell und zählt 14.
 
 *Keywords: schilten, schaufel, pik, pique, farbe*
 
@@ -1303,10 +1229,12 @@ Schilten ist eine der vier Farben des Deutschschweizer Blatts, ihr Zeichen ist d
 
 **Kategorie:** Begriffe > Grundbegriffe
 
-Eine Wand bezeichnet beim Jassen mehrere Karten derselben Farbe auf einer Hand. Sind es hohe Karten, lassen sie sich nacheinander durchspielen, weil die Mitspieler die Farbe bedienen müssen und mit einer tieferen Karte nicht stechen können.
+Eine Wand sind viele Karten derselben Farbe in einer Hand. Sind die hohen dabei, spielt man sie eine nach der anderen durch. Die Gegner schauen zu.
+
+Beim Obenabe steht eine Wand ab dem Ass sofort. Wird mit Trumpf gespielt, muss man zuerst austrumpfen. Sonst genügt ein einziger Trumpf, um ein Loch hineinzuschlagen.
 
 **Häufige Fragen:**
-- **Was ist eine Wand beim Jassen?** Eine Wand bezeichnet mehrere Karten derselben Farbe auf einer Hand. Hohe Karten einer Wand lassen sich nacheinander durchspielen.
+- **Was ist eine Wand beim Jassen?** Viele Karten derselben Farbe in einer Hand. Mit den hohen Karten dabei macht man damit Stich um Stich.
 
 *Keywords: wand, viele karten, farbe, durchspielen, jass begriff*
 
