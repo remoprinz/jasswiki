@@ -62,7 +62,7 @@ const themaVerweis = (regel) =>
   regel.seite ? { themaSeite: `${THEMA}${regel.seite}/`, themaAnker: regel.anker } : {};
 
 const ZUORDNUNG = {
-  schieber_taktiken_advanced: { thema: 'Signalisieren', rubrik: ['Signalisieren', 'Info erhalten'], fest: '2026-10-24', seite: 'info-erhalten', anker: 'Blätter zum Info-Erhalten üben' },
+  schieber_taktiken_advanced: { thema: 'Signalisieren', rubrik: ['Signalisieren', 'Info erhalten'], fest: '2026-10-24' },
   expressions_trumpffarbe: { thema: 'Ansagen', rubrik: 'Ansagen', fest: '2026-11-10' },
   expressions_stechkarten: { thema: 'Stechen', rubrik: 'Stechen', fest: '2026-11-12', seite: 'stechen', anker: 'Blätter zum Stechen üben' },
   expressions_bock: { thema: 'Bock aufbauen', rubrik: 'Bock aufbauen', fest: '2026-10-15', seite: 'bock-aufbauen', anker: 'Blätter zum Bock-Aufbauen üben' },
