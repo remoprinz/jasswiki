@@ -24,6 +24,10 @@ interface Eintrag {
   /** Lehrfilm des Wikis (Kennung, KELLE 24.11.2026): allein der Film und der
    *  Verweis aufs Archiv; `blaetter` bleibt leer. Ohne Film entfällt der Block. */
   lehrfilm?: string;
+  /** Themenseite des Jass des Tages mit gesiegeltem Ankertext (LEUCHTTURM 19.12.2026).
+   *  Fehlt sie, zeigt der Block das Archiv. */
+  themaSeite?: string;
+  themaAnker?: string;
   video?: JdtVideoDaten | null;
   blaetter: Blatt[];
 }
@@ -53,6 +57,14 @@ export const UebenBlock: React.FC<{ articleId: string }> = ({ articleId }) => {
   const eintrag = daten.artikel[articleId];
   if (!eintrag) return null;
   const video = eintrag.video && hatFilm(eintrag.video) ? eintrag.video : null;
+  // Der Weg zu weiteren Blättern: die Themenseite, sonst das Archiv.
+  const sammlung =
+    eintrag.themaSeite && eintrag.themaAnker
+      ? { href: eintrag.themaSeite, text: eintrag.themaAnker }
+      : {
+          href: daten.alleAufgaben,
+          text: daten.alleAufgaben.includes('/archiv/') ? 'Alle Aufgaben im Archiv' : 'Die Aufgabe von heute',
+        };
 
   // Lehrfilm: der Film und darunter der Verweis aufs Archiv, wie beim festen Blatt.
   if (eintrag.lehrfilm) {
@@ -92,8 +104,8 @@ export const UebenBlock: React.FC<{ articleId: string }> = ({ articleId }) => {
           </p>
         )}
         <p className="font-inter text-[14px] leading-[1.5] text-[#88816d] text-center">
-          <a href={daten.alleAufgaben} className="text-[#ff0000] underline">
-            {daten.alleAufgaben.includes('/archiv/') ? 'Alle Aufgaben im Archiv' : 'Die Aufgabe von heute'}
+          <a href={sammlung.href} className="text-[#ff0000] underline">
+            {sammlung.text}
           </a>
         </p>
       </section>
@@ -119,8 +131,8 @@ export const UebenBlock: React.FC<{ articleId: string }> = ({ articleId }) => {
         ))}
       </ul>
       <p className="font-inter text-[14px] leading-[1.5] text-[#88816d]">
-        <a href={daten.alleAufgaben} className="text-[#ff0000] underline">
-          {daten.alleAufgaben.includes('/archiv/') ? 'Alle Aufgaben im Archiv' : 'Die Aufgabe von heute'}
+        <a href={sammlung.href} className="text-[#ff0000] underline">
+          {sammlung.text}
         </a>
       </p>
     </section>

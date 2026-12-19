@@ -42,6 +42,10 @@ const FIRESTORE =
   'https://firestore.googleapis.com/v1/projects/jassguru/databases/(default)/documents/tagesblaetter';
 const TAGESSEITE = 'https://jassguru.ch/jass-des-tages/';
 const ARCHIV = 'https://jassguru.ch/jass-des-tages/archiv/';
+// Themenseiten des Jass des Tages (LEUCHTTURM 19.12.2026): gesucht wird das Thema, nicht der Tag.
+// Der Block «Üben» verlinkt darum je Artikel seine Themenseite mit dem Suchwort im Ankertext
+// (`seite`, `anker` in der ZUORDNUNG, Anker FEILE gesiegelt). Ohne Seite bleibt das Archiv.
+const THEMA = 'https://jassguru.ch/jass-des-tages/thema/';
 const SPEICHER = 'https://firebasestorage.googleapis.com/v0/b/jassguru-bilder/o/sendungen%2F';
 const PRO_ARTIKEL = 3;
 const VIDEO_VERSUCHE = 5;
@@ -53,25 +57,29 @@ const VIDEO_VERSUCHE = 5;
 // Der Zug des Artikels entscheidet das Blatt in einem Stich, den man nennen kann.
 // Ein Thema, ein Film: Bockkarte, «Austrumpfen: hoch oder tief» und der Artikel
 // «Punkte zählen beim Schieber» (Kennung matsch) tragen darum keinen eigenen Film mehr.
+/** Verweis auf die Themenseite, falls der Artikel eine hat. */
+const themaVerweis = (regel) =>
+  regel.seite ? { themaSeite: `${THEMA}${regel.seite}/`, themaAnker: regel.anker } : {};
+
 const ZUORDNUNG = {
-  schieber_taktiken_advanced: { thema: 'Signalisieren', rubrik: ['Signalisieren', 'Info erhalten'], fest: '2026-10-24' },
+  schieber_taktiken_advanced: { thema: 'Signalisieren', rubrik: ['Signalisieren', 'Info erhalten'], fest: '2026-10-24', seite: 'info-erhalten', anker: 'Blätter zum Info-Erhalten üben' },
   expressions_trumpffarbe: { thema: 'Ansagen', rubrik: 'Ansagen', fest: '2026-11-10' },
-  expressions_stechkarten: { thema: 'Stechen', rubrik: 'Stechen', fest: '2026-11-12' },
-  expressions_bock: { thema: 'Bock aufbauen', rubrik: 'Bock aufbauen', fest: '2026-10-15' },
-  schieber_taktiken_verwerfen: { thema: 'Verwerfen', rubrik: 'Verwerfen', fest: '2026-10-30' },
-  schieber_taktiken_anziehen: { thema: 'Anziehen', rubrik: 'Anziehen', fest: '2026-10-09' },
-  expressions_schmieren: { thema: 'Schmieren', rubrik: 'Schmieren', fest: '2026-10-18' },
+  expressions_stechkarten: { thema: 'Stechen', rubrik: 'Stechen', fest: '2026-11-12', seite: 'stechen', anker: 'Blätter zum Stechen üben' },
+  expressions_bock: { thema: 'Bock aufbauen', rubrik: 'Bock aufbauen', fest: '2026-10-15', seite: 'bock-aufbauen', anker: 'Blätter zum Bock-Aufbauen üben' },
+  schieber_taktiken_verwerfen: { thema: 'Verwerfen', rubrik: 'Verwerfen', fest: '2026-10-30', seite: 'verwerfen', anker: 'Blätter zum Verwerfen üben' },
+  schieber_taktiken_anziehen: { thema: 'Anziehen', rubrik: 'Anziehen', fest: '2026-10-09', seite: 'anziehen', anker: 'Blätter zum Anziehen üben' },
+  expressions_schmieren: { thema: 'Schmieren', rubrik: 'Schmieren', fest: '2026-10-18', seite: 'schmieren', anker: 'Blätter zum Schmieren üben' },
   // Klemmen (SCHIRI 24.11.2026): Die Blätter der Rubrik Klemmen laufen alle vor der Video-Maschine.
   // Fest ist darum 16.11. (Rubrik Anziehen, mit Film): Du hältst das Eichel-Ass zurück, spielst im
   // 3. Stich den Ober («Spiele nicht das Ass») und holst im 4. Stich mit dem Ass den König.
-  expressions_klemmen: { thema: 'Klemmen', rubrik: 'Klemmen', fest: '2026-11-16' },
+  expressions_klemmen: { thema: 'Klemmen', rubrik: 'Klemmen', fest: '2026-11-16', seite: 'klemmen', anker: 'Blätter zum Klemmen üben' },
   // Nachschmeissen: kein Blatt mit Film zeigt den Regelfall aus Sicht des Spielers (Stand 24.11.2026).
   // Bis ein Lehrfilm dazu entsteht, zeigt der Block das neueste Blatt der Rubrik.
-  expressions_nachschmeissen: { thema: 'Nachschmeissen', rubrik: 'Nachschmeissen' },
-  schieber_taktiken_austrumpfen: { thema: 'Austrumpfen', rubrik: 'Austrumpfen', fest: '2026-11-14' },
+  expressions_nachschmeissen: { thema: 'Nachschmeissen', rubrik: 'Nachschmeissen', seite: 'nachschmeissen', anker: 'Blätter zum Nachschmeissen üben' },
+  schieber_taktiken_austrumpfen: { thema: 'Austrumpfen', rubrik: 'Austrumpfen', fest: '2026-11-14', seite: 'austrumpfen', anker: 'Blätter zum Austrumpfen üben' },
   // Nell vor Puur (Remos Wort 24.11.2026: aus der Rubrik Austrumpfen): 06.11., Vorhand sagt Schellen
   // an, eröffnet mit dem Nell, im 2. Stich folgt der Puur. Eigenes Blatt, 14.11. bleibt beim Austrumpfen.
-  schieber_taktiken_nell_vor_puur: { thema: 'Nell vor Puur', rubrik: 'Austrumpfen', fest: '2026-11-06' },
+  schieber_taktiken_nell_vor_puur: { thema: 'Nell vor Puur', rubrik: 'Austrumpfen', fest: '2026-11-06', seite: 'austrumpfen', anker: 'Blätter zum Austrumpfen üben' },
   expressions_matsch: { thema: 'Matsch', titelWort: 'Matsch', fest: '2026-11-02' },
 };
 
@@ -296,6 +304,7 @@ async function main() {
       }
       artikel[id] = {
         thema: regel.thema,
+        ...themaVerweis(regel),
         anzahl: 1,
         fest: blatt.datum,
         video: await festesVideo(blatt),
@@ -306,6 +315,7 @@ async function main() {
     if (passend.length === 0) continue;
     artikel[id] = {
       thema: regel.thema,
+      ...themaVerweis(regel),
       anzahl: passend.length,
       video: await neuestesVideo(passend),
       blaetter: passend.slice(0, PRO_ARTIKEL).map((b) => ({
