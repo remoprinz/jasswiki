@@ -6,6 +6,7 @@ import { LegalFooter } from './LegalFooter';
 import { useRouter } from 'next/router';
 import { JassWikiLogo } from './JassWikiLogo';
 import { KopfDesktop, KopfMenueOffen, KopfTelefon } from './JassWikiKopf';
+import { SprachWahl } from '@/components/wissen/SprachWahl';
 
 interface BreadcrumbItem {
   name: string;
@@ -200,6 +201,7 @@ export const LexikonLayout: React.FC<LexikonLayoutProps> = ({ children, breadcru
                       <Breadcrumbs items={breadcrumbItems} />
                       <ShareButton />
                     </div>
+                    <SprachWahl />
                   </div>
                   <div className="px-[16px] pt-[14px] lg:px-[24px] lg:pt-[18px]">
                     <div className="content-formatting max-w-none">{kopf}</div>
@@ -211,6 +213,7 @@ export const LexikonLayout: React.FC<LexikonLayoutProps> = ({ children, breadcru
                     <Breadcrumbs items={breadcrumbItems} />
                     <ShareButton />
                   </div>
+                  <SprachWahl />
                 </div>
               )}
               <div
