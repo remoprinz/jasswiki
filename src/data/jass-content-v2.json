@@ -3136,7 +3136,7 @@
   },
   "general_card_values": {
     "id": "general_card_values",
-    "text": "Beim Obenabe verliert das Banner gegen Under, Ober und König. Trotzdem zählt es mehr als alle drei zusammen. Stärke und Punkte sind beim Jassen zwei verschiedene Dinge.\n\n| Karte | Trumpffarbe | Andere Farben | Obenabe | Undenufe |\n|---|---|---|---|---|\n| Ass | 11 | 11 | 11 | 0 |\n| König | 4 | 4 | 4 | 4 |\n| Ober | 3 | 3 | 3 | 3 |\n| Under | 20 (Puur) | 2 | 2 | 2 |\n| Banner | 10 | 10 | 10 | 10 |\n| Neuner | 14 (Nell) | 0 | 0 | 0 |\n| Achter | 0 | 0 | 8 | 8 |\n| Siebner | 0 | 0 | 0 | 0 |\n| Sechser | 0 | 0 | 0 | 11 |\n\nIm französischen Blatt heissen Ober, Under und Banner Dame, Bube und Zehn. Die Werte sind dieselben.\n\n## Im Trumpf\n\nZwei Karten machen Karriere: Der Under wird zum Puur (siehe Begriff \"expressions_trumpf_bauer\") und zählt 20 Punkte statt 2. Der Neuner wird zum Nell (siehe Begriff \"expressions_nell\") und zählt 14 statt nichts.\n\n## Ohne Trumpf\n\nBeim Obenabe (siehe Begriff \"expressions_obenabe\") und beim Undenufe (siehe Begriff \"expressions_undenufe\") gibt es weder Puur noch Nell. Damit fehlen 32 Punkte. Die vier Achter zu 8 Punkten bringen sie zurück. Beim Undenufe bekommt zudem der Sechser als stärkste Karte die 11 Punkte des Asses.\n\nSo bleibt es immer bei 152 Punkten aus den Karten. Mit 5 für den letzten Stich sind es 157.",
+    "text": "Beim Obenabe verliert das Banner gegen Under, Ober und König. Trotzdem zählt es mehr als alle drei zusammen. Stärke und Punkte sind beim Jassen zwei verschiedene Dinge.\n\n| Karte | Trumpffarbe | Andere Farben | Obenabe | Undenufe |\n|---|---|---|---|---|\n| Ass | 11 | 11 | 11 | 0 |\n| König | 4 | 4 | 4 | 4 |\n| Ober | 3 | 3 | 3 | 3 |\n| Under | 20 (Puur) | 2 | 2 | 2 |\n| Banner | 10 | 10 | 10 | 10 |\n| Neuner | 14 (Nell) | 0 | 0 | 0 |\n| Achter | 0 | 0 | 8 | 8 |\n| Siebner | 0 | 0 | 0 | 0 |\n| Sechser | 0 | 0 | 0 | 11 |\n\nIm französischen Blatt (siehe Begriff \"expressions_kartenfarben\") heissen Ober, Under und Banner Dame, Bube und Zehn. Die Werte sind dieselben.\n\n## Im Trumpf\n\nZwei Karten machen Karriere: Der Under wird zum Puur (siehe Begriff \"expressions_trumpf_bauer\") und zählt 20 Punkte statt 2. Der Neuner wird zum Nell (siehe Begriff \"expressions_nell\") und zählt 14 statt nichts.\n\n## Ohne Trumpf\n\nBeim Obenabe (siehe Begriff \"expressions_obenabe\") und beim Undenufe (siehe Begriff \"expressions_undenufe\") gibt es weder Puur noch Nell. Damit fehlen 32 Punkte. Die vier Achter zu 8 Punkten bringen sie zurück. Beim Undenufe bekommt zudem der Sechser als stärkste Karte die 11 Punkte des Asses.\n\nSo bleibt es immer bei 152 Punkten aus den Karten. Mit 5 für den letzten Stich sind es 157.",
     "metadata": {
       "id": "general_card_values_meta",
       "category": {
@@ -3160,7 +3160,7 @@
       "difficulty": 2,
       "taxonomy_tier": 1,
       "datePublished": "2025-11-22",
-      "dateModified": "2026-12-13",
+      "dateModified": "2026-12-20",
       "seoTitle": "Kartenwerte beim Jassen: Trumpf, Obenabe, Undenufe | Jass-Wiki",
       "seoDescription": "Was jede Jasskarte zählt: Ass 11, Banner 10, König 4, Ober 3, Under 2. Im Trumpf Puur 20 und Nell 14, ohne Trumpf der Achter 8."
     },
@@ -10893,7 +10893,7 @@
   },
   "jassapps_jassstube": {
     "id": "jassapps_jassstube",
-    "text": "Die Jassstube ist eine Website zum Jassen. Man jasst Schieber und Coiffeur im Browser mit drei Computerspielern. Die Seite ist kostenlos und werbefrei. Konto und Installation entfallen. Stand: Dezember 2026.\n\n## Jassarten\n\nDer Schieber kennt Wys, Stöck und Matsch, Multiplikatoren je Farbe und den Slalom. Der Coiffeur hat eine Tafel mit 8 oder 10 Spielarten. Gespielt wird mit Deutschschweizer oder französischen Karten, wahlweise mit den Originalkarten von AG Müller.\n\n## Funktionen\n\n- Drei Computerspieler, die vor jedem Zug mögliche Kartenverteilungen durchspielen\n- «Partie exportieren»: Wer einen fragwürdigen Zug sieht, schickt die Partie an den Entwickler\n- Läuft auf Computer, Laptop und Tablet\n\nLaut Fahrplan folgen der Differenzler, Jassen zu viert mit Freunden und Apps.\n\n## Auf einen Blick\n\n| Merkmal | Angabe |\n|---|---|\n| Plattformen | Browser |\n| Jassarten | Schieber, Coiffeur |\n| Mitspieler | Drei Computerspieler |\n| Konto | entfällt |\n| Kosten | kostenlos, werbefrei |\n| Adresse | jassstube.ch |\n\nAlle Angebote zum Online-Jassen stehen in der Übersicht [Online-Jass](/jassapps/online-jass/).",
+    "text": "Die Jassstube ist eine Website zum Jassen. Man jasst Schieber, Coiffeur und Differenzler im Browser, gegen drei Computerspieler oder zu viert mit anderen. Die Seite ist kostenlos und werbefrei. Konto und Installation entfallen. Stand: Dezember 2026.\n\n## Jassarten\n\nDer Schieber kennt Wys, Stöck und Matsch, Multiplikatoren je Farbe und den Slalom. Der Coiffeur hat eine Tafel mit 8 oder 10 Spielarten. Gespielt wird mit Deutschschweizer oder französischen Karten, wahlweise mit den Originalkarten von AG Müller. Dazu kommt der Differenzler (siehe Begriff \"variants_strategic_differenzler\").\n\n## Funktionen\n\n- Drei Computerspieler, die vor jedem Zug mögliche Kartenverteilungen durchspielen\n- «Partie exportieren»: Wer einen fragwürdigen Zug sieht, schickt die Partie an den Entwickler\n- Partien zu viert mit anderen Jassern\n- Läuft auf Computer, Laptop und Tablet\n\nLaut Fahrplan der Jassstube folgen Apps für iPhone und Android.\n\n## Auf einen Blick\n\n| Merkmal | Angabe |\n|---|---|\n| Plattformen | Browser |\n| Jassarten | Schieber, Coiffeur, Differenzler |\n| Mitspieler | Drei Computerspieler oder andere Jasser |\n| Konto | entfällt |\n| Kosten | kostenlos, werbefrei |\n| Adresse | jassstube.ch |\n\nAlle Angebote zum Online-Jassen stehen in der Übersicht [Online-Jass](/jassapps/online-jass/).",
     "metadata": {
       "id": "jassapps_jassstube_meta",
       "category": {
@@ -10917,7 +10917,7 @@
       "difficulty": 1,
       "taxonomy_tier": 3,
       "datePublished": "2026-12-06",
-      "dateModified": "2026-12-07",
+      "dateModified": "2026-12-20",
       "seoTitle": "Jassstube: Schieber und Coiffeur im Browser | Jass-Wiki",
       "seoDescription": "Die Jassstube im Browser: Schieber und Coiffeur mit drei Computerspielern, Deutschschweizer oder französische Karten, kostenlos und werbefrei.",
       "app": {
@@ -10932,7 +10932,7 @@
     "faqs": [
       {
         "question": "Was ist die Jassstube?",
-        "answer": "Eine Website zum Jassen im Browser. Man jasst Schieber und Coiffeur mit drei Computerspielern."
+        "answer": "Eine Website zum Jassen im Browser. Man jasst Schieber, Coiffeur und Differenzler, gegen drei Computerspieler oder zu viert mit anderen."
       },
       {
         "question": "Braucht man für die Jassstube ein Konto?",
