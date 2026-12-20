@@ -1,0 +1,1039 @@
+{
+  "expressions_nachschmeissen": {
+    "faqs": [
+      {
+        "answer": "«Nachschmeissen» significa: chi è di mano dichiara da sé e gioca un asso come prima carta. Il suo partner dà allora il re dello stesso seme, perché la presa passi. Spesso è una carta che più tardi avrebbe preso una presa da sola.",
+        "question": "Che cosa significa Nachschmeissen nel jass?"
+      },
+      {
+        "answer": "Il Nachschmeissen vale soltanto quando chi è di mano dichiara da sé. Il segnale vale nella prima presa e nel seme giocato per primo. Quando chi è di mano dichiara da sé e cerca un re, gioca prima il seme corrispondente.",
+        "question": "Quando si fa il Nachschmeissen?"
+      },
+      {
+        "answer": "Il Nachschmeissen vale soltanto quando chi è di mano dichiara da sé. Se chi è di mano passa, chi ha passato gioca la prima carta e il dichiaratore gioca la sua carta come in ogni altra presa.",
+        "question": "Il Nachschmeissen vale anche dopo aver passato?"
+      },
+      {
+        "answer": "Se chi è di mano dichiara Obenabe e gioca come prima carta l'asso di Schellen, il suo partner dà il re di Schellen, perché la presa passi.",
+        "question": "Qual è un esempio di Nachschmeissen?"
+      }
+    ],
+    "id": "expressions_nachschmeissen",
+    "text": "Definizione:\n• «Nachschmeissen» significa: chi è di mano (siehe Begriff \"expressions_vorhand\") dichiara da sé e gioca un asso come prima carta. Il suo partner dà allora il re dello stesso seme, perché la presa passi. Spesso è una carta che più tardi avrebbe preso una presa da sola. Il segnale regge, perché il dichiaratore è qui allo stesso tempo «am Drücker» (siehe Begriff \"expressions_am_druecker\") e conduce lui stesso la prima presa.\n\nCondizione:\n• Il Nachschmeissen vale soltanto quando chi è di mano dichiara da sé. Il segnale vale nella prima presa e nel seme giocato per primo.\n• Se chi è di mano passa (siehe Begriff \"expressions_schieben\"), il Nachschmeissen non c'è: chi ha passato gioca la prima carta e il dichiaratore gioca la sua carta come in ogni altra presa.\n\nEsempio:\n• Se chi è di mano dichiara Obenabe (siehe Begriff \"expressions_obenabe\") e gioca come prima carta l'asso di Schellen, è il segnale che ha una mano forte nel seme giocato per primo (siehe Begriff \"expressions_kartenfarben\"), cioè in Schellen. Se il suo partner tiene il re di Schellen, lo gioca perché la presa passi.\n\nImportante:\n• Quando chi è di mano dichiara da sé e cerca un re, gioca prima il seme corrispondente. A Undenufe vale lo stesso con il sei e il sette: sul sei giocato il partner fa seguire il sette."
+  },
+  "expressions_weis": {
+    "faqs": [
+      {
+        "answer": "Una combinazione di carte che porta punti prima che si giochi la prima presa: tre o più carte consecutive dello stesso seme, oppure quattro carte uguali. Si annuncia con la prima carta che si gioca.",
+        "question": "Che cos'è un annuncio nel jass?"
+      },
+      {
+        "answer": "Le sequenze da tre a nove carte dello stesso seme (dalla sequenza di tre alla sequenza di nove), quattro carte uguali (quattro uguali, quattro nell, quattro puur) e gli Stöck, cioè il re e l'Ober del seme di atout.",
+        "question": "Quali combinazioni di carte contano come annuncio nel jass?"
+      },
+      {
+        "answer": "20 punti.",
+        "question": "Quanti punti vale una sequenza di tre?"
+      },
+      {
+        "answer": "50 punti.",
+        "question": "Quanti punti vale una sequenza di quattro?"
+      },
+      {
+        "answer": "100 punti. Poi il valore sale di 50 per carta: sequenza di sei 150, sequenza di sette 200, sequenza di otto 250, sequenza di nove 300.",
+        "question": "Quanti punti vale una sequenza di cinque?"
+      },
+      {
+        "answer": "100 punti per quattro sei, sette, otto, Banner, Ober, re o assi. Quattro nell contano 150, quattro puur 200.",
+        "question": "Quanti punti valgono quattro uguali?"
+      },
+      {
+        "answer": "Sì, 100 punti ciascuno, come quattro assi. Regole più vecchie non li ammettevano. Chi gioca così lo concorda prima della partita.",
+        "question": "Quattro sei, sette o otto contano come annuncio?"
+      },
+      {
+        "answer": "Le carte che formano una sequenza sono le stesse in ogni seme e in ogni modalità di gioco: sei, sette, otto, nove, Banner, Under, Ober, re, asso. Per l'annuncio il puur e il nell restano al loro posto. Con l'atout e in obenabe l'asso è l'estremità superiore, in undenufe il sei.",
+        "question": "In quale ordine contano le carte di una sequenza?"
+      },
+      {
+        "answer": "A tipo diverso vince l'annuncio con più carte: una sequenza di cinque batte quattro re. A pari tipo vince la carta più alta: una sequenza di tre all'asso batte una sequenza di tre al re. In undenufe vince la carta più bassa. Se gli annunci sono esattamente uguali, vince il precedente: segna la squadra del giocatore che era il primo a dover annunciare.",
+        "question": "Quale annuncio è più alto quando entrambi valgono uguale?"
+      },
+      {
+        "answer": "La squadra con l'annuncio singolo più alto segna tutti i suoi annunci, la squadra avversaria nessuno. Due sequenze di tre (40) perdono contro una sequenza di quattro (50). Gli Stöck la loro squadra li segna in ogni caso.",
+        "question": "Chi segna gli annunci?"
+      },
+      {
+        "answer": "Con la prima carta che si gioca. Dapprima si dice solo il punteggio. L'altezza si dice solo quando due squadre annunciano lo stesso punteggio. Dopo la prima presa ogni giocatore della squadra con l'annuncio più alto dice i suoi annunci con il seme e la carta più alta, per esempio «sequenza di quattro all'asso di Rosen». Li mostra appena un giocatore lo chiede. Chi annuncia dice il seme e la carta più alta prima di giocare nella seconda presa.",
+        "question": "Quando si annuncia?"
+      },
+      {
+        "answer": "Solo la squadra che segna. La squadra battuta tiene il suo annuncio per sé.",
+        "question": "Chi mostra il suo annuncio?"
+      },
+      {
+        "answer": "Sì. Ogni giocatore sceglie lui quali dei suoi annunci dichiarare. Gli Stöck li annuncia sempre.",
+        "question": "Si può tenere un annuncio per sé?"
+      },
+      {
+        "answer": "La Federazione Svizzera di Jass raccomanda: ad annunci esattamente uguali vince il precedente, cioè la squadra del giocatore che era il primo a dover annunciare. È diffuso anche far vincere prima l'annuncio nel seme di atout. Così prevedono le regole dello Schieber di Swisslos. Chi gioca così lo concorda prima della partita.",
+        "question": "Ad annunci uguali vince l'annuncio nel seme di atout?"
+      },
+      {
+        "answer": "Sì. In undenufe il sei è l'estremità superiore della sequenza: una sequenza di tre otto, sette, sei batte una sequenza di tre nove, otto, sette. Quattro nell contano 150 e quattro puur 200 anche senza atout. Gli Stöck presuppongono un atout e lì decadono.",
+        "question": "L'annuncio vale in obenabe e undenufe?"
+      },
+      {
+        "answer": "Sì. Chi annuncia e poi non fa nessuna presa segna comunque il suo annuncio.",
+        "question": "L'annuncio conta anche se non si fa nessuna presa?"
+      },
+      {
+        "answer": "La Federazione non ha un regolamento al riguardo e raccomanda: l'annuncio viene cancellato. Se il tavolo vuole una sanzione più pesante, la concorda prima della partita.",
+        "question": "Che cosa succede con un annuncio sbagliato?"
+      },
+      {
+        "answer": "Il re e l'Ober del seme di atout, 20 punti. Si annunciano con la seconda delle due carte e contano anche quando gli avversari hanno l'annuncio più alto.",
+        "question": "Che cosa sono gli Stöck?"
+      },
+      {
+        "answer": "Wys è la forma svizzero tedesca di Weis, la parola tedesca per annuncio. Indica la stessa cosa: una combinazione di carte che porta punti prima che si giochi la prima presa. Al tavolo si sente Wys più spesso di Weis.",
+        "question": "Che cosa significa Wys nel jass?"
+      }
+    ],
+    "id": "expressions_weis",
+    "metadata": {
+      "seoDescription": "Sequenza di tre 20, sequenza di quattro 50, sequenza di cinque 100 fino alla sequenza di nove 300. Quattro uguali 100, quattro nell 150, quattro puur 200, Stöck 20. Ogni annuncio in immagine, chi segna.",
+      "seoTitle": "Annunci nel jass: tutti gli annunci con punti e regole | Jass-Wiki"
+    },
+    "text": "Un annuncio (in tedesco **Weis**, al tavolo in svizzero tedesco **Wys**) è una combinazione di carte che porta punti prima che si giochi la prima presa. Chi ne ha uno lo annuncia con la sua prima carta. Segna la squadra che ha l'annuncio più alto del tavolo. Ce ne sono di due tipi: **carte consecutive dello stesso seme** e **quattro carte uguali**. A questi si aggiungono gli Stöck (siehe Begriff \"weis_rules_stock\"), che seguono regole proprie. Questo articolo descrive il modo di giocare raccomandato dalla [Federazione Svizzera di Jass](https://jassverband.ch). Ciò che un tavolo concorda diversamente prima dell'inizio del gioco vale per esso come regola del tavolo (siehe Begriff \"regeln_tischregel\").\n\n## Dalla sequenza di tre alla sequenza di nove\n\nUna sequenza è composta da tre o più carte consecutive dello stesso seme. Secondo la sua lunghezza si chiama sequenza di tre, di quattro, di cinque e così via fino alla sequenza di nove. **Le carte che formano una sequenza sono le stesse in ogni seme e in ogni modalità di gioco:** sei, sette, otto, nove, Banner, Under, Ober, re, asso. Per l'annuncio il puur e il nell restano al loro posto. Nelle prese valgono come gli atout più forti. Quale estremità della sequenza vale come la più alta dipende dalla modalità di gioco: con l'atout e in obenabe l'asso, in undenufe il sei (vedi sotto). Tutte le sequenze di questo articolo si leggono così: la carta più bassa a sinistra, la più alta a destra.\n\nOgni carta in più alza l'annuncio di un gradino, dalla sequenza di quattro in poi di 50 punti per carta.\n\n[[karten: schellen-ober, schellen-koenig, schellen-ass | Sequenza di tre, 20 punti: tre carte consecutive dello stesso seme, qui Ober, re, asso | Sequenza di tre]]\n\n[[karten: schellen-under, schellen-ober, schellen-koenig, schellen-ass | Sequenza di quattro, 50 punti: la stessa sequenza con una carta in più, qui dall'Under all'asso | Sequenza di quattro]]\n\n[[karten: rosen-banner, rosen-under, rosen-ober, rosen-koenig, rosen-ass | Sequenza di cinque, 100 punti: dal Banner all'asso | Sequenza di cinque]]\n\n[[karten: eichel-8, eichel-9, eichel-banner, eichel-under, eichel-ober, eichel-koenig | Sequenza di sei, 150 punti: la sequenza può trovarsi in qualsiasi punto del seme, qui dall'otto al re | Sequenza di sei]]\n\n[[karten: schilten-8, schilten-9, schilten-banner, schilten-under, schilten-ober, schilten-koenig, schilten-ass | Sequenza di sette, 200 punti: dall'otto all'asso | Sequenza di sette]]\n\n[[karten: rosen-6, rosen-7, rosen-8, rosen-9, rosen-banner, rosen-under, rosen-ober, rosen-koenig | Sequenza di otto, 250 punti: dal sei al re | Sequenza di otto]]\n\n[[karten: eichel-6, eichel-7, eichel-8, eichel-9, eichel-banner, eichel-under, eichel-ober, eichel-koenig, eichel-ass | Sequenza di nove, 300 punti: tutto il seme in una mano | Sequenza di nove]]\n\n## Quattro uguali\n\nQuattro carte dello stesso valore, una per seme. Non hanno niente a che fare con le sequenze e hanno valori propri:\n\n[[karten: eichel-ass, rosen-ass, schellen-ass, schilten-ass | Quattro uguali, 100 punti: qui i quattro assi. Lo stesso vale per quattro Banner, quattro Ober, quattro re | Quattro uguali]]\n\n[[karten: eichel-9, rosen-9, schellen-9, schilten-9 | Quattro nell, 150 punti: i quattro nove | Quattro nell]]\n\n[[karten: eichel-under, rosen-under, schellen-under, schilten-under | Quattro puur, 200 punti: i quattro Under, l'annuncio più alto tra le quattro uguali | Quattro puur]]\n\n[[karten: eichel-6, rosen-6, schellen-6, schilten-6 | Quattro sei, 100 punti, come quattro sette e quattro otto. Regole più vecchie non li ammettevano. Chi gioca così lo concorda prima della partita | Quattro sei]]\n\n## Gli Stöck\n\n[[karten: rosen-ober, rosen-koenig | Gli Stöck, qui in Rosen: re e Ober dello stesso seme, e questo seme deve essere l'atout. 20 punti | Stöck]]\n\nGli Stöck sono l'annuncio con regole proprie: si annunciano con la seconda delle due carte, in qualsiasi momento cada, e contano per la loro squadra anche quando gli avversari hanno l'annuncio più alto. Tutto al riguardo si trova nell'articolo Stöck (siehe Begriff \"weis_rules_stock\").\n\n## Tutti gli annunci con i loro punti\n\n| Annuncio | Carte | Punti |\n|---|---|---|\n| Sequenza di tre | 3 consecutive, un seme | 20 |\n| Sequenza di quattro | 4 consecutive | 50 |\n| Sequenza di cinque | 5 consecutive | 100 |\n| Sequenza di sei | 6 consecutive | 150 |\n| Sequenza di sette | 7 consecutive | 200 |\n| Sequenza di otto | 8 consecutive | 250 |\n| Sequenza di nove | 9 consecutive, tutto il seme | 300 |\n| Quattro uguali | sei, sette, otto, Banner, Ober, re o asso | 100 |\n| Quattro nell | i quattro nove | 150 |\n| Quattro puur | i quattro Under | 200 |\n| Stöck | re e Ober di atout | 20 |\n\nDove lo schieber (siehe Begriff \"general_schieber\") si gioca con i moltiplicatori, l'annuncio conta come i punti delle carte, con il moltiplicatore del tipo di atout: una sequenza di tre conta 40 quando il tipo di atout conta doppio.\n\n## Chi segna\n\n**Conta l'annuncio singolo più alto del tavolo.** La squadra che lo ha segna tutti i suoi annunci, anche i piccoli. Due sequenze di tre da una parte fanno insieme 40 e perdono contro una sola sequenza di quattro da 50 dall'altra: la squadra con la sequenza di quattro segna 50, l'altra niente.\n\nFanno eccezione gli Stöck: la loro squadra li segna in ogni caso.\n\n## Quale annuncio è più alto?\n\nDue annunci si confrontano in quest'ordine. Appena un passo decide, il confronto finisce:\n\n| Passo | Che cosa decide | Esempio |\n|---|---|---|\n| 1 | Il punteggio più alto | Sequenza di quattro 50 batte sequenza di tre 20 |\n| 2 | A pari punti e tipo diverso: più carte | Sequenza di cinque 100 batte quattro re 100 |\n| 3 | A pari tipo: la carta più alta, in undenufe la più bassa | Sequenza di tre all'asso batte sequenza di tre al re |\n| 4 | Se anche questo è uguale: l'annuncio precedente | Chi è di mano annuncia per primo, poi gli altri a turno |\n\nIl passo 2 significa allo stesso tempo: **una sequenza batte quattro uguali dello stesso valore**, perché ha sempre più carte. Tra quattro uguali decidono prima i punti, quattro puur a 200 prima di quattro nell a 150. A pari punti decide la carta più alta, quattro assi prima di quattro re.\n\nIl passo 4 si applica quando due squadre hanno la stessa sequenza in semi diversi. Vince allora l'annuncio precedente: segna la squadra del giocatore che era il primo a dover annunciare. Se chi è di mano annuncia una sequenza di tre al re in Eichel e il giocatore successivo una sequenza di tre al re in Rosen, segna la squadra di chi è di mano. Il seme di atout non conta nel confronto.\n\nÈ diffuso un passo in più: ad annunci per il resto uguali vince l'annuncio nel seme di atout, e solo dopo chi è di mano. Così prevedono le regole dello Schieber di Swisslos. Chi gioca così lo concorda prima della partita (siehe Begriff \"regeln_tischregel\").\n\n[[karten: rosen-banner, rosen-under, rosen-ober, rosen-koenig, rosen-ass | Una sequenza di cinque, 100 punti, cinque carte | Sequenza di cinque]]\n\n[[karten: eichel-koenig, rosen-koenig, schellen-koenig, schilten-koenig | Quattro re, anch'essi 100 punti, ma quattro carte: vince la sequenza di cinque | Quattro re]]\n\n[[karten: eichel-ober, eichel-koenig, eichel-ass | Sequenza di tre all'asso, 20 punti: la carta più alta è l'asso | Sequenza di tre all'asso]]\n\n[[karten: schilten-under, schilten-ober, schilten-koenig | Sequenza di tre al re, anch'essa 20: la carta più alta è il re, vince la sequenza di tre all'asso. Se entrambe arrivano all'asso, vince l'annuncio precedente | Sequenza di tre al re]]\n\n## Annunciare al tavolo\n\nOgni giocatore decide con la sua **prima carta** se annuncia. Se ha più annunci, sceglie lui quali dichiarare. Gli Stöck (siehe Begriff \"weis_rules_stock\") li annuncia sempre. Dapprima si dice solo il punteggio. Quando il giocatore successivo ha posato la sua carta, è troppo tardi. L'ultimo della presa ha tempo finché la presa non viene girata. Le carte restano in mano.\n\n| Chi | Dice | Che cosa significa |\n|---|---|---|\n| Chi è di mano, con la prima carta | «Cinquanta» | Ho un annuncio da 50 |\n| Un avversario, con la sua carta | «Anch'io cinquanta» | Ne ho altrettanto, ora si confronta |\n| Chi è di mano | «All'asso» | La mia sequenza arriva fino all'asso |\n| L'avversario | «Buono» | Il tuo è più alto |\n\nL'altezza si dice solo quando due squadre annunciano lo stesso punteggio. Allora entrambe dicono ciò che serve al confronto: il tipo di annuncio e la carta più alta. Se anche questi sono uguali, vince l'annuncio precedente: prima chi è di mano, poi gli altri a turno.\n\nQuando è stabilito quale squadra ha l'annuncio più alto, **ogni giocatore di questa squadra dice dopo la prima presa i suoi annunci con il seme e la carta più alta**, per esempio «sequenza di quattro all'asso di Rosen». Chi ha più annunci dice per primo il più prezioso. Il termine scade quando gioca la sua carta nella seconda presa, dopo l'annuncio decade. Così prevede il regolamento ufficiale svizzero del jass (*Offizielles Schweizer Jassreglement*).\n\n**Mostra le carte solo la squadra che segna.** Mostra il suo annuncio appena un giocatore vuole vederlo dopo la prima presa. La squadra battuta tiene il suo annuncio per sé.\n\n## Kreuzweis\n\nUna carta può appartenere allo stesso tempo a una sequenza e a quattro uguali: è il Kreuzweis. Valgono entrambi gli annunci, i loro punti si sommano.\n\n[[karten: rosen-ober, rosen-koenig!, rosen-ass | La sequenza di tre in Rosen. Il re di Rosen conta allo stesso tempo, con gli altri tre re, come quattro uguali, insieme 120 punti | Kreuzweis]]\n\nL'annuncio, l'ordine e le smazzate che lo escludono: tutto al riguardo si trova nell'articolo Kreuzweis (siehe Begriff \"weis_rules_kreuzweis\").\n\n## Annunci in obenabe e undenufe\n\nSequenze e quattro uguali valgono in ogni modalità di gioco. **In undenufe (siehe Begriff \"expressions_undenufe\") il sei è l'estremità superiore della sequenza**, perché lì è la carta più forte: una sequenza di tre otto, sette, sei batte una sequenza di tre nove, otto, sette. Lo stesso ordine vale in undenufe per quattro uguali dello stesso valore: vince la carta più bassa. In obenabe (siehe Begriff \"expressions_obenabe\") vale l'ordine abituale a partire dall'asso. Quattro nell contano 150 e quattro puur 200 anche dove non c'è atout. Gli Stöck presuppongono un atout e decadono in entrambe le modalità.\n\n[[karten: schellen-6, schellen-7, schellen-8 | In undenufe la sequenza di tre migliore, 20 punti: lì il sei è la carta più alta | Sequenza di tre in undenufe]]\n\n[[karten: schellen-7, schellen-8, schellen-9 | In undenufe la sequenza di tre più debole, 20 punti: arriva solo fino al sette. In obenabe questa sequenza di tre vincerebbe, perché lì il nove sta sopra l'otto | Sequenza di tre in undenufe]]\n\n## Un annuncio conta anche senza presa\n\nChi annuncia e poi non fa nessuna presa segna comunque il suo annuncio.\n\n## Annuncio sbagliato\n\nLa Federazione non ha un regolamento al riguardo e raccomanda: l'annuncio viene cancellato. Se il tavolo vuole una sanzione più pesante, la concorda prima della partita.\n\n"
+  },
+  "schieber_taktiken_advanced": {
+    "faqs": [
+      {
+        "answer": "Chi tiene Puur e Nell gioca prima il Nell nella prima presa. Il partner sa allora che chi ha giocato il Nell ha anche il Puur.",
+        "question": "Che cosa significa Nell prima del Puur?"
+      },
+      {
+        "answer": "Con l'ordine: con esattamente due briscole si gioca prima la più alta, con tre o più prima la più bassa. Il Nell e il Puur fanno eccezione.",
+        "question": "Come si mostra al partner quante briscole si tengono?"
+      },
+      {
+        "answer": "Se chi è di mano dichiara da sé Obenabe, Undenufe, Quer, Slalom o Trio e nella prima presa gioca un asso, il partner fa seguire il re dello stesso seme (a Undenufe il sette sul sei), perché il dichiaratore possa giocare fino in fondo la sua «Wand». Se chi è di mano passa, il Nachschmeissen non c'è.",
+        "question": "Che cos'è il Nachschmeissen?"
+      },
+      {
+        "answer": "La prima carta scartata dice come si deve cedere la mano: una carta bassa vuol dire in basso, una carta alta vuol dire in alto.",
+        "question": "Come si scarta nello Slalom?"
+      },
+      {
+        "answer": "Di norma il Puur singolo non si gioca, ma lo si segnala con un Brättli (dal sei al nove). Senza briscola non si gioca nessun Brättli.",
+        "question": "Come si segnala il Puur singolo?"
+      }
+    ],
+    "id": "schieber_taktiken_advanced",
+    "text": "In una squadra di jass ben affiatata i partner si intendono attraverso le carte. Chi gioca a livello avanzato dice al partner, con la scelta e l'ordine delle sue carte, che cosa tiene, e a sua volta legge nelle carte del partner che cosa tiene lui.\n\nI giocatori avanzati applicano le convenzioni seguenti:\n\n## Nell prima del Puur\n\nSe chi è di mano tiene Puur e Nell insieme, nella prima presa gioca prima il Nell. Il partner ne ricava questa lettura: chi apre con il Nell ha anche il Puur. Chi non tiene il Puur non apre mai con il Nell.\n\nPer saperne di più: «Nell prima del Puur» (siehe Begriff \"schieber_taktiken_nell_vor_puur\").\n\n## Mostrare quante briscole si tengono\n\nIl partner di chi ha scelto la briscola mostra con l'ordine delle sue briscole quante ne tiene. Questa convenzione si chiama «Hoch-Tief» (siehe Begriff \"schieber_taktiken_hoch_tief\").\n\n- **Con esattamente due briscole** gioca nella prima presa prima la **più alta**.\n- **Con tre o più briscole** gioca prima la **più bassa**.\n\nIl Nell e il Puur fanno eccezione.\n\n**Perché è importante?**\n\nTirare briscola troppo a lungo costa la maggior parte dei match. Se il partner gioca prima la carta più bassa, si può contare sul fatto che tenga tre o più briscole.\n\nUn errore frequente: chi gioca prima il Banner invece della briscola più bassa distrugge questo segnale. Chi ha scelto la briscola può rinunciare con sicurezza a tirare briscola una seconda volta solo se ha visto la carta più bassa.\n\nImportante: la convenzione «Hoch-Tief» / «Tief-höher» vale anche dopo aver passato. In questo caso chi è di mano gioca la briscola più bassa se ne tiene tre o più, e quella alta con due briscole.\n\n**Eccezioni:** il Nell e il Puur fanno eccezione. Se chi è di mano gioca per esempio il Puur, il partner trattiene il Nell. Dopo aver passato, chi è di mano gioca in ogni caso il Nell. Lo stesso vale per il Puur, tranne quando lo si tiene singolo.\n\n## Il Puur singolo\n\nChi tiene il Puur singolo di norma non lo gioca. Deve però indicarlo al partner. Lo fa giocando un «Brättli» (siehe Begriff \"expressions_braettli\"), cioè un sei, un sette, un otto o un nove. Se non ha il Puur (e nessun'altra briscola), non deve giocare un Brättli.\n\n**Perché è importante?**\n\nPoiché per il Puur l'obbligo di rispondere al seme non vale, il Puur può essere giocato più tardi nella partita. Questo è un vantaggio solo se chi ha scelto la briscola ha visto il Brättli.\n\n## Nachschmeissen\n\nA Obenabe, Undenufe, Quer, Slalom e Trio vale la convenzione seguente, **ma soltanto nella prima presa** e soltanto quando chi è di mano (siehe Begriff \"expressions_vorhand\") dichiara da sé: se il dichiaratore gioca un asso, il partner fa seguire il re dello stesso seme. A Undenufe vale lo stesso con il sei: il partner fa allora seguire il sette. Se chi è di mano passa, il Nachschmeissen non c'è: chi ha passato gioca la prima carta e il dichiaratore gioca la sua carta come in ogni altra presa.\n\n**Perché è importante?**\n\nNella prima presa il dichiaratore cerca dal partner il re o il sette e può giocare fino in fondo la sua «Wand» (siehe Begriff \"expressions_wand\"). Se la carta attesa non arriva, anche questa è un'informazione: il partner non ce l'ha e il dichiaratore sa come stanno le cose.\n\nPer saperne di più: «Nachschmeissen» (siehe Begriff \"expressions_nachschmeissen\").\n\n## Scarto nello Slalom\n\nNello Slalom la prima carta che il partner scarta dice come si deve cedere la mano. Una carta bassa significa: cedere la mano in basso. Una carta alta: cedere la mano in alto.\n\n**Perché è importante?**\n\nNello Slalom questa è spesso l'unica possibilità di dire al partner se si deve cedere la mano in alto o in basso. La carta dice ciò che significa: bassa vuol dire in basso, alta vuol dire in alto. Il seme scartato non porta comunque nessuna presa.\n\nI dettagli si trovano sotto «Scarto nello Slalom» (siehe Begriff \"schieber_taktiken_verwerfen_slalom\")."
+  },
+  "variants_chratze": {
+    "faqs": [
+      {
+        "answer": "Ognuno mette una posta nel piatto e riceve 4 carte. A turno ognuno dice «Chratze» per 2 prese, «Metcho» per 1 presa o «Weg». Chi raggiunge il suo obiettivo riceve una parte del piatto.",
+        "question": "Come si gioca al Chratze?"
+      },
+      {
+        "answer": "Da 2 a 7, meglio 4 o 5.",
+        "question": "Quanti giocatori possono giocare al Chratze?"
+      },
+      {
+        "answer": "Chi dice «Chratze» diventa «Chratzer» e ha bisogno di almeno 2 prese. Se le manca, paga il doppio del piatto.",
+        "question": "Che cosa significa «Chratze» come chiamata?"
+      },
+      {
+        "answer": "Se il «Chratzer» raggiunge il suo obiettivo, riceve due terzi. Un terzo se lo dividono gli altri giocatori che hanno fatto la loro presa. Con tutte le 4 prese gli spetta tutto il piatto.",
+        "question": "Chi riceve il piatto nel Chratze?"
+      }
+    ],
+    "id": "variants_chratze",
+    "metadata": {
+      "seoDescription": "Il Chratze da 2 a 7 giocatori: quattro carte, un piatto e tre chiamate. Chi dice «Chratze» ha bisogno di due prese. Distribuzione, chiamata, gioco e pagamento.",
+      "seoTitle": "Chratze: regole, svolgimento e punteggio | Jass-Wiki",
+      "titel": "Chratze"
+    },
+    "text": "Nel Chratze ognuno ha solo quattro carte. Può comunque costare caro: chi dice «Chratze» e manca le sue due prese paga il doppio del piatto.\n\nIl Chratze è un antico gioco di prese della Svizzera tedesca. Si gioca con le carte da jass, per un piatto.\n\nIn breve:\n• Giocatori: da 2 a 7, meglio 4 o 5\n• Carte: 36 carte da jass, 4 per giocatore\n• Briscola: una carta scoperta\n• Obiettivo: fare le prese chiamate e avere parte del piatto\n• Particolarità: contano solo le prese\n\n## Piatto e distribuzione\n\n• Prima di ogni mano ognuno mette la stessa posta nel piatto, per esempio 20 centesimi\n• Ognuno riceve 4 carte, due volte due\n• Dopo le prime due carte il mazziere scopre la carta successiva. Il suo seme è la briscola (siehe Begriff \"expressions_trumpffarbe\")\n\n## La chiamata\n\nOgnuno a turno decide:\n\n| Chiamata | Che cosa significa |\n|---|---|\n| «Chratze» | Diventa «Chratzer» e ha bisogno di almeno 2 prese |\n| «Metcho» o «Dabei» | Gioca e ha bisogno di almeno 1 presa |\n| «Weg» o «Fort» | Si ritira. La sua posta resta nel piatto |\n\nSe nessuno dice «Chratze», lo stesso mazziere ridà le carte.\n\n## Come si gioca una mano\n\n• Il «Chratzer» «apre la prima presa» (siehe Begriff \"ausspiel\")\n• Bisogna rispondere al seme giocato. Chi non ce l'ha gioca briscola, anche una più bassa di quella già posata. Chi non ha né l'uno né l'altra gioca una carta qualsiasi\n• In ogni seme l'asso è la carta più alta e il sei la più bassa, anche in briscola. L'Under e il nove di briscola battono come in ogni altro seme\n• Chi fa la presa apre la successiva\n\n## Chi riceve il piatto\n\n| Esito | Piatto |\n|---|---|\n| Il «Chratzer» fa 2 o 3 prese | Riceve due terzi. Un terzo se lo dividono gli altri giocatori che hanno fatto la loro presa |\n| Il «Chratzer» fa tutte le 4 prese | Riceve tutto il piatto |\n| Il «Chratzer» manca il suo obiettivo | Gli altri giocatori che hanno fatto la loro presa si dividono il piatto in parti uguali |\n| Nessuno gioca con il «Chratzer» | Riceve il piatto |\n\nChi manca il suo obiettivo paga nel piatto della mano successiva: il «Chratzer» il doppio del piatto, un altro giocatore la sua posta.\n\nÈ diffuso anche che il piatto vada intero a chi resta per ultimo in gioco. Le regole di questo articolo seguono [Wikipedia «Chratze»](https://en.wikipedia.org/wiki/Chratze), con riferimento ad Adulf Peter Goop, «Jassen»."
+  },
+  "variants_family_einzel_coiffeur": {
+    "faqs": [
+      {
+        "answer": "Come al Coiffeur-Schieber, ma ognuno per sé. Ognuno gioca una volta ciascuna delle otto varianti e segna nella propria colonna i suoi punti delle carte moltiplicati per il moltiplicatore.",
+        "question": "Come si gioca all'Einzel-Coiffeur?"
+      },
+      {
+        "answer": "Eicheln 1, Rosen 2, Schellen 3, Schilten 4, Obenabe 5, Undenufe 6, i due Joker 7 e 8.",
+        "question": "Quanto conta ogni variante nell'Einzel-Coiffeur?"
+      },
+      {
+        "answer": "Ognuno gioca otto varianti. In tre sono 24 mani, in quattro 32.",
+        "question": "Quante mani ha un Einzel-Coiffeur?"
+      },
+      {
+        "answer": "Chi ha il totale più alto dopo tutte le otto varianti.",
+        "question": "Chi vince all'Einzel-Coiffeur?"
+      }
+    ],
+    "id": "variants_family_einzel_coiffeur",
+    "metadata": {
+      "seoDescription": "Nell'Einzel-Coiffeur ognuno gioca per sé tutte le otto varianti del Coiffeur, contate da una a otto volte. Ecco come si sceglie, si segna e si vince.",
+      "seoTitle": "Einzel-Coiffeur: regole, svolgimento e punteggio | Jass-Wiki",
+      "titel": "Einzel-Coiffeur"
+    },
+    "text": "L'Einzel-Coiffeur è il Coiffeur senza partner. Ognuno gioca da sé tutte le otto varianti e si assume da solo ogni scelta. Questo vale anche per le carte deboli che parcheggia negli Eicheln.\n\nIn breve:\n• Giocatori: 3 o 4, ognuno per sé\n• Carte: 36 carte da jass, in quattro 9 per giocatore, in tre 12\n• Mani: ognuno gioca una volta ciascuna delle otto varianti, in tre sono 24 mani, in quattro 32\n• Obiettivo: il totale più alto dopo tutte le otto varianti\n• Particolarità: i punti contano da una a otto volte\n\n## Le otto varianti\n\n| Variante | Moltiplicatore |\n|---|---|\n| Eicheln | 1 |\n| Rosen | 2 |\n| Schellen | 3 |\n| Schilten | 4 |\n| Obenabe (siehe Begriff \"expressions_obenabe\") | 5 |\n| Undenufe (siehe Begriff \"expressions_undenufe\") | 6 |\n| Joker | 7 |\n| Joker | 8 |\n\nPer un Joker il giocatore sceglie la briscola (siehe Begriff \"expressions_trumpffarbe\") in un seme qualsiasi, Obenabe o Undenufe. Secondo Dani Müller i moltiplicatori sono gli stessi del «Coiffeur-Schieber» (siehe Begriff \"variants_family_coiffeur_schieber\").\n\n## Come si gioca una mano\n\n• Si sceglie come nel Coiffeur-Schieber. Chi è di mano (siehe Begriff \"expressions_vorhand\") sceglie una variante che ha ancora aperta\n• Ognuno decide da solo e gioca contro tutti gli altri\n• Chi ha scelto «apre la prima presa» (siehe Begriff \"ausspiel\")\n\n## Contare e segnare\n\n• Ogni giocatore ha la propria colonna\n• Dopo la mano, chi ha scelto segna nella propria colonna i suoi punti delle carte moltiplicati per il moltiplicatore della variante\n• Chi fa 60 punti nell'Undenufe segna 360. Gli stessi 60 punti in Eicheln restano 60\n• Alla fine si sommano le colonne. Vince chi ha il totale più alto\n\nÈ diffuso anche l'ordine secondo Göpf Egg, con Schilten contato tre volte e Schellen quattro volte. Prima della prima mano il tavolo stabilisce come regola del tavolo (siehe Begriff \"regeln_tischregel\") quale ordine vale."
+  },
+  "variants_family_gluecksjass": {
+    "faqs": [
+      {
+        "answer": "Ognuno gioca per sé, chi è di mano sceglie la briscola, tutto conta una volta. Dopo dodici mani vince chi ha più punti.",
+        "question": "Come si gioca al Glücksjass?"
+      },
+      {
+        "answer": "Tre o quattro. In quattro ognuno riceve 9 carte, in tre 12.",
+        "question": "Quanti giocatori servono per il Glücksjass?"
+      },
+      {
+        "answer": "Chi è di mano, il giocatore alla destra del mazziere.",
+        "question": "Chi sceglie la briscola nel Glücksjass?"
+      },
+      {
+        "answer": "Dodici. In quattro ognuno dà tre volte, in tre quattro volte.",
+        "question": "Quante mani ha una partita di Glücksjass?"
+      }
+    ],
+    "id": "variants_family_gluecksjass",
+    "metadata": {
+      "seoDescription": "Il Glücksjass in tre o in quattro: ognuno per sé, chi è di mano sceglie la briscola, tutto conta una volta. Carte, punteggio e vittoria dopo dodici mani.",
+      "seoTitle": "Glücksjass: regole, svolgimento e punteggio | Jass-Wiki",
+      "titel": "Glücksjass"
+    },
+    "text": "Il Glücksjass («jass della fortuna») mantiene ciò che promette il suo nome: chi riceve le carte migliori vince quasi sempre. Ognuno gioca per sé, tutto conta una volta, dopo dodici mani il vincitore è deciso.\n\nIn breve:\n• Giocatori: 3 o 4, ognuno per sé\n• Carte: in quattro 9 per giocatore, in tre 12\n• Briscola: la sceglie chi è di mano\n• Obiettivo: il maggior numero di punti dopo dodici mani\n• Particolarità: ogni mano conta una volta\n\n## Dare le carte\n\n• Per la prima mano dà le carte il giocatore alla sinistra del segnapunti\n• In quattro ognuno riceve tre volte tre carte, in tre tre volte quattro\n• Poi le carte le dà ogni volta il giocatore successivo nel senso di gioco. In quattro ognuno dà così tre volte, in tre quattro volte\n\n## Come si gioca una mano\n\n• Chi è di mano (siehe Begriff \"expressions_vorhand\"), il giocatore alla destra del mazziere, sceglie la briscola (siehe Begriff \"expressions_trumpffarbe\")\n• Ogni seme di briscola conta una volta\n• Il tavolo può aggiungere Obenabe (siehe Begriff \"expressions_obenabe\") e Undenufe (siehe Begriff \"expressions_undenufe\"). Anche questi contano una volta\n\n## Segnare\n\n• Dopo ogni mano il segnapunti scrive nella colonna di ogni giocatore i suoi punti delle carte e i suoi saggi (siehe Begriff \"expressions_weis\") validi\n• Dalla seconda mano si somma man mano. Così ognuno vede a che punto è\n\n## Fine della partita\n\n• Dopo dodici mani la partita (siehe Begriff \"expressions_partie\") è finita. Vince chi ha più punti. Perde chi ne ha meno\n• Per la nuova partita dà le carte il giocatore alla sinistra del perdente. Così il perdente è di mano e sceglie la prima briscola. Una piccola consolazione"
+  },
+  "variants_family_guggitaler": {
+    "faqs": [
+      {
+        "answer": "Senza briscola, ognuno per sé. In cinque mani costa ogni volta qualcos'altro: prese, Schellen, Ober, re di Rosen e ultima presa. Poi seguono il domino o cinque mani con l'obiettivo inverso.",
+        "question": "Come si gioca al Guggitaler?"
+      },
+      {
+        "answer": "Cinque mani e il domino. Senza domino sono dieci mani.",
+        "question": "Quante mani ha una partita di Guggitaler?"
+      },
+      {
+        "answer": "Nella quarta mano 8 punti per chi lo ha nelle sue prese.",
+        "question": "Quanto costa il re di Rosen nel Guggitaler?"
+      },
+      {
+        "answer": "Chi alla fine ha meno punti.",
+        "question": "Chi vince al Guggitaler?"
+      }
+    ],
+    "id": "variants_family_guggitaler",
+    "metadata": {
+      "seoDescription": "Il Guggitaler, jass a serie senza briscola: cinque mani, ognuna con i suoi punti di penalità, poi il domino o cinque mani con l'obiettivo inverso. Il conteggio.",
+      "seoTitle": "Guggitaler: regole, svolgimento e punteggio | Jass-Wiki",
+      "titel": "Guggitaler"
+    },
+    "text": "Nel Guggitaler ogni presa è sospetta. In ognuna delle cinque mani la sfortuna si nasconde in un altro punto: nelle prese, negli Schellen, negli Ober, nel re di Rosen e nell'ultima presa.\n\nIn breve:\n• Giocatori: 3 o 4, ognuno per sé\n• Carte: in tre 12 per giocatore, in quattro 9\n• Briscola: si gioca senza briscola\n• Obiettivo: il minor numero di punti possibile\n• Particolarità: in ogni mano costa qualcos'altro. I saggi e i 5 punti dell'ultima presa sono esclusi\n\n## Dare le carte\n\n• In tre il segnapunti dà a ognuno tre volte quattro carte\n• In quattro ognuno riceve per la prima mano tre volte tre carte\n\n## Le cinque mani\n\nSi gioca senza briscola (siehe Begriff \"expressions_trumpffarbe\"). I saggi (siehe Begriff \"expressions_weis\") sono esclusi, come pure i 5 punti dell'ultima presa (siehe Begriff \"general_scoring_rules\").\n\n| Mano | Che cosa costa | Punti |\n|---|---|---|\n| 1 | ogni presa | 1 per presa |\n| 2 | ogni carta di Schellen (siehe Begriff \"color_schellen\"), fiori nelle carte francesi | 2 per carta |\n| 3 | ogni Ober, la donna nelle carte francesi | 4 per Ober |\n| 4 | il re di Rosen, il re di cuori nelle carte francesi | 8 |\n| 5 | l'ultima presa | 10 |\n\n[[karten: eichel-ober, rosen-ober, schellen-ober, schilten-ober | I quattro Ober: nella terza mano ognuno costa 4 punti | I quattro Ober]]\n\nIn quattro le cinque mani costano insieme 61 punti, in tre 64.\n\n## Con il domino\n\nSe si gioca con il domino, dopo le cinque mani segue il domino. A seconda del piazzamento c'è un abbuono. Viene detratto:\n\n| Piazzamento nel domino | in tre | in quattro |\n|---|---|---|\n| Primo | meno 30 | meno 25 |\n| Secondo | meno 20 | meno 16 |\n| Terzo | meno 14 | meno 12 |\n| Quarto | | meno 8 |\n\nGli abbuoni danno esattamente i punti delle cinque mani: in quattro 25, 16, 12 e 8 fanno insieme 61, in tre 30, 20 e 14 fanno insieme 64. Così il conto torna per tutto il tavolo.\n\n## Senza domino\n\nSenza domino seguono altre cinque mani. Ora si cerca ciò che prima costava:\n\n• Sesta mano: il maggior numero di prese possibile\n• Settima mano: il maggior numero di Schellen possibile\n• Ottava mano: il maggior numero di Ober possibile\n• Nona mano: la presa con il re di Rosen\n• Decima mano: l'ultima presa\n\nI valori restano gli stessi. In queste mani vengono detratti.\n\n## Fine della partita\n\nDopo il domino o dopo la decima mano si fa il totale. Vince chi ha meno punti."
+  },
+  "variants_learning_bodentrumpf_vier": {
+    "faqs": [
+      {
+        "answer": "Ognuno gioca per sé. La carta in fondo al mazzo decide la briscola. Si contano i punti delle carte e i saggi. Dopo dodici mani vince chi ha più punti.",
+        "question": "Come si gioca al Bodentrumpf in quattro?"
+      },
+      {
+        "answer": "Dopo aver alzato, la carta in fondo al mazzo mostra il seme di briscola. Durante la distribuzione resta scoperta sul tavolo.",
+        "question": "Come si decide la briscola nel Bodentrumpf?"
+      },
+      {
+        "answer": "157: 152 nelle carte e 5 per l'ultima presa. A questi si aggiungono i saggi.",
+        "question": "Quanti punti ha una mano di Bodentrumpf?"
+      },
+      {
+        "answer": "Sì. La briscola la decide la carta in fondo al mazzo. Chi conosce i semi e i valori delle carte può quindi giocare.",
+        "question": "Il Bodentrumpf è adatto ai principianti?"
+      }
+    ],
+    "id": "variants_learning_bodentrumpf_vier",
+    "metadata": {
+      "seoDescription": "Il Bodentrumpf in quattro: ognuno per sé, la carta in fondo al mazzo decide la briscola, dodici mani da 157 punti. Ideale per chi conosce i valori delle carte.",
+      "seoTitle": "Bodentrumpf in quattro: regole, svolgimento e punteggio | Jass-Wiki",
+      "titel": "Bodentrumpf (4 giocatori)"
+    },
+    "text": "Nel Bodentrumpf in quattro la carta in fondo al mazzo toglie a tutti la decisione più difficile: decide la briscola. Chi conosce i semi e i valori delle carte può quindi giocare subito.\n\nIn breve:\n• Giocatori: 4, ognuno per sé\n• Carte: 36 carte da jass\n• Briscola: la carta in fondo al mazzo\n• Obiettivo: il maggior numero di punti dopo dodici mani\n• Particolarità: l'ingresso ideale nel gioco\n\n## Il Bodentrumpf\n\n• Dopo aver alzato (siehe Begriff \"abheben\"), la carta in fondo al mazzo (siehe Begriff \"expressions_stapel\") decide la briscola (siehe Begriff \"bodentrumpf\")\n• Durante la distribuzione resta scoperta sul tavolo. Il «rauben» (siehe Begriff \"expressions_rauben\") è escluso\n• In caso di errore nella distribuzione (siehe Begriff \"spiel_vergeben\"), il seme di briscola resta lo stesso per la nuova mano\n• Ogni briscola batte tutte le carte degli altri tre semi\n\n## Come si gioca una mano\n\n• Ognuno gioca per sé e raccoglie tanti punti quanti gli permettono le sue carte in mano (siehe Begriff \"expressions_handkarten\")\n• I saggi (siehe Begriff \"expressions_weis\") contano. Si dichiarano con la propria prima carta\n• Dopo la mano ognuno conta i punti nelle sue prese\n• Chi fa l'ultima presa (siehe Begriff \"general_scoring_rules\") riceve 5 punti in più\n\n## Contare e fine della partita\n\n• Ogni mano ha 157 punti: 152 nelle carte e 5 per l'ultima presa\n• Dopo dodici mani la partita (siehe Begriff \"expressions_partie\") è finita. Vince chi ha più punti"
+  },
+  "variants_molotow": {
+    "faqs": [
+      {
+        "answer": "Ognuno gioca per sé e cerca di fare meno punti possibile. La briscola la decide chi per primo non può rispondere al seme giocato.",
+        "question": "Come si gioca al Molotow?"
+      },
+      {
+        "answer": "La mano comincia senza briscola. Chi per primo non può rispondere al seme fa del seme della sua carta la briscola. Vale fino alla fine della mano.",
+        "question": "Come si decide la briscola nel Molotow?"
+      },
+      {
+        "answer": "Al contrario. Un saggio dalla propria mano e la mazza contano in meno e aiutano. Un saggio che si forma solo nella presa conta in più.",
+        "question": "Come contano i saggi nel Molotow?"
+      },
+      {
+        "answer": "Da 3 a 6, meglio 4 o 5.",
+        "question": "Quanti giocatori possono giocare al Molotow?"
+      }
+    ],
+    "id": "variants_molotow",
+    "metadata": {
+      "seoDescription": "Il Molotow da 3 a 6 giocatori: vince chi ha meno punti. La briscola la decide il primo che non può rispondere al seme. In più, saggi contati al contrario.",
+      "seoTitle": "Molotow: regole, svolgimento e punteggio | Jass-Wiki",
+      "titel": "Molotow"
+    },
+    "text": "Nel Molotow all'inizio nessuno sa quale seme diventerà briscola. La briscola la decide chi per primo non può rispondere al seme giocato. Da quel momento vale per tutti.\n\nVince chi raccoglie meno punti. Il Molotow fa quindi parte dei jass del tipo Hindersi (siehe Begriff \"expressions_hindersi\"). Il nome risale al politico russo Molotov.\n\nIn breve:\n• Giocatori: da 3 a 6, meglio 4 o 5\n• Carte: 36 carte da jass, in quattro 9 per giocatore\n• Briscola: nasce solo durante il gioco\n• Obiettivo: meno punti possibile\n• Particolarità: i saggi contano al contrario, l'ultima mano conta doppio\n\n## La briscola\n\n• La mano comincia senza briscola, come l'Obenabe (siehe Begriff \"expressions_obenabe\")\n• Chi per primo non può rispondere al seme giocato e gioca un altro seme fa del seme di questa carta la briscola (siehe Begriff \"expressions_trumpffarbe\")\n• Questo seme resta briscola fino alla fine della mano\n• Tatticamente delicato è proprio questo momento\n\n## Saggi e mazza, contati al contrario\n\n| Che cosa | Conta | Per il giocatore |\n|---|---|---|\n| Saggio (siehe Begriff \"expressions_weis\") dalla propria mano | meno | bene |\n| Saggio che si forma solo nella presa | più | male |\n| Mazza (siehe Begriff \"weis_rules_stock\") | meno | bene |\n\n## Come si gioca una mano\n\n• Ognuno riceve lo stesso numero di carte: in tre 12, in quattro 9, in sei 6\n• Le prese si fanno come nel jass abituale\n• Chi fa la presa ne segna i punti\n• Si può «giocare una briscola più bassa» (siehe Begriff \"untertrumpfen\") appena manca il seme giocato\n\n## Fine della partita\n\n• L'ultima mano della partita conta doppio\n• Quante mani si giocano, lo stabilisce prima il tavolo come regola del tavolo (siehe Begriff \"regeln_tischregel\")\n• Vince chi ha meno punti\n\nÈ diffusa anche una versione in quattro, che si conta come la Mittlere (siehe Begriff \"variants_three_player_mittlere\") con segni e zeri. Si trova su [pagat.com](https://www.pagat.com/jass/mittlere.html)."
+  },
+  "variants_multi_player_arschloechle": {
+    "faqs": [
+      {
+        "answer": "Vengono distribuite tutte le carte. A turno si supera l'ultima carta calata con una più alta, o un gruppo con un gruppo più alto della stessa grandezza. Chi per primo si è liberato di tutte le carte diventa «König», chi per ultimo tiene ancora carte diventa «Arschloch».",
+        "question": "Come si gioca all'Arschlöchle?"
+      },
+      {
+        "answer": "Da 3 a 6 giocatori. Si gioca con 36 carte da jass o con un mazzo da 52 carte.",
+        "question": "Quanti giocatori servono per l'Arschlöchle?"
+      },
+      {
+        "answer": "Le sue 2 carte più alte, al «König». Il «König» restituisce 2 carte a sua scelta. Il «Vize-Arschloch» e il «Vize-König» scambiano una carta ciascuno.",
+        "question": "Quali carte deve cedere l'«Arschloch»?"
+      },
+      {
+        "answer": "L'asso, il seme non ha alcun ruolo. Se gioca anche un jolly, supera tutto, perfino quattro assi.",
+        "question": "Qual è la carta più alta nell'Arschlöchle?"
+      }
+    ],
+    "id": "variants_multi_player_arschloechle",
+    "metadata": {
+      "seoDescription": "L'Arschlöchle con le carte da jass: come superare carte e gruppi, quali ranghi ci sono e chi scambia quali carte dopo ogni mano.",
+      "seoTitle": "Arschlöchle: regole, svolgimento e punteggio | Jass-Wiki",
+      "titel": "Arschlöchle"
+    },
+    "text": "Nell'Arschlöchle vince chi per primo non ha più niente in mano. Chi alla fine tiene ancora carte si chiama «Arschloch» e nella mano successiva cede le sue 2 carte più alte. Conta solo il valore della carta. Tra bambini e ragazzi è uno dei giochi di carte più amati.\n\nIn breve:\n• Giocatori: da 3 a 6, ognuno per sé\n• Carte: 36 carte da jass o un mazzo da 52 carte, vengono distribuite tutte\n• Obiettivo: calare per primo tutte le carte\n• Particolarità: ranghi dal «König» all'«Arschloch», scambio di carte dalla seconda mano\n\n## Carte e rango\n\nI semi (siehe Begriff \"expressions_kartenfarben\") non hanno alcun ruolo. La carta più alta è l'asso, poi seguono il re, l'Ober (donna), l'Under (fante) e le carte numerate in ordine decrescente. La carta più bassa è il sei, nel mazzo da 52 carte il due.\n\n## Come si gioca una mano\n\n• Vengono distribuite tutte le carte. Se ne avanzano, le carte rimanenti le riceve l'«Arschloch»\n• Nella prima mano ogni persona pesca una carta. Chi pesca la più bassa dà le carte ed è l'ultimo ad aprire\n• Dalla seconda mano apre per primo l'«Arschloch»\n• Si apre con una carta singola o con un gruppo, cioè una coppia, un tris o più carte dello stesso valore\n• A turno si supera: una carta singola con una carta singola più alta, un gruppo con un gruppo più alto della stessa grandezza. Tre dieci si battono soltanto con tre carte uguali più alte\n• Chi può superare deve calare. Gli altri saltano il turno\n• Quando nessuno cala più, il giro è finito. Chi ha calato per ultimo comincia il successivo\n• Chi si è liberato di tutte le carte esce e riceve il suo rango. Si gioca finché solo l'«Arschloch» tiene ancora carte\n\nÈ diffusa anche la versione in cui ogni persona può passare, anche se potrebbe superare ([pagat.com](https://www.pagat.com/climbing/president.html)).\n\n## I ranghi\n\n| Rango | Chi |\n|---|---|\n| «König» | chi per primo si è liberato di tutte le carte |\n| «Vize-König» | il secondo |\n| «Bürger» | il centro: in tre e in cinque una persona, in sei due |\n| «Vize-Arschloch» | il penultimo |\n| «Arschloch» | chi per ultimo tiene ancora carte |\n\nIn tre ci sono «König», «Bürger» e «Arschloch», in quattro «König», «Vize-König», «Vize-Arschloch» e «Arschloch».\n\n## Scambio di carte\n\nDalla seconda mano i ranghi estremi scambiano prima del gioco:\n\n• L'«Arschloch» dà al «König» le sue 2 carte più alte\n• Il «König» restituisce 2 carte a sua scelta: quelle che gli servono meno\n• Il «Vize-Arschloch» e il «Vize-König» scambiano allo stesso modo una carta ciascuno\n• I «Bürger» tengono le loro carte\n\nDurante lo scambio si può contrattare. Un buon «König» chiede al suo «Arschloch» quali carte gli possono servire. Così lo aiuta a salire.\n\n## Con il jolly\n\nSpesso gioca anche un jolly (siehe Begriff \"expressions_joker\"). Supera ogni carta e ogni gruppo, perfino quattro assi. Nel mazzo da 52 carte è il jolly stesso. Con 36 carte da jass si stabilisce una carta a questo scopo, per esempio il sei di Rosen."
+  },
+  "variants_multi_player_ramset": {
+    "faqs": [
+      {
+        "answer": "Ogni persona riceve 5 carte. La prima carta del tallone mostra la briscola. Chi gioca cerca di fare più prese possibile. Ogni presa porta 1 segno. Chi resta senza presa riceve un «Härdöpfel».",
+        "question": "Come si gioca al Ramset?"
+      },
+      {
+        "answer": "Da 2 a 6 giocatori e 32 carte, cioè le 36 carte da jass senza i sei. Ogni persona riceve 5 carte.",
+        "question": "Quanti giocatori e quante carte servono per il Ramset?"
+      },
+      {
+        "answer": "Il sette di Schellen, nelle carte francesi il sette di fiori. È la seconda carta più alta qualunque sia il seme di briscola. Sopra di lui c'è solo l'asso di briscola.",
+        "question": "Che cos'è il Belli nel Ramset?"
+      },
+      {
+        "answer": "Un gruppo di carte in più che fino a 5 giocatori sta sul tavolo. Chi è di mano può per primo scambiare le sue carte con esso.",
+        "question": "Che cos'è il «Blinder» nel Ramset?"
+      }
+    ],
+    "id": "variants_multi_player_ramset",
+    "metadata": {
+      "seoDescription": "Il Ramset da 2 a 6 giocatori: come si scambia con il «Blinder», si prende con il Belli e si segna ogni presa come un segno.",
+      "seoTitle": "Ramset: regole, svolgimento e punteggio | Jass-Wiki",
+      "titel": "Ramset"
+    },
+    "text": "Nel Ramset, in alcune regioni, si gioca letteralmente per la salsiccia: secondo un'antica tradizione, nell'ultima settimana dell'anno si giocano salsicce nelle osterie di campagna. Si contano le prese invece dei punti.\n\nIn breve:\n• Giocatori: da 2 a 6, ognuno per sé\n• Carte: 32, le 36 carte da jass senza i sei, 5 per persona\n• Obiettivo: fare prese, ogni presa vale un segno\n• Particolarità: il Belli (siehe Begriff \"expressions_belli\") come seconda carta più alta, fino a 5 giocatori un «Blinder» (siehe Begriff \"expressions_blinder\")\n\n## Distribuzione e briscola\n\n• Ogni persona riceve 5 carte\n• Fino a 5 giocatori, sul tavolo c'è in più un «Blinder», un gruppo di carte che non appartiene a nessuno\n• La prima carta del tallone (siehe Begriff \"expressions_stapel\") viene scoperta e mostra il seme di briscola (siehe Begriff \"bodentrumpf\")\n• Il mazziere può prendersi questa carta di briscola, è il «rauben» (siehe Begriff \"expressions_rauben\")\n\n## Giocare e scambiare\n\n• Prima della mano ogni persona decide se gioca\n• Chi è di mano (siehe Begriff \"expressions_vorhand\") può per primo scambiare le sue carte con il «Blinder»\n\n## Forza delle carte\n\nIn briscola l'asso è la carta più forte. Subito dopo viene il Belli: il sette di Schellen, nelle carte francesi il sette di fiori. È la seconda carta più alta qualunque sia il seme di briscola. Seguono il re, l'Ober, l'Under, il Banner (siehe Begriff \"expressions_banner\"), il nove, l'otto e il sette del seme di briscola (siehe Begriff \"expressions_trumpffarbe\"). Se Schellen è briscola, il suo sette è il Belli e sta quindi al secondo posto.\n\n• Se chi è di mano tiene l'asso di briscola, apre con quello\n• Chi ha il seme giocato lo gioca. Può tagliare chi non ha più il seme. È più severo del «Leih halten» (siehe Begriff \"expressions_leih_halten\") abituale\n\n## Contare e segnare\n\n• Si contano le prese invece dei punti delle carte\n• Ogni presa porta 1 segno (siehe Begriff \"schreiben\")\n• Chi gioca e resta senza presa riceve un «Härdöpfel» (siehe Begriff \"expressions_haerdoepfel\")\n\nA quanti segni si gioca, lo stabilisce il tavolo come regola del tavolo (siehe Begriff \"regeln_tischregel\") prima della prima mano."
+  },
+  "variants_multi_player_rumba": {
+    "faqs": [
+      {
+        "answer": "Ogni persona riceve per cominciare 5 carte. La prima carta del tallone mostra la briscola. Chi si sente di fare 3 prese chiama un Rumba. Altrimenti qualcuno prende una mano semplice e ha bisogno di almeno 2 prese. Chi può fare la presa deve farla.",
+        "question": "Come si gioca al Rumba?"
+      },
+      {
+        "answer": "Da 3 a 5 giocatori, di solito sono 4.",
+        "question": "Quanti giocatori servono per il Rumba?"
+      },
+      {
+        "answer": "Chi ha preso il gioco riceve 10 punti negativi. Una mano semplice persa costa 5 punti negativi.",
+        "question": "Quanto costa un Rumba perso?"
+      },
+      {
+        "answer": "Per l'obbligo di fare la presa: chi può fare la presa deve farla. Come va una mano dipende quindi soprattutto dalle carte.",
+        "question": "Perché nel Rumba decide la fortuna?"
+      }
+    ],
+    "id": "variants_multi_player_rumba",
+    "metadata": {
+      "seoDescription": "Il Rumba da 3 a 5 giocatori: come si danno le carte, quando si prende un Rumba o una mano semplice e come contano prese e punti negativi.",
+      "seoTitle": "Rumba: regole, svolgimento e punteggio | Jass-Wiki",
+      "titel": "Rumba"
+    },
+    "text": "Nel Rumba chi può fare la presa deve farla. Durante il gioco c'è quindi poco da pensare. A decidere è la fortuna. Bisogna pensarci una volta sola: se si è all'altezza di un Rumba.\n\nIn breve:\n• Giocatori: da 3 a 5, di solito 4, ognuno per sé\n• Carte: 36 carte da jass, per cominciare 5 per persona\n• Obiettivo: come chi prende il gioco, fare le prese richieste\n• Particolarità: obbligo di fare la presa, ordine delle briscole come nell'Obenabe\n\n## Distribuzione e briscola\n\n• Si gioca un gioco di prese (siehe Begriff \"ausspiel\") con 36 carte\n• Ogni persona riceve per cominciare 5 carte\n• La prima carta del tallone (siehe Begriff \"expressions_stapel\") mostra il seme di briscola (siehe Begriff \"bodentrumpf\")\n• In briscola vale l'ordine dell'Obenabe (siehe Begriff \"expressions_obenabe\"): asso, re, Ober, Under, Banner (siehe Begriff \"expressions_banner\"), nove, otto, sette, sei\n\n## Chi prende il gioco\n\n• Quando la briscola è nota, il mazziere chiede a ogni persona se gioca\n• Prima si chiarisce se qualcuno prende un Rumba. Chi chiama un Rumba deve fare almeno 3 prese con le sue 5 carte in mano (siehe Begriff \"expressions_handkarten\")\n• Se nessuno vuole un Rumba, si chiede una mano semplice. Chi la prende deve fare almeno 2 prese\n\n## Come si gioca una mano\n\nChi può fare la presa deve farla.\n\n## Contare e segnare\n\n| Mano | vinta | persa |\n|---|---|---|\n| Rumba | 2 punti positivi per presa | 10 punti negativi |\n| mano semplice | 1 punto positivo per presa | 5 punti negativi |\n\nGli altri giocatori ricevono 1 punto positivo per presa."
+  },
+  "variants_multi_player_zwick_jass": {
+    "faqs": [
+      {
+        "answer": "Si gioca in quattro con 28 carte. Chi alza può fare lo «schlecken». Poi il tallone passa di giocatore in giocatore finché qualcuno scopre una carta e decide così la briscola. Ogni presa è un segno. Vince chi per primo ottiene 16 segni e cancella tutti i «Vögel».",
+        "question": "Come si gioca al jass Zwick?"
+      },
+      {
+        "answer": "Chi ha alzato guarda dal fondo fino a 5 carte del suo «Ablupf» e tiene quelle che hanno valore. Se vi rinuncia del tutto, può fare lo «schlecken» il mazziere.",
+        "question": "Che cosa significa «schlecken» nel jass Zwick?"
+      },
+      {
+        "answer": "Un «Vogel» vale 5 zeri. Lo riceve chi gioca e resta senza presa.",
+        "question": "Che cos'è un «Vogel» nel jass Zwick?"
+      },
+      {
+        "answer": "Allora riceve 5 segni chi ha scoperto la briscola.",
+        "question": "Che cosa succede nel jass Zwick se nessuno gioca?"
+      }
+    ],
+    "id": "variants_multi_player_zwick_jass",
+    "metadata": {
+      "seoDescription": "Il jass Zwick in quattro: come si fa lo «schlecken» quando si alza, si passa il tallone, si scopre la briscola e si vince con 16 segni e i «Vögel» cancellati.",
+      "seoTitle": "Jass Zwick: regole, svolgimento e punteggio | Jass-Wiki",
+      "titel": "Zwick"
+    },
+    "text": "Nel jass Zwick prima della mano si possono guardare carte che non appartengono ancora a nessuno. Chi alza può fare lo «schlecken»: guarda la carta in fondo al suo «Ablupf», la parte del mazzo che ha alzato, e la tiene se è buona.\n\nIn breve:\n• Giocatori: di solito 4, ognuno per sé\n• Carte: 28 carte da jass, senza i sei e gli otto\n• Obiettivo: per primo 16 segni, tutti i «Vögel» cancellati\n• Particolarità: «schlecken», passare il tallone, quattro Belli come carte forti\n\n## Distribuzione e «schlecken»\n\n• Il mazziere posa le carte mescolate coperte in un mazzo (siehe Begriff \"expressions_stapel\"). Il giocatore alla sua sinistra «alza» (siehe Begriff \"abheben\")\n• Chi ha alzato può fare lo «schlecken» (siehe Begriff \"expressions_schlecken\") con fino a 5 carte del suo «Ablupf» (siehe Begriff \"expressions_ablupf\"): guarda ogni volta la carta in fondo e la tiene se ha valore\n• Se vi rinuncia del tutto, il mazziere può fare lo «schlecken» con fino a 5 carte dello stesso «Ablupf»\n\n## Forza delle carte\n\nLa carta più forte è sempre l'asso di briscola. Poi vengono i quattro Belli (siehe Begriff \"expressions_belli\"): i sette di Schellen, di Schilten, di Rosen e di Eichel (siehe Begriff \"expressions_kartenfarben\"). Seguono il re, l'Ober, l'Under, il Banner (siehe Begriff \"expressions_banner\") e il nove del seme di briscola (siehe Begriff \"expressions_trumpffarbe\").\n\n## Scoprire la briscola e passare il tallone\n\n• Il mazziere passa il tallone al giocatore successivo\n• Questi scopre la prima carta e può scegliere il suo seme come briscola. Se non gli va bene, scopre la successiva\n• Se non si sente di fare nessuna presa, «passa il tallone al successivo» (siehe Begriff \"expressions_schieben\")\n• Chi scopre una carta e decide così la briscola deve giocare\n• Se nessun altro gioca, riceve 5 segni\n\n## Contare e segnare\n\n• Ogni presa porta 1 segno (siehe Begriff \"schreiben\")\n• Chi gioca e resta senza presa riceve un «Vogel» (siehe Begriff \"expressions_vogel\"). Vale 5 zeri (siehe Begriff \"expressions_nuller\"), che poi bisogna cancellare\n\n## Fine della partita\n\nVince chi per primo ottiene 16 segni e ha cancellato tutti i suoi «Vögel»."
+  },
+  "variants_specialty_hindersi_drei": {
+    "faqs": [
+      {
+        "answer": "Ognuno riceve 12 carte e cerca di fare meno punti delle carte possibile. Dopo tre mani il più basso riceve un segno, il più alto uno zero.",
+        "question": "Come si gioca all'Hindersi in tre?"
+      },
+      {
+        "answer": "Tre, cioè un giro.",
+        "question": "Quante mani ha una partita di Hindersi in tre?"
+      },
+      {
+        "answer": "Allora gli altri due segnano 157 punti ciascuno.",
+        "question": "Che cosa succede nell'Hindersi se uno fa tutte le prese?"
+      },
+      {
+        "answer": "Chi dopo le partite concordate ha più segni. Di solito sono quattro o otto partite.",
+        "question": "Chi vince all'Hindersi in tre?"
+      }
+    ],
+    "id": "variants_specialty_hindersi_drei",
+    "metadata": {
+      "seoDescription": "L'Hindersi in tre: 12 carte per giocatore, fare meno punti possibile. Il più basso segna un segno, il più alto uno zero. Lo svolgimento della partita.",
+      "seoTitle": "Hindersi in tre: regole, svolgimento e punteggio | Jass-Wiki",
+      "titel": "Hindersi (3 giocatori)"
+    },
+    "text": "Nell'Hindersi in tre l'asso è un peso: fa la presa e porta con sé subito i punti. Il segno va a chi raccoglie meno punti delle carte.\n\nIn breve:\n• Giocatori: 3, ognuno per sé\n• Carte: 12 per giocatore, tre volte quattro\n• Briscola: la carta in fondo al mazzo\n• Obiettivo: meno punti delle carte possibile, alla fine il maggior numero di segni\n• Particolarità: una partita dura tre mani\n\nValgono le regole dell'«Hindersi in quattro» (siehe Begriff \"variants_specialty_hindersi_vier\"). Ciò che li accomuna si trova alla voce Hindersi (siehe Begriff \"expressions_hindersi\").\n\n## Dare le carte\n\n• Per la prima mano un giocatore qualsiasi dà a ognuno tre volte quattro carte\n• Poi le carte le dà ogni volta il giocatore successivo nel senso di gioco\n\n## Come si gioca una mano\n\n• La carta in fondo al mazzo decide la briscola (siehe Begriff \"bodentrumpf\"). Il «rauben» (siehe Begriff \"expressions_rauben\") è escluso\n• In caso di errore nella distribuzione, il seme di briscola resta lo stesso per la mano successiva\n• Chi è di mano (siehe Begriff \"expressions_vorhand\") apre la prima presa\n• I saggi (siehe Begriff \"expressions_weis\") e la mazza (siehe Begriff \"weis_rules_stock\") sono esclusi\n• Si può «giocare una briscola più bassa» (siehe Begriff \"untertrumpfen\") appena manca il seme giocato\n• Chi di proposito non risponde al seme pur avendolo, per evitare una presa costosa, riceve 100 punti di penalità\n• Se un giocatore fa tutte le prese, gli altri due segnano 157 punti ciascuno\n\n## Segnare\n\n• Dopo ogni mano il segnapunti scrive a ognuno i suoi punti delle carte nella propria colonna\n• Un giro, cioè tre mani, è una partita (siehe Begriff \"expressions_partie\")\n• Chi ha il totale più basso riceve un segno (siehe Begriff \"schreiben\"). Chi ha il più alto riceve uno zero (siehe Begriff \"expressions_nuller\")\n• Il giocatore nel mezzo resta a mani vuote\n\n## Fine della partita\n\n• Quante partite si giocano, lo stabilisce prima il tavolo come regola del tavolo (siehe Begriff \"regeln_tischregel\"). Di solito sono quattro o otto\n• Vince chi ha più segni. Ogni zero annulla un segno"
+  },
+  "variants_specialty_schaufel_dame": {
+    "faqs": [
+      {
+        "answer": "In quattro, senza briscola, ognuno per sé. Si contano i punti delle carte. Chi ha la donna di picche nelle sue prese segna 100 punti negativi.",
+        "question": "Come si gioca al jass Schaufel-Dame?"
+      },
+      {
+        "answer": "L'Ober di Schilten.",
+        "question": "Quale carta è la donna di picche nelle carte svizzero-tedesche?"
+      },
+      {
+        "answer": "Si gioca senza briscola. La presa va alla carta più alta del seme giocato.",
+        "question": "Nel jass Schaufel-Dame si gioca con la briscola?"
+      },
+      {
+        "answer": "Chi alla fine della partita ha più punti. Quante mani dura, lo stabilisce il tavolo prima.",
+        "question": "Chi vince al jass Schaufel-Dame?"
+      }
+    ],
+    "id": "variants_specialty_schaufel_dame",
+    "metadata": {
+      "seoDescription": "Nel jass Schaufel-Dame quattro giocatori giocano senza briscola, ognuno per sé. Una sola carta costa 100 punti. Distribuzione, gioco e punteggio.",
+      "seoTitle": "Jass Schaufel-Dame: regole, svolgimento e punteggio | Jass-Wiki",
+      "titel": "Schaufel-Dame"
+    },
+    "text": "Nel jass Schaufel-Dame ognuno raccoglie punti e teme una sola carta. Chi ha la donna di picche («Schaufel-Dame») nelle sue prese segna 100 punti negativi. È l'unica donna al tavolo che nessuno vuole prendersi.\n\nIn breve:\n• Giocatori: 4, ognuno per sé\n• Carte: 36 carte da jass, 9 per giocatore\n• Briscola: si gioca senza briscola\n• Obiettivo: il maggior numero di punti alla fine della partita\n• Particolarità: la donna di picche costa 100 punti\n\nNelle carte svizzero-tedesche la donna di picche è l'Ober di Schilten (siehe Begriff \"expressions_kartenfarben\").\n\n[[karten: schilten-ober, schilten-koenig, schilten-ass | Nelle carte francesi l'Ober di Schilten è la donna di picche. Il re e l'asso lo battono | Donna di picche]]\n\n## Dare le carte\n\n• Per la prima mano un giocatore qualsiasi dà a ognuno nove carte, tre volte tre\n• Poi le carte le dà ogni volta il giocatore successivo nel senso di gioco\n\n## Come si gioca una mano\n\n• Si gioca senza briscola (siehe Begriff \"expressions_trumpffarbe\"). La presa va alla carta più alta del seme giocato\n• Chi ha la donna di picche nelle sue prese segna 100 punti negativi\n• Tutte le altre carte contano i loro valori (siehe Begriff \"general_card_values\") abituali\n\n## Liberarsi della donna\n\n• Chi tiene la donna di picche la mette in una presa che fa un altro\n• Il re di picche e l'asso di picche sono delicati: battono la donna. Chi ne tiene uno si ritrova facilmente la donna nella propria presa\n• Ognuno gioca in modo che la donna finisca nella presa di un altro\n\n## Segnare e fine della partita\n\n• Dopo ogni mano si segnano a ognuno i suoi punti delle carte. Chi ha la donna di picche nelle sue prese riceve in più 100 punti negativi\n• Prima della prima mano il tavolo stabilisce come regola del tavolo (siehe Begriff \"regeln_tischregel\") quante mani ha una partita (siehe Begriff \"expressions_partie\")\n• Vince chi alla fine ha più punti"
+  },
+  "variants_specialty_stich_differenzler": {
+    "faqs": [
+      {
+        "answer": "Prima della mano ognuno pronostica quante prese farà. Si segna la differenza tra il pronostico e le prese fatte. Vince il totale più basso.",
+        "question": "Come si gioca allo Stich-Differenzler?"
+      },
+      {
+        "answer": "Solo le prese. Ogni presa conta allo stesso modo, qualunque siano le carte che contiene.",
+        "question": "Che cosa conta nello Stich-Differenzler, i punti o le prese?"
+      },
+      {
+        "answer": "Due o tre. In due ognuno riceve 12 carte, in tre 9.",
+        "question": "Quanti giocatori servono per lo Stich-Differenzler?"
+      },
+      {
+        "answer": "Chi alla fine ha il totale delle differenze più basso.",
+        "question": "Chi vince allo Stich-Differenzler?"
+      }
+    ],
+    "id": "variants_specialty_stich_differenzler",
+    "metadata": {
+      "seoDescription": "Nello Stich-Differenzler in due o in tre ognuno pronostica quante prese farà. Conta la differenza rispetto al pronostico, vince il totale più basso.",
+      "seoTitle": "Stich-Differenzler: regole, svolgimento e punteggio | Jass-Wiki",
+      "titel": "Stich-Differenzler"
+    },
+    "text": "Nello Stich-Differenzler una presa con il sei conta quanto una con l'asso. Conta solo il numero delle prese. Ognuno pronostica prima quante ne farà. Poi bisogna farne esattamente tante.\n\nFa parte della famiglia del Differenzler (siehe Begriff \"variants_strategic_differenzler\").\n\nIn breve:\n• Giocatori: 2 o 3, ognuno per sé\n• Carte: in due 12 per giocatore, in tre 9\n• Pronostico: il numero delle proprie prese\n• Punteggio: la differenza tra il pronostico e le prese fatte\n• Obiettivo: il totale delle differenze più basso\n\n## Dare le carte\n\n• Dà le carte un giocatore qualsiasi\n• In due ognuno riceve tre volte quattro carte, in tre tre volte tre\n• Le carte rimanenti restano coperte e formano il tallone (siehe Begriff \"expressions_stapel\")\n\n## Pronostico\n\n• Prima della prima presa ognuno dice quante prese vuole fare\n• Il pronostico è vincolante\n\n## Come si gioca una mano\n\n• Si gioca con la briscola (siehe Begriff \"expressions_trumpffarbe\"). Il tavolo può anche concordare, come regola del tavolo (siehe Begriff \"regeln_tischregel\"), Obenabe (siehe Begriff \"expressions_obenabe\") o Undenufe (siehe Begriff \"expressions_undenufe\")\n• Alla fine ognuno conta le sue prese. Ogni presa conta allo stesso modo, qualunque siano le carte che contiene\n• Chi è troppo forte cede di proposito una presa. Allo stesso modo conviene rovinare a un altro il numero che ha pronosticato\n\n## Contare e fine della partita\n\n• Si segna la differenza tra le prese pronosticate e quelle fatte. Chi indovina segna 0\n• Quante mani si giocano, lo stabilisce il tavolo prima della prima mano\n• Vince chi ha il totale delle differenze più basso"
+  },
+  "variants_specialty_zuger_drei": {
+    "faqs": [
+      {
+        "answer": "Due giocatori ricevono 12 carte ciascuno e giocano. Il mazziere resta fuori e segna come «Papagei» 10 punti. Si segna un decimo dei punti delle carte.",
+        "question": "Come si gioca allo Zuger in tre?"
+      },
+      {
+        "answer": "Il mazziere. Resta fuori e segna 10 punti in ogni mano, comunque vada.",
+        "question": "Che cos'è il «Papagei» nello Zuger?"
+      },
+      {
+        "answer": "Chi resta sotto i 21 punti delle carte va sotto e segna 10 punti negativi.",
+        "question": "Che cosa vale nello Zuger sotto i 21 punti delle carte?"
+      },
+      {
+        "answer": "Fino a 150 punti segnati.",
+        "question": "Fino a quanti punti si gioca lo Zuger in tre?"
+      }
+    ],
+    "id": "variants_specialty_zuger_drei",
+    "metadata": {
+      "seoDescription": "Nello Zuger in tre giocano in due. Il mazziere resta a lato come «Papagei» e segna 10 punti. Si segna un decimo dei punti delle carte, si gioca fino a 150.",
+      "seoTitle": "Zuger in tre: regole, svolgimento e punteggio | Jass-Wiki",
+      "titel": "Zuger"
+    },
+    "text": "Nello Zuger in tre è il mazziere a guadagnare con più sicurezza. Resta fuori, si chiama «Papagei» (pappagallo) e segna 10 punti in ogni mano, comunque vada.\n\nIn breve:\n• Giocatori: 3, di cui 2 giocano\n• Carte: 12 per giocatore, il mazziere resta fuori\n• Segnare: un decimo dei punti delle carte\n• Obiettivo: 150 punti segnati\n• Particolarità: come «Papagei» il mazziere segna 10 punti\n\n## Dare le carte\n\n• Prima della distribuzione gli altri due dicono se accettano la mano\n• Il mazziere dà agli altri due dodici carte ciascuno, tre volte quattro\n• Lui stesso resta fuori e segna come «Papagei» 10 punti (siehe Begriff \"schreiben\")\n\n## Segnare\n\n• Si segna un decimo dei punti delle carte\n• Chi resta sotto i 21 punti delle carte va sotto e segna 10 punti negativi\n• Il «Papagei» segna sempre 10 punti\n\n## Fine della partita\n\nSi gioca fino a 150 punti segnati. Appena un giocatore li raggiunge, la partita (siehe Begriff \"expressions_partie\") è finita."
+  },
+  "variants_strategic_aucho_drei": {
+    "faqs": [
+      {
+        "answer": "Ognuno riceve nove carte, le nove rimanenti stanno sul tavolo come tallone. Chi sceglie la briscola ha bisogno di più punti dei suoi due avversari insieme. Invece di scegliere la briscola, ognuno può chiedere un «Kehr». Chi vince segna due segni, chi perde un «Härdöpfel».",
+        "question": "Come si gioca all'Aucho in tre?"
+      },
+      {
+        "answer": "In tre gioca anche il mazziere. Per questo non c'è né il «Lukas» né l'eredità.",
+        "question": "Che cosa cambia nell'Aucho in tre rispetto a quattro?"
+      },
+      {
+        "answer": "Sette. Chi li ha per primo esce dal gioco da vincitore.",
+        "question": "Quanti segni servono per vincere all'Aucho?"
+      },
+      {
+        "answer": "Solo al «Kehr». Il mazziere lo scopre carta dopo carta, finché qualcuno grida «Halt».",
+        "question": "A che cosa serve il tallone nell'Aucho in tre?"
+      }
+    ],
+    "id": "variants_strategic_aucho_drei",
+    "metadata": {
+      "seoDescription": "L'Aucho per tre giocatori: il mazziere gioca, scegliere la briscola o «Kehr» dal tallone, segni e «Härdöpfel». Il gioco senza «Lukas» né eredità.",
+      "seoTitle": "Aucho in tre: regole, svolgimento e punteggio | Jass-Wiki",
+      "titel": "Aucho (3 giocatori)"
+    },
+    "text": "In tre anche il mazziere riceve carte. Così ha qualcosa da fare e più niente da ereditare.\n\nL'«Aucho in quattro» (siehe Begriff \"variants_strategic_aucho_vier\") vive del fatto che il mazziere guarda, eredita (siehe Begriff \"expressions_erben\") i segni del vincitore e con il «Lukas» (siehe Begriff \"expressions_lukas\") può affrontare da solo gli altri tre. In tre il «Lukas» e l'eredità sono esclusi, tutto il resto rimane.\n\nIn breve:\n• Giocatori: 3, ognuno per sé, anche il mazziere gioca\n• Carte: 36 carte da jass, 9 per giocatore, 9 nel tallone\n• Obiettivo: per primo 7 segni\n• Particolarità: chi sceglie la briscola ha bisogno di più punti dei suoi due avversari insieme\n\n## Dare le carte\n\n• Per la prima mano ognuno pesca una carta. Chi pesca la più bassa dà le carte\n• Ognuno riceve nove carte, tre volte tre\n• Le nove carte rimanenti formano il tallone (siehe Begriff \"expressions_stapel\"). Serve solo per il «Kehr» (siehe Begriff \"expressions_kehr\")\n\n## Come si gioca una mano\n\n• Chi è di mano (siehe Begriff \"expressions_vorhand\") può per primo scegliere la briscola (siehe Begriff \"expressions_trumpffarbe\") e nomina un seme qualsiasi. Se chi è di mano rinuncia, tocca al secondo, poi al terzo\n• Chi sceglie la briscola ha bisogno alla fine di almeno un punto più dei suoi due avversari insieme. Contano anche i saggi (siehe Begriff \"expressions_weis\")\n• Invece di scegliere la briscola, ognuno può chiedere un «Kehr». Il mazziere scopre il tallone carta dopo carta. Se il seme va bene a un giocatore, grida «Halt» e prende il gioco con quel seme come briscola\n• Ogni carta scoperta tranne l'ultima si può prendere con il sei dello stesso seme, è il «rauben» (siehe Begriff \"expressions_rauben\")\n• Quattro Under contano come saggio solo se sono stati dichiarati prima della mano. Chi li dichiara troppo tardi segna un «Härdöpfel»\n\n## Segnare\n\n• Chi vince la sua mano segna due segni (siehe Begriff \"schreiben\")\n• Chi la perde segna un «Härdöpfel» (siehe Begriff \"expressions_haerdoepfel\")\n• Se durante il «Kehr» nessuno grida «Halt» fino alla penultima carta, il giocatore che ha chiesto il «Kehr» segna un «Härdöpfel». I suoi avversari segnano un segno ciascuno\n• Chi per primo ha sette segni esce dal gioco da vincitore"
+  },
+  "variants_strategic_aucho_zwei": {
+    "faqs": [
+      {
+        "answer": "Ognuno riceve nove carte, la 19a carta viene scoperta e mostra la briscola. Chi vuole un altro seme chiede un «Kehr» e fa scoprire il tallone. Chi vince una mano segna due segni. Vince chi per primo ha sette segni.",
+        "question": "Come si gioca all'Aucho in due?"
+      },
+      {
+        "answer": "Sì, con il sei di briscola. La si può prendere finché chi è di mano non ha giocato la prima carta.",
+        "question": "Nell'Aucho in due si può prendere la carta di briscola?"
+      },
+      {
+        "answer": "In due, quattro Under valgono anche senza essere dichiarati prima della mano.",
+        "question": "Nell'Aucho in due bisogna dichiarare prima quattro Under?"
+      },
+      {
+        "answer": "Dalla mano vale solo il seme scoperto. Per un altro seme si chiede un «Kehr».",
+        "question": "Nell'Aucho in due si può scegliere un altro seme come briscola?"
+      }
+    ],
+    "id": "variants_strategic_aucho_zwei",
+    "metadata": {
+      "seoDescription": "L'Aucho per due giocatori: briscola scoperta, presa della briscola con il sei, «Kehr» dal tallone e due segni per il vincitore. Lo svolgimento.",
+      "seoTitle": "Aucho in due: regole, svolgimento e punteggio | Jass-Wiki",
+      "titel": "Aucho (2 giocatori)"
+    },
+    "text": "In due all'Aucho manca lo spettatore: entrambi i giocatori tengono carte. La briscola sta scoperta sul tavolo prima che qualcuno la scelga. Chi vuole un altro seme se lo va a prendere nel tallone.\n\nPer il resto il gioco si svolge come l'«Aucho in quattro» (siehe Begriff \"variants_strategic_aucho_vier\") e l'«Aucho in tre» (siehe Begriff \"variants_strategic_aucho_drei\"). Regole proprie valgono per la briscola e per il «rauben».\n\nIn breve:\n• Giocatori: 2, ognuno per sé\n• Carte: 36 carte da jass, 9 per giocatore, il resto sta sul tavolo come tallone\n• Obiettivo: per primo 7 segni\n• Particolarità: briscola scoperta, presa della briscola con il sei di briscola, «Kehr» dal tallone\n\n## Dare le carte\n\n• Il mazziere dà a ogni giocatore nove carte, tre volte tre\n• Scopre la 19a carta. Il suo seme è la briscola (siehe Begriff \"bodentrumpf\")\n• Chi tiene il sei di briscola può prendersi con esso la carta scoperta, è il «rauben» (siehe Begriff \"expressions_rauben\"). Può aspettare finché chi è di mano (siehe Begriff \"expressions_vorhand\") ha giocato la prima carta\n• Le 17 carte rimanenti formano il tallone (siehe Begriff \"expressions_stapel\"). La sua carta in fondo si può guardare\n\n## Scegliere la briscola o «Kehr»\n\n• Dalla mano vale come briscola (siehe Begriff \"expressions_trumpffarbe\") solo il seme scoperto. Chi è di mano ha la precedenza\n• Chi vuole il gioco in un altro seme chiede un «Kehr» (siehe Begriff \"expressions_kehr\"). Allora il tallone viene scoperto carta dopo carta, finché uno grida «Halt» e prende il gioco con quel seme\n• Chi prende il gioco ha bisogno alla fine di almeno un punto più dell'avversario. Contano anche i saggi (siehe Begriff \"expressions_weis\")\n• In due, quattro Under valgono anche senza essere dichiarati prima della mano\n\n## Segnare\n\n• Chi vince la mano segna due segni (siehe Begriff \"schreiben\")\n• Chi la perde segna un «Härdöpfel» (siehe Begriff \"expressions_haerdoepfel\")\n• Se durante il «Kehr» nessuno grida «Halt» fino alla penultima carta, il giocatore che ha chiesto il «Kehr» segna un «Härdöpfel» e il suo avversario un segno\n• Vince chi per primo ha sette segni"
+  },
+  "variants_strategic_bolschewik": {
+    "faqs": [
+      {
+        "answer": "Quattro giocatori in due squadre giocano con un doppio mazzo senza i sei, i sette e gli otto. Le offerte si fanno in punti a partire da 90. Chi offre per ultimo decide briscola o Bock ed esce per primo. Vince la squadra che raggiunge per prima il punteggio concordato.",
+        "question": "Come si gioca al Bolschewik?"
+      },
+      {
+        "answer": "Con 48 carte: due mazzi senza i sei, i sette e gli otto. Dall'asso al nove ogni carta è in gioco due volte.",
+        "question": "Con quante carte si gioca il Bolschewik?"
+      },
+      {
+        "answer": "Una mano senza briscola, giocata come l'Obenabe. Tutte le carte e l'ultima presa portano in Bock 250 punti.",
+        "question": "Che cos'è il Bock nel Bolschewik?"
+      },
+      {
+        "answer": "514 punti. Un match offerto conta 1028, offerto e contrato 1542.",
+        "question": "Quanto conta un match nel Bolschewik?"
+      }
+    ],
+    "id": "variants_strategic_bolschewik",
+    "metadata": {
+      "seoDescription": "Il Bolschewik in quattro con un doppio mazzo: 48 carte, squadre a sorte, offerte da 90 punti, briscola o Bock. Offerte, gioco e conteggio.",
+      "seoTitle": "Jass Bolschewik: regole, offerte e punteggio | Jass-Wiki",
+      "titel": "Bolschewik (4 giocatori)"
+    },
+    "text": "Nel Bolschewik ogni carta è in gioco due volte. Di due carte uguali, la seconda batte la prima.\n\nSi gioca in quattro in due squadre, le offerte si fanno in punti. Dal Bolschewik è nato il Sidi-Barrani (siehe Begriff \"variants_strategic_sidi_barrani\"), i due si somigliano ancora oggi.\n\nIn breve:\n• Giocatori: 4, in due squadre\n• Carte: un doppio mazzo senza i sei, i sette e gli otto, 48 carte, 12 per giocatore\n• Obiettivo: raggiungere come squadra per prima il punteggio concordato, 2000, 3000 o 5000\n• Particolarità: le offerte partono da 90 punti, ogni carta c'è due volte\n\n## Carte e squadre\n\n• Si gioca con due mazzi senza i sei, i sette e gli otto. Dall'asso al nove ogni carta è in gioco due volte\n• Di due carte uguali, la seconda batte la prima\n• Ogni giocatore pesca una carta da un mazzo coperto. I due giocatori con le carte più alte formano una squadra (siehe Begriff \"expressions_team\"), i due con le più basse l'altra. I partner siedono uno di fronte all'altro in diagonale\n\n## Offerte\n\n• Le offerte (siehe Begriff \"bietrunde\") si fanno in punti. Chi offre nomina un seme (siehe Begriff \"expressions_kartenfarben\") come briscola (siehe Begriff \"expressions_trumpffarbe\") oppure «Bock». Bock qui significa: una mano senza briscola come l'Obenabe (siehe Begriff \"expressions_obenabe\")\n• L'offerta più bassa è di 90 punti. Ogni offerta successiva è più alta di almeno 5 punti\n• La prima carta si gioca appena tutti gli altri giocatori hanno passato o un avversario contra (siehe Begriff \"expressions_doppeln_kontern\")\n• Chi ha offerto per ultimo prende il gioco. Gli spetta l'uscita (siehe Begriff \"ausspiel\")\n\n## Regole del gioco\n\n• I due Under di briscola (siehe Begriff \"expressions_trumpf_bauer\") si possono tenere, anche quando si gioca briscola\n• Può «giocare una briscola più bassa» (siehe Begriff \"untertrumpfen\") chi non ha nessuna carta del seme giocato\n\n## Contare\n\n| Che cosa | Punti |\n|---|---|\n| Una mano con briscola, tutte le carte e l'ultima presa | 314 |\n| Una mano in Bock, tutte le carte e l'ultima presa | 250 |\n| Ultima presa (siehe Begriff \"general_scoring_rules\") | 10 |\n| Match (siehe Begriff \"expressions_matsch\") | 514 |\n| Match, offerto | 1028 |\n| Match, offerto e contrato | 1542 |\n\nI 314 sono due volte i 152 punti delle carte di un mazzo e 10 per l'ultima presa.\n\n## Fine della partita\n\nVince la squadra che raggiunge per prima il punteggio concordato: 2000, 3000 o 5000. Quale vale, lo stabilisce il tavolo prima della partita come regola del tavolo (siehe Begriff \"regeln_tischregel\")."
+  },
+  "variants_strategic_differenzler_offen": {
+    "faqs": [
+      {
+        "answer": "Ognuno stima secondo le sue carte quanti punti delle carte farà. Dice il numero ad alta voce. Comincia chi è di mano, il mazziere fa il pronostico per ultimo. Dopo la mano si annota la differenza tra pronostico e risultato. Dopo 16 mani vince il totale delle differenze più basso.",
+        "question": "Come si gioca al Differenzler con pronostico aperto?"
+      },
+      {
+        "answer": "Aperto, ognuno sente i numeri degli altri. Coperto, ognuno scrive il suo numero su un foglietto che resta coperto fino alla fine della mano.",
+        "question": "Qual è la differenza tra pronostico aperto e coperto?"
+      },
+      {
+        "answer": "Chi indovina esattamente il suo pronostico toglie 10 punti. Con il pronostico 0 serve per questo una presa senza punti delle carte.",
+        "question": "Che cosa porta un pronostico esatto nel Differenzler?"
+      },
+      {
+        "answer": "Si contano i punti delle carte, compresa l'ultima presa, 157 per mano. I saggi e la mazza restano fuori dal conteggio.",
+        "question": "Nel Differenzler contano i saggi e la mazza?"
+      }
+    ],
+    "id": "variants_strategic_differenzler_offen",
+    "metadata": {
+      "seoDescription": "Il Differenzler con pronostico aperto, in tre o in quattro: ognuno dice ad alta voce quanti punti farà. Conta la differenza, un pronostico esatto toglie 10.",
+      "seoTitle": "Differenzler aperto: regole, svolgimento e punteggio | Jass-Wiki",
+      "titel": "Differenzler (aperto)"
+    },
+    "text": "Nel Differenzler con pronostico aperto ognuno sente che cosa si propongono gli altri. Aiuta a stimare e ancora di più a disturbare.\n\nQui stanno le regole di base del Differenzler (siehe Begriff \"variants_strategic_differenzler\"): briscola, pronostico, punteggio e fine della partita. Le altre versioni si basano su di esse.\n\nIn breve:\n• Giocatori: 4, ognuno per sé, anche in tre\n• Carte: 36 carte da jass, 9 per giocatore, in tre 12\n• Punti per mano: 157, di cui 5 per l'ultima presa\n• Pronostico: ad alta voce, a turno, il mazziere per ultimo\n• Obiettivo: dopo 16 mani il totale delle differenze più basso\n\n## Briscola\n\n• La carta in fondo al mazzo (siehe Begriff \"expressions_stapel\") decide la briscola (siehe Begriff \"expressions_trumpffarbe\"). Resta al mazziere, anche contro il sei di briscola (siehe Begriff \"expressions_rauben\")\n• Tutti i semi di briscola contano una volta\n\n## Pronostico\n\n• Ognuno stima secondo le sue carte (siehe Begriff \"expressions_handkarten\") quanti punti delle carte farà, da 0 a 157\n• Chi è di mano (siehe Begriff \"expressions_vorhand\") fa il pronostico per primo, poi a turno gli altri, il mazziere per ultimo\n• Tutti sentono ogni pronostico. È il «pronostico aperto» (siehe Begriff \"expressions_offene_ansage\")\n\n## Giocare\n\n• Si contano i punti delle carte, compresa l'ultima presa (siehe Begriff \"general_scoring_rules\"). I saggi (siehe Begriff \"expressions_weis\") e la mazza (siehe Begriff \"weis_rules_stock\") restano fuori dal conteggio. Anche un match (siehe Begriff \"expressions_matsch\") conta 157\n• Le proprie prese girate si possono guardare di nuovo\n• Può «giocare una briscola più bassa» (siehe Begriff \"untertrumpfen\") chi non ha nessuna carta del seme giocato\n\n## Punteggio\n\n• Dopo la mano ognuno conta i suoi punti delle carte\n• Il segnapunti annota a ognuno la differenza tra pronostico e risultato\n• Chi indovina esattamente il suo pronostico toglie 10 punti\n• Con il pronostico 0 i 10 punti si ottengono solo con una presa senza punti delle carte. Chi pronostica 0 e non fa nessuna presa segna una differenza di 0\n\n## Fine della partita\n\nDopo 16 mani si fanno i conti. In quattro ognuno ha allora dato le carte quattro volte. Vince chi ha il totale delle differenze più basso.\n\n## Le altre versioni\n\nNel «Differenzler con pronostico coperto» (siehe Begriff \"variants_strategic_differenzler_verdeckt\") ognuno scrive il suo numero su un foglietto che resta coperto fino alla fine della mano. Nel «Differenzler in tre» (siehe Begriff \"variants_strategic_differenzler_drei\") ognuno tiene dodici carte. Il mazziere riceve un abbuono. Come si stima, si trova alla voce «Tattica del Differenzler» (siehe Begriff \"differenzler_taktik\")."
+  },
+  "variants_strategic_handjass": {
+    "faqs": [
+      {
+        "answer": "Quattro giocatori ricevono nove carte ciascuno, la carta in fondo al mazzo mostra la briscola. Ognuno decide se gioca o dice «fort». I due giocatori con più punti segnano un segno ciascuno, chi resta sotto i 21 punti un «Sack». Vince chi per primo ha sette segni.",
+        "question": "Come si gioca all'Handjass?"
+      },
+      {
+        "answer": "Almeno due. Se sono meno, il giocatore successivo ridà le carte.",
+        "question": "Quanti giocatori devono giocare nell'Handjass?"
+      },
+      {
+        "answer": "«Ascolto». Chi è incerto dice «i lose» o «eventuell» e decide al secondo giro.",
+        "question": "Che cosa significa «i lose» nell'Handjass?"
+      },
+      {
+        "answer": "21 punti, nello Schläger 26. Chi resta sotto riceve uno zero: un «Sack», nello Schläger un «Härdöpfel». Lo cancella con il suo prossimo segno.",
+        "question": "Quanti punti servono nell'Handjass?"
+      }
+    ],
+    "id": "variants_strategic_handjass",
+    "metadata": {
+      "seoDescription": "L'Handjass, detto anche Butzer, Sackjass o Schläger: ognuno per sé. Chi gioca ha bisogno di 21 punti, nello Schläger 26. Gioco e punteggio.",
+      "seoTitle": "Handjass: regole, svolgimento e punteggio | Jass-Wiki",
+      "titel": "Handjass"
+    },
+    "text": "Nell'Handjass ognuno decide da sé se gioca. Chi dubita delle sue carte dice «fort» e guarda. Chi resta e fa troppo poco riceve un «Sack».\n\nL'Handjass si chiama anche Butzer o Sackjass. Come Schläger ha un suo punteggio. Si gioca in quattro, ognuno per sé. Per tre e per due giocatori esistono versioni proprie, si trovano più sotto.\n\nIn breve:\n• Giocatori: 4, ognuno per sé, anche in tre o in due\n• Carte: 36 carte da jass, 9 per giocatore\n• Obiettivo: per primo 7 segni\n• Particolarità: chi vuole ritirarsi lo dice prima della mano\n\n## Come si gioca una mano\n\n• Il mazziere dà a ognuno nove carte, tre volte tre\n• La carta in fondo al mazzo (siehe Begriff \"expressions_stapel\") decide la briscola (siehe Begriff \"bodentrumpf\"). Resta al mazziere, anche contro il sei di briscola (siehe Begriff \"expressions_rauben\")\n• Chi è di mano (siehe Begriff \"expressions_vorhand\") decide per primo se gioca, poi a turno gli altri\n• Chi si ritira dice «fort» (siehe Begriff \"expressions_fort\") o «passo»\n• Chi è ancora incerto dice «eventuell» o «i lose» (ascolto) e decide in modo definitivo al secondo giro\n• Almeno due giocatori devono «kommen», cioè giocare con le loro carte in mano (siehe Begriff \"expressions_handkarten\"). Se sono meno di due, il giocatore successivo ridà le carte\n\n## Contare e segnare\n\nSi contano i punti delle carte e i saggi (siehe Begriff \"expressions_weis\").\n\n| | Handjass, Butzer, Sackjass | Schläger |\n|---|---|---|\n| Segni per mano in quattro | 2, per i due giocatori con più punti | 3 |\n| Almeno | 21 punti | 26 punti |\n| Chi resta sotto | un «Sack» (siehe Begriff \"expressions_sack\") | un «Härdöpfel» (siehe Begriff \"expressions_haerdoepfel\") |\n\nIl «Sack» e lo «Härdöpfel» sono zeri (siehe Begriff \"expressions_nuller\"). Chi ne porta uno lo cancella con il suo prossimo segno (siehe Begriff \"schreiben\"). È diffusa anche la soglia di 26 punti per tutte le versioni. Così la descrive [pagat.com](https://www.pagat.com/jass/handjass.html), con 21 come numero originario.\n\n## Fine della partita\n\nSi gioca a sette segni. Chi li raggiunge ha vinto ed esce dal gioco. Gli altri continuano.\n\n## In tre e in due\n\n| Versione | Che cosa la caratterizza |\n|---|---|\n| «Handjass con Blinder» (siehe Begriff \"variants_strategic_handjass_blinder\") | Tre giocatori, nove carte aspettano come «Blinder» per lo scambio |\n| «Handjass in tre con miglioramento» (siehe Begriff \"variants_strategic_handjass_bessern_drei\") | Tre giocatori, ognuno può scambiare tre carte con tre carte coperte |\n| «Handjass in due» (siehe Begriff \"variants_two_player_handjass_bessern\") | Due giocatori, con o senza miglioramento |"
+  },
+  "variants_strategic_handjass_bessern_drei": {
+    "faqs": [
+      {
+        "answer": "Ognuno riceve nove carte e in più tre coperte. Chi vuole migliorare posa tre carte della sua mano e prende le tre coperte. Poi si gioca e si segna come nell'Handjass in quattro.",
+        "question": "Come si gioca all'Handjass in tre con miglioramento?"
+      },
+      {
+        "answer": "Sì, si scambiano sempre tutte e tre le carte.",
+        "question": "Quando si migliora bisogna scambiare tutte e tre le carte?"
+      },
+      {
+        "answer": "Chi prende le tre nuove carte può comunque ancora passare.",
+        "question": "Bisogna giocare dopo aver migliorato?"
+      },
+      {
+        "answer": "Chi posa troppe o troppo poche carte riceve un «Sack», gli avversari segnano un segno ciascuno.",
+        "question": "Che cosa succede se si posano male le carte migliorando?"
+      }
+    ],
+    "id": "variants_strategic_handjass_bessern_drei",
+    "metadata": {
+      "seoDescription": "L'Handjass in tre con miglioramento: nove carte per giocatore, tre coperte per lo scambio, briscola dalle carte del mazziere. Scambio, gioco e punteggio.",
+      "seoTitle": "Handjass in tre con miglioramento: regole | Jass-Wiki",
+      "titel": "Handjass in tre"
+    },
+    "text": "Nell'Handjass in tre migliorare le carte è uno scambio a occhi bendati. Prima si cedono tre carte, poi si vede che cosa si riceve in cambio.\n\nIn breve:\n• Giocatori: 3, ognuno per sé\n• Carte: 36 carte da jass, 9 per giocatore, più 3 coperte per migliorare\n• Obiettivo: per primo 7 segni\n• Particolarità: chi migliora scambia sempre tutte e tre le carte\n\n## Dare le carte e briscola\n\n• Ognuno riceve nove carte, tre volte tre\n• La nona carta del mazziere viene scoperta e mostra la briscola (siehe Begriff \"bodentrumpf\"). Appartiene al mazziere e resta a lui, anche contro il sei di briscola (siehe Begriff \"expressions_rauben\")\n• Delle nove carte rimanenti ognuno ne riceve tre, coperte\n\n## Migliorare\n\n• Chi migliora (siehe Begriff \"expressions_bessern\") posa prima tre carte della sua mano (siehe Begriff \"expressions_handkarten\") e poi prende le tre coperte\n• Si scambiano sempre tutte e tre le carte\n• Chi prende le tre nuove carte può comunque ancora passare\n• Chi rinuncia a migliorare può guardare le tre carte coperte\n• Chi posa troppe o troppo poche carte riceve un «Sack» (siehe Begriff \"expressions_sack\"). Gli avversari segnano un segno ciascuno (siehe Begriff \"schreiben\")\n\n## Giocare e segnare\n\nPoi si gioca come nell'«Handjass in quattro» (siehe Begriff \"variants_strategic_handjass\"). Ognuno dice se gioca o «fort». I due giocatori con più punti segnano un segno ciascuno, chi resta sotto i 21 punti un «Sack». Vince chi per primo ha sette segni.\n\nSi migliora anche nell'«Handjass in due» (siehe Begriff \"variants_two_player_handjass_bessern\")."
+  },
+  "variants_strategic_handjass_blinder": {
+    "faqs": [
+      {
+        "answer": "Tre giocatori ricevono nove carte ciascuno, le nove rimanenti stanno sul tavolo come «Blinder». Chi è di mano può per primo scambiare le sue carte con il «Blinder», poi il secondo, poi il terzo. Chi lo prende gioca. Solo il giocatore con più punti segna un segno, purché abbia almeno 21 punti.",
+        "question": "Come si gioca all'Handjass con Blinder?"
+      },
+      {
+        "answer": "Le nove carte che restano dopo la distribuzione. Un giocatore può scambiare tutte le sue carte con queste.",
+        "question": "Che cos'è il «Blinder» nell'Handjass?"
+      },
+      {
+        "answer": "Sì. Chi prende il «Blinder» gioca. Lo scambio vale.",
+        "question": "Bisogna giocare se si prende il «Blinder»?"
+      },
+      {
+        "answer": "Sì. Chi gioca e tiene il sei di briscola può prendersi la carta scoperta appena tutti hanno deciso. Al più tardi la prende prima della sua prima carta.",
+        "question": "Nell'Handjass con Blinder si può prendere la carta di briscola?"
+      }
+    ],
+    "id": "variants_strategic_handjass_blinder",
+    "metadata": {
+      "seoDescription": "L'Handjass in tre con il «Blinder»: nove carte per giocatore, nove aspettano per lo scambio. Chi le prende gioca. Scambio, gioco e punteggio.",
+      "seoTitle": "Handjass con Blinder: regole, svolgimento e punteggio | Jass-Wiki",
+      "titel": "Handjass con Blinder"
+    },
+    "text": "Nell'Handjass con Blinder sul tavolo c'è un quarto gruppo di carte che non appartiene a nessuno. Chi lo prende cede in cambio le sue carte e gioca. Lo scambio vale, anche se le nuove carte sono peggiori.\n\nIl «Blinder» (siehe Begriff \"expressions_blinder\") lo conosce anche il Ramset (siehe Begriff \"variants_multi_player_ramset\"). Nell'Handjass in tre sono nove carte.\n\nIn breve:\n• Giocatori: 3, ognuno per sé\n• Carte: 36 carte da jass, 9 per giocatore, 9 nel «Blinder»\n• Obiettivo: per primo 7 segni\n• Particolarità: per ogni mano segna un segno solo il giocatore con più punti\n\n## Dare le carte e briscola\n\n• Ognuno riceve nove carte, tre volte tre. Le nove rimanenti formano il «Blinder»\n• La prima carta del «Blinder» viene scoperta e mostra la briscola (siehe Begriff \"bodentrumpf\")\n• La carta in fondo al «Blinder» resta coperta\n• Chi gioca e tiene il sei di briscola può prendersi la carta scoperta, è il «rauben» (siehe Begriff \"expressions_rauben\"). Si può appena tutti hanno deciso se giocano. Al più tardi la prende prima della sua prima uscita (siehe Begriff \"ausspiel\")\n\n## Giocare e scambiare\n\n• Come nell'«Handjass in quattro» (siehe Begriff \"variants_strategic_handjass\") ognuno dice se gioca\n• Poi chi è di mano (siehe Begriff \"expressions_vorhand\") può scambiare tutte e nove le carte con il «Blinder». Se chi è di mano rinuncia, tocca al secondo, poi al terzo\n• Il «Blinder» lo prende un solo giocatore. Chi lo prende gioca. Lo scambio vale\n• Le carte che ha posato può guardarle ancora una volta fino alla sua prima uscita\n\n## Segnare\n\n• Per ogni mano segna un segno (siehe Begriff \"schreiben\") solo il giocatore con più punti, purché abbia almeno 21 punti\n• Chi resta sotto i 21 punti riceve un «Sack» (siehe Begriff \"expressions_sack\"), come in quattro\n• Se tutti quelli che giocano restano sotto i 21 punti, ognuno riceve un «Sack». Allora nessuno segna un segno\n• Vince chi per primo ha sette segni"
+  },
+  "variants_strategic_palette_jass": {
+    "faqs": [
+      {
+        "answer": "Quattro o cinque giocatori offrono a partire da 110 quanti punti vogliono fare. Il miglior offerente sceglie la modalità di gioco e chiede una carta, chi la tiene è il suo partner. Dopo dodici mani vince chi ha più punti segnati.",
+        "question": "Come si gioca al Palette?"
+      },
+      {
+        "answer": "110 punti. Ogni offerta successiva è più alta di almeno un punto. In cima ci sono «Match con partner» e «Match da solo».",
+        "question": "Quanto è alta l'offerta più bassa nel Palette?"
+      },
+      {
+        "answer": "Il miglior offerente chiede una carta. Chi la tiene è il suo partner e si fa riconoscere solo quando gioca questa carta.",
+        "question": "Come si trova il proprio partner nel Palette?"
+      },
+      {
+        "answer": "Si contano solo i punti delle carte, compresa l'ultima presa. I saggi e la mazza restano fuori dal conteggio.",
+        "question": "Nel Palette contano i saggi e la mazza?"
+      }
+    ],
+    "id": "variants_strategic_palette_jass",
+    "metadata": {
+      "seoDescription": "Il Palette in quattro o in cinque: offerte da 110 punti, il miglior offerente chiede una carta e così trova il suo partner. Svolgimento, punti segnati, fine.",
+      "seoTitle": "Jass Palette: regole, offerte e punteggio | Jass-Wiki",
+      "titel": "Palette"
+    },
+    "text": "Nel Palette il miglior offerente si sceglie il partner da sé e tuttavia non sa chi sarà. Chiede una carta. Chi la tiene gioca con lui. Il partner si fa riconoscere solo con questa carta.\n\nSi gioca in quattro o in cinque, si segna per ogni giocatore separatamente.\n\nIn breve:\n• Giocatori: 4 o 5, ognuno segna per sé\n• Carte: 36 carte da jass, in cinque 35 senza il sette di Rosen\n• Obiettivo: dopo dodici mani il maggior numero di punti segnati\n• Particolarità: contano solo i punti delle carte, ogni modalità di gioco una volta\n\n## Dare le carte\n\n• La prima mano la dà il segnapunti\n• In quattro ognuno riceve nove carte, tre volte tre\n• In cinque si mette da parte il sette di Rosen (sette di cuori). Ognuno riceve alternatamente tre e quattro carte, sette in tutto\n\n## Offerte\n\n• Dopo la distribuzione si fanno le offerte (siehe Begriff \"bietrunde\")\n• Chi è di mano (siehe Begriff \"expressions_vorhand\") comincia e offre, secondo le sue carte (siehe Begriff \"expressions_handkarten\"), quanti punti vuole avere alla fine\n• L'offerta più bassa è 110. Ogni offerta successiva è più alta di almeno un punto\n• Sopra i numeri ci sono due offerte di match (siehe Begriff \"expressions_matsch\"): «Match con partner» e sopra «Match da solo». Il «Match da solo» è l'offerta più alta\n\n## Il partner\n\n• Il miglior offerente prende il gioco e sceglie la modalità di gioco: un seme di briscola (siehe Begriff \"expressions_trumpffarbe\"), Obenabe (siehe Begriff \"expressions_obenabe\") o Undenufe (siehe Begriff \"expressions_undenufe\")\n• Chiede una carta utile al suo gioco. Chi la tiene è il suo partner\n• Il partner si fa riconoscere solo quando gioca (siehe Begriff \"ausspiel\") questa carta\n• Chi offre «Match da solo» gioca senza partner\n\n## Contare e segnare\n\nTutte le modalità di gioco contano una volta. Si contano i punti delle carte, compresa l'ultima presa (siehe Begriff \"general_scoring_rules\"). I saggi (siehe Begriff \"expressions_weis\") e la mazza (siehe Begriff \"weis_rules_stock\") restano fuori dal conteggio. Nell'Obenabe gli assi contano 11 e gli otto 8, nell'Undenufe i sei 11 e gli otto 8.\n\n| Punti | Punti segnati |\n|---|---|\n| da 110 a 119 | 2 |\n| da 120 a 129 | 4 |\n| da 130 a 139 | 6 |\n| da 140 a 149 | 8 |\n| da 150 a 157 | 10 |\n| Match con partner | 12 |\n| Match da solo | 20 |\n\n## Fine della partita\n\nDopo dodici mani la partita (siehe Begriff \"expressions_partie\") è finita. Vince il giocatore con più punti segnati."
+  },
+  "variants_strategic_schafhauser": {
+    "faqs": [
+      {
+        "answer": "Tre giocatori ricevono dodici carte ciascuno. Il «König» gioca da solo contro gli altri due, la «Bauernpartei». Gli servono 350 punti, alla «Bauernpartei» 1000. Chi raggiunge per primo il suo obiettivo vince.",
+        "question": "Come si gioca allo Schafhauser?"
+      },
+      {
+        "answer": "Nello Schafhauser l'obiettivo è fisso: il «König» gioca sempre a 350 punti. Nel Bieter lo fissa da sé con la sua offerta.",
+        "question": "Qual è la differenza tra lo Schafhauser e il Bieter?"
+      },
+      {
+        "answer": "Sì. Allora la «Bauernpartei» segna il match con premio, 257 punti. In più segna la sua mazza.",
+        "question": "Nello Schafhauser il «König» può passare?"
+      },
+      {
+        "answer": "La carta di briscola scoperta appartiene al «König» e resta a lui, anche contro il sei di briscola.",
+        "question": "Nello Schafhauser si può prendere la carta di briscola?"
+      }
+    ],
+    "id": "variants_strategic_schafhauser",
+    "metadata": {
+      "seoDescription": "Lo Schafhauser o Fischenthaler in tre: il «König» gioca a 350 punti, la «Bauernpartei» a 1000, entrambi gli obiettivi sono fissi. Svolgimento, punti, fine.",
+      "seoTitle": "Jass Schafhauser: regole, svolgimento e punteggio | Jass-Wiki",
+      "titel": "Schafhauser (3 giocatori)"
+    },
+    "text": "Nello Schafhauser nessuno fa offerte. Il «König» gioca sempre a 350 punti, i due «Bauern» insieme a 1000. Chi è «König» cambia, finché ognuno ha avuto il suo turno.\n\nLo Schafhauser si chiama anche Fischenthaler. È un gioco con «König» per tre, affine al Bieter (siehe Begriff \"variants_strategic_bieder\"). Là il «König» fissa da sé il suo obiettivo con l'offerta, qui è fisso.\n\nIn breve:\n• Giocatori: 3, il «König» contro la «Bauernpartei» (siehe Begriff \"expressions_bauernpartei\") di due giocatori\n• Carte: 36 carte da jass, 12 per giocatore\n• Obiettivo: il «König» 350 punti, la «Bauernpartei» 1000\n• Particolarità: la carta di briscola scoperta appartiene al «König»\n\n## Dare le carte\n\n• Per la prima mano un giocatore qualsiasi stabilisce chi è «König». Il «König» dà le carte\n• Ognuno riceve dodici carte, tre volte quattro\n• Dopo aver alzato (siehe Begriff \"abheben\"), si scopre la carta in fondo. Decide la briscola (siehe Begriff \"bodentrumpf\") e appartiene al «König». Resta a lui, anche contro il sei di briscola (siehe Begriff \"expressions_rauben\")\n• Nelle mani successive il turno di dare le carte passa nel senso di gioco\n\n## Come si gioca una mano\n\n• Il «König» guarda le sue carte (siehe Begriff \"expressions_handkarten\") e decide se gioca o passa\n• Se passa, la «Bauernpartei» segna il match con premio (siehe Begriff \"expressions_matsch\"), cioè 257 punti. In più segna la sua mazza (siehe Begriff \"weis_rules_stock\")\n• Il «König» segna la propria mazza solo in una mano che gioca\n\n## Segnare\n\n• Dopo ogni mano si annotano separatamente i punti del «König» e della «Bauernpartei»\n• Se una parte fa tutte le prese, segna il match con premio, 257 punti\n\n## Fine della partita\n\n• Chi raggiunge per primo il suo obiettivo ha vinto\n• Chi raggiunge meno della metà del suo obiettivo è «Schneider» (siehe Begriff \"schneider\") e perde il doppio della posta. Per il «König» il limite è di 175 punti, per la «Bauernpartei» di 500\n• Una partita (siehe Begriff \"expressions_partie\") ha tre giri, in modo che ogni giocatore sia esattamente una volta «König»"
+  },
+  "variants_strategic_schellenjass": {
+    "faqs": [
+      {
+        "answer": "Senza briscola, ognuno per sé. Ogni carta di Schellen nelle proprie prese conta un punto. Chi dopo 12 mani ne ha di più perde. Chi in una mano prende tutte e nove le Schellen fa annotare 9 punti a ciascuno degli altri.",
+        "question": "Come si gioca allo Schellenjass?"
+      },
+      {
+        "answer": "In quattro nove, in tre dodici. Si distribuiscono tutte le carte.",
+        "question": "Quante carte riceve ognuno nello Schellenjass?"
+      },
+      {
+        "answer": "Una linea trasversale per un pareggio: due o più giocatori hanno lo stesso numero di Schellen e insieme il numero più alto. Resta finché uno dei giocatori coinvolti, nella mano successiva, fa meno Schellen degli altri giocatori coinvolti.",
+        "question": "Che cos'è un Rampo nello Schellenjass?"
+      },
+      {
+        "answer": "Lo Schellenjass con le carte francesi. Lì si contano le carte di cuori.",
+        "question": "Che cos'è l'Herzjass?"
+      }
+    ],
+    "id": "variants_strategic_schellenjass",
+    "metadata": {
+      "seoDescription": "Lo Schellenjass in tre o in quattro: senza briscola, ogni carta di Schellen nelle proprie prese costa un punto. Chi le prende tutte e nove carica gli altri.",
+      "seoTitle": "Schellenjass: regole, svolgimento e punteggio | Jass-Wiki",
+      "titel": "Schellenjass"
+    },
+    "text": "Nello Schellenjass una presa è buona solo finché non contiene carte di Schellen. Chi però prende tutte e nove le Schellen capovolge il conto: allora gli altri segnano 9 punti ciascuno.\n\nSi gioca in tre o in quattro, ognuno per sé e senza briscola. Con le carte francesi il gioco si chiama Herzjass: allora si contano le carte di cuori.\n\nIn breve:\n• Giocatori: 3 o 4, ognuno per sé\n• Carte: 36 carte da jass, in quattro 9, in tre 12 per giocatore\n• Obiettivo: meno Schellen (siehe Begriff \"expressions_kartenfarben\") possibile nelle proprie prese, oppure tutte e nove\n• Particolarità: portano punti solo le Schellen, uno ciascuna\n\n## Come si gioca una mano\n\n• Si distribuiscono tutte le carte: in quattro nove, in tre dodici per giocatore\n• La prima mano la dà il segnapunti, poi si dà nel senso di gioco\n• Si gioca senza briscola, le prese si fanno come nell'Obenabe (siehe Begriff \"expressions_obenabe\"): la carta più alta del seme giocato fa la presa\n• Chi ha il seme giocato deve giocarlo. Chi non ce l'ha gioca una carta qualsiasi (siehe Begriff \"nichtfarben\")\n• Saggi, mazza e ultima presa restano fuori dal conteggio\n\n## Contare e segnare\n\n• Dopo ogni mano il segnapunti annota a ogni giocatore il numero di Schellen nelle sue prese\n• Chi prende tutte e nove le Schellen fa annotare 9 punti a ciascuno degli altri. L'effetto è lo stesso se si toglie da sé 9 punti\n• Una partita (siehe Begriff \"expressions_partie\") ha 12 mani. Chi alla fine ha più Schellen perde\n\n## Il Rampo\n\nSe due o più giocatori hanno lo stesso numero di Schellen e insieme il numero più alto, il segnapunti traccia una linea trasversale. È il Rampo (siehe Begriff \"expressions_rampo\"). Resta finché uno dei giocatori coinvolti, nella mano successiva, fa meno Schellen degli altri giocatori coinvolti.\n\n## Con i segni\n\nLo Schellenjass si gioca anche con i segni (siehe Begriff \"zaehlweise_striche\"). Dopo ogni mano si distribuiscono in quattro 3 segni, in tre 2: uno a ogni giocatore tranne a quello con più Schellen. Chi prende tutte e nove le Schellen segna da sé tutti i segni di quella mano. Chi per primo ha 7 segni esce dal gioco da vincitore.\n\n## Tattica\n\nChi vuole vincere conta quali Schellen sono ancora fuori. Chi gioca per tutte e nove raccoglie presa dopo presa le Schellen altrui con le carte Bock (siehe Begriff \"expressions_bock\"), le carte più alte di un seme. Funziona anche senza avere in mano una propria Schelle. Gli altri fanno quindi in modo che almeno una Schelle finisca da loro."
+  },
+  "variants_three_player_mittlere": {
+    "faqs": [
+      {
+        "answer": "Tre giocatori ricevono dodici carte ciascuno. Briscola diventa il seme della prima carta con cui qualcuno non risponde al seme. Chi fa il punteggio più alto o più basso segna un segno, chi sta in mezzo riceve due zeri.",
+        "question": "Come si gioca alla Mittlere?"
+      },
+      {
+        "answer": "Chi non ha il seme giocato gioca una carta di un altro seme. Questo seme è briscola fino alla fine della mano.",
+        "question": "Come si decide la briscola nella Mittlere?"
+      },
+      {
+        "answer": "Chi fa 100 punti delle carte o più riceve 2 zeri, gli altri due segnano 1 segno ciascuno.",
+        "question": "Che cosa vale nella Mittlere con 100 punti?"
+      },
+      {
+        "answer": "Dopo dodici mani vince chi ha più segni. Gli zeri annullano i segni.",
+        "question": "Chi vince alla Mittlere?"
+      }
+    ],
+    "id": "variants_three_player_mittlere",
+    "metadata": {
+      "seoDescription": "La Mittlere per tre giocatori: briscola diventa il seme della prima carta giocata senza rispondere al seme. Chi finisce in mezzo riceve due zeri.",
+      "seoTitle": "Jass Mittlere: regole, svolgimento e punteggio | Jass-Wiki",
+      "titel": "Mittlere"
+    },
+    "text": "Nella Mittlere il mezzo è il posto peggiore. Chi fa il punteggio più alto o più basso segna un segno. Chi finisce in mezzo riceve due zeri.\n\nNessuno sceglie la briscola. Nasce durante il gioco, appena il primo non può rispondere a un seme.\n\nIn breve:\n• Giocatori: 3, ognuno per sé. La Mittlere esiste solo in tre\n• Carte: 36 carte da jass, 12 per giocatore\n• Obiettivo: il punteggio più alto o più basso della mano\n• Particolarità: briscola diventa il seme della prima carta con cui un giocatore non risponde al seme\n\n## Come si gioca una mano\n\n• Ognuno riceve dodici carte\n• All'inizio non c'è briscola. Le prese si fanno come nell'Obenabe (siehe Begriff \"expressions_obenabe\"), il conteggio come in una mano con briscola: asso 11, Banner 10, re 4, Ober 3, Under 2. Appena un seme è briscola, in esso il Puur conta 20 e il Nell 14\n• Chi ha il seme giocato deve giocarlo\n• Chi non ce l'ha gioca una carta di un altro seme. Questo seme è da subito briscola (siehe Begriff \"expressions_trumpffarbe\"), fino alla fine della mano\n• Da quel momento vale l'obbligo di seme come in ogni mano con briscola: con una briscola si può tagliare anche se si ha il seme\n• Si contano solo i punti delle carte, compresa l'ultima presa (siehe Begriff \"general_scoring_rules\"), 157 per mano. I saggi (siehe Begriff \"expressions_weis\") e la mazza (siehe Begriff \"weis_rules_stock\") restano fuori dal conteggio\n\n## Segnare\n\nPer ogni mano si distribuiscono sempre 2 segni (siehe Begriff \"schreiben\") e 2 zeri (siehe Begriff \"expressions_nuller\"). Vale il primo caso della lista che si applica:\n\n| Caso | Chi segna che cosa |\n|---|---|\n| Un giocatore fa tutte le prese, un match (siehe Begriff \"expressions_matsch\") | lui 2 segni, gli altri due 1 zero ciascuno |\n| Un giocatore non fa nessuna presa | lui 2 zeri, gli altri due 1 segno ciascuno |\n| Un giocatore fa 100 punti delle carte o più | lui 2 zeri, gli altri due 1 segno ciascuno |\n| Due giocatori hanno gli stessi punti | i due 1 zero ciascuno, il terzo 2 segni |\n| Altrimenti | il punteggio più alto e il più basso 1 segno ciascuno, quello di mezzo 2 zeri |\n\nSe in tutte le dodici prese ognuno può rispondere al seme, la mano resta senza briscola. Viene annullata.\n\n## Fine della partita\n\nUna partita (siehe Begriff \"expressions_partie\") ha dodici mani, ognuno dà le carte quattro volte. Segni e zeri si annullano. Vince chi alla fine ha più segni."
+  },
+  "variants_traditional_kaiserjass": {
+    "faqs": [
+      {
+        "answer": "Un gioco di prese di Nidvaldo. Discende dal gioco del Karnöffel, documentato dal 1426. I partner si mostrano con segnali permessi che cosa hanno in mano.",
+        "question": "Che cos'è il Kaiserjass?"
+      },
+      {
+        "answer": "In quattro o in sei in due squadre, con 5 carte per giocatore. Chi fa tre prese su cinque vince la mano. Si gioca di solito a 101 punti.",
+        "question": "Come si gioca al Kaiserjass?"
+      },
+      {
+        "answer": "Così si chiama in Nidvaldo il giocare al Kaiserjass.",
+        "question": "Che cosa significa «Chaiseren»?"
+      },
+      {
+        "answer": "Intorno a Stans e nella valle di Engelberg, nel Cantone di Nidvaldo.",
+        "question": "Dove si gioca oggi il Kaiserjass?"
+      }
+    ],
+    "id": "variants_traditional_kaiserjass",
+    "metadata": {
+      "seoDescription": "Il Kaiserjass di Nidvaldo discende dal Karnöffel, uno dei giochi di carte più antichi. Come si gioca, si leggono i segnali e si conta. E dove vive ancora.",
+      "seoTitle": "Kaiserjass: regole, svolgimento e punteggio | Jass-Wiki",
+      "titel": "Kaiserjass"
+    },
+    "text": "Nel Kaiserjass l'occhiolino fa parte della regola. I partner si mostrano con segnali stabiliti che cosa hanno in mano, quando gli avversari guardano altrove. In qualsiasi altro jass sarebbe «Spielverrat» (siehe Begriff \"spielverrat\"), una comunicazione vietata tra partner.\n\nIl Kaiserjass discende dal gioco del Karnöffel, documentato dal 1426. La sua famiglia fa quindi parte dei giochi di carte più antichi dell'area germanofona. In origine si chiamava Kaiserspiel. Con il jass consueto condivide poco più delle carte svizzere.\n\nIn breve:\n• Giocatori: 4 o 6, in due squadre\n• Carte: 40 carte, un mazzo da 48 carte senza gli otto e i nove\n• Obiettivo: tre prese su cinque, la partita di solito a 101 punti\n• Particolarità: i partner si intendono con segnali permessi\n• Dove si gioca: intorno a Stans e nella valle di Engelberg, Cantone di Nidvaldo\n\n## Come si gioca una mano\n\n• In quattro i partner siedono uno di fronte all'altro, in sei le due squadre da tre siedono alternate\n• La briscola la decide la più bassa di quattro carte date scoperte\n• Si gioca con 5 carte per giocatore. Una mano ha cinque prese. Chi ne fa tre la vince\n• Una mano conta 4 punti. Le chiamate «Kaiser» ne aumentano il valore\n• Si gioca di solito a 101 punti\n\n## Quale carta batte quale\n\nL'ordine delle carte è del tutto diverso da quello del jass. Le carte più importanti hanno nomi propri, per esempio Mugg, Joos, Blass e Wydli. Alcune battono il re, altre soltanto l'Ober o l'Under. Il Joos, l'Under del seme di briscola, batte il re. Chi comincia impara quindi prima a memoria quale carta batte quale.\n\n## I segnali\n\n| Segnale | Significato |\n|---|---|\n| gonfiare una guancia | il Mugg |\n| fare l'occhiolino | il cinque |\n| mostrare la lingua | il Joos |\n| alzare le spalle | un'altra carta che batte il re |\n| sguardo in alto, in basso, di lato o naso arricciato | ognuno uno dei quattro re |\n\nSono permessi solo questi segnali. Leggerli conta quanto il gioco stesso.\n\n## Storia e presente\n\n• La parola «Karnöffel» era un insulto per un uomo rozzo\n• Le autorità vedevano il gioco di malocchio e lo vietarono più volte\n• Sulle carte antiche l'Under è disegnato come contadino. Che batta il re era considerata una frecciata contro i ceti\n• Giochi affini sopravvivono nella Germania del nord\n• In Nidvaldo giocare al Kaiserjass si dice «Chaiseren»\n\nLe regole seguono [pagat.com](https://www.pagat.com/karnoeffel/kaiserjass.html), secondo Rudolf von Leyden e Hansjakob Achermann (1978)."
+  },
+  "variants_two_player_cinq_cents": {
+    "faqs": [
+      {
+        "answer": "In due con 32 carte. Ogni persona riceve 6 carte, la 13a carta mostra scoperta la briscola. Se qualcuno prende il gioco, entrambi ricevono altre 3 carte. Chi ha preso il gioco deve avere alla fine almeno 1 punto in più.",
+        "question": "Come si gioca al Cinq Cents?"
+      },
+      {
+        "answer": "Allora l'avversario segna i punti di entrambi i giocatori.",
+        "question": "Che cosa succede se chi ha preso il gioco perde?"
+      },
+      {
+        "answer": "Si giocano solo 18 delle 32 carte. La somma dei punti delle carte cambia quindi da una mano all'altra. L'ultima presa conta 10 punti, un match su tutte le 9 prese ne porta 100 in più.",
+        "question": "Perché una mano di Cinq Cents non ha 157 punti?"
+      },
+      {
+        "answer": "Tutti i saggi abituali tranne 4 nove e 4 Banner. Se i due saggi sono uguali, restano entrambi a mani vuote.",
+        "question": "Quali saggi contano nel Cinq Cents?"
+      }
+    ],
+    "id": "variants_two_player_cinq_cents",
+    "metadata": {
+      "seoDescription": "Il Cinq Cents, un jass in due: come la 13a carta mostra la briscola, chi prende il gioco e perché qui una mano non ha 157 punti.",
+      "seoTitle": "Cinq Cents: regole, svolgimento e punteggio | Jass-Wiki",
+      "titel": "Cinq Cents"
+    },
+    "text": "Nel Cinq Cents si giocano 18 delle 32 carte, le altre restano da parte. Per questo il conto abituale (siehe Begriff \"general_scoring_rules\") con 157 punti qui non torna. Tutto ruota intorno a chi prende il gioco.\n\nIn breve:\n• Giocatori: 2\n• Carte: 32 carte da jass senza i sei, per cominciare 6 per persona, dopo la presa del gioco altre 3\n• Obiettivo: come chi prende il gioco, fare almeno 1 punto più dell'avversario\n• Particolarità: 9 prese, l'ultima presa conta 10 punti\n\n## Distribuzione e briscola\n\n• Ogni persona riceve per cominciare 6 carte\n• La 13a carta sta scoperta accanto al tallone (siehe Begriff \"expressions_stapel\") coperto e mostra il seme di briscola\n• Solo quando qualcuno prende il gioco, entrambi ricevono altre 3 carte\n\n## Chi prende il gioco\n\n• Ogni persona può prendere il gioco con il seme mostrato come briscola (siehe Begriff \"bodentrumpf\")\n• Se entrambi rinunciano, il gioco si può prendere con uno degli altri 3 semi come briscola\n• Chi prende il gioco deve fare, con i punti delle carte, i saggi (siehe Begriff \"expressions_weis\") e la mazza (siehe Begriff \"weis_rules_stock\"), almeno 1 punto più dell'avversario\n\n## Forza delle carte\n\nLe carte battono secondo il loro valore. Nel seme di briscola (siehe Begriff \"expressions_trumpffarbe\") questo significa: Puur (siehe Begriff \"expressions_trumpf_bauer\"), Nell (siehe Begriff \"expressions_nell\"), asso, Banner (siehe Begriff \"expressions_banner\"), re, Ober, otto, sette. Negli altri semi allo stesso modo: asso, Banner, re, Ober, Under, poi nove, otto e sette. Qui il Banner batte quindi il re.\n\n## Contare e segnare\n\n• Se chi ha preso il gioco raggiunge il suo obiettivo, entrambi segnano i loro punti\n• Altrimenti l'avversario segna i punti di entrambi i giocatori\n• L'ultima presa conta 10 punti\n• Chi fa tutte le 9 prese ha un match (siehe Begriff \"expressions_matsch\") e aggiunge 100 punti ai suoi punti delle carte\n• Poiché si giocano solo 18 carte, la somma dei punti delle carte è diversa in ogni mano\n\n## Saggi\n\n• 4 nove e 4 Banner contano nel Cinq Cents come carte normali. Tutti gli altri saggi valgono come al solito\n• Se i due saggi sono uguali, restano entrambi a mani vuote"
+  },
+  "variants_two_player_handjass_bessern": {
+    "faqs": [
+      {
+        "answer": "Ogni persona riceve 9 carte e 3 per migliorare, la 19a carta mostra la briscola. Chi fa più punti segna 1 segno, purché ne abbia almeno 21.",
+        "question": "Come si gioca all'Handjass in due?"
+      },
+      {
+        "answer": "Quando si resta sotto i 21 punti. Se entrambi restano sotto, entrambi ricevono un «Sack» e nessuno segna.",
+        "question": "Quando si riceve un «Sack» nell'Handjass in due?"
+      },
+      {
+        "answer": "Allora non si gioca e l'altro segna il segno.",
+        "question": "Che cosa succede se uno si ritira?"
+      },
+      {
+        "answer": "Appena uno ha 7 segni. Perde l'altro.",
+        "question": "Quando finisce la partita?"
+      }
+    ],
+    "id": "variants_two_player_handjass_bessern",
+    "metadata": {
+      "seoDescription": "L'Handjass in due: come si danno le carte e si migliora, quando si prende la briscola con il sei e chi alla fine segna il segno.",
+      "seoTitle": "Handjass in due: regole, svolgimento e punteggio | Jass-Wiki",
+      "titel": "Handjass in due"
+    },
+    "text": "In due l'Handjass conserva l'essenziale: chi fa più punti segna un segno. Chi ne fa troppo pochi riceve un «Sack». Si gioca finché uno ha 7 segni.\n\nIn breve:\n• Giocatori: 2\n• Carte: 36 carte da jass, 9 per persona e 3 per migliorare\n• Obiettivo: per primo 7 segni\n• Particolarità: 1 segno per mano, sotto i 21 punti c'è un «Sack»\n\n## Distribuzione con miglioramento\n\n• Il mazziere dà prima a entrambi 9 carte ciascuno, in 3 giri da 3\n• La 19a carta viene scoperta e mostra il seme di briscola (siehe Begriff \"bodentrumpf\"). Chi ha il sei di briscola può prendersi questa carta in cambio del sei, è il «rauben» (siehe Begriff \"expressions_rauben\")\n• Le 6 carte successive le dà una alla volta, 3 per ogni persona. Servono a migliorare le carte, è il «bessern» (siehe Begriff \"expressions_bessern\")\n• Chi migliora scambia tutte e 3: prima posa 3 delle sue carte, poi prende le 3 nuove. Chi rinuncia può guardare le 3 carte coperte\n• Le carte rimanenti formano il tallone (siehe Begriff \"expressions_stapel\"). La sua carta in fondo si può guardare\n\n## Giocare o ritirarsi\n\nPrima decide l'avversario del mazziere, poi il mazziere: giocare o ritirarsi. Se uno si ritira, non si gioca e l'altro segna il segno. Si gioca come nell'«Handjass in quattro» (siehe Begriff \"variants_strategic_handjass\"), con saggi (siehe Begriff \"expressions_weis\") e mazza (siehe Begriff \"weis_rules_stock\").\n\n## Segnare\n\n• Chi fa più punti segna 1 segno (siehe Begriff \"schreiben\"), purché abbia almeno 21 punti\n• Chi resta sotto i 21 punti riceve un «Sack» (siehe Begriff \"expressions_sack\")\n• Se entrambi restano sotto i 21, entrambi ricevono un «Sack» e nessuno segna\n• Quando uno ha 7 segni, la partita è finita. Perde l'altro\n\nÈ diffusa anche la soglia di 26 punti invece di 21, così la descrive [pagat.com](https://www.pagat.com/jass/handjass.html). Lì si gioca in due con un «Blinder» invece del miglioramento, come nell'«Handjass con Blinder» (siehe Begriff \"variants_strategic_handjass_blinder\")."
+  },
+  "variants_two_player_schaggi_haas": {
+    "faqs": [
+      {
+        "answer": "In due: ogni persona riceve 12 carte, la 25a mostra scoperta la briscola. In più ogni persona riceve 4 carte coperte, che può scambiare con 4 delle sue. Si giocano 12 prese, la partita va a 1000 punti.",
+        "question": "Come si gioca allo Schaggi-Haas?"
+      },
+      {
+        "answer": "Migliorare è facoltativo. Chi migliora scambia tutte e 4 le carte. Chi rinuncia può guardare le 4 carte coperte.",
+        "question": "Nello Schaggi-Haas bisogna migliorare?"
+      },
+      {
+        "answer": "Chi fa tutte le 12 prese segna solo i suoi punti delle carte. Non c'è un premio, perché una parte delle carte sta nel tallone.",
+        "question": "Nello Schaggi-Haas c'è il match?"
+      },
+      {
+        "answer": "Chi pesca dal mazzo coperto la carta più bassa. Così il mazziere viene scelto di nuovo prima di ogni mano.",
+        "question": "Chi dà le carte nello Schaggi-Haas?"
+      }
+    ],
+    "id": "variants_two_player_schaggi_haas",
+    "metadata": {
+      "seoDescription": "Lo Schaggi-Haas, il jass in due a 1000 punti: come si danno le carte, si prende la briscola con il sei, si migliora con 4 carte e si conta.",
+      "seoTitle": "Schaggi-Haas: regole, svolgimento e punteggio | Jass-Wiki",
+      "titel": "Schaggi-Haas"
+    },
+    "text": "Nello Schaggi-Haas si possono scambiare 4 delle proprie carte con 4 che non si sono ancora viste. Si gioca in due, con il «bessern» (siehe Begriff \"expressions_bessern\"), che migliora le carte, e il «rauben» (siehe Begriff \"expressions_rauben\"), a 1000 punti.\n\nIn breve:\n• Giocatori: 2\n• Carte: 36 carte da jass, 12 per persona, più 4 per migliorare\n• Obiettivo: per primo 1000 punti\n• Particolarità: migliorare con 4 carte, 12 prese, match senza premio\n\n## Distribuzione e briscola\n\n• Chi pesca dal mazzo coperto la carta più bassa dà le carte. Prima di ogni mano successiva il mazziere viene di nuovo scelto così\n• Il mazziere dà a entrambi 12 carte ciascuno, in 3 giri da 4\n• La 25a carta la posa scoperta. Mostra il seme di briscola (siehe Begriff \"bodentrumpf\")\n• Chi ha il sei di briscola può prendersi questa carta in cambio del sei, al più tardi prima di giocare la sua prima carta\n\n## Migliorare\n\n• Poi il mazziere dà a entrambi 4 carte, una alla volta. Per il momento restano coperte\n• Chi migliora scambia tutte e 4: prima posa 4 carte qualsiasi della sua mano (siehe Begriff \"expressions_handkarten\"), poi prende le 4 nuove\n• Chi rinuncia può guardare le 4 carte coperte\n• Le carte posate e le 4 che restano sono fuori gioco\n• Le 3 carte rimanenti formano con la carta di briscola il tallone (siehe Begriff \"expressions_stapel\"). La sua carta in fondo resta coperta\n\n## Come si gioca una mano\n\n• Chi è di mano (siehe Begriff \"expressions_vorhand\") apre la prima presa\n• Chi fa una presa apre di nuovo\n• Chi ha in mano ormai solo briscola (siehe Begriff \"expressions_trumpffarbe\") può «giocare una briscola più bassa» (siehe Begriff \"untertrumpfen\")\n\n## Contare e fine della partita\n\n• Si contano i punti delle carte di tutte le 12 prese\n• Chi fa tutte le 12 prese segna solo i suoi punti delle carte. Un match (siehe Begriff \"expressions_matsch\") qui non porta premio, perché una parte delle carte sta nel tallone\n• Una partita (siehe Begriff \"expressions_partie\") va a 1000 punti. Chi li raggiunge per primo vince"
+  },
+  "variants_two_player_schmaus": {
+    "faqs": [
+      {
+        "answer": "In due: ogni persona riceve 9 carte, 18 stanno nel tallone. Dopo ogni presa entrambi prendono una carta dal tallone. Finché basta, si può giocare qualsiasi carta e dichiarare di nuovo a ogni presa. Quando il tallone è esaurito, bisogna rispondere al seme.",
+        "question": "Come si gioca allo Schmaus?"
+      },
+      {
+        "answer": "Solo quando il tallone è esaurito. Prima si può giocare qualsiasi carta.",
+        "question": "Nello Schmaus bisogna rispondere al seme?"
+      },
+      {
+        "answer": "Finché nel tallone ci sono carte, si può dichiarare di nuovo a ogni presa. Ogni saggio deve essere più alto del precedente. Per ogni presa conta il più alto.",
+        "question": "Come si dichiara nello Schmaus?"
+      },
+      {
+        "answer": "Chi dopo il tallone fa tutte le prese successive segna 100 punti in più. L'ultima presa conta 5 punti.",
+        "question": "Che cosa porta un match nello Schmaus?"
+      }
+    ],
+    "id": "variants_two_player_schmaus",
+    "metadata": {
+      "seoDescription": "Lo Schmaus, il jass in due con 18 carte nel tallone: si pesca dopo ogni presa, si dichiara sempre più in alto, dopo il tallone vale un rigido obbligo di seme.",
+      "seoTitle": "Schmaus: regole, svolgimento e punteggio | Jass-Wiki",
+      "titel": "Schmaus"
+    },
+    "text": "Nello Schmaus si può dichiarare di nuovo a ogni presa, finché nel tallone ci sono carte. Il nuovo saggio deve essere ogni volta più alto dell'ultimo. Il «Jassreglement von Ramstein und Philipona» (siehe Begriff \"history_ramstein_reglement\") cita già uno «Schmaus-Jass», nell'edizione del 1901.\n\nIn breve:\n• Giocatori: 2\n• Carte: 36 carte da jass, 9 per persona, 18 nel tallone\n• Obiettivo: raccogliere punti con prese e saggi\n• Particolarità: saggio a ogni presa finché basta il tallone. Obbligo di rispondere al seme solo dopo il tallone\n\n## Distribuzione e briscola\n\n• Il mazziere dà a entrambi 9 carte ciascuno\n• Le 18 rimanenti formano il tallone (siehe Begriff \"expressions_stapel\"). La sua prima carta viene scoperta e mostra il seme di briscola (siehe Begriff \"bodentrumpf\")\n• Chi ha il sei di briscola può prendersi questa carta in cambio del sei, è il «rauben» (siehe Begriff \"expressions_rauben\"), prima di ogni sua uscita (siehe Begriff \"ausspiel\")\n\n## Finché basta il tallone\n\n• Chi è di mano (siehe Begriff \"expressions_vorhand\") apre la prima presa\n• Dopo ogni presa entrambi prendono coperta una carta dal tallone: prima chi ha fatto la presa, poi l'avversario\n• In questa fase si può giocare qualsiasi carta. Rispondere al seme e giocare briscola (siehe Begriff \"expressions_trumpffarbe\") diventano obbligatori solo dopo il tallone\n• A ogni presa si può dichiarare di nuovo. Conta il saggio (siehe Begriff \"expressions_weis\") più alto della presa\n• Ogni saggio successivo deve essere più alto del precedente. Dopo una sequenza di tre al re, nello stesso seme conta ormai solo una sequenza di tre all'asso\n\n## Dopo il tallone\n\n• Quando il tallone è esaurito, bisogna rispondere al seme\n• Chi ha il seme giocato fa «Leih halten» (siehe Begriff \"expressions_leih_halten\") e lo gioca\n• Chi non ha più il seme giocato deve tagliare. Il Puur (siehe Begriff \"expressions_trumpf_bauer\") può tenerlo\n\n## Match e ultima presa\n\n• L'ultima presa (siehe Begriff \"general_scoring_rules\") conta 5 punti\n• Chi dopo il tallone fa tutte le prese successive segna 100 punti in più"
+  },
+  "variants_two_player_schnueffler": {
+    "faqs": [
+      {
+        "answer": "In due con 36 carte: ogni persona ne riceve 12, le 12 rimanenti formano il tallone. Chi fa una presa prende la carta scoperta del tallone, l'altro la carta sotto.",
+        "question": "Come si gioca allo Schnüffler?"
+      },
+      {
+        "answer": "Chi fa una presa prende la carta scoperta del tallone, l'altro la carta sotto, coperta. Così ci si fa strada annusando, presa dopo presa, attraverso il tallone.",
+        "question": "Che cosa significa «schnüffeln» nello Schnüffler?"
+      },
+      {
+        "answer": "Sì, con il sei di briscola, finché nel tallone ci sono carte.",
+        "question": "Nello Schnüffler si può prendere la carta di briscola?"
+      },
+      {
+        "answer": "Di solito a 500 o 1000 punti.",
+        "question": "A quanti punti si gioca lo Schnüffler?"
+      }
+    ],
+    "id": "variants_two_player_schnueffler",
+    "metadata": {
+      "seoDescription": "Lo Schnüffler, il jass in due: le carte, chi prende la carta del tallone dopo ogni presa, quando si prende la briscola con il sei e a quanti punti si gioca.",
+      "seoTitle": "Schnüffler: regole, svolgimento e punteggio | Jass-Wiki",
+      "titel": "Schnüffler (2 giocatori)"
+    },
+    "text": "Nello Schnüffler («annusatore») ogni presa porta due cose: punti e una nuova carta. Chi fa le prese si fa così strada annusando, carta dopo carta, attraverso il tallone (siehe Begriff \"expressions_stapel\").\n\nIn breve:\n• Giocatori: 2\n• Carte: 36 carte da jass, 12 per persona, 12 nel tallone\n• Obiettivo: di solito 500 o 1000 punti\n• Particolarità: chi fa la presa prende la carta scoperta del tallone\n\n## Distribuzione e briscola\n\n• Ogni persona riceve 12 carte, in 3 giri da 4\n• Le 12 carte rimanenti stanno coperte sul tavolo e formano il tallone. Da lì vengono le nuove carte.\n• La prima carta del tallone viene scoperta e mostra il seme di briscola (siehe Begriff \"bodentrumpf\")\n• Chi ha il sei di briscola può prendersi la carta di briscola scoperta in cambio del sei, è il «rauben» (siehe Begriff \"expressions_rauben\"), finché nel tallone ci sono carte\n\n## Come si gioca una mano\n\n• Chi è di mano (siehe Begriff \"expressions_vorhand\") apre la prima presa, cioè l'avversario del mazziere\n• Chi fa una presa prende la carta scoperta del tallone. L'altro prende la carta sotto, coperta. Poi si scopre la successiva\n• Quando il tallone è esaurito, si gioca fino alla fine con le carte in mano (siehe Begriff \"expressions_handkarten\")\n\n## Che cosa conta\n\n• La carta scoperta del tallone mostra che cosa porta la prossima presa\n• Con ogni nuova carta le carte in mano cambiano. Che cosa tenere e che cosa cedere si decide quindi presa dopo presa\n\n## Fine della partita\n\nSi gioca di solito a 500 o 1000 punti."
+  },
+  "weis_rules_stock": {
+    "faqs": [
+      {
+        "answer": "Il re e l'Ober del seme di atout in una stessa mano. Contano 20 punti e sono un annuncio con regole proprie: si annunciano con la seconda delle due carte, e contano per la loro squadra anche quando gli avversari hanno l'annuncio più alto.",
+        "question": "Che cosa sono gli Stöck nel jass?"
+      },
+      {
+        "answer": "20 punti. Nello schieber con moltiplicatori vale il moltiplicatore del seme di atout, quindi 40 con un atout che conta doppio.",
+        "question": "Quanti punti contano gli Stöck?"
+      },
+      {
+        "answer": "Con la seconda delle due carte, in qualsiasi presa venga giocata. Chi gioca il re e ha ancora l'Ober non dice ancora niente. Solo con la seconda carta dice «Stöck», e i 20 vanno subito sulla lavagna.",
+        "question": "Quando si annunciano gli Stöck?"
+      },
+      {
+        "answer": "Gli Stöck si annunciano sempre. Per i suoi altri annunci il giocatore sceglie lui quali dichiarare.",
+        "question": "Si possono tenere gli Stöck per sé?"
+      },
+      {
+        "answer": "Se il giocatore successivo ha coperto la seconda carta o la smazzata è finita, gli Stöck decadono, durante la smazzata come dopo. Si possono annunciare prima in due casi: se sono contenuti in un altro annuncio, si annunciano con esso. Se bastano per chiudere, si possono mostrare in anticipo in qualsiasi momento, ma al più tardi con la seconda carta.",
+        "question": "Si possono annunciare gli Stöck dopo?"
+      },
+      {
+        "answer": "Tace. Può annunciare solo chi ha gli Stöck. Se il compagno lo dice al suo posto, gli Stöck decadono.",
+        "question": "Il compagno può segnalare gli Stöck?"
+      },
+      {
+        "answer": "Sì. Gli Stöck contano per la loro squadra anche quando gli avversari hanno l'annuncio più alto, senza una propria presa e perfino quando gli avversari fanno il match. Se nella chiusura raggiungono l'obiettivo solo insieme a un annuncio, per quell'annuncio vale il confronto comune.",
+        "question": "Gli Stöck contano anche quando gli avversari hanno l'annuncio più alto?"
+      },
+      {
+        "answer": "La regola di chiusura: se entrambe le squadre raggiungono l'obiettivo nella prima presa dell'ultima smazzata, vince prima chi lo raggiunge con gli Stöck, poi chi lo raggiunge con l'annuncio, infine chi lo raggiunge con la presa, indipendentemente da chi ha dichiarato per primo di aver raggiunto l'obiettivo.",
+        "question": "Che cosa significa Stöck, Wys, Stich?"
+      },
+      {
+        "answer": "No, solo nella prima presa. Dopo vince chi dichiara per primo di aver raggiunto l'obiettivo con abbastanza punti.",
+        "question": "Stöck, Wys, Stich vale anche nella seconda presa?"
+      },
+      {
+        "answer": "Sì, in qualsiasi momento, anche prima che una delle due carte sia giocata, ma al più tardi con la seconda. Lo stesso vale per il Bergpreis.",
+        "question": "Si possono mostrare gli Stöck in anticipo quando bastano per chiudere?"
+      },
+      {
+        "answer": "No. Gli Stöck presuppongono un seme di atout, lì il re e l'Ober sono carte comuni.",
+        "question": "Ci sono gli Stöck in obenabe e undenufe?"
+      },
+      {
+        "answer": "Nell'Hindersi contano solo i punti delle carte. Annuncio e Stöck restano fuori dal gioco.",
+        "question": "Gli Stöck contano nell'Hindersi?"
+      },
+      {
+        "answer": "La «Bauernpartei», cioè gli avversari del «König», aggiunge i suoi Stöck ai 257 punti. Il «König» segna i suoi Stöck solo se gioca.",
+        "question": "Che cosa vale nel Bieter quando il König rinuncia?"
+      },
+      {
+        "answer": "In tedesco, al tavolo, si dice «die Stöck», al singolare come al plurale.",
+        "question": "Si dice Stöck o Stöcke?"
+      }
+    ],
+    "id": "weis_rules_stock",
+    "metadata": {
+      "seoDescription": "Re e Ober del seme di atout, 20 punti. Annunciati con la seconda carta, contano sempre, anche contro l'annuncio più alto. Le eccezioni, Stöck Wys Stich.",
+      "seoTitle": "Stöck nel jass: re e Ober di atout, 20 punti | Jass-Wiki"
+    },
+    "text": "Gli Stöck sono il re e l'Ober del seme di atout in una stessa mano. Contano 20 punti e sono l'annuncio con regole proprie: si annunciano con la seconda delle due carte, e contano per la loro squadra anche quando gli avversari hanno l'annuncio più alto o non le lasciano nessuna presa. Questo articolo descrive il modo di giocare raccomandato dalla [Federazione Svizzera di Jass](https://jassverband.ch). Ciò che un tavolo concorda diversamente prima dell'inizio del gioco vale per esso come regola del tavolo (siehe Begriff \"regeln_tischregel\").\n\n## Che cosa sono gli Stöck\n\n[[karten: rosen-ober, rosen-koenig | Gli Stöck con atout Rosen: re e Ober del seme di atout, 20 punti | Stöck]]\n\n[[karten: eichel-ober, eichel-koenig | Le stesse due carte in un altro seme, qui Eichel con atout Rosen: due carte comuni, re 4 e Ober 3, nessun annuncio | Ober e re in un seme secondario]]\n\nIl re e l'Ober diventano Stöck solo perché il loro seme è l'atout (siehe Begriff \"expressions_trumpffarbe\"). Se l'atout cambia con la smazzata successiva, sono di nuovo due carte comuni. In obenabe (siehe Begriff \"expressions_obenabe\") e undenufe (siehe Begriff \"expressions_undenufe\") quindi non ci sono Stöck.\n\nIn tedesco, al tavolo, si dice **die Stöck**, al singolare come al plurale.\n\n## Quando e come si annunciano gli Stöck\n\nPer i suoi altri annunci il giocatore sceglie lui quali dichiarare. Gli Stöck li annuncia sempre.\n\nUn annuncio comune si fa quando il giocatore gioca la sua prima carta della smazzata, qualunque essa sia. Gli Stöck si annunciano solo con la seconda delle loro due carte. Chi gioca il re e ha ancora l'Ober non dice ancora niente. Solo con la seconda carta dice «Stöck», in qualsiasi presa ciò avvenga.\n\n| Quando | Che cosa vale |\n|---|---|\n| La prima delle due carte è giocata | Non dire ancora niente. Si annuncia con la seconda |\n| La seconda delle due carte è giocata | «Stöck», e i 20 vanno subito sulla lavagna |\n| Il giocatore successivo ha coperto la seconda carta | Troppo tardi, gli Stöck decadono |\n| Il compagno si accorge che l'annuncio manca | Tace. Può annunciare solo chi ha gli Stöck. Se il compagno lo dice al suo posto, gli Stöck decadono |\n| La seconda carta è l'ultima della presa | L'annuncio vale finché la presa non viene girata. Così la legge la Federazione, perché lo stesso vale per l'annuncio comune |\n\nSe la seconda carta è coperta o la smazzata è finita, gli Stöck decadono, durante la smazzata come dopo. Così prevede il regolamento ufficiale svizzero del jass (*Offizielles Schweizer Jassreglement*).\n\nDue eccezioni permettono di annunciare prima:\n\n• **Gli Stöck sono contenuti in un altro annuncio.** Chi ha una sequenza di atout che contiene il re e l'Ober, per esempio una sequenza di tre all'asso di atout, può annunciare con la sua prima carta entrambi, la sequenza e gli Stöck. Gli Stöck li segna in ogni caso, la sequenza se la sua squadra ha l'annuncio più alto del tavolo\n• **Gli Stöck bastano per chiudere.** Se a una squadra mancano 20 punti o meno per raggiungere l'obiettivo, può mostrare gli Stöck in anticipo in qualsiasi momento, anche prima che una delle due carte sia giocata, ma al più tardi con la seconda. Anche per il Bergpreis (siehe Begriff \"bergpreis\") vale Stöck prima dell'annuncio prima della presa (vedi sotto), perciò gli Stöck si possono mostrare in anticipo anche lì\n\n[[karten: rosen-ober, rosen-koenig, rosen-ass | Sequenza di tre all'asso di atout, 20 punti, con dentro gli Stöck, altri 20. Entrambi si annunciano con la prima carta che il giocatore posa nella smazzata. Insieme 40, se la sua squadra ha l'annuncio più alto del tavolo | Sequenza di tre con Stöck]]\n\nGli Stöck contano in più rispetto a qualsiasi altro annuncio, re e Ober possono quindi stare in entrambi. Per sequenza e quattro uguali lo regola il Kreuzweis (siehe Begriff \"weis_rules_kreuzweis\").\n\n## Gli Stöck restano fuori dal confronto degli annunci\n\nPer tutti gli altri annunci segna solo la squadra con l'annuncio singolo più alto (siehe Begriff \"expressions_weis\"). Gli Stöck restano fuori da questo confronto:\n\n| Situazione | Annuncio comune | Stöck |\n|---|---|---|\n| Gli avversari hanno l'annuncio più alto | decade | contano |\n| La propria squadra non fa nessuna presa, gli avversari fanno il match (siehe Begriff \"expressions_matsch\") | conta oggi, decadeva secondo le vecchie regole | contano, allora come oggi |\n| L'atout conta doppio | con il moltiplicatore | con il moltiplicatore, quindi 40 |\n\nSecondo le vecchie regole del jass, in vigore fino alla fine del XX secolo, una squadra poteva segnare il suo annuncio solo se faceva almeno una presa. Gli Stöck si potevano segnare sempre, l'annuncio solo quando la presa era fatta. Per questo alcuni tavoli conoscono ancora oggi l'ordine «Stöck, Stich, Wys» (Stöck, presa, annuncio): la presa era sicura, l'annuncio non ancora.\n\nNello schieber (siehe Begriff \"general_schieber\") con moltiplicatori, il moltiplicatore del seme di atout vale allo stesso modo per i punti delle carte, l'annuncio e gli Stöck: con un seme di atout che conta doppio, gli Stöck segnano 40.\n\n## Stöck, Wys, Stich\n\nLa formula indica la regola di chiusura (siehe Begriff \"ausmachregel\"): se entrambe le squadre raggiungono l'obiettivo nella prima presa dell'ultima smazzata, decide l'ordine Stöck prima dell'annuncio prima della presa, indipendentemente da chi ha dichiarato per primo di aver raggiunto l'obiettivo («sich bedanken», siehe Begriff \"bedanken\").\n\n| Situazione prima dell'ultima smazzata, obiettivo 1000 | Squadra A | Squadra B |\n|---|---|---|\n| Prima della smazzata | 981 | 971 |\n| La prima presa, 30 punti, va a B | 981 | 1001 |\n| A mostra gli Stöck | 1001 | 1001 |\n| Chi vince | **A, perché gli Stöck vengono prima della presa** | |\n\nSe gli Stöck da soli bastano per raggiungere l'obiettivo, vince la loro squadra. Se bastano solo insieme a un annuncio, per quell'annuncio vale il confronto comune: una sequenza di quattro degli avversari batte Stöck e sequenza di tre insieme.\n\nQuest'ordine vale solo nella prima presa. Appena si è giocato nella seconda presa, vince chi dichiara per primo di aver raggiunto l'obiettivo con abbastanza punti, e chi annuncia i suoi Stöck solo dopo la dichiarazione degli avversari arriva troppo tardi. Per questo conviene mostrare gli Stöck in anticipo appena bastano per raggiungere l'obiettivo. Altri ordini, per esempio Stöck, Stich, Wys, un tavolo li concorda prima della partita.\n\n## Gli Stöck in singoli tipi di jass\n\n• **Schieber:** come sopra, con il moltiplicatore del seme di atout\n• **Bieter** (siehe Begriff \"variants_strategic_bieder\"): se il «König», il giocatore singolo, rinuncia a una smazzata, i due avversari, la «Bauernpartei», aggiungono i loro Stöck ai 257 punti. Il «König» segna i suoi Stöck solo se gioca\n• **Hindersi** (siehe Begriff \"variants_specialty_hindersi\"): lì contano solo i punti delle carte. Annuncio e Stöck restano fuori dal gioco"
+  }
+}
