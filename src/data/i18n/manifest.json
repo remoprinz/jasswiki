@@ -26,30 +26,6 @@
       "neu": true
     }
   },
-  "expressions_nachschmeissen": {
-    "deHash": "e5d9a62d9a381be2b358366fbc092d29088ce1086efd2fd4d9181e2498c7537e",
-    "deStand": "8c2e78a",
-    "fr": {
-      "uebersetzt": "2026-11-10",
-      "lektorat": "offen"
-    },
-    "it": {
-      "uebersetzt": "2026-11-10",
-      "lektorat": "offen"
-    }
-  },
-  "schieber_taktiken_advanced": {
-    "deHash": "4350a00e8401043c3e95b3faa89aa27ef780ff2c0018425febbc10c68a7a3bce",
-    "deStand": "8c2e78a",
-    "fr": {
-      "uebersetzt": "2026-11-10",
-      "lektorat": "offen"
-    },
-    "it": {
-      "uebersetzt": "2026-11-10",
-      "lektorat": "offen"
-    }
-  },
   "variants_family_einzel_coiffeur": {
     "deHash": "8c9daa867265e79146e48086c80bdf5e8add21654ec8b581cd16a94bd01eaf0f",
     "deStand": "259cd77",
