@@ -15,8 +15,8 @@ Quelle «Haus» = bereits so auf jassverband.ch (News, Wörterbücher).
 | Dreiblatt … Neunblatt | suite de trois … suite de neuf | sequenza di tre … sequenza di nove | Vorschlag | beschreibend statt «tierce/quarte» (Belote) |
 | Dreiblatt vom Ass | suite de trois à l'as | sequenza di tre all'asso | Vorschlag | |
 | vier Gleiche | carré | quattro uguali | Vorschlag, IT offen | FR «carré» gängig. IT beschreibend |
-| Puur (Trumpf-Under) | bour | puur | FR Vorschlag, IT offen | FR Romandie «bour» |
-| Nell (Trumpf-Neun) | nell | nell | Vorschlag | |
+| Puur (Trumpf-Under) | bour | Puur | gesetzt | FEILE 20.12.: FR «bour» klein wie in der Romandie, IT «Puur» wie App |
+| Nell (Trumpf-Neun) | nell | Nell | gesetzt | FEILE 20.12.: FR klein, IT «Nell» wie App |
 | vier Puur / vier Nell | quatre bours / quatre nells | quattro puur / quattro nell | wie oben | |
 | Stöck | Stöck | Stöck | offen | Eigenname, deutsch belassen |
 | Kreuzweis | Kreuzweis | Kreuzweis | offen | deutsch belassen |
@@ -105,7 +105,7 @@ Grundlage: Glossar der App (`abnahme/glossar-i18n.md` in jasstafel). Spiel (eine
 
 | DE | FR | IT | Status | Quelle, Begründung |
 |---|---|---|---|---|
-| Untertrumpfen | sous-couper | «giocare una briscola più bassa» | FR Vorschlag, IT offen | FR: Belote-Fachwort. IT: kein Beleg gefunden, beschreibend |
+| Untertrumpfen | sous-couper | «Untertrumpfen» (im Fliesstext «giocare una briscola più bassa») | gesetzt | FEILE 20.12.: FR aus der Belote belegt und in der Romandie geläufig. IT ohne Beleg, darum der deutsche Name in Guillemets |
 | stechen (den Stich machen) | prendre le pli / battre | fare la presa / battere | Vorschlag | App: Bedienen, stechen = Fournir, couper / Rispondere al colore, tagliare |
 | trumpfen, abstechen | couper | tagliare | Vorschlag | App «Couper» / «Tagliare» |
 | Stechen ist freiwillig | Couper est facultatif | Tagliare è facoltativo | Vorschlag | Satz Regelgrundlagen |
@@ -123,7 +123,7 @@ Grundlage: Glossar der App (`abnahme/glossar-i18n.md` in jasstafel). Spiel (eine
 | Kartenspiel, Blatt (Kartensatz) | jeu de cartes | mazzo | gesetzt | App «Kartensatz» |
 | Blatt (Hand) | jeu | carte (in mano) | gesetzt | App «Blatt (Hand am Tisch)», FR «main» ist durch «en main» besetzt |
 | Handkarten | cartes en main | carte in mano | Vorschlag | |
-| Deutschschweizer Blatt | jeu suisse alémanique | carte svizzero-tedesche | offen | FEILE 19.12.: «Deutschschweizer Karten». Lektor prüft das Gegenstück |
+| Deutschschweizer Blatt | jeu suisse alémanique, cartes suisses alémaniques | carte svizzero-tedesche | gesetzt | FEILE 20.12., folgt dem deutschen Fliesstext «Deutschschweizer Karten» |
 | im französischen Blatt | dans le jeu français | nelle carte francesi | Vorschlag | |
 | Kreuz, Herz, Schaufel (französisches Blatt) | trèfle, cœur, pique | fiori, cuori, picche | gesetzt | Kartennamen |
 | Dame, Bube (französisches Blatt) | dame, valet | donna, fante | gesetzt | |
@@ -164,3 +164,6 @@ Grundlage: Glossar der App (`abnahme/glossar-i18n.md` in jasstafel). Spiel (eine
 | fällt herunter (Zuger) | chute | va sotto | Vorschlag | |
 | Mehrling, Paar, Drilling | groupe, paire, brelan | gruppo, coppia, tris | Vorschlag | |
 | Kaiserjass-Karten Mugg, Joos, Blass, Wydli | wie DE | wie DE | gesetzt | Namen |
+| Faktor (Tabellenkopf Coiffeur) | Coefficient | Fattore | gesetzt | FEILE 20.12., im Fliesstext coefficient / fattore. Ersetzt «multiplicateur / moltiplicatore» in den Jassarten |
+
+FEILE hat die 31 Jassarten am 20.12.26 gesiegelt (`~/Mitte/Texte/jasswiki-jassarten-fr-it-gesiegelt.md`). Dabei bestätigt: Blinder, rauben, schlecken, Ablupf, Kehr bleiben deutsch in Guillemets («veuve» entfällt). Nuller = zéro / zero, abverdienen = effacer / cancellare. Spielübernehmer = preneur / chi prende il gioco. Bieten = enchère, enchérir, le plus offrant, contrer / offerta, offrire, il miglior offerente, contrare. Ränge im Arschlöchle deutsch. «Coiffeur-Chibre» bleibt. SCHIRI bestätigt «Sans « Kehr »» und «mazza» für Stöck.
