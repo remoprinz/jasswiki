@@ -4613,7 +4613,7 @@
   },
   "jassapps_jasstafel": {
     "id": "jassapps_jasstafel",
-    "text": "Eine Jasstafel-App schreibt (siehe Begriff \"schreiben\") am Tisch die Punkte, rechnet zusammen und zeigt den Stand. In den App Stores tragen mehrere Apps verschiedener Anbieter den Namen «Jasstafel». Stand: November 2026.\n\n## Jasstafel-Apps im Überblick\n\n| App | Anbieter | Plattformen | Jassarten |\n|---|---|---|---|\n| JassGuru | Jassverband Schweiz | Browser, iPhone, Android | Schieber |\n| Schweizer Jasstafel, auf Android «Jasstafel» | Simon Steinmann | iPhone, Android | Schieber, Coiffeur, Molotow |\n| Jasstafel by NiceApps | NiceApps GmbH | iPhone, Android | Schieber |\n| Jasstafel | Sandro Meier | iPhone | Schieber, Coiffeur, Differenzler |\n| Jasstafel Pro | Yannick Mueller | iPhone | Schieber, Coiffeur, Molotow, Differenzler |\n| Jasstafel Pro by NiceApps | NiceApps GmbH | iPhone | Schieber |\n| Molotow | Lukas Egli | iPhone, Android | Molotow |\n\nDie Angaben stammen von den Anbietern und aus den App Stores.\n\n## Die Jasstafel des Verbands\n\nDie Jasstafel von JassGuru (siehe Begriff \"jassapps_jassguru\") ist die Tafel des Jassverbands Schweiz. Sie schreibt Punkte, Striche, Berg und Sieg. Jede Partie bleibt gespeichert, daraus entstehen Statistik und Rangliste für die Jassgruppe.\n\n## Was einzelne Apps dazu bieten\n\n- Die Schweizer Jasstafel von Simon Steinmann ist quelloffen und führt mehrere Profile je Tafel\n- Jasstafel Pro von Yannick Mueller führt auch Tafeln für Canasta und Tichu und exportiert Spielstatistiken\n- Molotow von Lukas Egli prüft, ob die Stiche zusammen 157 Punkte ergeben",
+    "text": "Eine Jasstafel-App schreibt (siehe Begriff \"schreiben\") am Tisch die Punkte, rechnet zusammen und zeigt den Stand. In den App Stores tragen mehrere Apps verschiedener Anbieter den Namen «Jasstafel». Stand: November 2026.\n\n## Jasstafel-Apps im Überblick\n\n| App | Anbieter | Plattformen | Jassarten |\n|---|---|---|---|\n| JassGuru | Jassverband Schweiz | Browser, iPhone, Android | Schieber |\n| Schweizer Jasstafel, auf Android «Jasstafel» | Simon Steinmann | iPhone, Android | Schieber, Coiffeur, Molotow |\n| Jasstafel by NiceApps | NiceApps GmbH | iPhone, Android | Schieber |\n| Jasstafel | Sandro Meier | iPhone | Schieber, Coiffeur, Differenzler |\n| Jasstafel Pro | Yannick Mueller | iPhone | Schieber, Coiffeur, Molotow, Differenzler |\n| Jasstafel Pro by NiceApps | NiceApps GmbH | iPhone | Schieber |\n| Molotow | Lukas Egli | iPhone, Android | Molotow |\n| [Jasstafel von wyys.ch](https://wyys.ch/werkzeuge/jasstafel) | wyys.ch | Browser | Schieber, Coiffeur |\n\nDie Angaben stammen von den Anbietern und aus den App Stores.\n\n## Die Jasstafel des Verbands\n\nDie Jasstafel von JassGuru (siehe Begriff \"jassapps_jassguru\") ist die Tafel des Jassverbands Schweiz. Sie schreibt Punkte, Striche, Berg und Sieg. Jede Partie bleibt gespeichert, daraus entstehen Statistik und Rangliste für die Jassgruppe.\n\n## Was einzelne Apps dazu bieten\n\n- Die Schweizer Jasstafel von Simon Steinmann ist quelloffen und führt mehrere Profile je Tafel\n- Jasstafel Pro von Yannick Mueller führt auch Tafeln für Canasta und Tichu und exportiert Spielstatistiken\n- Molotow von Lukas Egli prüft, ob die Stiche zusammen 157 Punkte ergeben",
     "metadata": {
       "id": "jassapps_jasstafel_meta",
       "category": {
@@ -4640,7 +4640,7 @@
       "difficulty": 1,
       "taxonomy_tier": 3,
       "datePublished": "2025-11-22",
-      "dateModified": "2026-11-22",
+      "dateModified": "2026-12-21",
       "titel": "Jasstafel-Apps",
       "seoTitle": "Jasstafel-App: Punkte schreiben für Schieber und Coiffeur | Jass-Wiki",
       "seoDescription": "Jasstafel-Apps schreiben am Tisch die Punkte. Die Übersicht für iPhone und Android: JassGuru, Schweizer Jasstafel, Jasstafel Pro und weitere, mit ihren Jassarten.",
@@ -4663,11 +4663,11 @@
       },
       {
         "question": "Welche Jasstafel-Apps gibt es?",
-        "answer": "JassGuru vom Jassverband Schweiz, die Schweizer Jasstafel, Jasstafel by NiceApps, die Jasstafel von Sandro Meier, Jasstafel Pro und Molotow."
+        "answer": "JassGuru vom Jassverband Schweiz, die Schweizer Jasstafel, Jasstafel by NiceApps, die Jasstafel von Sandro Meier, Jasstafel Pro und Molotow. Im Browser läuft die Jasstafel von wyys.ch."
       },
       {
         "question": "Gibt es eine Jasstafel-App für Coiffeur?",
-        "answer": "Ja. Die Schweizer Jasstafel, die Jasstafel von Sandro Meier und Jasstafel Pro von Yannick Mueller schreiben nach eigenen Angaben auch Coiffeur."
+        "answer": "Ja. Die Schweizer Jasstafel, die Jasstafel von Sandro Meier und Jasstafel Pro von Yannick Mueller schreiben nach eigenen Angaben auch Coiffeur. Für Coiffeur gibt es im Browser die Jasstafel von wyys.ch."
       },
       {
         "question": "Gibt es eine Jasstafel-App für Android?",
