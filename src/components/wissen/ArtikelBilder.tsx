@@ -24,7 +24,7 @@ const ARTIKEL_BILDER: Record<string, Record<string, Bild[]>> = {
       { src: '/bilder/jassguru/lobby.webp', alt: 'Lobby der JassGuru Arena mit «Jetzt jassen», «Privater Tisch» zu zweit oder zu viert, der Liga und dem Jass des Tages.' },
       { src: '/bilder/jassguru/mitjassen.webp', alt: 'Lobby mit einem offenen Tisch zum Mitjassen und dem Stammtisch.' },
     ],
-    'Die Jass-KI: Albis 001 und AlphaJass': [
+    'Die Jass-KI AlphaJass': [
       { src: '/bilder/jassguru/tisch.webp', alt: 'Partie in der Arena: Du bist dran.' },
       { src: '/bilder/jassguru/tipp.webp', alt: 'Tipp vom Jassguru in der App: Austrumpfen mit dem Schilten Ober, dazu die Erklärung.' },
     ],
@@ -42,7 +42,7 @@ const ARTIKEL_BILDER: Record<string, Record<string, Bild[]>> = {
   },
   // Artikel Jass-KI (WELLE 07.11.2026): dieselben Bilder wie im Artikel JassGuru.
   jass_ki: {
-    'Was kann Albis 001?': [
+    'Was kann AlphaJass?': [
       { src: '/bilder/jassguru/tipp.webp', alt: 'Tipp in der App: Austrumpfen mit dem Schilten Ober, dazu die Erklärung der KI.' },
     ],
     'Wo jasst man gegen die Jass-KI?': [
