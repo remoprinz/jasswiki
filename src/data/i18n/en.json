@@ -87,6 +87,37 @@
     },
     "text": "Whoever has the Berg (mountain) has won nothing yet, except a mark and a good mood. The Berg, or Bergpreis, goes to the team that first reaches half the target. If the game is played to 2000 points, the Berg is at 1000.\n\n## How to get it\n\nYou claim it with \"sich bedanken\" (siehe Begriff \"bedanken\"), the same words as for going out, and score a mark. The game goes on and the mark counts at the end.\n\n## Two disputes\n\n- **Both at once:** If both teams reach the Berg in the first trick, the \"end-of-game rule\" (siehe Begriff \"ausmachregel\") decides, that is, marriage before meld, meld before trick. The marriage may be declared at once for this.\n- **Claimed too early:** If points are still missing, the Berg belongs to the opponents."
   },
+  "bietrunde": {
+    "faqs": [
+      {
+        "answer": "The cards are dealt, then forehand opens with a bid or with “fort”. In turn, every player outbids the current bid or says “fort” and stays out of this bidding round. The bidding goes round the table until the other players have said “fort”. The highest bidder takes on the game. If everyone says “fort”, the cards are dealt again.",
+        "question": "How does a bidding round work in Jass?"
+      },
+      {
+        "answer": "Forehand opens, with a bid or with “fort”. After that every player has a turn in the direction of play.",
+        "question": "Who begins the bidding?"
+      },
+      {
+        "answer": "Each Jass variant sets that itself: 10 points in Bieter and Pandur, 5 points in Bolschewik and Sidi-Barrani, 1 point in Palette. The lowest bid varies just as much, for example 600 in Bieter for three (500 in Central Switzerland), 350 in Bieter for four, 100 in Pandur, 90 in Bolschewik and 110 in Palette. In Sidi-Barrani the lowest bid is 50.",
+        "question": "How much higher must a new bid be than the old one?"
+      },
+      {
+        "answer": "They promise the number of points bid. In Sidi-Barrani, in Bolschewik and in Pandur it applies to one round: if they reach it, the points are credited to their side, if they miss it, to the other side, in Pandur also to the dealer who sits out. In Bieter the bid applies to the whole game, and the König collects their points over several rounds.",
+        "question": "What does the highest bidder promise?"
+      },
+      {
+        "answer": "In Sidi-Barrani and in Bolschewik, a bid names the number of points and the suit that is to become trump. In Bieter, in Pandur and in Palette, it names only the number of points. The highest bidder chooses the contract afterwards.",
+        "question": "Does a bid also name the trump suit?"
+      }
+    ],
+    "id": "bietrunde",
+    "metadata": {
+      "seoDescription": "How bidding works in all bidding games: forehand opens, everyone bids higher or says fort, the highest bidder takes over. Lowest bid and raise by variant.",
+      "seoTitle": "Bidding in Jass: how it works, bids by variant | JassWiki",
+      "titel": "Bidding round"
+    },
+    "text": "In bidding, the players say in turn how many points they promise to take. The highest bidder takes on the game. That is how it works in all bidding games. Each Jass variant sets its own numbers.\n\n## How it works\n\n1. The cards are dealt. Bidding comes after that, so every player knows their hand\n2. [Forehand](/begriffe/grundbegriffe/vorhand/) (Swiss German: Vorhand), the player to the dealer's right, opens: they name a bid or say [“fort”](/begriffe/spielaktionen/fort/) (gone). If all the players say “fort”, the cards are dealt again\n3. In turn, in the direction of play, everyone outbids the current bid or says “fort” and stays out of this bidding. [Bieter](/varianten/bieter/) is an exception: there a “fort” is final only once someone has bid before it\n4. The bidding goes round the table until, after a bid, the three other players have said “fort”. In [Sidi-Barrani](/varianten/sidi-barrani/) and in [Bolschewik](/varianten/bolschewik-4-spieler/), doubling also ends the bidding, in [Pandur](/varianten/pandur/) the announcement “Pandur with”\n5. The highest bidder takes on the game: they are the declarer, called König (king) in Bieter. They set the contract if the Jass variant leaves them the choice\n\nEvery bid is higher than the one before. In Sidi-Barrani, in Bolschewik and in Pandur, the highest bidder also leads the first card, in Bieter the König in the first round.\n\n## What each Jass variant sets for itself\n\n| Bidding game | Lowest bid | Smallest raise |\n|---|---|---|\n| [Bieter for three](/varianten/bieter/) | 600, in Central Switzerland 500 | 10, in Central Switzerland 5 |\n| [Bieter for four](/varianten/bieter/#bieter-zu-viert) | 350 | 10 |\n| [Bieter for five](/varianten/bieter/#bieter-zu-fuenft) | 600 | 10 |\n| [Bolschewik](/varianten/bolschewik-4-spieler/) | 90 | 5 |\n| [Palette](/varianten/palette/) | 110 | 1 |\n| [Pandur](/varianten/pandur/) | 100 | 10 |\n| [Sidi-Barrani](/varianten/sidi-barrani/) | 50 | 5 |\n\n## What a bid names\n\nIn Sidi-Barrani and in Bolschewik, a bid names both: the number of points and the suit that is to become trump. In Bieter, in Pandur and in Palette, it names only the number of points. The highest bidder chooses the contract afterwards.\n\n[[karten: eichel-under, rosen-under, schellen-under, schilten-under | Four suits to choose from, each with its Puur as the highest trump]]\n\nBesides the four suits, several bidding games allow contracts without trump, such as [Obenabe](/ansagen/obenabe/) or [Undenufe](/ansagen/undenufe/). In many places the highest bid is the [match](/begriffe/punktebegriffe/matsch/) (Matsch): in Palette, a “match with partner” can be outbid only by a “match alone”, in Sidi-Barrani the match is the highest bid, announced with 157, all the points of a round.\n\n## Who plays with whom\n\nIn Sidi-Barrani and in Bolschewik, the [teams](/begriffe/grundbegriffe/team/) are fixed before the bidding. In Bieter for three and for four, the highest bidder plays as König against the remaining players, in Pandur they play alone against the two others. In Bieter for five they name a card, in Palette they may call for one, and whoever holds it becomes their partner.\n\n## What the bid commits you to\n\nIn Sidi-Barrani, in Bolschewik and in Pandur, the bid applies to one round: if the declarer reaches the number, the points are credited to their side, if they miss it, to the other side, in Pandur also to the dealer who sits out. For this, only the card points count in Sidi-Barrani, in Pandur card points and melds (Wys) together. In Bieter the bid applies to the whole game: the König collects their points over several rounds and wins as soon as they reach their bid before the Bauernpartei, the peasants' team, reaches its 1000. How much goes onto the chalkboard is settled by each Jass variant for itself, and several bidding games raise this value through [doubling and redoubling](/begriffe/spielaktionen/doppeln-und-kontern/).\n\nIf you still want to change the number or the suit, you do so during the bidding with a new, higher bid. As soon as the others have said “fort”, the contract is fixed."
+  },
   "bodentrumpf": {
     "faqs": [
       {
@@ -105,6 +136,40 @@
       "titel": "Bodentrumpf (bottom-card trump)"
     },
     "text": "With Bodentrumpf (Boden means bottom), nobody chooses. After the cut (siehe Begriff \"abheben\"), the bottom card of the pack sets trump. Everyone has to live with it and nobody is to blame.\n\nDuring the deal it is laid face up on the table. It stays there until \"forehand\" (siehe Begriff \"expressions_vorhand\") (Swiss German: Vorhand), the player to the dealer's right, leads the first card. After that you have to remember what is trump.\n\nIf it lies face down, the cards are dealt again. In some Jass variants you may rob (siehe Begriff \"expressions_rauben\") it."
+  },
+  "expressions_guschti": {
+    "faqs": [
+      {
+        "answer": "A contract without trump in which the nine tricks are divided: some in Obenabe, the others in Undenufe. Quer is also called Zwischendurch.",
+        "question": "What is Quer in Jass?"
+      },
+      {
+        "answer": "In Guschti, four tricks go in Obenabe and then five in Undenufe, and counting is as in Obenabe. In Mary it is the other way round: four in Undenufe, then five in Obenabe, counted as in Undenufe.",
+        "question": "What is the difference between Guschti and Mary?"
+      }
+    ],
+    "id": "expressions_guschti",
+    "metadata": {
+      "seoDescription": "Quer, Guschti and Mary: without trump, some of the tricks in Obenabe, the others in Undenufe. Where the change comes and what counts.",
+      "seoTitle": "Quer, Guschti and Mary in Jass: the rules | JassWiki",
+      "titel": "Quer"
+    },
+    "text": "Quer (across) is Slalom (siehe Begriff \"expressions_slalom\") for people who want to change their thinking only once. There is no trump. Some of the nine tricks go in Obenabe (siehe Begriff \"expressions_obenabe\") (from the top down), the others in Undenufe (siehe Begriff \"expressions_undenufe\") (from the bottom up).\n\n## The three forms\n\n| Contract | First | Then | Counting is as in |\n|---|---|---|---|\n| Quer | four or five tricks, from the top or the bottom | the rest in the other direction | the direction at the start |\n| Guschti | four tricks in Obenabe | five tricks in Undenufe | Obenabe |\n| Mary | four tricks in Undenufe | five tricks in Obenabe | Undenufe |\n\nSo with free Quer, the player who chooses says two things: where it starts and when it changes. With Guschti and Mary, both are already in the name.\n\n## Other names\n\nQuer is also called Zwischendurch (in between). In parts of Switzerland people say Gusti or, after the tricks, 5/4 and 4/5.\n\n## After the change\n\nThe player who chose the contract usually plays out their strong cards at the start. So their partner keeps the cards that win tricks in the second half. More on this under \"Discarding in Quer\" (siehe Begriff \"schieber_taktiken_verwerfen_quer\")."
+  },
+  "expressions_haerdoepfel": {
+    "faqs": [
+      {
+        "answer": "Zeros on the chalkboard. In Aucho, a player who loses their round gets one. A player who loses the round with the Lukas gets two.",
+        "question": "What are Härdöpfel in Jass?"
+      }
+    ],
+    "id": "expressions_haerdoepfel",
+    "metadata": {
+      "seoDescription": "In Jass, Härdöpfel (potatoes) are the zeros on the chalkboard, above all in Aucho. Who gets them and how many there can be.",
+      "seoTitle": "Härdöpfel in Jass: the zeros on the board | JassWiki",
+      "titel": "Härdöpfel"
+    },
+    "text": "A Härdöpfel (potato) is a zero (siehe Begriff \"expressions_nuller\"), that is, a mark that has to go again. The name belongs above all to Aucho (siehe Begriff \"variants_strategic_aucho_vier\"). There a player who loses the round they took on writes a Härdöpfel. A player who even loses the round with the Lukas (siehe Begriff \"expressions_lukas\"), the nine cards on the table, gets two. Nobody gets full on them."
   },
   "expressions_kartenfarben": {
     "faqs": [
@@ -196,6 +261,78 @@
     },
     "text": "A match, in Swiss German Matsch, means that one team (siehe Begriff \"expressions_team\") takes all nine tricks. The opponents are left with nothing, not even an excuse.\n\n## What it is worth\n\n| | Points |\n|---|---|\n| Cards and last trick | 157 |\n| Match bonus | 100 |\n| Total | 257 |\n\nAt the table the bonus is also called the Matchbonus. A table can agree on a different amount before the game. Other Jass variants have bonuses of their own.\n\nIf you play with multipliers, the multiplier applies to the bonus too. A fourfold match is therefore worth four times 257 points, that is 1028.\n\n## In marks\n\nA match earns 1 mark (Swiss German: Strich). If the team that did not choose trump makes it, it is called a counter-match (siehe Begriff \"kontermatsch\") and earns 2 marks."
   },
+  "expressions_minuspunkte": {
+    "faqs": [
+      {
+        "answer": "Points that are taken off your own score, for example in Zuger or for the Schaufel-Dame, the queen of spades.",
+        "question": "What are minus points in Jass?"
+      },
+      {
+        "answer": "The zero is the counterpart when counting in marks. A player who gets one loses a mark.",
+        "question": "What is the difference between minus points and a zero (Nuller)?"
+      }
+    ],
+    "id": "expressions_minuspunkte",
+    "metadata": {
+      "seoDescription": "Minus points are taken off your own score. They exist in Zuger, Schaufel-Dame Jass and Schellenjass. What a zero (Nuller) is.",
+      "seoTitle": "Minus points in Jass: where they exist | JassWiki",
+      "titel": "Minus points"
+    },
+    "text": "Most Jass variants have points that you want. A few also have the other kind.\n\n| Jass variant | What earns minus points |\n|---|---|\n| Zuger (siehe Begriff \"variants_specialty_zuger_drei\") | A player who stays below 21 points gets 10 |\n| Schaufel-Dame (siehe Begriff \"variants_specialty_schaufel_dame\") | A player who has the queen of spades in a trick gets 100 |\n| Schellenjass (siehe Begriff \"variants_strategic_schellenjass\") | Here they are welcome: a player who takes all nine Schellen may take off 9 |\n\nIn Differenzler (siehe Begriff \"variants_strategic_differenzler\") you write down instead how far you were from your own prediction. Too much is just as wrong there as too little.\n\nIf you count in marks, you have the zero (siehe Begriff \"expressions_nuller\"), Nuller in Swiss German, instead of minus points."
+  },
+  "expressions_misere": {
+    "faqs": [
+      {
+        "answer": "A contract with the aim reversed: the player who plays it wants to take no trick. It belongs to Pandur, and some tables also play it in Coiffeur or in Schieber.",
+        "question": "What is Misère in Jass?"
+      },
+      {
+        "answer": "Yes, as soon as you do not have the suit led.",
+        "question": "May you undertrump in Misère?"
+      }
+    ],
+    "id": "expressions_misere",
+    "metadata": {
+      "seoDescription": "In Misère, whoever takes no trick wins. Where it is played, which hand is suitable and why you may undertrump.",
+      "seoTitle": "Misère in Jass: winning without a trick | JassWiki",
+      "titel": "Misère"
+    },
+    "text": "Misère is French for misery. At the Jass table, misery is a plan: the player who chooses it wants to take not a single trick.\n\n## Where it is played\n\nMisère is at home in Pandur (siehe Begriff \"variants_strategic_pandur\"). There it exists with and without trump, and both earn 4 game points. Some tables also play it in Coiffeur (siehe Begriff \"variants_family_coiffeur_schieber\") or in Schieber (siehe Begriff \"general_schieber\"). There the whole team wants to stay without a trick.\n\n## The hand for it\n\nYou are looking for what usually annoys you: a hand without an ace, without an Under and without a long suit.\n\n## Two rules are different\n\n- **Trumping lower:** If you do not have the suit led, you may undertrump (siehe Begriff \"untertrumpfen\"), that is, play a lower trump under a higher one.\n- **Wrong suit:** Normally, a card of the wrong suit loses its trick-winning power. In Misère that would be a gift, so this rule \"drops out\" (siehe Begriff \"nichtfarben\")."
+  },
+  "expressions_mitte": {
+    "faqs": [
+      {
+        "answer": "A contract without trump in which the Banner is the highest card. From there it goes alternately up and down. It is also called Tännli or Mezzo.",
+        "question": "What is Mitte in Jass?"
+      },
+      {
+        "answer": "The second card after the Banner: in Mitte Obenabe it is the Under, in Mitte Undenufe the nine. In addition, in one the ace counts 11 points, in the other the six.",
+        "question": "What is the difference between Mitte Obenabe and Mitte Undenufe?"
+      }
+    ],
+    "id": "expressions_mitte",
+    "metadata": {
+      "seoDescription": "In Mitte the Banner ranks highest. From there it goes alternately up and down. Both orders and the points.",
+      "seoTitle": "Mitte (Tännli, Mezzo) in Jass: card order | JassWiki",
+      "titel": "Mitte"
+    },
+    "text": "The Banner (siehe Begriff \"expressions_banner\"), the ten, is worth ten points and otherwise has little say: four cards rank above it. In Mitte (middle) it is the highest card of all. From there it goes on alternately up and down. Other names are Tännli and Mezzo.\n\n[[karten: eichel-6, eichel-7, eichel-8, eichel-9, eichel-banner!, eichel-under, eichel-ober, eichel-koenig, eichel-ass | The Banner stands in the middle of the suit. Four cards lie to the left of it, four to the right | Mitte]]\n\n## Mitte Obenabe\n\nAfter the Banner comes first the card above it, the Under. The whole order: Banner, Under, nine, Ober, eight, king, seven, ace, six.\n\n## Mitte Undenufe\n\nHere the card below comes first, the nine. The whole order: Banner, nine, Under, eight, Ober, seven, king, six, ace.\n\n## What counts\n\nThere is no trump, and the eights count 8 points. The rest depends on the contract: in Mitte Obenabe the ace counts 11 points, in Mitte Undenufe the six. Both are the second-weakest card when it comes to winning tricks. So here you hunt for aces or sixes with the Banner."
+  },
+  "expressions_nuller": {
+    "faqs": [
+      {
+        "answer": "It cancels a mark on the chalkboard. You get it when you miss the aim you announced. Other names are Sack and Härdöpfel.",
+        "question": "What is a zero (Nuller) in Jass?"
+      }
+    ],
+    "id": "expressions_nuller",
+    "metadata": {
+      "seoDescription": "A zero (Nuller) undoes a mark on the chalkboard. It is also called Sack or Härdöpfel. When you get one.",
+      "seoTitle": "Nuller in Jass: the zero that cancels a mark | JassWiki",
+      "titel": "Zero (Nuller)"
+    },
+    "text": "A zero, Nuller in Swiss German, is the counterpart of the mark. It cancels a mark: one already on the chalkboard, or the next one. You get it when you take on a round and miss your aim, for example in Aucho (siehe Begriff \"variants_strategic_aucho_vier\").\n\nAt the table, the zero is also called Sack (siehe Begriff \"expressions_sack\") (sack) or Härdöpfel (siehe Begriff \"expressions_haerdoepfel\") (potato)."
+  },
   "expressions_obenabe": {
     "faqs": [
       {
@@ -218,6 +355,112 @@
       "titel": "Obenabe"
     },
     "text": "In Obenabe, Swiss German for “from the top down”, there is no trump. The ace is the highest card, and below it the cards run down in order to the six. Even the Puur is an ordinary Under again for one round.\n\n## What wins the trick\n\nThe highest card of the suit led wins the trick.\n\n[[karten: rosen-6, rosen-7, rosen-8, rosen-9, rosen-banner, rosen-under, rosen-ober, rosen-koenig, rosen-ass! | The order in Obenabe, with the highest card on the right | Obenabe]]\n\nA player without the suit led cannot win the trick, even with an ace. They then give away eleven points, hopefully to their partner.\n\n## What counts\n\n| Card | Points |\n|---|---|\n| Ace | 11 |\n| Banner (siehe Begriff \"expressions_banner\") | 10 |\n| Eight | 8 |\n| King | 4 |\n| Ober | 3 |\n| Under | 2 |\n| Nine, seven, six | 0 |\n\nThe eight stands in for the Puur (siehe Begriff \"expressions_trumpf_bauer\") and Nell (siehe Begriff \"expressions_nell\"). In trumps, the two together are worth 32 points more than an ordinary Under and an ordinary nine. Four eights at 8 points each also make 32. So, with the last trick, the total still comes to 157. There is no Stöck, the marriage (siehe Begriff \"weis_rules_stock\"), because it needs a trump suit.\n\n## When to choose it\n\nObenabe is all about the lead. A hand with the ace, king and Ober of one suit and another ace on the side takes tricks for as long as you are on lead. In Coiffeur (siehe Begriff \"variants_family_coiffeur_schieber\") this contract counts fivefold."
+  },
+  "expressions_offene_ansage": {
+    "faqs": [
+      {
+        "answer": "In Differenzler, everyone says out loud how many points they want to make. Everyone knows the others' numbers.",
+        "question": "What is the open prediction in Jass?"
+      },
+      {
+        "answer": "Forehand. The dealer predicts last.",
+        "question": "Who predicts first in open Differenzler?"
+      }
+    ],
+    "id": "expressions_offene_ansage",
+    "metadata": {
+      "seoDescription": "In Differenzler with open predictions, everyone says out loud how many points they want to make. Forehand begins, the dealer predicts last.",
+      "seoTitle": "Open prediction in Differenzler | JassWiki",
+      "titel": "Open prediction"
+    },
+    "text": "In \"Differenzler with open predictions\" (siehe Begriff \"variants_strategic_differenzler_offen\"), everyone says out loud how many points they will make. After that, all three opponents know exactly how to spoil your sum.\n\n\"Forehand\" (siehe Begriff \"expressions_vorhand\") (Swiss German: Vorhand), the player to the dealer's right, begins, and the dealer predicts last. The dealer has it easiest: they know the three other numbers and know that there are 157 points to be had in every round."
+  },
+  "expressions_rampo": {
+    "faqs": [
+      {
+        "answer": "A line across on the chalkboard in Schellenjass. It stands for a tie among the players with the most Schellen.",
+        "question": "What is a Rampo in Jass?"
+      }
+    ],
+    "id": "expressions_rampo",
+    "metadata": {
+      "seoDescription": "In Schellenjass, Rampo is the line across for a tie: two or more players are at the top with the same number of Schellen.",
+      "seoTitle": "Rampo in Schellenjass: the line across | JassWiki",
+      "titel": "Rampo"
+    },
+    "text": "In Schellenjass (siehe Begriff \"variants_strategic_schellenjass\"), the player with the most Schellen loses. If two or more players have the same number and at the same time the most, the scorekeeper draws a line across on the chalkboard. That is the Rampo.\n\nNothing is decided by it yet. The Rampo stays until one of those involved resolves it in the next round."
+  },
+  "expressions_sack": {
+    "faqs": [
+      {
+        "answer": "Another word for a zero (Nuller). You get it when you miss the aim you announced.",
+        "question": "What is a Sack in Jass?"
+      }
+    ],
+    "id": "expressions_sack",
+    "metadata": {
+      "seoDescription": "In Jass, a player who misses their aim gets a Sack. It is the same as a zero (Nuller) or a Härdöpfel.",
+      "seoTitle": "Sack in Jass: another word for the zero | JassWiki",
+      "titel": "Sack"
+    },
+    "text": "Sack (sack) is another word for the zero (siehe Begriff \"expressions_nuller\"), Nuller in Swiss German. You get it when you miss the aim you announced. You carry it until you make up for it in one of the next rounds. If you have two of them, you know where the word comes from."
+  },
+  "expressions_slalom": {
+    "faqs": [
+      {
+        "answer": "A contract without trump in which Obenabe and Undenufe alternate from trick to trick. The player who chooses it decides which comes first.",
+        "question": "What is Slalom in Jass?"
+      },
+      {
+        "answer": "As in the first trick. If Slalom starts from the top, the aces count 11 points, if it starts from the bottom, the sixes. The eights always count 8.",
+        "question": "How do the cards count in Slalom?"
+      }
+    ],
+    "id": "expressions_slalom",
+    "metadata": {
+      "seoDescription": "Slalom or Zickzack: Obenabe and Undenufe alternate from trick to trick. Who sets the start, what counts and how to discard in Slalom.",
+      "seoTitle": "Slalom in Jass: how it works, points, discards | JassWiki",
+      "titel": "Slalom/Zickzack"
+    },
+    "text": "In Slalom the direction changes after every trick. What was just the strongest card is the weakest right afterwards. At the table, the contract is also called Zickzack (zigzag).\n\n## How it works\n\nPlay is without trump, alternately in Obenabe (siehe Begriff \"expressions_obenabe\") (from the top down) and Undenufe (siehe Begriff \"expressions_undenufe\") (from the bottom up). The player who chooses Slalom sets the start. If they start from the top, tricks 1, 3, 5, 7 and 9 go in Obenabe and the four in between in Undenufe. If they start from the bottom, it is the other way round.\n\n## What counts\n\nThe points do not change along with it. Counting stays as in the first trick until the end: if Slalom starts from the top, the aces count 11 points, if it starts from the bottom, the sixes. The eights always count 8. So in a Slalom from the top, the six is the highest card in every second trick and still counts 0.\n\n## Discarding in Slalom\n\nWhen handing over the lead, two things matter here: the suit and the direction. There is a common agreement for this when discarding: a card above the Banner means “hand over at the top”, one below it “hand over at the bottom”. More on this under \"Discarding in Slalom\" (siehe Begriff \"schieber_taktiken_verwerfen_slalom\")."
+  },
+  "expressions_striche": {
+    "faqs": [
+      {
+        "answer": "The win earns 2, the Berg 1, a match 1, Schneider and counter-match 2 each.",
+        "question": "How many marks are there in Schieber?"
+      },
+      {
+        "answer": "That depends on the place: 100 points at the top, 50 in the middle, 20 at the bottom.",
+        "question": "What does a mark on the Jass chalkboard mean?"
+      }
+    ],
+    "id": "expressions_striche",
+    "metadata": {
+      "seoDescription": "Win 2, Berg 1, match 1, Schneider 2, counter-match 2: how Schieber counts in marks. And what else a mark on the Jass chalkboard means.",
+      "seoTitle": "Marks in Jass: what earns how many | JassWiki",
+      "titel": "Mark (Strich)"
+    },
+    "text": "A mark, Strich in Swiss German, is two things in Jass: a prize and a sign on the chalkboard.\n\n## The mark as a prize\n\nSchieber (siehe Begriff \"general_schieber\") is played for points and settled in marks.\n\n| For | Marks |\n|---|---|\n| Win | 2 |\n| Berg (siehe Begriff \"bergpreis\"), first to reach half the target | 1 |\n| Match (siehe Begriff \"expressions_matsch\") (Matsch), all nine tricks | 1 |\n| Schneider (siehe Begriff \"schneider\"), opponents below half the target | 2 |\n| Counter-match (siehe Begriff \"kontermatsch\") | 2 |\n\nOlder rules give only 1 mark for Schneider and counter-match. More on this under \"Counting marks\" (siehe Begriff \"zaehlweise_striche\").\n\n## The mark on the chalkboard\n\nPoints too are \"written with marks\" (siehe Begriff \"weis_rules_notation_basics\"). There it depends on the place: at the top a mark stands for 100 points, in the middle for 50 and at the bottom for 20."
+  },
+  "expressions_trio": {
+    "faqs": [
+      {
+        "answer": "A contract with three tricks with trump, three tricks in Obenabe and three tricks in Undenufe. The player who chose the contract sets the order. Trio is also called 3×3.",
+        "question": "What is Trio in Jass?"
+      },
+      {
+        "answer": "As with trump: Puur 20, Nell 14. The aces always count 11 points.",
+        "question": "How do the cards count in Trio?"
+      }
+    ],
+    "id": "expressions_trio",
+    "metadata": {
+      "seoDescription": "Trio or 3x3: three tricks with trump, three in Obenabe, three in Undenufe. The order, the points and why the Puur loses its freedom.",
+      "seoTitle": "Trio (3x3) in Jass: how it works and points | JassWiki",
+      "titel": "Trio/3×3"
+    },
+    "text": "Trio is the three-course menu: three tricks with trump (siehe Begriff \"expressions_trumpffarbe\"), three in Obenabe (siehe Begriff \"expressions_obenabe\") (from the top down), three in Undenufe (siehe Begriff \"expressions_undenufe\") (from the bottom up). The player who chose the contract sets the order. Another name is 3×3.\n\n## What counts\n\nCounting is as with trump throughout: the Puur (siehe Begriff \"expressions_trumpf_bauer\"), the Under of trumps, counts 20 points, the Nell (siehe Begriff \"expressions_nell\"), the nine of trumps, 14. The aces count 11 points, whatever it starts with. It is also common for the sixes to count 11 points instead of the aces. The table agrees on this as a house rule.\n\n## The Puur has to go along\n\nAs long as trump applies, you may keep the Puur in your hand. In the six other tricks it is an ordinary Under. If its suit is led and it is the only card of that suit you have left, it must go on the table.\n\n## The stricter form\n\nWith a free order, Trio suits many hands. So some tables fix trump in the middle, on tricks 4 to 6. The player who chose the contract then only decides whether it starts from the top or from the bottom.\n\n## Source\n\nDani Müller lists Trio in [“Stöck Wys Stich”](/referenzen/) as an option in extended Schieber."
   },
   "expressions_trumpffarbe": {
     "faqs": [
@@ -246,6 +489,25 @@
     },
     "text": "Trump is the suit that beats all the others. The six of trumps beats the ace of any other suit. That is unfair and half the fun of Jass.\n\n## The order of trumps\n\nTwo otherwise modest cards move to the top. The Under becomes the Puur (siehe Begriff \"expressions_trumpf_bauer\"), the nine the Nell (siehe Begriff \"expressions_nell\"). Only then comes the ace, followed by the king, Ober, Banner, eight, seven and six.\n\n[[karten: rosen-6, rosen-7, rosen-8, rosen-9!, rosen-banner, rosen-under!, rosen-ober, rosen-koenig, rosen-ass | Rosen is trump: the Under and the nine are now the two highest cards | Rosen trump]]\n\n| Card | In trumps | In the other suits |\n|---|---|---|\n| Under | 20 (Puur) | 2 |\n| Nine | 14 (Nell) | 0 |\n| Ace | 11 | 11 |\n| Banner | 10 | 10 |\n| King | 4 | 4 |\n| Ober | 3 | 3 |\n| Eight, seven, six | 0 | 0 |\n\n## Which suit to choose\n\nAny of the four suits can be trump: Eichel, Rosen, Schellen and Schilten, or, in the French deck, diamonds, hearts, clubs and spades (siehe Begriff \"expressions_kartenfarben\"). As a rule of thumb, the Puur third (the Puur with two more trumps) or the Nell fourth (the Nell with three more) makes a strong trump. In Schieber (siehe Begriff \"general_schieber\"), if you have neither, you may leave the choice to your partner. That is called trust, too.\n\n## What you may do with trumps\n\nYou may trump at any time, even if you still have the suit led. If a higher trump is already in the trick, the rule for \"undertrumping\" (siehe Begriff \"untertrumpfen\") applies. If trump is led, you must play trump. Only the Puur may be kept back.\n\n## Variations on trump\n\nObenabe (siehe Begriff \"expressions_obenabe\") and Undenufe (siehe Begriff \"expressions_undenufe\") do without trump altogether. In Tutti (siehe Begriff \"expressions_tutti\") trump changes with every trick. In some Jass variants the bottom card of the pack after the cut sets trump: that is the Bodentrumpf (siehe Begriff \"bodentrumpf\")."
   },
+  "expressions_tutti": {
+    "faqs": [
+      {
+        "answer": "A contract in which the suit led is trump in every trick. It is played above all in Coiffeur. There is also a way of playing it as Obenabe.",
+        "question": "What is Tutti in Jass?"
+      },
+      {
+        "answer": "20 and 14 points in the suit that was led in the first trick. Some tables count all four Puurs and all four Nells, which makes 253 points.",
+        "question": "How do the Puur and Nell count in Tutti?"
+      }
+    ],
+    "id": "expressions_tutti",
+    "metadata": {
+      "seoDescription": "In Tutti, the suit led is trump in every trick. The two ways of playing it, the points and the form with 253 points.",
+      "seoTitle": "Tutti in Jass: when trump moves around | JassWiki",
+      "titel": "Tutti"
+    },
+    "text": "In Tutti (Italian for all), trump is a challenge cup. In every trick it belongs to the suit that is led. Tutti is played above all in Coiffeur (siehe Begriff \"variants_family_coiffeur_schieber\"). There are two ways of playing it, and the one with trump is more common.\n\n## Tutti with trump\n\nIf you lead Schilten, you make Schilten trump for this trick. The Schilten Under is then the Puur (siehe Begriff \"expressions_trumpf_bauer\"), the Schilten nine the Nell (siehe Begriff \"expressions_nell\"). Trumping drops out, because the only trump suit is already on the table. As usual, you may keep the Puur in your hand.\n\n## What counts\n\nThere are now four Puurs and four Nells, but they are counted only once: they are worth 20 and 14 points in the suit that was led in the first trick. With the last trick, that makes 157 points as usual.\n\nSome tables count all four Puurs and all four Nells. Then there are 253 points in the round.\n\n## Tutti as Obenabe\n\nIn the second way of playing, the rules of Obenabe (siehe Begriff \"expressions_obenabe\"), from the top down, apply with two changes:\n\n- **Winning tricks:** The Puur is at the top, then the Nell, only then the ace.\n- **Counting:** Instead of the eights, the Puur and Nell count, again in the suit of the first trick.\n\n## Sources\n\n- [Cours Tutti](https://www.jassbielbienne.ch/dokus/cours_tutti.pdf), Club de Jass Romand Biel-Bienne, for the form with 253 points.\n- Counting with 157 points is common practice.\n- [Jassclub Tödi](https://www.jctoedi.ch/clubdesk/fileservlet?type=file&id=1000176), for Tutti as Obenabe."
+  },
   "expressions_undenufe": {
     "faqs": [
       {
@@ -264,6 +526,40 @@
       "titel": "Undenufe"
     },
     "text": "Undenufe, Swiss German for “from the bottom up”, is the six's big day. In a trump game you throw it away without a glance. Here it is the strongest card and the ace the weakest.\n\n## What wins the trick\n\nThere is no trump. The lowest card of the suit led wins the trick.\n\n[[karten: schilten-6!, schilten-7, schilten-8, schilten-9, schilten-banner, schilten-under, schilten-ober, schilten-koenig, schilten-ass | The order in Undenufe, with the card that beats all the others on the left | Undenufe]]\n\nIn its suit, the king now beats exactly one card: the ace.\n\n## What counts\n\n| Card | Points |\n|---|---|\n| Six | 11 |\n| Banner (siehe Begriff \"expressions_banner\") | 10 |\n| Eight | 8 |\n| King | 4 |\n| Ober | 3 |\n| Under | 2 |\n| Seven, nine, ace | 0 |\n\nSo the six and the ace swap their points too. Everything else counts as in Obenabe (siehe Begriff \"expressions_obenabe\"). With the last trick, the total is 157 points.\n\n## Melding\n\nThe reversed order also applies to Wys, the melds (siehe Begriff \"expressions_weis\"). So three in a row from the six beats three in a row to the ace. In Coiffeur (siehe Begriff \"variants_family_coiffeur_schieber\") Undenufe counts sixfold."
+  },
+  "expressions_verdeckte_ansage": {
+    "faqs": [
+      {
+        "answer": "In Differenzler, everyone writes their number of points on a slip of paper. It is revealed only after the round.",
+        "question": "What is the secret prediction in Jass?"
+      },
+      {
+        "answer": "With the open prediction, everyone hears the others' numbers. With the secret one, you learn them only at the end.",
+        "question": "What is the difference from the open prediction?"
+      }
+    ],
+    "id": "expressions_verdeckte_ansage",
+    "metadata": {
+      "seoDescription": "In Differenzler with secret predictions, everyone writes their number of points on a slip of paper. It stays under the Jass mat until the end.",
+      "seoTitle": "Secret prediction in Differenzler | JassWiki",
+      "titel": "Secret prediction"
+    },
+    "text": "In \"Differenzler with secret predictions\" (siehe Begriff \"variants_strategic_differenzler_verdeckt\"), everyone writes on a slip of paper how many points they want to make. The slip goes under the Jass mat and stays there until the round is over.\n\nYou have to read the others' plans from their cards. A player who gives away an ace probably has enough already. Or they want you to think so."
+  },
+  "expressions_vogel": {
+    "faqs": [
+      {
+        "answer": "A “V” on the chalkboard. In Schieber it stands for 500 points, in Zwick Jass for five zeros.",
+        "question": "What is a Vogel in Jass?"
+      }
+    ],
+    "id": "expressions_vogel",
+    "metadata": {
+      "seoDescription": "A Vogel (bird) is a V on the Jass chalkboard. In Schieber it stands for 500 points, in Zwick Jass for five zeros.",
+      "seoTitle": "Vogel in Jass: the V on the chalkboard | JassWiki",
+      "titel": "Vogel"
+    },
+    "text": "A Vogel (bird) is a “V” on the Jass chalkboard. It looks like a bird drawn by a child. Whether you are happy about it depends on the Jass variant.\n\n- **In Schieber** (siehe Begriff \"general_schieber\") it stands for 500 points.\n- **In Zwick Jass** (siehe Begriff \"variants_multi_player_zwick_jass\") it stands for five zeros (siehe Begriff \"expressions_nuller\"). You get it when you join in and do not take a single trick. Then you have to work it off."
   },
   "expressions_weis": {
     "faqs": [
@@ -601,6 +897,48 @@
     },
     "text": "In Schieber, forehand (Swiss German: Vorhand), the player to the dealer's right, may leave the most important decision of the round to their partner: with a weak hand, forehand passes the trump choice across the table. That is where the most popular Jass variant in Switzerland gets its name: from schieben, to push. Forehand still plays the first card.\n\nAt a glance:\n• Players: 4, in 2 teams of 2. Partners sit opposite each other\n• Cards: 36 Jass cards, 9 per player\n• Aim: be the first team to reach the agreed score and go out (in Swiss German “sich bedanken”, to say thank you)\n• Points: 157 in every round, plus melds (Wys), the marriage (Stöck) and the match (Matsch)\n• Special feature: the trump choice can be passed to your partner\n\n## Before the first round\n\nEach team (siehe Begriff \"expressions_team\") has 2 players, who sit opposite each other. Play goes anticlockwise, that is, to the right. Before the first card, the table agrees on the target. It is often 1000 or 2500 points. The table also decides which contracts are allowed and whether multipliers apply. Whatever is agreed this way is a \"house rule\" (siehe Begriff \"regeln_tischregel\").\n\n## How a round goes\n\n• **Dealing:** The dealer shuffles (siehe Begriff \"mischen\"). The player to their left \"cuts\" (siehe Begriff \"abheben\"). Then everyone receives 9 cards, \"3 at a time\" (siehe Begriff \"spiel_geben\"), starting with the player to the dealer's right. After each round, the next player to the right deals\n• **Choosing:** \"Forehand\" (siehe Begriff \"expressions_vorhand\") sits to the dealer's right and chooses one of the four suits as trump (siehe Begriff \"expressions_trumpffarbe\"), or Obenabe (siehe Begriff \"expressions_obenabe\") or Undenufe (siehe Begriff \"expressions_undenufe\"). The \"first word counts\" (siehe Begriff \"trumpfansage\")\n• **Passing:** With a weak hand, forehand says \"geschoben\" (siehe Begriff \"expressions_schieben\"), meaning “passed”. Their partner must then choose. Saying anything more about your own cards is Spielverrat (siehe Begriff \"spielverrat\"), table talk that gives the game away\n• **Leading:** Forehand leads the first card, even if their partner chose trump. If forehand leads without a word, the suit of that card is trump. Whoever wins a trick leads to the next one\n• **Following suit:** Anyone who has the suit led follows suit or trumps. A player without it may play any card (siehe Begriff \"nichtfarben\"). If trump is led, everyone who has a trump plays trump. Only the Puur (siehe Begriff \"expressions_trumpf_bauer\"), the Under of trumps, may be kept back\n• **Undertrumping:** If a suit other than trump is led and a trump is already in the trick, any further trump must be higher. Trumping is optional. A player who holds only trumps may \"play a lower trump\" (siehe Begriff \"untertrumpfen\")\n• **Winning the trick:** The highest trump wins the trick (siehe Begriff \"expressions_stich\"). If there is no trump in the trick, the highest card of the suit led wins, in Undenufe the lowest\n• **Counting:** After 9 tricks, each team counts its points and writes them down\n\n[[karten: schellen-9!, schellen-under!, schellen-ass | The three highest cards with Schellen as trump. Trumps have their own order: the Under on top as the Puur, then the nine as the Nell, then the ace | Schellen trump]]\n\nMany tables add further contracts: Slalom (siehe Begriff \"expressions_slalom\"), Quer (siehe Begriff \"expressions_guschti\") or Trio (siehe Begriff \"expressions_trio\"). That is a house rule too.\n\n## Counting points\n\nEvery round is worth 157 points: 152 from the cards (siehe Begriff \"general_card_values\") and 5 for the \"last trick\" (siehe Begriff \"general_scoring_rules\"). Count your own points and you know the opponents' too: they have the rest of the 157.\n\n| Card | Trump suit | Other suits | Obenabe | Undenufe |\n|---|---|---|---|---|\n| Ace | 11 | 11 | 11 | 0 |\n| King | 4 | 4 | 4 | 4 |\n| Ober | 3 | 3 | 3 | 3 |\n| Under | 20 (Puur) | 2 | 2 | 2 |\n| Banner | 10 | 10 | 10 | 10 |\n| Nine | 14 (Nell) | 0 | 0 | 0 |\n| Eight | 0 | 0 | 8 | 8 |\n| Seven | 0 | 0 | 0 | 0 |\n| Six | 0 | 0 | 0 | 11 |\n\nThe Nell (siehe Begriff \"expressions_nell\") is the nine of the trump suit. In Obenabe and Undenufe, the eights take the place of the Puur and Nell and count 8 points each. How the cards count in Slalom, Quer and Trio is explained under \"Counting points in Schieber\" (siehe Begriff \"matsch\").\n\nIf a team takes all 9 tricks, that is a match (siehe Begriff \"expressions_matsch\"). It earns a bonus of 100 points, making 257 in total. If the team that did not choose trump takes all the tricks, it is called a counter-match (siehe Begriff \"kontermatsch\").\n\nWith multipliers, a contract counts several times over. A common setting is “Classic”: Eichel and Rosen count single, Schellen and Schilten double, Obenabe and Undenufe triple. The multiplier applies to card points, melds, the marriage and the match. In a suit that counts double, the marriage is therefore worth 40.\n\n## Melds (Wys) and the marriage (Stöck)\n\nA meld (siehe Begriff \"expressions_weis\") is a sequence of at least 3 cards of the same suit, or four of a kind. It is declared when the player plays their first card. Only the team with the highest single meld at the table may score, and it scores all of its melds. A meld counts even for a team that then loses every trick.\n\nThree in a row scores 20 points, four in a row 50. Each further card in the sequence adds 50, up to nine in a row at 300. Four of a kind scores 100, four Nells 150 and four Puurs 200.\n\nThe marriage (siehe Begriff \"weis_rules_stock\"), called Stöck in Swiss German, is the king and Ober of trumps in one hand. It is declared when the second of the two cards is played. It is worth 20 points and always counts, even if the opponents hold the higher meld.\n\n[[karten: rosen-ober, rosen-koenig | The marriage with Rosen as trump: Ober and king of the trump suit, 20 points | Marriage]]\n\n## Scoring and the target of the game\n\nScoring (siehe Begriff \"schreiben\") takes place right after each round. On the chalkboard (siehe Begriff \"weis_rules_notation_basics\"), a mark at the top is worth 100 points, one in the middle 50 and one at the bottom 20. The remainder is written as a number on the \"right-hand side of the board\" (siehe Begriff \"weis_rules_notation_numbers\"). So 157 points are written as one mark at the top, one in the middle and a 7 on the right.\n\nA game (siehe Begriff \"expressions_partie\") runs until a team has reached the target and \"goes out\" (siehe Begriff \"bedanken\"). A team may go out at any time, even in the middle of a trick. If it is even one point short, it loses the game. If both teams reach the target in the same trick, the \"end-of-game rule\" (siehe Begriff \"ausmachregel\") decides: marriage before meld, meld before trick. A team with enough points may also keep quiet and play on for the match. If the opponents go out first, the game is lost.\n\nThe game is settled in marks (siehe Begriff \"zaehlweise_striche\"). The Berg (siehe Begriff \"bergpreis\") goes to the team that first reaches half the target. A team is Schneider (siehe Begriff \"schneider\") if it is below half the target when the opponents go out.\n\n| For | Marks |\n|---|---|\n| Win | 2 |\n| Berg | 1 |\n| Match | 1 |\n| Schneider | 2 |\n| Counter-match | 2 |\n\nThe marks add up: a win with Schneider earns 4.\n\n## Thinking as a pair\n\nA good player plays with 18 cards in mind: their own 9 and their partner's 9. They work out what their partner holds, play to them and smear (siehe Begriff \"expressions_schmieren\") points into tricks their partner is sure to win. Partners may signal to each other only through the cards they play: by calling (siehe Begriff \"schieber_taktiken_anziehen\") and discarding (siehe Begriff \"schieber_taktiken_verwerfen\").\n\n## Further reading on tactics\n\n• **Choosing trump:** the study \"Passing, choosing, drawing trumps\" (siehe Begriff \"schieber_studie_schieben_ansagen_austrumpfen\"), \"point tactics\" (siehe Begriff \"schieber_taktiken_scoring\") with an eye on the score\n• **Trump:** \"Drawing trumps\" (siehe Begriff \"schieber_taktiken_austrumpfen\"), \"High-low when drawing trumps\" (siehe Begriff \"schieber_taktiken_hoch_tief\"), \"Nell before Puur\" (siehe Begriff \"schieber_taktiken_nell_vor_puur\")\n• **Partner signals:** the overview (siehe Begriff \"schieber_taktiken_advanced\"), \"cross-discarding\" (siehe Begriff \"schieber_taktiken_querverwerfen\"), \"Discarding in Slalom\" (siehe Begriff \"schieber_taktiken_verwerfen_slalom\"), \"Discarding in Quer\" (siehe Begriff \"schieber_taktiken_verwerfen_quer\")\n\n## Playing Schieber online\n\nIn the \"JassGuru Arena\" (siehe Begriff \"jassapps_jassguru\") you can play Schieber online: with your own Jass friends or with the \"Jass AI\" (siehe Begriff \"jass_ki\") Albis 001 as partner and fellow player."
   },
+  "general_scoring_rules": {
+    "faqs": [
+      {
+        "answer": "Every round has 157 points: 152 from the cards and 5 for the last trick.",
+        "question": "How many points are there in a Jass?"
+      },
+      {
+        "answer": "It counts 5 points. They are already included in the 157.",
+        "question": "How much does the last trick count?"
+      },
+      {
+        "answer": "Melds, the marriage with 20 points and, for a match, 100 points.",
+        "question": "What is added to the 157 points?"
+      }
+    ],
+    "id": "general_scoring_rules",
+    "metadata": {
+      "seoDescription": "Every round has 157 points: 152 from the cards and 5 for the last trick. Melds and the marriage are added, and 100 points for a match.",
+      "seoTitle": "Counting points in Jass: 157 and what is added | JassWiki",
+      "titel": "Counting points"
+    },
+    "text": "The most important number in Jass is 157. That is how many points there are in every round: 152 in the cards and 5 for the last trick. So once you have counted your own, you know the opponents' too. You only have to be able to subtract.\n\nWhat each card counts is under \"card values\" (siehe Begriff \"general_card_values\").\n\n## What can be added\n\n| For | Points |\n|---|---|\n| Meld (siehe Begriff \"expressions_weis\") (Wys): three or more cards of one suit in a row or four of a kind | from 20 |\n| Marriage (siehe Begriff \"weis_rules_stock\") (Stöck): king and Ober of the trump suit in one hand | 20 |\n| Match (siehe Begriff \"expressions_matsch\") (Matsch): all nine tricks | 100 |\n\nThese points are added to the 157. The 5 for the last trick, on the other hand, are already included. \"Cinq Cents\" (siehe Begriff \"variants_two_player_cinq_cents\") and Jass variants with a double deck count differently.\n\n## Who wins the trick\n\nIf there is trump (siehe Begriff \"expressions_trumpffarbe\") in the trick, the highest trump wins. Otherwise the strongest card of the suit led wins: in Obenabe (siehe Begriff \"expressions_obenabe\") the highest, in Undenufe (siehe Begriff \"expressions_undenufe\") the lowest. An ace of another suit does not win the trick then."
+  },
+  "hingelegter_matsch": {
+    "faqs": [
+      {
+        "answer": "The player who chose trump has nine certain tricks, lays their cards face up and says “hingelegt!”. The round is not played out.",
+        "question": "What is a laid-down match?"
+      },
+      {
+        "answer": "The opponents score a counter-match, even if a trick was very unlikely for them.",
+        "question": "What happens if the laid-down match is not certain?"
+      }
+    ],
+    "id": "hingelegter_matsch",
+    "metadata": {
+      "seoDescription": "Nine certain tricks in the hand: then the player who chose trump may lay down their cards. If one is uncertain, the opponents score a counter-match.",
+      "seoTitle": "Laid-down match in Jass: nine certain tricks | JassWiki",
+      "titel": "Laid-down match"
+    },
+    "text": "Some hands play themselves. If the player who chose trump has nine certain tricks in their hand, they lay their cards face up on the table and say “hingelegt!” (laid down). The round is over and the match (siehe Begriff \"expressions_matsch\") (Matsch) is made.\n\nAll nine must be certain. If an opponent could take a trick even in the most unlikely case, the opponents score a counter-match (siehe Begriff \"kontermatsch\"). Before the grand gesture, it is better to look twice."
+  },
   "jass_ki": {
     "faqs": [
       {
@@ -768,6 +1106,40 @@
     },
     "text": "The next card stays in the hand until the new trick has begun. Pulling it out earlier is forbidden. Whoever does so shows everyone that they no longer have to think.\n\nOnce the trick is under way, you may have your card ready as long as it does not become a signal. Otherwise it is Spielverrat (siehe Begriff \"spielverrat\") (table talk)."
   },
+  "kartenpunkte_nicht_gezaehlt": {
+    "faqs": [
+      {
+        "answer": "The round is not repeated. Both teams estimate their points and agree. Together they must make 157.",
+        "question": "What applies if nobody has counted the points?"
+      }
+    ],
+    "id": "kartenpunkte_nicht_gezaehlt",
+    "metadata": {
+      "seoDescription": "The round is over, the cards are put together and nobody has counted. What applies in Jass then: estimate and agree.",
+      "seoTitle": "Jass rules: what if nobody counted the points? | JassWiki",
+      "titel": "Points not counted"
+    },
+    "text": "If nobody has counted and the cards are already put together, each team estimates its points. Then you agree on a number. The round is not repeated, however fine it was.\n\nA simple sum helps with the estimate: the two numbers together make 157. If you claim 110 for yourself, you leave the others 47."
+  },
+  "kontermatsch": {
+    "faqs": [
+      {
+        "answer": "The team that did not choose trump takes all nine tricks.",
+        "question": "What is a counter-match (Kontermatsch)?"
+      },
+      {
+        "answer": "257 points like a match, in marks 2 instead of 1.",
+        "question": "How much is a counter-match worth?"
+      }
+    ],
+    "id": "kontermatsch",
+    "metadata": {
+      "seoDescription": "Counter-match: the team that did not choose trump takes all the tricks. It is worth 257 points and earns 2 marks in Schieber.",
+      "seoTitle": "Counter-match in Jass: meaning and scoring | JassWiki",
+      "titel": "Counter-match (Kontermatsch)"
+    },
+    "text": "One team chooses trump and does not take a single trick. The other takes all nine. That is a counter-match, Kontermatsch in Swiss German. It is rare. Those who suffer one talk about it even more rarely. The opponents also score it with a \"laid-down match\" (siehe Begriff \"hingelegter_matsch\") if they could take a trick even in the most unlikely case.\n\nIn points it counts like any match (siehe Begriff \"expressions_matsch\"): 157 plus a bonus of 100, so 257. In marks it counts double: 2 instead of 1."
+  },
   "liegengelassene_stiche": {
     "faqs": [
       {
@@ -782,6 +1154,37 @@
       "titel": "Tricks left lying"
     },
     "text": "The player who wins a trick takes it and turns it over at once. If it is still lying open when the next trick is complete, the cards belong to the opponents.\n\nThat sounds strict. But an open trick is a crib sheet for the whole table."
+  },
+  "matsch": {
+    "faqs": [
+      {
+        "answer": "In the trump suit, the Puur counts 20, the Nell 14, the ace 11, the Banner 10, the king 4 and the Ober 3 points. In the other suits, the ace counts 11, the Banner 10, the king 4, the Ober 3 and the Under 2 points.",
+        "question": "What do the cards count with trump?"
+      },
+      {
+        "answer": "In Obenabe, the aces count 11 points each and the eights 8 points.",
+        "question": "How are points counted in Obenabe?"
+      },
+      {
+        "answer": "In Undenufe, the sixes count 11 points each and the eights 8 points.",
+        "question": "How are points counted in Undenufe?"
+      },
+      {
+        "answer": "In Slalom, either the aces OR the sixes count 11 points each, depending on whether it starts with Obenabe or Undenufe. The eights always count 8 points.",
+        "question": "What applies in Slalom?"
+      },
+      {
+        "answer": "In Trio, the Puur counts 20 points and the Nell 14 points. The aces count 11 points, whatever it starts with.",
+        "question": "How does counting differ in Trio?"
+      }
+    ],
+    "id": "matsch",
+    "metadata": {
+      "seoDescription": "What the cards count in every Schieber contract: Obenabe ace 11 and eight 8, Undenufe six 11, Slalom and Quer by the start, 3×3 with Puur 20, Nell 14.",
+      "seoTitle": "Schieber card values: trump, Obenabe, Undenufe | JassWiki",
+      "titel": "Card values by contract"
+    },
+    "text": "In Schieber (siehe Begriff \"general_schieber\"), the value of the cards depends on the contract. In trump, Obenabe and Undenufe, the cards together count 152 points each time, 157 with the last trick.\n\n| Card | Trump suit | Other suits with trump | Obenabe | Undenufe |\n|---|---|---|---|---|\n| Ace | 11 | 11 | 11 | 0 |\n| King | 4 | 4 | 4 | 4 |\n| Ober | 3 | 3 | 3 | 3 |\n| Under | 20 (Puur) | 2 | 2 | 2 |\n| Banner | 10 | 10 | 10 | 10 |\n| Nine | 14 (Nell) | 0 | 0 | 0 |\n| Eight | 0 | 0 | 8 | 8 |\n| Seven | 0 | 0 | 0 | 0 |\n| Six | 0 | 0 | 0 | 11 |\n\nEach contract in detail:\n\n**Obenabe:**\n• In Obenabe, the aces count 11 points each and the eights 8 points\n\n**Undenufe:**\n• In Undenufe, the sixes count 11 points each and the eights 8 points\n\n**Slalom:**\n• In Slalom, either the aces OR the sixes count 11 points each, depending on whether it starts with Obenabe or Undenufe\n• The eights count 8 points\n\n**Quer/Guschti:**\n• As in Slalom, in Quer either the aces OR the sixes count 11 points each, depending on whether it starts with Obenabe or Undenufe\n• The eights count 8 points\n\n**3x3/Trio:**\n• In Trio, the Puur counts 20 points and the Nell 14 points\n• The aces count 11 points, whether it starts with Obenabe or Undenufe\n• It is also common for the sixes to count 11 points instead of the aces. The table agrees on this as a house rule"
   },
   "mischen": {
     "faqs": [
@@ -928,6 +1331,48 @@
     },
     "text": "If all the remaining tricks are certain, you can cut the round short. You say “Rest” and lay your cards face up. This also applies if you can only do it together with your partner.\n\nIf it is wrong, all the remaining tricks go to the opponents. It is enough that one of them could in theory still take a trick, for example with a \"trapped\" (siehe Begriff \"expressions_klemmen\") card.\n\nIf the player who claims is sure of all nine tricks even before the first one, that is a \"laid-down match\" (siehe Begriff \"hingelegter_matsch\"). There the penalty is even higher."
   },
+  "schneider": {
+    "faqs": [
+      {
+        "answer": "A team has not even reached half the target at the end. With 2500 points, the limit is 1250.",
+        "question": "What does Schneider mean in Jass?"
+      },
+      {
+        "answer": "The winner scores 2 marks for it.",
+        "question": "How many marks does Schneider earn?"
+      },
+      {
+        "answer": "Yes, with the marriage, or in the first trick with a meld. Whether it is enough is decided by the end-of-game rule.",
+        "question": "Can you escape from Schneider?"
+      }
+    ],
+    "id": "schneider",
+    "metadata": {
+      "seoDescription": "A team is Schneider if it does not even have half the target at the end. That earns the winner two marks. How you can still meld your way out.",
+      "seoTitle": "Schneider in Jass: limit, marks, escape | JassWiki",
+      "titel": "Schneider"
+    },
+    "text": "A team is Schneider (tailor) if it has not even reached half the target at the end. Losing is bad enough. Losing like this costs extra.\n\nIf the game is played to 2500 points, the limit is 1250. What counts is the moment when the opponents \"go out\" (siehe Begriff \"bedanken\"). A table can agree on a different limit before the first round.\n\n## What it costs\n\nThe winner scores 2 marks for it. If you play for money, the Schneider team pays double the stake. Schneider is usual in Schieber (siehe Begriff \"general_schieber\"), in Kreuzjass, in Bieter (siehe Begriff \"variants_strategic_bieder\") and in Sidi-Barrani (siehe Begriff \"variants_strategic_sidi_barrani\").\n\n## Melding your way out of Schneider\n\nYou can still meld your way out. A meld (Wys) counts only in the first trick. You may declare the marriage (Stöck) at any time if it helps you out of Schneider. What is still enough is decided by the \"end-of-game rule\" (siehe Begriff \"ausmachregel\").\n\n| What was agreed | What the opponents win with | What helps the losers |\n|---|---|---|\n| Stöck, Wys, Stich (marriage, meld, trick) | with the trick | Marriage and meld still count |\n| Stöck, Stich, Wys (marriage, trick, meld) | with the trick | Only the marriage still counts, the meld comes too late |\n| either of these | with the marriage | Nothing any more |\n\nThe marriage counts 20 points. The king and Ober may still be in the hand."
+  },
+  "schreiben": {
+    "faqs": [
+      {
+        "answer": "Until you must play your first card in the new round.",
+        "question": "Until when may you write down points in Jass?"
+      },
+      {
+        "answer": "If only one player keeps score, during the whole of the next round.",
+        "question": "How long may you demand a correction?"
+      }
+    ],
+    "id": "schreiben",
+    "metadata": {
+      "seoDescription": "After every round, the points are written down. Until when you may do so and how long you can object. Everyone must be able to read the chalkboard.",
+      "seoTitle": "Scoring in Jass: until when may you write? | JassWiki",
+      "titel": "Scoring"
+    },
+    "text": "In Jass, the chalk has more power than the Puur, the highest trump. What is on the chalkboard counts until someone objects in time.\n\n## When you write\n\nPoints are written down right after the round. The scorekeeper has until they must play their first card in the new round. After that it is too late.\n\n## When you object\n\nIf only one player keeps score, for example in Coiffeur (siehe Begriff \"variants_family_coiffeur_schieber\"), in Pandur (siehe Begriff \"variants_strategic_pandur\") or in Handjass (siehe Begriff \"variants_strategic_handjass\"), anyone may demand a correction (siehe Begriff \"weis_rules_notation_correction\") during the whole of the next round.\n\n## What the chalkboard looks like\n\nEveryone must be able to read it. Anyone may demand that. Where the marks go is under \"How to write the points\" (siehe Begriff \"weis_rules_notation_basics\"). What belongs on the right is under \"Right side of the board\" (siehe Begriff \"weis_rules_notation_numbers\").\n\nOn \"jassguru.ch\" (siehe Begriff \"jassapps_jassguru\") you keep score with your phone instead of chalk. Everyone at the table sees the score."
+  },
   "spiel_annullieren": {
     "faqs": [
       {
@@ -996,6 +1441,29 @@
     },
     "text": "Many mistakes cost a trick. A player who throws down their cards loses the whole round.\n\nIt is not repeated. The team at fault gets no points, the opponents may score a match (siehe Begriff \"expressions_matsch\") (Matsch). So throwing down your cards in anger at a bad hand turns it into the worst of the evening.\n\nWith a false meld (siehe Begriff \"expressions_weis\") (Wys), the meld is struck off. Then the opponents choose whether to play on or to deal again. A higher penalty is agreed by the table before the game."
   },
+  "spielverrat": {
+    "faqs": [
+      {
+        "answer": "Any remark and any sign that reveals something about the cards. Knocking, looks and gestures are part of it too.",
+        "question": "What is Spielverrat (table talk) in Jass?"
+      },
+      {
+        "answer": "The opponents may demand that the round be cancelled, including the points already written down.",
+        "question": "What happens in case of Spielverrat?"
+      },
+      {
+        "answer": "No. It reveals something about your own cards and counts as Spielverrat.",
+        "question": "Is knocking allowed in Jass?"
+      }
+    ],
+    "id": "spielverrat",
+    "metadata": {
+      "seoDescription": "Remarks, knocking, looks: what counts as Spielverrat (table talk) in Jass, what is allowed and what the opponents may demand.",
+      "seoTitle": "Table talk in Jass (Spielverrat): the rules | JassWiki",
+      "titel": "Spielverrat (table talk)"
+    },
+    "text": "In Jass you talk with the cards. Everything else that reveals something about them is Spielverrat, table talk.\n\n## What it includes\n\n- Remarks (siehe Begriff \"expressions_schnorren\") about cards that have already been played\n- Hints about strong cards, even a quiet \"Bock\" (siehe Begriff \"expressions_bock\")\n- Pointers to suits that someone has called or discarded\n- Advice on tactics\n- Comments on the points the opponents are making in this round\n- Knocking on the table\n- Looks, gestures and facial expressions\n- Questions that reveal something, such as “Whose trick is this?”\n\nAnswering such a question is forbidden too. So “How many trumps have gone?” gets two people into trouble at once.\n\n## What it costs\n\nThe opponents may demand that the round \"be cancelled\" (siehe Begriff \"spiel_annullieren\"), including the points already written down.\n\n## What is allowed\n\nEverything that reveals nothing about the cards and points of this round. That goes for questions (siehe Begriff \"fragen_waehrend_spiel\") too. In Aucho (siehe Begriff \"variants_strategic_aucho_vier\"), three questions are allowed: whether to win the trick or smear, whether to lead high or low, whether to play a small or a high card."
+  },
   "stechwert_verlieren": {
     "faqs": [
       {
@@ -1041,6 +1509,29 @@
       "titel": "Trump choice"
     },
     "text": "When choosing, the first word counts. A player who says “Eichel” and meant “Schilten” plays Eichel. If they correct themselves in the same breath, fair opponents let it pass.\n\n## When nobody says anything\n\nThat is a choice too. If \"forehand\" (siehe Begriff \"expressions_vorhand\") (Swiss German: Vorhand), the player to the dealer's right, leads without a word in Schieber (siehe Begriff \"general_schieber\"), the suit of their first card is trump. This applies even to an ace or a six. So if you want to play Obenabe (siehe Begriff \"expressions_obenabe\"), Undenufe (siehe Begriff \"expressions_undenufe\") or Slalom (siehe Begriff \"expressions_slalom\"), you must say so. Thinking it is not enough.\n\n## The partner waits\n\nAs long as forehand has neither chosen nor passed, their partner leaves their cards on the table. If you do not yet know your hand, you cannot \"give anything away\" (siehe Begriff \"spielverrat\") either."
+  },
+  "untertrumpfen": {
+    "faqs": [
+      {
+        "answer": "Someone has already trumped and you add a lower trump yourself.",
+        "question": "What does undertrumping mean in Jass?"
+      },
+      {
+        "answer": "Only if you have nothing but trumps in your hand.",
+        "question": "May you undertrump in Schieber?"
+      },
+      {
+        "answer": "Yes, as soon as you do not have the suit led.",
+        "question": "May you undertrump in Differenzler?"
+      }
+    ],
+    "id": "untertrumpfen",
+    "metadata": {
+      "seoDescription": "Undertrumping means playing a lower trump than one already in the trick. In Schieber you may do so only if you have nothing but trumps.",
+      "seoTitle": "Undertrumping in Jass: when is it allowed? | JassWiki",
+      "titel": "Undertrumping"
+    },
+    "text": "A suit has been led, someone has already trumped and you add a lower trump yourself. That is undertrumping. In Schieber you may do this only if you have nothing but trumps in your hand.\n\n| Jass variant | When you may undertrump |\n|---|---|\n| Schieber, Kreuzjass, Handjass, Zuger, Bieter | When you have only trumps left in your hand |\n| Differenzler, Misère, Hindersi, Molotow, Mittlere | Also when you do not have the suit led |\n\nIn the second group you want as few points as possible or exactly the number you predicted. There, getting rid of cards is part of the game. In Bolschewik (siehe Begriff \"variants_strategic_bolschewik\"), a player who does not have the suit led may also undertrump. So says Dani Müller, “Stöck Wys Stich”.\n\nIf trump is led, there is no undertrumping. Then you must \"follow with trump\" (siehe Begriff \"nichtfarben\"), whether high or low. Only the Puur, the Under of trumps, may stay in the hand."
   },
   "variants_chratze": {
     "faqs": [
@@ -2207,6 +2698,82 @@
     },
     "text": "A player who plays a card before it is their turn plays out of turn, “vorspielen” in Swiss German. The card stays on the table and may not be taken back. The players who come before them now know it already. That is punishment enough.\n\nIn dialect, people also say “vorgeben”.\n\n## If it was the wrong suit as well\n\nThen the rules for a revoke (siehe Begriff \"nichtfarben\") apply: the trick goes to the opponents, the card is exchanged for the right one. Both cards lose their trick-winning power and keep their points. The next trick is led by the opponent to the right of the player at fault. If one of the two opponents wins the trick anyway, they also lead to the next one.\n\n## In the last trick\n\nHere playing out of turn is allowed. Everyone has only one card left, so the order no longer changes anything."
   },
+  "weis_rules_kreuzweis": {
+    "faqs": [
+      {
+        "answer": "One card belongs to a sequence and to four of a kind at once, such as the Rosen king in three in a row and in four kings. Both melds are valid, in the example 120 points together.",
+        "question": "What is a Kreuzweis?"
+      },
+      {
+        "answer": "With the first card you play, you name the more valuable meld. You declare the second as soon as it is clear that your own team holds the highest meld at the table.",
+        "question": "How do you declare a Kreuzweis?"
+      },
+      {
+        "answer": "In every contract that allows melding. Some tables do not accept it and agree on that before the game.",
+        "question": "Is the Kreuzweis valid everywhere?"
+      }
+    ],
+    "id": "weis_rules_kreuzweis",
+    "metadata": {
+      "seoDescription": "One card belongs to a sequence and to four of a kind at once, and both melds count. Example with 120 points and how to declare it.",
+      "seoTitle": "Kreuzweis in Jass: one card in two melds | JassWiki",
+      "titel": "Kreuzweis"
+    },
+    "text": "In a Kreuzweis (literally “cross meld”), a player melds the same card twice: in a sequence and in four of a kind. Both melds (siehe Begriff \"expressions_weis\") (Wys) are valid, each on its own. If the team scores, it scores both.\n\n[[karten: rosen-ober, rosen-koenig!, rosen-ass | Three in a row in Rosen, 20 points | Kreuzweis, first meld]]\n\n[[karten: eichel-koenig, rosen-koenig!, schellen-koenig, schilten-koenig | The four kings, 100 points. The Rosen king is in both melds | Kreuzweis, second meld]]\n\nThe Rosen king belongs to both. Together the Kreuzweis counts 120 points.\n\n## How the Kreuzweis is declared\n\nWith the first card they play, the player declares the more valuable of the two melds. They declare the second as soon as it is clear that their team holds the highest meld at the table and may score. Both melds must be valid on their own: three in a row as an unbroken sequence in one suit, four of a kind from all four suits.\n\nThe marriage (siehe Begriff \"weis_rules_stock\") (Stöck) stands outside this rule: the king and Ober of the trump suit may be part of a sequence at the same time, and the marriage always counts on its own.\n\n## Where the Kreuzweis is valid\n\nThe Kreuzweis is valid in every contract that allows melding. Some tables do not accept it. Tables that play this way \"agree on it before the game\" (siehe Begriff \"regeln_tischregel\")."
+  },
+  "weis_rules_notation_basics": {
+    "faqs": [
+      {
+        "answer": "With marks: 100 points at the top, 50 in the middle, 20 at the bottom. The rest goes as a number on the right side.",
+        "question": "How do you write the points on the Jass chalkboard?"
+      },
+      {
+        "answer": "One mark in the middle, two at the bottom and the number 7 on the right.",
+        "question": "How do you write 97 points?"
+      }
+    ],
+    "id": "weis_rules_notation_basics",
+    "metadata": {
+      "seoDescription": "At the top a mark counts 100 points, in the middle 50, at the bottom 20. How to write on the Jass chalkboard in Schieber, with an example.",
+      "seoTitle": "Writing points in Jass: marks on the board | JassWiki",
+      "titel": "How to write the points"
+    },
+    "text": "On the Jass chalkboard, not every mark is worth the same. It depends on where it stands.\n\n| Where on the board | A mark counts |\n|---|---|\n| At the top | 100 points |\n| In the middle | 50 points |\n| At the bottom | 20 points |\n\nAt the top and bottom you write from left to right. What cannot be written with marks goes as a number on the \"right side\" (siehe Begriff \"weis_rules_notation_numbers\").\n\n## An example\n\nA team has made 97 points. That is one mark in the middle for 50, two marks at the bottom for 40 and the number 7 on the right.\n\nThe points are \"written down\" (siehe Begriff \"schreiben\") right after the round. Everyone must be able to read them."
+  },
+  "weis_rules_notation_correction": {
+    "faqs": [
+      {
+        "answer": "If only one player keeps score, during the whole of the next round.",
+        "question": "How long can you correct a scoring mistake in Jass?"
+      }
+    ],
+    "id": "weis_rules_notation_correction",
+    "metadata": {
+      "seoDescription": "If only one player keeps score in Jass, anyone may demand a correction during the whole of the next round. What else applies.",
+      "seoTitle": "Scoring mistake in Jass: how long to correct? | JassWiki",
+      "titel": "Correction rules"
+    },
+    "text": "If only one player keeps score in Jass, the others had better watch closely. They can have a mistake corrected during the whole of the next round.\n\n- **Who:** Anyone who suspects a mistake may demand a correction.\n- **How long:** During the whole of the next round. After that, what is written stays.\n- **The chalkboard:** All the points from the beginning must be readable on it. Anyone may demand this too at any time.\n\nIf both teams keep score, the rule for the \"right side of the board\" (siehe Begriff \"weis_rules_notation_numbers\") applies."
+  },
+  "weis_rules_notation_numbers": {
+    "faqs": [
+      {
+        "answer": "A single number: the rest that cannot be written with marks. It may be negative too.",
+        "question": "What is on the right of the Jass chalkboard?"
+      },
+      {
+        "answer": "Once both scorekeepers have entered it, only with clear proof.",
+        "question": "Can you change the number afterwards?"
+      }
+    ],
+    "id": "weis_rules_notation_numbers",
+    "metadata": {
+      "seoDescription": "On the right side of the Jass chalkboard there is only ever one number. It may be negative too. When you can still change it.",
+      "seoTitle": "Right side of the Jass board: one number only | JassWiki",
+      "titel": "Right side of the board"
+    },
+    "text": "On the right of the Jass chalkboard there is room for exactly one number. If it changes, the old one is wiped off. If there were two, there would be two opinions as well.\n\nThe number is the rest that cannot be written with marks (siehe Begriff \"weis_rules_notation_basics\"). It may be positive or negative, for example 8 or -12.\n\nOnce both scorekeepers have entered the number, it counts. After that it may be changed only if the mistake is clearly proven."
+  },
   "weis_rules_stock": {
     "faqs": [
       {
@@ -2273,6 +2840,25 @@
       "titel": "Stöck: the marriage"
     },
     "text": "The marriage, in Swiss German Stöck, is the king and Ober of the trump suit in one hand. It counts 20 points and is a meld (Wys) with rules of its own: it is declared with the second of the two cards. It counts for its team even when the opponents hold the higher meld or leave it no trick. This article describes the rules of the [Jassverband Schweiz](https://jassverband.ch). Whatever a table agrees otherwise before play is a \"house rule\" (siehe Begriff \"regeln_tischregel\") for that table.\n\n## What the marriage is\n\n[[karten: rosen-ober, rosen-koenig | The marriage with Rosen as trump: king and Ober of the trump suit, 20 points | Marriage]]\n\nThe king and Ober become the marriage only when their suit is trump (siehe Begriff \"expressions_trumpffarbe\"). If trump changes with the next round, they are two ordinary cards again. That is why there is no marriage in Obenabe (siehe Begriff \"expressions_obenabe\") and Undenufe (siehe Begriff \"expressions_undenufe\").\n\nAt the table it is always **die Stöck**, singular and plural alike.\n\n## When and how the marriage is declared\n\nFor their other melds, a player chooses which ones to declare. They always declare the marriage.\n\nAn ordinary meld is declared when the player plays their first card of the round, whatever that card is. The marriage is declared only with the second of its two cards. A player who plays the king and still holds the Ober says nothing yet. Only with the second card do they say “Stöck”, in whichever trick that happens.\n\n| When | What applies |\n|---|---|\n| The first of the two cards has been played | Say nothing yet. The declaration comes with the second |\n| The second of the two cards has been played | “Stöck”. The 20 go straight onto the chalkboard |\n| The next player has played on top of the second card | Too late, the marriage has lapsed |\n| The partner notices that the declaration is missing | They stay silent. Only the player holding the marriage can declare it. If the partner says it for them, the marriage has lapsed |\n| The second card is the last of the trick | The declaration is valid until the trick is turned over. This is how the Jassverband reads it, because the same applies to an ordinary meld |\n\nOnce the next player has played on top of the second card or the round is over, the marriage has lapsed, both during the round and after it. This is what the Official Swiss Jass Rules (*Offizielles Schweizer Jassreglement*) say.\n\nTwo exceptions allow an earlier declaration:\n\n• **The marriage is part of another meld.** A player who holds a sequence in trumps containing the king and Ober, such as three in a row to the trump ace, may declare both with their first card: the sequence and the marriage. The marriage always counts. The sequence counts if their team holds the highest meld at the table\n• **The marriage is enough to finish the game.** If a team needs 20 points or fewer to reach the target, it may declare the marriage in advance at any time, even before either of the two cards has been played, but at the latest with the second. For the Berg (siehe Begriff \"bergpreis\"), the prize for the first team to reach half the target, the order marriage before meld before trick (see below) applies as well, so the marriage may be declared in advance there too\n\n[[karten: rosen-ober, rosen-koenig, rosen-ass | Three in a row to the trump ace, 20 points, with the marriage inside it, worth another 20. Both are declared with the first card the player plays in the round. 40 together if their team holds the highest meld at the table | Three in a row with marriage]]\n\nThe marriage counts extra alongside any other meld, so the king and Ober may be part of both. For a sequence and four of a kind, Kreuzweis (siehe Begriff \"weis_rules_kreuzweis\") covers this.\n\n## The marriage stands outside the comparison of melds\n\nFor all other melds, only the team with the highest single meld (siehe Begriff \"expressions_weis\") scores. The marriage stands outside this comparison:\n\n| Situation | Ordinary meld | Marriage |\n|---|---|---|\n| The opponents hold the higher meld | lapses | counts |\n| Your own team takes no trick and the opponents make the match (siehe Begriff \"expressions_matsch\"), in Swiss German Matsch | counts today, lapsed under the old rules | counts, then as now |\n| Trump counts double | with the multiplier | with the multiplier, so 40 |\n\nUnder the old Jass rules, which applied until the end of the 20th century, a team could score its meld only if it took at least one trick. The marriage could always be scored, the meld only once the trick was in. That is why some tables still know the order “Stöck, Stich, Wys” (marriage, trick, meld): the trick was certain, the meld not yet.\n\nWhen Schieber (siehe Begriff \"general_schieber\") is played with multipliers, the multiplier of the trump suit applies equally to card points, melds and the marriage: with a trump suit that counts double, the marriage scores 40.\n\n## Stöck, Wys, Stich (marriage, meld, trick)\n\nThe saying states the \"end-of-game rule\" (siehe Begriff \"ausmachregel\"): if both teams reach the target in the first trick of the last round, the order marriage before meld before trick decides, no matter who \"went out\" (siehe Begriff \"bedanken\") first.\n\n| Score before the last round, target 1000 | Team A | Team B |\n|---|---|---|\n| Before the round | 981 | 971 |\n| The first trick, 30 points, goes to B | 981 | 1001 |\n| A declares the marriage | 1001 | 1001 |\n| Who wins | **A, because the marriage comes before the trick** | |\n\nIf the marriage alone reaches the target, its team wins. If it reaches the target only together with a meld, the ordinary comparison applies to that meld: the opponents' four in a row beats the marriage and three in a row together.\n\nThis order applies only in the first trick. Once someone has led to the second trick, the first team to go out with enough points wins. A player who declares the marriage only after the opponents have gone out is too late. That is why it pays to declare the marriage in advance as soon as it reaches the target. A table that wants another order, such as “Stöck, Stich, Wys”, agrees on it before the game.\n\n## The marriage in individual Jass variants\n\n• **Schieber:** as above, with the multiplier of the trump suit\n• **Bieter** (siehe Begriff \"variants_strategic_bieder\"): if the “König” (king), the single player, declines to play a round, the two opponents, the “Bauernpartei” (peasants' team), add their marriage to the 257 points. The König scores their own marriage only if they play\n• **Hindersi** (siehe Begriff \"variants_specialty_hindersi_vier\"): only the card points count there. Melds and the marriage stay out of the game"
+  },
+  "zaehlweise_striche": {
+    "faqs": [
+      {
+        "answer": "The win earns 2, the Berg 1, a match 1, Schneider and counter-match 2 each.",
+        "question": "What earns marks in Schieber?"
+      },
+      {
+        "answer": "Because both succeed rarely. Older rules give only 1 mark for them.",
+        "question": "Why do Schneider and counter-match earn 2 marks?"
+      }
+    ],
+    "id": "zaehlweise_striche",
+    "metadata": {
+      "seoDescription": "What earns marks in Schieber: win 2, Berg 1, match 1, Schneider 2, counter-match 2. With a worked example.",
+      "seoTitle": "Counting marks in Schieber: win 2, Berg 1 | JassWiki",
+      "titel": "Counting marks"
+    },
+    "text": "In Schieber (siehe Begriff \"general_schieber\") you can lose a game and still go home with marks (Striche). You can earn them along the way too.\n\n| For | Marks |\n|---|---|\n| Win | 2 |\n| Berg (siehe Begriff \"bergpreis\"), first to reach half the target | 1 |\n| Match (siehe Begriff \"expressions_matsch\") (Matsch), all nine tricks | 1 |\n| Schneider (siehe Begriff \"schneider\"), opponents below half the target | 2 |\n| Counter-match (siehe Begriff \"kontermatsch\") | 2 |\n\nAt the end all the marks are added up. An example: team A takes the Berg and wins the game, which makes 3 marks. Team B has made two matches along the way, which makes 2. Team A is one mark ahead.\n\n## Why Schneider and counter-match earn 2\n\nOlder rules give only 1 mark for either. The Jassverband Schweiz gives 2, because both succeed rarely. If you want to do it differently, agree on it before the first round."
   },
   "zusammenwerfen": {
     "faqs": [
