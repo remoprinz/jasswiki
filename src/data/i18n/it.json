@@ -353,6 +353,7 @@
     "id": "expressions_ablupf",
     "metadata": {
       "seoDescription": "L'«Ablupf» è l'alzata delle carte e ciò che ne esce. Perché alcuni giocatori di jass lo ritengono il momento più importante del gioco.",
+      "seoTitle": "Ablupf nel jass: l'alzata e ciò che ne esce | JassWiki",
       "titel": "Ablupf"
     },
     "text": "L'«Ablupf» indica l'alzata delle carte e, allo stesso tempo, ciò che ne esce. Se chi è di mano ha buone carte, è stato un buon «Ablupf». Se ha brutte carte, è stato buono lo stesso, ma per gli avversari.\n\nAlzare il mazzo (siehe Begriff \"abheben\") è obbligatorio in ogni tipo di jass. Lo fa il giocatore a sinistra del mazziere. Solleva almeno tre carte.\n\nAlcuni giocatori considerano l'«Ablupf» il momento più importante di tutto il gioco. Alzano con zelo superstizioso e rituali teatrali. Le carte restano impassibili."
@@ -366,7 +367,8 @@
     ],
     "id": "expressions_am_druecker",
     "metadata": {
-      "seoDescription": "«Am Drücker» è la squadra che ha scelto la briscola. Che cosa fa ora il partner e che cosa rivela la prima carta.",
+      "seoDescription": "«Am Drücker» è la squadra che ha scelto la briscola. Che cosa fa il partner di chi ha scelto e che cosa rivela la prima carta.",
+      "seoTitle": "Am Drücker nel jass: la squadra che ha scelto | JassWiki",
       "titel": "Am Drücker"
     },
     "text": "«Am Drücker» si dice della squadra (siehe Begriff \"expressions_team\") che ha scelto la briscola. Il tono lo dà chi ha scelto. Il suo partner mette da parte i propri piani e gioca per lui.\n\nPer farlo deve leggere ciò che mostra chi ha scelto. Se questi sceglie Obenabe (siehe Begriff \"expressions_obenabe\") e comincia con l'asso di Schellen, probabilmente è forte a Schellen. Allora ogni carta di Schellen che gli si porta più tardi è un aiuto."
@@ -384,7 +386,8 @@
     ],
     "id": "expressions_banner",
     "metadata": {
-      "seoDescription": "Il Banner è il dieci delle carte svizzero-tedesche: vale 10 punti, ma per fare le prese è solo di media forza. Perché lo si regala volentieri.",
+      "seoDescription": "Il Banner è il dieci delle carte svizzero-tedesche: vale 10 punti, ma nelle prese ha forza media. Perciò lo si mette volentieri in una presa del partner.",
+      "seoTitle": "Banner nel jass: il dieci che vale 10 punti | JassWiki",
       "titel": "Banner"
     },
     "text": "Il Banner è il dieci delle carte svizzero-tedesche. Vale 10 punti. In un seme normale solo l'asso porta di più, con 11. Per fare le prese è di media forza: l'asso, il re, l'Ober e l'Under stanno sopra di lui.\n\n[[karten: rosen-banner, schellen-banner, eichel-banner, schilten-banner | I quattro Banner. Su ognuno sventola una bandiera | Banner]]\n\nVale molto ed è poco protetto: per questo lo si mette preferibilmente in una presa che appartiene già al partner. Questo si chiama caricare, in tedesco «schmieren» (siehe Begriff \"expressions_schmieren\"). Nelle carte francesi è il dieci e non ha un nome particolare."
@@ -490,6 +493,7 @@
     "id": "expressions_bock",
     "metadata": {
       "seoDescription": "Il «Bock» è la carta più alta ancora in gioco in un seme. Come il titolo passa dall'asso al re e perché prima bisogna tirare briscola.",
+      "seoTitle": "Bock nel jass: la carta più alta di un seme | JassWiki",
       "titel": "Bock"
     },
     "text": "Il «Bock», detto anche «Bockkarte», è la carta più alta ancora in gioco in un seme. Nel suo seme batte qualsiasi altra carta. Solo una briscola (siehe Begriff \"expressions_trumpffarbe\") può tagliarlo.\n\n## Dall'asso al sei\n\nIl titolo si eredita. All'inizio il «Bock» è l'asso. Quando è stato giocato, subentra il re. Quando sono stati giocati l'asso, il re e l'Ober, tocca all'Under. La successione arriva fino al sei: quando le altre otto carte di un seme sono state giocate, perfino il sei è un «Bock». In Undenufe (siehe Begriff \"expressions_undenufe\") l'ordine è inverso: lì il sei è il «Bock» fin dall'inizio.\n\n[[karten: rosen-ober!, rosen-koenig, rosen-ass | L'asso e il re sono stati giocati. Ora l'Ober di Rosen è il «Bock» | Ober di Rosen come Bock]]\n\nNel seme di briscola in cima stanno altre due carte: il Puur (siehe Begriff \"expressions_trumpf_bauer\") e il Nell (siehe Begriff \"expressions_nell\"). Lì l'asso deve mettersi in fila dietro di loro.\n\n## Contare le carte\n\nSe la propria carta è un «Bock», non lo dice nessuno, perché al tavolo accordi e segnali sono vietati. Resta da contare le carte. Ogni seme ha nove carte. Chi sa quali sono state giocate conosce il «Bock».\n\n## Prima tirare briscola\n\nFinché un avversario ha ancora briscole, il «Bock» di un altro seme è solo una promessa. Basta il sei di briscola per romperla. Per questo la squadra di chi ha scelto comincia con il tirare briscola (siehe Begriff \"schieber_taktiken_austrumpfen\"). Quando gli avversari non hanno più briscole, la promessa diventa una presa."
@@ -504,6 +508,7 @@
     "id": "expressions_braettli",
     "metadata": {
       "seoDescription": "I «Brättli» nel jass sono il sei, il sette, l'otto e il nove. Di solito valgono 0 punti. Quando il nove, l'otto e il sei si prendono comunque la scena.",
+      "seoTitle": "Brättli nel jass: dal sei al nove | JassWiki",
       "titel": "Brättli"
     },
     "text": "I «Brättli» sono le quattro carte basse di un seme: il sei, il sette, l'otto e il nove. In un seme normale valgono 0 punti quando si gioca con una briscola.\n\n[[karten: eichel-6, eichel-7, eichel-8, eichel-9 | Quattro «Brättli» a Eichel | Brättli]]\n\nTre di loro hanno comunque il loro grande momento. Nel seme di briscola il nove diventa il Nell (siehe Begriff \"expressions_nell\") e vale 14 punti. In Obenabe e in Undenufe l'otto vale 8 punti. In Undenufe (siehe Begriff \"expressions_undenufe\") il sei è addirittura la carta più alta e vale 11. Nello Schieber il sette aspetta ancora il suo.\n\nTutti e quattro servono per scartare (siehe Begriff \"schieber_taktiken_verwerfen\"): un «Brättli» dice qualcosa al partner e di solito non costa punti."
@@ -594,6 +599,7 @@
     "id": "expressions_haerdoepfel",
     "metadata": {
       "seoDescription": "Nel jass si chiamano «Härdöpfel» gli zeri sulla lavagna, soprattutto nell'Aucho. Chi li riceve e quanti possono diventare.",
+      "seoTitle": "Härdöpfel nel jass: gli zeri sulla lavagna | JassWiki",
       "titel": "Härdöpfel"
     },
     "text": "Un «Härdöpfel» (patata) è uno zero (siehe Begriff \"expressions_nuller\"), cioè un segno di cui bisogna liberarsi. Il nome si usa soprattutto nell'Aucho (siehe Begriff \"variants_strategic_aucho_vier\"). Lì segna un «Härdöpfel» chi perde la sua mano. Chi perde addirittura la mano con il «Lukas» (siehe Begriff \"expressions_lukas\") ne riceve due. Non hanno mai sfamato nessuno."
@@ -631,6 +637,7 @@
     "id": "expressions_hindersi",
     "metadata": {
       "seoDescription": "«Hindersi» si chiamano i tipi di jass in cui vince chi fa meno punti. Quali ne fanno parte e quale regola cambia.",
+      "seoTitle": "Hindersi: i tipi di jass in cui vince chi fa meno | JassWiki",
       "titel": "Hindersi"
     },
     "text": "«Hindersi» significa «all'indietro». Così si chiamano i tipi di jass in cui vince chi fa meno punti o meno prese. Ne fanno parte il Molotow (siehe Begriff \"variants_molotow\") e la Misère (siehe Begriff \"expressions_misere\").\n\nQui un asso è un peso: fa la presa e porta subito con sé i punti. Servono carte basse e un vicino che deve prendere.\n\nUna regola è più elastica del solito. Per giocare una briscola più bassa, l'«Untertrumpfen» (siehe Begriff \"untertrumpfen\"), basta non avere il seme giocato."
@@ -746,6 +753,7 @@
     "id": "expressions_klemmen",
     "metadata": {
       "seoDescription": "«Klemmen» significa tenere in mano una carta forte anche se farebbe la presa. A che cosa serve e che cosa può costare.",
+      "seoTitle": "Klemmen nel jass: tenere in mano il Bock | JassWiki",
       "titel": "Klemmen"
     },
     "text": "«Klemmen» significa poter fare la presa e non farla. La carta forte, di solito un «Bock» (siehe Begriff \"expressions_bock\"), resta in mano per un momento migliore. Chi tiene così l'asso di Eichel spera in una presa con più punti oppure vuole lasciare più tardi l'uscita al partner.\n\nL'attesa ha il suo prezzo. Se nessuno gioca più Eichel, l'asso non ha mai la sua occasione e finisce in una presa altrui. La pazienza costa allora undici punti."
@@ -802,6 +810,7 @@
     "id": "expressions_lukas",
     "metadata": {
       "seoDescription": "Il «Lukas» è il tallone dell'Aucho: nove carte che nessuno ha. Nel «Kehr» vengono scoperte. In caso di necessità il mazziere gioca con quelle.",
+      "seoTitle": "Lukas nell'Aucho: il tallone di nove carte | JassWiki",
       "titel": "Lukas"
     },
     "text": "Nell'Aucho (siehe Begriff \"variants_strategic_aucho_vier\") in quattro il mazziere distribuisce le carte solo agli altri tre. Le altre nove carte restano sul tavolo come tallone. Questo tallone si chiama «Lukas».\n\nSe un giocatore chiede un «Kehr» (siehe Begriff \"expressions_kehr\"), il mazziere scopre il «Lukas» carta dopo carta finché a qualcuno non va bene il seme come briscola. Se nessuno vuole scegliere la briscola e nessuno chiede un «Kehr», il mazziere può giocare lui stesso con il «Lukas», da solo contro tre. Se vince, riceve quattro segni. Se perde, riceve due «Härdöpfel» (siehe Begriff \"expressions_haerdoepfel\")."
@@ -915,6 +924,8 @@
     ],
     "id": "expressions_nachschmeissen",
     "metadata": {
+      "seoDescription": "Se chi è di mano sceglie da sé ed esce con un asso, alla prima presa il partner dà il re dello stesso seme. In Undenufe, sul sei dà il sette.",
+      "seoTitle": "Nachschmeissen nel jass: il re sull'asso | JassWiki",
       "titel": "Nachschmeissen"
     },
     "text": "Definizione:\n• «Nachschmeissen» significa: chi è di mano (siehe Begriff \"expressions_vorhand\") sceglie da sé e gioca un asso come prima carta. Il suo partner dà allora il re dello stesso seme, perché la presa riesca. Spesso è una carta che più tardi avrebbe fatto da sola una presa. Il segnale funziona perché qui chi ha scelto è anche «am Drücker» (siehe Begriff \"expressions_am_druecker\") e conduce lui stesso la prima presa.\n\nCondizione:\n• Il «Nachschmeissen» si fa solo quando chi è di mano sceglie da sé. Il segnale vale nella prima presa e nel seme giocato per primo.\n• Se chi è di mano passa (siehe Begriff \"expressions_schieben\"), il «Nachschmeissen» non si fa: chi ha passato gioca la prima carta e chi ha scelto gioca la sua carta come in ogni altra presa.\n\nEsempio:\n• Se chi è di mano sceglie Obenabe (siehe Begriff \"expressions_obenabe\") ed esce con l'asso di Schellen, è il segnale che ha carte forti nel seme giocato per primo (siehe Begriff \"expressions_kartenfarben\"), cioè Schellen. Se il suo partner tiene il re di Schellen, lo gioca perché la presa riesca.\n\nImportante:\n• Se chi è di mano sceglie e cerca un re, gioca prima il seme corrispondente. In Undenufe vale lo stesso con il sei e il sette: sul sei giocato in uscita il partner dà il sette."
@@ -937,6 +948,7 @@
     "id": "expressions_nell",
     "metadata": {
       "seoDescription": "Il Nell è il nove del seme di briscola: seconda carta più alta, 14 punti. Batte perfino l'asso di briscola.",
+      "seoTitle": "Nell nel jass: il nove di briscola da 14 punti | JassWiki",
       "titel": "Nell"
     },
     "text": "Il Nell è il nove del seme di briscola (siehe Begriff \"expressions_trumpffarbe\"). Vale 14 punti ed è la seconda carta più alta del gioco. Solo il Puur (siehe Begriff \"expressions_trumpf_bauer\") può batterlo. L'asso di briscola perde contro il Nell.\n\n[[karten: schellen-9! | Il Nell con briscola Schellen: il nove di Schellen, 14 punti | Nell]]\n\nLa promozione vale per una mano. Negli altri semi il nove vale 0 punti e batte solo l'otto, il sette e il sei."
@@ -951,6 +963,7 @@
     "id": "expressions_nuller",
     "metadata": {
       "seoDescription": "Uno zero («Nuller») annulla un segno sulla lavagna. Si chiama anche «Sack» o «Härdöpfel». Quando lo si riceve.",
+      "seoTitle": "Zero (Nuller) nel jass: il segno che si cancella | JassWiki",
       "titel": "Zero (Nuller)"
     },
     "text": "Uno zero (in tedesco «Nuller») è il contrario del segno. Annulla un segno: uno che è già sulla lavagna, oppure il prossimo. Lo si riceve quando si prende il gioco e si manca l'obiettivo, per esempio nell'Aucho (siehe Begriff \"variants_strategic_aucho_vier\").\n\nAl tavolo lo zero si chiama anche «Sack» (siehe Begriff \"expressions_sack\") o «Härdöpfel» (siehe Begriff \"expressions_haerdoepfel\")."
@@ -1007,6 +1020,7 @@
     "id": "expressions_partie",
     "metadata": {
       "seoDescription": "Una mano finisce dopo nove prese, una partita solo quando una squadra ha raggiunto l'obiettivo e l'ha dichiarato. La differenza in breve.",
+      "seoTitle": "Partita e mano nel jass: la differenza | JassWiki",
       "titel": "Partita"
     },
     "text": "Una mano dura nove prese. Una partita è fatta di più mani e dura finché una squadra non ha raggiunto l'obiettivo concordato. Nello Schieber sono spesso 1000 o 2500 punti.\n\nSi vince solo la partita. Chi perde tre mani e poi fa un match (siehe Begriff \"expressions_matsch\") è di nuovo in corsa. Una volta raggiunto l'obiettivo, bisogna ancora dichiararlo, «sich bedanken» (siehe Begriff \"bedanken\"). Solo allora è finita."
@@ -1074,6 +1088,7 @@
     "id": "expressions_rest",
     "metadata": {
       "seoDescription": "«Il resto», dice nel jass chi è sicuro di fare tutte le prese restanti. Che cosa dice allora la regola e quanto costa dirlo troppo in fretta.",
+      "seoTitle": "Dire «il resto» nel jass: tutte le prese sicure | JassWiki",
       "titel": "Resto"
     },
     "text": "«Il resto», dice chi è sicuro di fare tutte le prese restanti, da solo o con il partner. Mette giù le carte scoperte e la mano è finita. Si risparmia tempo e si fa bella figura.\n\nDetto troppo in fretta costa caro: se un avversario può ancora fare una presa, tutte le prese restanti vanno agli avversari. La regola esatta è alla voce «Fare il resto» (siehe Begriff \"rest_machen\")."
@@ -1088,6 +1103,7 @@
     "id": "expressions_sack",
     "metadata": {
       "seoDescription": "Nel jass riceve un «Sack» chi manca il suo obiettivo. È la stessa cosa di uno zero o di un «Härdöpfel».",
+      "seoTitle": "Sack nel jass: un'altra parola per lo zero | JassWiki",
       "titel": "Sack"
     },
     "text": "«Sack» (sacco) è un'altra parola per lo zero (siehe Begriff \"expressions_nuller\"). Lo si riceve quando si manca l'obiettivo che ci si era posti. Lo si porta finché non lo si recupera in una delle mani successive. Chi ne ha due sa da dove viene la parola."
@@ -1106,6 +1122,7 @@
     "id": "expressions_schieben",
     "metadata": {
       "seoDescription": "Passare, «schieben», significa: chi è di mano lascia la scelta al partner. Nel Coiffeur la scelta fa il giro del tavolo e passa anche agli avversari.",
+      "seoTitle": "Passare nel jass: lasciare la scelta a un altro | JassWiki",
       "titel": "Passare (Schieben)"
     },
     "text": "Passare, in tedesco «schieben», significa: chi ha il diritto di scegliere lascia la scelta a un altro. Nello Schieber (siehe Begriff \"general_schieber\") è il partner, che a quel punto deve scegliere e non può passare a sua volta. Il gioco prende il nome da questo momento di cortesia.\n\nSi dice «passo» e nient'altro. Chi aggiunge di non avere proprio niente commette già uno «Spielverrat» (siehe Begriff \"spielverrat\").\n\nNel Coiffeur (siehe Begriff \"variants_family_coiffeur_schieber\") secondo le regole di Dani Müller la scelta passa di giocatore in giocatore, quindi prima a un avversario. Se passano tutti e quattro, torna a chi è di mano (siehe Begriff \"expressions_vorhand\"), che deve scegliere.\n\nQuando conviene passare lo mostra il nostro studio (siehe Begriff \"schieber_studie_schieben_ansagen_austrumpfen\") sullo Schieber."
@@ -1120,6 +1137,7 @@
     "id": "expressions_schlecken",
     "metadata": {
       "seoDescription": "Lo «schlecken» fa parte dello Zwick: chi alza può guardare fino a cinque carte dal fondo e tenere quelle buone.",
+      "seoTitle": "Schlecken nello Zwick: le carte dal fondo | JassWiki",
       "titel": "Schlecken"
     },
     "text": "Lo «schlecken» fa parte dello Zwick (siehe Begriff \"variants_multi_player_zwick_jass\"). Chi ha alzato guarda la carta in fondo al suo «Ablupf» (siehe Begriff \"expressions_ablupf\") e la tiene se gli piace. Può fare questo «schlecken» con cinque carte al massimo. Se rinuncia del tutto, tocca al mazziere.\n\nAltrove si chiama «spicken»."
@@ -1138,6 +1156,7 @@
     "id": "expressions_schmieren",
     "metadata": {
       "seoDescription": "Caricare, «schmieren», significa mettere punti in una presa che appartiene già al partner. Con quali carte e quando finisce male.",
+      "seoTitle": "Caricare nel jass: punti per il partner | JassWiki",
       "titel": "Caricare (Schmieren)"
     },
     "text": "Caricare, in tedesco «schmieren», al tavolo da jass è permesso e perfino gradito. Si mette una carta con molti punti nella presa che il partner fa comunque. Il più adatto è il Banner (siehe Begriff \"expressions_banner\"): vale 10 punti e da solo fa raramente una presa.\n\nCi vuole una presa sicura. È sicura quando si gioca per ultimi e la presa è già del partner, oppure quando lui ha giocato un «Bock» (siehe Begriff \"expressions_bock\") e gli avversari non hanno più briscole. In tutti gli altri casi si rischia di caricare per l'avversario."
@@ -1156,6 +1175,7 @@
     "id": "expressions_schnorren",
     "metadata": {
       "seoDescription": "Lo «schnorren»: osservazioni che rivelano qualcosa sulle carte. Che cosa ne fa parte, dalla frase al sospiro, che cosa costa e di che cosa si può parlare.",
+      "seoTitle": "Schnorren nel jass: parlare delle carte | JassWiki",
       "titel": "Schnorren"
     },
     "text": "«Schnorren» significa: dire durante la mano qualcosa che tradisce le carte. È il caso di «Dai, gioca Schellen» e di «Ho una buona briscola». Contano anche un profondo sospiro e la lunga esitazione prima di una carta che si doveva giocare comunque.\n\nÈ vietato perché ne approfitta solo una parte. Lo «schnorren» è uno «Spielverrat» (siehe Begriff \"spielverrat\"): gli avversari possono pretendere che la mano venga annullata insieme ai punti già segnati.\n\nSi può parlare del tempo e anche della salsiccia. Appena si tratta di carte, si tace."
@@ -1227,6 +1247,7 @@
     "id": "expressions_stechkarten",
     "metadata": {
       "seoDescription": "Le carte di presa sono carte che possono fare una presa. Quali siano dipende dalla scelta e cambia a ogni presa.",
+      "seoTitle": "Carte di presa nel jass: che cosa fa una presa | JassWiki",
       "titel": "Carte di presa (Stechkarten)"
     },
     "text": "Una carta di presa, in tedesco «Stechkarte», è una carta con cui si può fare una presa. Quali carte lo siano lo decide la scelta: con briscola è prima di tutto il Puur (siehe Begriff \"expressions_trumpf_bauer\"), in Obenabe l'asso, in Undenufe il sei.\n\nIl rango non è fisso per tutta la mano. Quando l'asso è stato giocato, subentra il re. La carta più alta che resta in un seme si chiama «Bock» (siehe Begriff \"expressions_bock\")."
@@ -1244,7 +1265,8 @@
     ],
     "id": "expressions_stich",
     "metadata": {
-      "seoDescription": "Nel jass una presa sono quattro carte, una di ciascuno. Chi la vince, quanto vale e chi esce dopo.",
+      "seoDescription": "In quattro una presa è fatta di quattro carte e la mano finisce dopo nove prese. Chi la vince, chi esce dopo e che cosa porta l'ultima.",
+      "seoTitle": "Presa nel jass: quattro carte, nove per mano | JassWiki",
       "titel": "Presa"
     },
     "text": "Una presa è un giro al tavolo: uno esce, gli altri aggiungono una carta ciascuno. In quattro sono quattro carte. Dopo nove prese la mano è finita.\n\nVince la presa la briscola (siehe Begriff \"expressions_trumpffarbe\") più alta. Se non ce n'è, vince la carta più alta del seme giocato. Chi fa la presa prende le carte ed esce per la presa successiva. Per questo gli serve di nuovo una buona carta.\n\nL'ultima presa porta 5 punti (siehe Begriff \"general_scoring_rules\") in più. Chi fa tutte e nove le prese ha un match (siehe Begriff \"expressions_matsch\")."
@@ -1297,6 +1319,7 @@
     "id": "expressions_team",
     "metadata": {
       "seoDescription": "Nello Schieber due partner siedono uno di fronte all'altro, vincono insieme e perdono insieme. Possono parlarne solo dopo la mano.",
+      "seoTitle": "Squadra nello Schieber: due partner di fronte | JassWiki",
       "titel": "Squadra"
     },
     "text": "Nello Schieber formano una squadra i due che siedono uno di fronte all'altro. Sommano le loro prese, vincono insieme e perdono insieme.\n\nLa difficoltà: non possono dire una parola sulle carte. Ci si può intendere solo con le carte stesse, chiamando (siehe Begriff \"schieber_taktiken_anziehen\") e scartando (siehe Begriff \"schieber_taktiken_verwerfen\"). Se il partner ha capito si vede alla presa successiva. Se ne discute dopo la mano, e di solito a lungo.\n\nIn alcuni tipi di jass si gioca anche tre contro tre."
@@ -1360,6 +1383,8 @@
     ],
     "id": "expressions_trumpf_bauer_kombinationen",
     "metadata": {
+      "seoDescription": "«Puur terzo»: il Puur e altre due briscole. Come si conta la lunghezza della briscola e quale offerta le corrisponde nel Sidi-Barrani.",
+      "seoTitle": "Puur terzo nel jass: contare le proprie briscole | JassWiki",
       "titel": "Puur terzo, Nell quarto"
     },
     "text": "«Puur terzo», «Nell quarto», in tedesco «Puur zu dritt», «Nell zu viert»: così un giocatore descrive quanto è forte la sua briscola. Il numero indica quante carte del seme di briscola tiene in tutto, compresa la carta nominata.\n\n## Che cosa indica il numero\n\n| Espressione | Carte del seme di briscola in mano |\n|---|---|\n| terzo | la carta nominata e altre 2 |\n| quarto | la carta nominata e altre 3 |\n| quinto | la carta nominata e altre 4 |\n| sesto | la carta nominata e altre 5 |\n\n«Puur terzo» significa quindi: il [Puur](/begriffe/kartenbezeichnungen/trumpf-bauer/) e altre due carte di briscola, tre in tutto. «Nell quarto» significa: il [Nell](/begriffe/kartenbezeichnungen/nell/) e altre tre, quattro in tutto. Quali siano le altre carte non viene precisato. Si conta la lunghezza della briscola. La carta nominata dice fin dove arriva.\n\n## A che cosa serve il conteggio\n\nIndica al giocatore, prima della scelta, quanto sono forti le sue carte. La regola empirica per il [seme di briscola](/ansagen/trumpffarbe/): chi tiene il Puur terzo o il Nell quarto ha in mano una briscola forte.\n\nI punti dei saggi si ottengono in un altro modo. Ci sono due tipi di [saggio](/weis-regeln/weispunkte/): da tre a nove carte dello stesso seme in sequenza e quattro carte uguali. Chi conta le sue briscole sa che cosa può ancora prendere. Chi dichiara un saggio mette sul tavolo una sequenza dello stesso seme o quattro carte uguali.\n\n## Nelle offerte\n\nNel [Sidi-Barrani](/varianten/sidi-barrani/) a ognuno di questi conteggi corrisponde un'offerta fissa: 60 per il Puur terzo, 80 per il Puur quarto, 50 per il Nell terzo, 70 per il Nell quarto. Ogni carta in più alza l'offerta di venti punti."
@@ -1908,6 +1933,7 @@
     "id": "hingelegter_matsch",
     "metadata": {
       "seoDescription": "Con nove prese sicure in mano, chi ha fatto la scelta può mettere giù le carte. Se una non è sicura, gli avversari segnano un «Kontermatsch».",
+      "seoTitle": "Match dichiarato nel jass: nove prese sicure | JassWiki",
       "titel": "Match dichiarato"
     },
     "text": "Ci sono carte che si giocano da sole. Quando chi ha fatto la scelta ha in mano nove prese sicure, le mette scoperte sul tavolo e dice «hingelegt!» (carte giù). La mano è finita e il match (siehe Begriff \"expressions_matsch\") è fatto.\n\nLe prese devono essere sicure tutte e nove. Se gli avversari possono farne anche una sola, fosse pure nel caso più improbabile, segnano un «Kontermatsch» (siehe Begriff \"kontermatsch\"). Prima del gran numero conviene guardare due volte."
@@ -2196,6 +2222,8 @@
     ],
     "id": "jass_elo_meta",
     "metadata": {
+      "seoDescription": "Il Jass-Elo della Federazione Svizzera di Jass misura la forza nello Schieber con la differenza di segni, al di là di partner e avversari. Si parte da 100.",
+      "seoTitle": "Jass-Elo: misurare la forza nello Schieber | JassWiki",
       "titel": "Jass-Elo"
     },
     "text": "Il Jass-Elo è un sistema di valutazione basato sull'Elo per lo [Schieber](/schieber/). Rappresenta la forza di gioco individuale di un giocatore, indipendentemente dal partner e dagli avversari. Invece della sola vittoria o sconfitta usa la [differenza di segni](/begriffe/punktebegriffe/strich/), una misura più fine della prestazione. È stato sviluppato dalla Federazione Svizzera di Jass (JVS) ed è in uso su jassguru.ch. Lì il numero ricavato dalle partite giocate a un tavolo vero si chiama Elo del tavolo («Tisch-Elo»).\n\n## Perché un sistema di valutazione?\n\nNello Schieber le probabilità di vittoria di un giocatore dipendono molto dal sorteggio di partner e avversari. Le consuete liste di segni e di punti documentano i risultati, ma non dicono nulla sulla forza di gioco individuale. Il sistema Elo colma questa lacuna. Viene dagli scacchi e oggi si usa in molti sport e in molte leghe di e-sport:\n\n- Prima di ogni partita c'è un'aspettativa: quanti punti dovrebbe fare una squadra, in base all'esperienza.\n- Dopo la partita si misura la prestazione reale.\n- Chi fa meglio del previsto vede salire il proprio Elo. Chi fa peggio perde punti.\n\nNe risulta un numero aggiornato di continuo: un indicatore oggettivo della forza di gioco, indipendente da partner e avversari.\n\n## Il problema\n\nLe classifiche cumulative sono preziose, ma non rispondono alla domanda centrale: quanto è davvero forte oggi un singolo giocatore?\n\nLo Schieber è un gioco di squadra: contano anche le carte del partner. Oltre alla fortuna nelle carte, il fattore decisivo è il sorteggio. Partner di forza diversa e abbinamenti squilibrati falsano il significato dei risultati. Un sistema di valutazione deve quindi essere neutrale rispetto al partner e correggere in base all'aspettativa.\n\nA questo si aggiunge l'inerzia dei valori cumulativi. Quando i dati sono molti, una singola partita non cambia quasi nulla nel bilancio, un giocatore forte diventa praticamente irraggiungibile e la forma attuale resta invisibile. Il Jass-Elo valuta ogni partita a sé, rispetto all'aspettativa. Così la forma del momento diventa visibile e la stabilità a lungo termine resta.\n\n## Confronto con gli scacchi\n\nIl sistema Elo viene dagli scacchi e misura la forza di gioco in base al risultato binario (vittoria, sconfitta, patta). Una partita di jass fornisce più informazioni: la [differenza di segni](/begriffe/punktebegriffe/strich/) che risulta da [«Berg»](/regeln/bergpreis/), vittoria, [match](/begriffe/punktebegriffe/matsch/), «Kontermatsch» e [«Schneider»](/regeln/punktezaehlung/schneider/). Il Jass-Elo riprende l'idea di base dell'Elo, ma la amplia. Invece della vittoria o della sconfitta conta la quota dei segni ottenuti: un valore continuo, che tiene conto del dominio in una partita. La composizione delle squadre entra nel valore di partenza tramite i punti Elo comuni.\n\n## Parametri\n\n| Parametro | Valore |\n|---|---|\n| Fattore K | 32 |\n| Scala S | 1000 |\n| Elo iniziale | 100 |\n\nL'ampia scala S = 1000 tiene conto del fatto che nello Schieber la parte di fortuna è maggiore e i valori Elo sono più vicini tra loro. Ingrandisce le differenze. Per lo stesso motivo l'Elo iniziale è 100 (e non 1000), così le differenze restano intuitive. Il fattore K determina la velocità di adattamento. La FIDE lo introdusse nel 1970 con il valore 32 (negli scacchi è graduato: 40 per i giovani, 20 per i giocatori normali, 10 per quelli esperti). Nel jass si può rinunciare a questa graduazione, perché si formano di continuo nuove squadre. Un fattore K fisso di 32 fin dalla prima partita mantiene dinamica la classifica e nello stesso tempo premia la costanza.\n\n## Formule\n\nElo della squadra, media dei due partner:\n\n$$R_{\\text{Team}} = \\frac{R_1 + R_2}{2}$$\n\nValore atteso per la squadra A:\n\n$$E_A = \\frac{1}{1 + 10^{(R_B - R_A)/1000}}$$\n\nDifferenza di segni attesa e reale:\n\n$$\\text{Diff. attesa} = (2E_A - 1)\\cdot \\text{TotaleSegni} \\qquad \\text{Diff. reale} = \\text{Segni}_A - \\text{Segni}_B$$\n\nScarto e prestazione della squadra A:\n\n$$\\text{Deviation} = \\text{Diff. reale} - \\text{Diff. attesa} \\qquad S_A = \\max\\left(0,\\ \\min\\left(1,\\ 0.5 + \\frac{\\text{Deviation}}{2 \\times 7}\\right)\\right)$$\n\nAggiornamento dell'Elo (squadra e giocatore):\n\n$$\\Delta_A = K\\,(S_A - E_A), \\qquad \\Delta_B = -\\Delta_A, \\qquad \\Delta_{\\text{Giocatore}} = \\frac{\\Delta_{\\text{Team}}}{2}, \\qquad K = 32$$\n\nSi assume che la vittoria più ampia possibile sia 7 a 0 (1 segno di «Berg», 2 di vittoria, 2 di match e 2 di «Schneider»). Differenze di segni maggiori per partita sono trascurabili. Perciò maxDiff = 7 serve da massima differenza di segni attesa e il risultato è limitato all'intervallo da 0 a 1.\n\nIl 32 si riferisce alla variazione dell'Elo della squadra. Poiché ogni giocatore ne riceve la metà, la variazione effettiva per giocatore corrisponde a un fattore K di 16. Esempio: se la squadra A ottiene una variazione di +8, i suoi due giocatori ricevono +4 punti ciascuno e i due della squadra B −4 ciascuno.\n\n## Proprietà\n\n- Somma zero: la somma di tutte le variazioni di Elo di una partita è 0.\n- Premio e penalità continui: lo scarto dal valore atteso determina l'entità della variazione.\n- Equo per le squadre: le più forti perdono punti se rendono meno del previsto, le più deboli ne guadagnano se rendono di più.\n- Reattivo e costante insieme: il fattore K reagisce a ogni singola partita, ma premia la costanza a lungo termine.\n- Scala intuitiva e livello globale, confrontabile tra gruppi.\n\n## Applicazione pratica\n\nI nuovi giocatori partono da 100. I dati di base sono le formazioni delle squadre, i segni e gli orari. Tutte le partite vengono elaborate in ordine cronologico. I risultati vengono salvati per giocatore, indipendentemente dai gruppi, e ripresi nei gruppi di jass e nei tornei.\n\n**Esempio dal vivo:** una vera classifica di gruppo con il Jass-Elo si trova su [jassguru.ch](https://jassguru.ch/view/group/Tz0wgIHMTlhvTtFastiJ/).\n\n## Esempi\n\n- Il favorito vince di poco ($S_A \\approx E_A$): piccole variazioni.\n- Lo sfavorito supera l'aspettativa ($S_A \\gg E_A$): guadagno marcato per la squadra sfavorita.\n- Parità di segni, per esempio 3 a 3 ($S_A = 0.5$): la squadra favorita perde un po', la sfavorita guadagna un po'.\n\n## Casi d'uso\n\nStatistiche di gruppo (confrontabili anche quando partner e avversari cambiano), tornei (una seconda classifica oggettiva, come lordo e netto nel golf, o tornei puramente Elo), classifiche perpetue su più anni, equità nei formati online e valutazione individuale oggettiva in lega e nei gruppi.\n\n## Prospettiva: estensione basata sui punti\n\nIn molti tornei e formati online si gioca a punti invece che a segni. Il Jass-Elo vi si può trasferire direttamente, a patto di esprimere il risultato con un'analoga formula di scarto:\n\n$$\\text{Deviation} = (\\text{Punti}_A - \\text{Punti}_B) - (2E_A - 1)\\cdot \\text{TargetPoints}$$\n\n$$S_A = \\max\\left(0,\\ \\min\\left(1,\\ 0.5 + \\frac{\\text{Deviation}}{2 \\times \\text{TargetPoints}}\\right)\\right)$$\n\nTargetPoints è il punteggio obiettivo per turno (per esempio 2000 o 5000). Così si neutralizzano i fattori e i diversi punteggi obiettivo. Poiché jassguru.ch registra sia il bilancio dei segni sia quello dei punti, si può inoltre calibrare il fattore K per ogni regolamento in base alla dispersione di $S - E$:\n\n$$K_{\\text{Regola}} = K_{\\text{Rif}} \\cdot \\frac{\\sigma_{\\text{Rif}}}{\\sigma_{\\text{Regola}}}$$\n\nQui $\\sigma$ è la deviazione standard empirica di $S - E$ e il modello a segni fa da riferimento. Ne risulta un Jass-Elo universale, adatto allo stesso modo ai tornei a segni e a quelli a punti.\n\n## Livelli Elo\n\nSu jassguru.ch dei livelli simbolici completano l'Elo. Sono scaglionati a passi di 5 punti per l'Elo del tavolo e a passi di 10 punti per l'Elo online dell'Arena. In entrambe le scale il Jassstudent comincia da 100, l'Elo iniziale:\n\n| Elo del tavolo | Elo online (Arena) | Livello |\n|---|---|---|\n| ≥ 150 | ≥ 200 | Göpf Egg 👼 |\n| ≥ 145 | ≥ 190 | Jassgott 🔱 |\n| ≥ 140 | ≥ 180 | Jasskönig 👑 |\n| ≥ 135 | ≥ 170 | Grossmeister 🏆 |\n| ≥ 130 | ≥ 160 | Jasser mit Auszeichnung 🎖️ |\n| ≥ 125 | ≥ 150 | Diamantjasser II 💎 |\n| ≥ 120 | ≥ 140 | Diamantjasser I 💍 |\n| ≥ 115 | ≥ 130 | Goldjasser 🥇 |\n| ≥ 110 | ≥ 120 | Silberjasser 🥈 |\n| ≥ 105 | ≥ 110 | Bronzejasser 🥉 |\n| ≥ 100 | ≥ 100 | Jassstudent (partenza) 👨‍🎓 |\n| ≥ 95 | ≥ 90 | Kleeblatt vierblättrig 🍀 |\n| ≥ 90 | ≥ 80 | Kleeblatt dreiblättrig ☘️ |\n| ≥ 85 | ≥ 70 | Sprössling 🌱 |\n| ≥ 80 | ≥ 60 | Hahn 🐓 |\n| ≥ 75 | ≥ 50 | Huhn 🐔 |\n| ≥ 70 | ≥ 40 | Küken 🐥 |\n| ≥ 65 | ≥ 30 | Chlaus 🎅 |\n| ≥ 60 | ≥ 20 | Chäs 🧀 |\n| ≥ 55 | ≥ 10 | Ente 🦆 |\n| ≥ 50 | ≥ 0 | Gurke 🥒 |\n| < 50 | < 0 | Just Egg 🥚 |\n\n## Fonti\n\n- Elo, Wikipedia\n- FIDE Handbook: Rating Regulations (2023)\n- Arpad E. Elo (1978): The Rating of Chessplayers, Past and Present. Arco Publishing.\n- Mark E. Glickman (1999): Parameter estimation in large dynamic paired comparison experiments. Journal of the Royal Statistical Society, Series C, 48(3), 377 a 394.\n- Mark E. Glickman (1995): The Glicko System. Boston University."
@@ -2531,6 +2559,7 @@
     "id": "karte_zu_frueh",
     "metadata": {
       "seoDescription": "Nel jass è vietato tenere pronta la carta successiva prima che cominci la presa. Durante la presa è permesso, purché non sia un segnale.",
+      "seoTitle": "Carta pronta troppo presto nel jass: la regola | JassWiki",
       "titel": "Prendere in mano la carta troppo presto"
     },
     "text": "La carta successiva resta tra le altre finché non comincia la nuova presa. È vietato sfilarla prima. Chi lo fa mostra a tutti che non ha più bisogno di riflettere.\n\nSe la presa è già in corso, si può tenere pronta la propria carta, purché non diventi un segnale. Altrimenti è tradimento del gioco, in tedesco «Spielverrat» (siehe Begriff \"spielverrat\")."
@@ -2579,6 +2608,7 @@
     "id": "liegengelassene_stiche",
     "metadata": {
       "seoDescription": "Chi fa una presa la gira subito. Nel jass, una presa ancora scoperta alla fine della successiva va agli avversari.",
+      "seoTitle": "Presa lasciata sul tavolo nel jass: di chi è? | JassWiki",
       "titel": "Prese lasciate sul tavolo"
     },
     "text": "Chi fa una presa la ritira e la gira subito. Se è ancora scoperta quando la presa successiva è finita, le carte vanno agli avversari.\n\nSembra severo. Ma una presa scoperta è un bigino per tutto il tavolo."
@@ -2628,6 +2658,7 @@
     "id": "mischen",
     "metadata": {
       "seoDescription": "Prima di ogni mano il mazziere mescola. Chi può chiedergli di rifarlo e da quando è troppo tardi per reclamare.",
+      "seoTitle": "Mescolare nel jass: chi mescola, quando reclamare | JassWiki",
       "titel": "Mescolare"
     },
     "text": "Prima di ogni mano il mazziere mescola bene le carte. Chiunque al tavolo può chiedere che rimescoli, anche il suo partner.\n\nSi deve reclamare prima dell'alzata (siehe Begriff \"abheben\"). Dopo, la mescolata si considera accettata, per quanto brutte siano le carte ricevute."
@@ -2733,7 +2764,8 @@
     ],
     "id": "regeln_verschlagen",
     "metadata": {
-      "seoDescription": "«Verschlagen»: giocare di proposito il seme sbagliato perché una carta forte non intralci il partner. È permesso nel jass?",
+      "seoDescription": "«Verschlagen»: non rispondere al seme apposta. Il proprio «Bock» perde il valore di presa e il partner fa le prese restanti. Vale la regola del tavolo.",
+      "seoTitle": "Verschlagen nel jass: seme sbagliato apposta | JassWiki",
       "titel": "Verschlagen"
     },
     "text": "Il «Verschlagen» è un «Nichtfarben» (siehe Begriff \"nichtfarben\") volontario: si gioca il seme sbagliato perché la carta perda il valore di presa. La regola del tavolo (siehe Begriff \"regeln_tischregel\") decide se è permesso.\n\nSuccede quando il partner potrebbe fare tutte le prese restanti e si ha in mano un «Bock» (siehe Begriff \"expressions_bock\") singolo (siehe Begriff \"expressions_solokarte\") che gli sbarra la strada. Senza valore di presa l'ostacolo sparisce. Così una penalità diventa un vantaggio."
@@ -2823,6 +2855,8 @@
     ],
     "id": "schieber_taktiken_advanced",
     "metadata": {
+      "seoDescription": "Come i partner si intendono con le carte nello Schieber: «Nell vor Puur», «Hoch-tief», Puur singolo, «Nachschmeissen» e scarto nello Slalom.",
+      "seoTitle": "Segnali nello Schieber: convenzioni tra partner | JassWiki",
       "titel": "Comunicazione e segnali"
     },
     "text": "In una squadra di jass ben affiatata i partner comunicano attraverso le carte. Un giocatore avanzato fa capire al partner che cosa ha in mano con la scelta e l'ordine delle sue carte e, viceversa, legge nelle carte del partner che cosa ha in mano lui.\n\nTra i giocatori avanzati valgono le convenzioni seguenti:\n\n## Nell vor Puur\n\nSe chi è di mano tiene sia il Puur sia il Nell, alla prima presa gioca prima il Nell. Il partner ne deduce: chi apre con il Nell segnala il Puur. Chi non tiene il Puur apre con un'altra briscola.\n\nPer saperne di più: «Nell vor Puur» (siehe Begriff \"schieber_taktiken_nell_vor_puur\").\n\n## Mostrare quante briscole si tengono\n\nIl partner di chi ha scelto la briscola mostra con l'ordine delle sue briscole quante ne tiene. Questa convenzione si chiama «Hoch-Tief» (siehe Begriff \"schieber_taktiken_hoch_tief\").\n\n- **Con esattamente due briscole** alla prima presa comincia dalla **più alta**.\n- **Con tre o più briscole** comincia dalla **più bassa**.\n\nIl Nell e il Puur fanno eccezione.\n\n**Perché è importante?**\n\nLa maggior parte dei match sfuma perché si tira troppo briscola. Se il partner gioca prima la carta più bassa, si può scommettere che tenga tre o più briscole.\n\nUn errore frequente: giocare prima il Banner invece della briscola più bassa distrugge questo segnale. Chi ha scelto la briscola può rinunciare con sicurezza a tirare briscola una seconda volta solo se ha visto la carta più bassa.\n\nImportante: la convenzione «Hoch-Tief» / «Tief-höher» vale anche quando si è passato. In questo caso chi è di mano gioca la briscola più bassa se ne tiene tre o più, e quella alta se ne tiene due.\n\n**Eccezioni:** il Nell e il Puur fanno eccezione. Se chi è di mano gioca per esempio il Puur, il partner trattiene il Nell. Se si è passato, chi è di mano gioca in ogni caso il Nell. Se tiene il Puur secondo, gioca prima l'altra briscola. Lo mostra lo studio «Passare, scegliere, tirare briscola» (siehe Begriff \"schieber_studie_schieben_ansagen_austrumpfen\").\n\n## Il Puur singolo\n\nDi norma il Puur singolo non si gioca. Bisogna però indicarlo al partner. Lo si fa giocando un «Brättli» (siehe Begriff \"expressions_braettli\"), cioè un sei, un sette, un otto o un nove. Se non si ha il Puur (né un'altra briscola), non si deve giocare un «Brättli».\n\n**Perché è importante?**\n\nPoiché l'obbligo di rispondere al seme non vale per il Puur, lo si può giocare più tardi nella mano. Ma è un vantaggio solo se chi ha scelto la briscola ha visto il «Brättli».\n\n## Nachschmeissen\n\nIn Obenabe, Undenufe, Quer, Slalom e Trio vale la convenzione seguente, **ma solo nella prima presa** e solo quando chi è di mano (siehe Begriff \"expressions_vorhand\") sceglie da sé: se chi ha scelto esce con un asso, il partner dà il re dello stesso seme. In Undenufe vale lo stesso con il sei: il partner dà allora il sette. Se chi è di mano passa, il «Nachschmeissen» non si fa: chi ha passato gioca la prima carta e chi ha scelto gioca la sua carta come in ogni altra presa.\n\n**Perché è importante?**\n\nNella prima presa chi ha scelto cerca il re o il sette nelle carte del partner e può giocare fino in fondo la sua «Wand» (siehe Begriff \"expressions_wand\"). Se la carta attesa non arriva, anche questa è un'informazione: il partner non ce l'ha e chi ha scelto sa come stanno le cose.\n\nPer saperne di più: «Nachschmeissen» (siehe Begriff \"expressions_nachschmeissen\").\n\n## Lo scarto nello Slalom\n\nNello Slalom la prima carta che il partner scarta dice come cedere la mano. Una carta bassa significa: cedere la mano in basso. Una carta alta: cedere la mano in alto.\n\n**Perché è importante?**\n\nNello Slalom questa è spesso l'unica possibilità di dire al partner se cedere la mano in alto o in basso. La carta mostra che cosa intende: bassa vuol dire in basso, alta vuol dire in alto. Con il seme scartato non si fa comunque nessuna presa.\n\nI dettagli sono alla voce «Scarto nello Slalom» (siehe Begriff \"schieber_taktiken_verwerfen_slalom\")."
@@ -2844,6 +2878,8 @@
     ],
     "id": "schieber_taktiken_anziehen",
     "metadata": {
+      "seoDescription": "Chiamare significa uscire nel seme in cui si è forti. Il partner lo viene a sapere e le proprie carte alte diventano più facilmente «Böcke».",
+      "seoTitle": "Chiamare nel jass: uscire nel proprio seme forte | JassWiki",
       "titel": "Chiamare (Anziehen)"
     },
     "text": "Insieme allo [scarto](/taktiken-und-strategien/kommunikation-signale/verwerfen/), la chiamata è la tattica più importante nel jass, soprattutto per la squadra che è [«am Drücker»](/begriffe/grundbegriffe/am-druecker/).\n\nChiamare, in tedesco «anziehen», significa giocare in uscita il [seme](/grundlagen-kultur/jasskarten/) in cui si è forti. Così si ottengono due cose:\n\n1. Si mostra al partner qual è il seme forte.\n2. In senso letterale, le carte di questo seme vengono «tirate fuori» dalle mani. Questo aumenta la probabilità che le proprie carte alte di quel seme diventino [«Böcke»](/begriffe/kartenbezeichnungen/bock/).\n\n## Esempio 1: re senza asso\n\nUn giocatore ha il re e altre carte di un seme. Chiama il seme sperando che il partner abbia l'asso o che uno degli avversari lo giochi (idealmente in modo che il partner possa tagliarlo con una briscola). A quel punto il seme è stato chiamato, il re diventa un «Bock», e forse anche le altre carte del seme.\n\n## Esempio 2: chiamare nonostante l'asso\n\nIl giocatore A e il suo partner B hanno ancora una briscola a testa, gli avversari non ne hanno più. A tiene l'asso e tre carte basse di un seme, B non ha più carte di quel seme. A chiama prima il seme con una carta bassa. B taglia e chiama il proprio seme, di cui A non ha più carte. A taglia con la sua briscola e poi gioca l'asso. Il seme è stato giocato due volte. Le ultime due carte di A molto probabilmente diventano «Böcke»."
@@ -2882,7 +2918,7 @@
     "id": "schieber_taktiken_austrumpfen",
     "metadata": {
       "seoDescription": "Chi ha scelto tira briscola affinché i suoi «Böcke» facciano prese. Perché, quante volte, con che cosa cominciare e da che cosa si capisce che basta.",
-      "seoTitle": "Tirare briscola nel jass: quante volte e quando smettere?",
+      "seoTitle": "Tirare briscola nel jass: quando smettere? | JassWiki",
       "titel": "Tirare briscola"
     },
     "text": "Tirare briscola significa uscire a briscola finché gli avversari non ne hanno più. È il primo compito di chi ha scelto la briscola e decide se i suoi «Böcke» faranno prese più tardi.\n\n## A che cosa serve\n\nUn «Bock» (siehe Begriff \"expressions_bock\") è una carta che fa la presa appena il suo seme viene giocato. Finché un avversario tiene ancora una briscola, questo «Bock» non è sicuro: l'avversario risponde al seme al primo «Bock» e taglia il secondo.\n\n[[karten: rosen-ass, schellen-ass | Due «Böcke» in altri semi. Fanno la presa appena gli avversari non hanno più briscola | Due Böcke]]\n\nPer questo si gioca prima briscola. Ogni briscola che un avversario deve giocare non potrà più tagliare un «Bock» più tardi.\n\n## Chi tira briscola\n\nChi ha scelto la briscola e il suo partner. Hanno scelto il seme perché ci sono forti, e vogliono che i loro «Böcke» facciano prese.\n\nSe un avversario esce con una briscola alta, è un'altra cosa: gioca così la sua presa più sicura, perché la sua briscola più alta è in quel momento il «Bock».\n\n## Quando\n\nNelle prime prese. Chi fa la presa gioca subito di nuovo briscola, finché gli avversari possono ancora averne una. Dalla terza presa in poi contano i «Böcke» e i punti.\n\n## Quante volte: due\n\nLe briscole sono nove. Se chi ha scelto ne tiene quattro, le altre cinque si distribuiscono tra gli altri tre, nemmeno due per giocatore. Di regola due giri le fanno uscire tutte. Da qui la regola empirica: **tirare briscola due volte.**\n\n[[karten: eichel-7, eichel-9, eichel-under, eichel-koenig | Quattro briscole in mano a chi ha scelto. Agli altri tre ne restano cinque, nemmeno due per giocatore | Carte di chi ha scelto]]\n\nUna terza volta costa spesso il match (siehe Begriff \"expressions_matsch\"), perché così si tolgono anche le briscole al proprio partner. Alla fine si resta da soli con l'ultima briscola, e i «Böcke» del partner vanno agli avversari.\n\n## Con che cosa cominciare\n\nCon il Nell, se in mano c'è anche il Puur. Così vuole la convenzione «Nell vor Puur» (siehe Begriff \"schieber_taktiken_nell_vor_puur\"). Costa una briscola alta e in cambio dice al partner dove si trova il Puur.\n\n## Quando smettere\n\nLo dice il partner. Con l'ordine delle sue briscole mostra nella prima presa di briscola quante ne tiene, e così chi ha scelto calcola se gli avversari ne hanno ancora una. Questa convenzione si chiama «Hoch-Tief» (siehe Begriff \"schieber_taktiken_hoch_tief\").\n\nSe non si sa dove si trova l'ultima briscola, al tavolo vale una regola semplice: se è più probabile che l'abbia il partner, si smette. Una briscola in mano all'avversario costa una presa, una briscola tolta al partner costa il match."
@@ -2967,6 +3003,8 @@
     ],
     "id": "schieber_taktiken_nell_vor_puur",
     "metadata": {
+      "seoDescription": "Nello Schieber chi apre con il Nell segnala il Puur al partner. Le misurazioni mostrano un'eccezione quando si sceglie da sé: il Nell senza Puur né asso.",
+      "seoTitle": "Nell vor Puur: il segnale nello Schieber | JassWiki",
       "titel": "«Nell vor Puur»"
     },
     "text": "Definizione:\n«Nell vor Puur», il Nell prima del Puur, è un segnale fisso tra partner nello Schieber. Il Puur è l'Under del seme di briscola e la carta più alta del gioco, il Nell è il nove del seme di briscola e la seconda più alta. Se chi è di mano li tiene tutti e due, nella prima presa gioca prima il Nell.\n\nIl messaggio:\nChi apre con il Nell segnala il Puur. Senza il Puur si comincia quindi con un'altra carta di briscola, di solito alta. Il partner sa così dove si trova il Puur.\n\nL'eccezione in cifre:\nSe chi è di mano ha scelto lui stesso la briscola e tiene il Nell senza il Puur e senza l'asso, apre con il Nell. Il Nell porta in media da 3 a 11 punti in più di una briscola piccola. Lo mostra lo studio «Passare, scegliere, tirare briscola» (siehe Begriff \"schieber_studie_schieben_ansagen_austrumpfen\"). Il partner capisce presto la situazione: se il Nell fa la presa e chi è di mano continua a tirare briscola con un'altra carta, significa che gli manca il Puur.\n\nPerché è importante?\nCosì non ci sono sorprese. Se la squadra, dopo aver tirato briscola una volta, decide di non continuare, il partner può essere sicuro che il Puur non è in mano all'avversario.\n\nDa distinguere:\nIl Nell e il Puur sono esclusi dalla convenzione «Hoch-Tief». Il loro ordine nella prima presa segue solo la regola «Nell vor Puur»."
@@ -2988,6 +3026,8 @@
     ],
     "id": "schieber_taktiken_querverwerfen",
     "metadata": {
+      "seoDescription": "Nel «Querverwerfen» il seme scartato ne indica un altro: chi scarta prima Rosen cerca Eichel. Vantaggio e svantaggio di una convenzione rara.",
+      "seoTitle": "Querverwerfen: un seme ne indica un altro | JassWiki",
       "titel": "Querverwerfen"
     },
     "text": "Il «Querverwerfen», lo scarto «di traverso», è una tattica particolare: i partner si accordano per scartare un seme preciso e segnalare così la forza in un altro.\n\nEsempio: se un partner scarta prima [Rosen](/begriffe/kartenbezeichnungen/rosen/), indica che cerca [Eichel](/begriffe/kartenbezeichnungen/eichel/).\n\nIl vantaggio di questa tattica è che si può comunicare il seme forte già all'inizio della mano. Lo svantaggio è che, a seconda dei casi, **bisogna scartare il secondo seme più forte** per rispettare la convenzione concordata.\n\nDi regola lo [scarto](/taktiken-und-strategien/kommunikation-signale/verwerfen/) (e la [chiamata](/taktiken-und-strategien/kommunikation-signale/anziehen/)) dei singoli giocatori mostra comunque chi ha i «Böcke» dei semi in questione, senza bisogno di questa tattica. Per questo il «Querverwerfen» si usa solo a pochi tavoli."
@@ -3009,6 +3049,8 @@
     ],
     "id": "schieber_taktiken_scoring",
     "metadata": {
+      "seoDescription": "Nello Schieber, oltre alle carte, conta il punteggio. Un esempio a 2'500 punti mostra quando un Undenufe quadruplo permette all'avversario di vincere.",
+      "seoTitle": "Tattica nello Schieber: seguire il punteggio | JassWiki",
       "titel": "Tattiche di punteggio"
     },
     "text": "In particolare nello Schieber bisogna seguire il punteggio: si gioca a [segni](/begriffe/punktebegriffe/strich/), cioè con punti obiettivo fissati per il [«Berg»](/regeln/bergpreis/), la vittoria e lo [«Schneider»](/regeln/punktezaehlung/schneider/).\n\nQuesto vale soprattutto quando sono in gioco i fattori. Uno degli errori più frequenti è guardare solo le proprie carte e scegliere di conseguenza.\n\n**MA:** non serve a nulla fare 100 punti in un Undenufe quadruplo se non si raggiunge il proprio obiettivo e si porta così l'avversario a un passo dalla vittoria. Lo stesso vale per il [Bergpreis](/regeln/bergpreis/) e lo [«Schneider»](/regeln/punktezaehlung/schneider/).\n\n## Esempio di calcolo\n\nSi gioca a 2'500 punti. Eichel conta 1×, Undenufe 4×. La squadra A, che sceglie, ha 2'000 punti, gli avversari della squadra B 2'200. Con 100 × 4 in Undenufe la squadra A arriva a 2'400 punti. Ma con 57 × 4 la squadra B arriva a 2'428 punti. Così la sua vittoria è quasi sicura.\n\n**Conclusione:** scegliere Undenufe in questa situazione conviene solo se i 125 punti per la vittoria sono realistici. Altrimenti sarebbe stata meglio una scelta con un fattore basso, per sopravvivere ancora una mano e raggiungere l'obiettivo la volta successiva, con più punti all'attivo."
@@ -3030,6 +3072,8 @@
     ],
     "id": "schieber_taktiken_verwerfen",
     "metadata": {
+      "seoDescription": "Chi non ha il seme giocato scarta il suo seme più debole. La convenzione in cinque frasi, con un esempio per la difesa.",
+      "seoTitle": "Scarto nel jass: il seme più debole | JassWiki",
       "titel": "Scarto"
     },
     "text": "Lo scarto è la prima e più importante tattica che ogni giocatore di jass impara: chi non ha più il seme di uscita gioca una carta del seme in cui è più debole. Poiché di regola tutti al tavolo seguono questa convenzione, nel corso della mano si vede in quale seme è forte ciascuno.\n\n## La convenzione in cinque frasi\n\n1. Chi non ha più il seme di uscita scarta il seme in cui è più debole.\n2. Se poi scarta anche il secondo seme più debole, il partner conosce il seme forte.\n3. Il «Bock» (siehe Begriff \"expressions_bock\") si tiene in mano.\n4. Del seme forte del partner si tiene una carta. Probabilmente servirà per cedere la mano al partner.\n5. In difesa i partner fanno attenzione a tenere semi diversi.\n\n## Scartare in difesa\n\nSe l'avversario sceglie la briscola, l'obiettivo prioritario è sempre impedire il [match](/begriffe/punktebegriffe/matsch/). La cosa più importante è osservare con precisione in quale ordine il partner scarta i semi.\n\n**Esempio:** il giocatore A ha l'asso di [Rosen](/begriffe/kartenbezeichnungen/rosen/), più il re e altre carte di [Schilten](/begriffe/kartenbezeichnungen/schilten/). Il suo partner B scarta prima Schilten, poi [Eichel](/begriffe/kartenbezeichnungen/eichel/). A questo punto, al più tardi, è chiaro che Rosen è il seme più forte di B. A punta ora su Schilten e verso la fine della mano sacrificherà probabilmente il suo asso di Rosen a favore del re di Schilten.\n\n## Altri modi di scartare\n\n- **Slalom e Quer:** nelle scelte [Slalom](/ansagen/slalom-zickzack/) e [Quer](/ansagen/quer/) lo scarto è più impegnativo. Le voci [Scarto nello Slalom](/taktiken-und-strategien/kommunikation-signale/verwerfen-beim-slalom/) e [Scarto nel Quer](/taktiken-und-strategien/kommunikation-signale/verwerfen-bei-quer/) mostrano come funziona.\n- **Querverwerfen:** alcuni giocatori scartano «di traverso» quando sono [«am Drücker»](/begriffe/grundbegriffe/am-druecker/). Scartano allora prima il seme «trasversale» rispetto al seme forte. Più dettagli nella voce [Querverwerfen](/taktiken-und-strategien/kommunikation-signale/querverwerfen/)."
@@ -3047,6 +3091,8 @@
     ],
     "id": "schieber_taktiken_verwerfen_quer",
     "metadata": {
+      "seoDescription": "Nel Quer il partner tiene le carte per la seconda metà, giocata nell'altra direzione. Dopo un inizio in alto scarta per esempio l'asso e il re.",
+      "seoTitle": "Scarto nel Quer: le carte per la seconda metà | JassWiki",
       "titel": "Scarto nel Quer"
     },
     "text": "Nel [Quer](/ansagen/quer/) si parte dal presupposto che chi ha scelto, se è di mano, giochi le sue prime prese in [Obenabe](/ansagen/obenabe/) o in [Undenufe](/ansagen/undenufe/).\n\nIl suo partner ha quindi bisogno di [«Böcke»](/begriffe/kartenbezeichnungen/bock/) per la seconda metà delle prese. Lì vale la direzione opposta. Se chi ha scelto ha cominciato in alto, il partner tiene le carte basse, che prendono in basso. Scarta ciò che in basso non porta nulla, per esempio l'asso e il re. Se chi ha scelto ha cominciato in basso, il partner tiene le carte alte e scarta ciò che in alto non porta nulla."
@@ -3068,6 +3114,8 @@
     ],
     "id": "schieber_taktiken_verwerfen_slalom",
     "metadata": {
+      "seoDescription": "Nello Slalom il primo scarto dice al partner dove cedere la mano: più alto del Banner vuol dire in alto, più basso in basso. E lo scarto in difesa.",
+      "seoTitle": "Scarto nello Slalom: alto vuol dire in alto | JassWiki",
       "titel": "Scarto nello Slalom"
     },
     "text": "Nello [Slalom](/ansagen/slalom-zickzack/) lo scarto è più impegnativo che nelle altre varianti, sia in attacco sia in difesa.\n\n## Scartare in attacco\n\nAnche nello Slalom, la prima volta che non si può giocare un seme, si scarta il seme più debole.\n\n**MA:** nello Slalom il modo di cedere la mano non dipende solo dal seme, ma anche dalla direzione, in alto o in basso. Esiste quindi una convenzione in più:\n\n- Se la carta scartata è **più alta** del [Banner](/begriffe/kartenbezeichnungen/banner/), segnala forza **in alto**: si vuole che il partner ceda la mano in alto.\n- Se la carta scartata è **più bassa** del Banner, segnala forza **in basso**: si vuole che il partner ceda la mano in basso.\n\nI giocatori che sentono parlare di questa convenzione per la prima volta fanno di solito la stessa domanda: «Perché scartare alto quando si vuole alto, e non basso? L'alto è proprio quello che si vuole!» Nello Slalom un seme scartato non ha comunque valore, giocare alto o basso non ha quindi importanza. Ma alto = alto e basso = basso si ricorda molto più facilmente. Così la convenzione si è affermata.\n\nStatisticamente, inoltre, chi sceglie lo Slalom «in alto» ha più spesso in alto anche il suo ultimo «Bock», quindi cede la mano nella presa 6 o 8 (e viceversa). Il partner si aspetta perciò piuttosto che la mano venga ceduta in basso se si è cominciato in alto, e lo segnala di conseguenza.\n\n## Scartare in difesa\n\nNello Slalom è ancora più importante che i partner non tengano lo stesso seme. Allo stesso tempo è più difficile che in qualsiasi altra variante tenere i [«Böcke»](/begriffe/kartenbezeichnungen/bock/) giusti o crearli nel corso della mano, per evitare il [match](/begriffe/punktebegriffe/matsch/). L'errore più frequente in difesa è voler tenere il maggior numero possibile di «Böcke» in alto e in basso in semi diversi. È più intelligente tenere con coerenza **un** seme, possibilmente quello che scarta il partner.\n\nAltro punto importante: che uno Slalom cominci in alto o in basso è decisivo soprattutto in difesa. Se si è cominciato in alto, due delle ultime tre prese si fanno naturalmente in alto (e viceversa). Se uno Slalom comincia in alto, nel dubbio si punta quindi sui «Böcke» in alto, e viceversa."
@@ -3124,6 +3172,7 @@
     "id": "spiel_annullieren",
     "metadata": {
       "seoDescription": "Se una mano viene annullata, non conta più nulla, nemmeno i punti dei saggi. Lo stesso mazziere dà di nuovo. Quando succede.",
+      "seoTitle": "Annullare la mano nel jass: non conta più nulla | JassWiki",
       "titel": "Annullare la mano"
     },
     "text": "Una mano annullata non è mai esistita. I suoi punti non si segnano e quelli dei saggi già sulla lavagna si cancellano. Lo stesso mazziere dà di nuovo.\n\nSuccede per esempio dopo uno «Spielverrat» (siehe Begriff \"spielverrat\"), se gli avversari lo esigono. Quando le due squadre si accordano per ridare le carte, si parla di «Zusammenwerfen» (siehe Begriff \"zusammenwerfen\")."
@@ -3176,6 +3225,7 @@
     "id": "spielverlust",
     "metadata": {
       "seoDescription": "Nel jass chi getta le carte sul tavolo perde tutta la mano. Che cosa possono segnare gli avversari e che cosa dice la regola sul saggio sbagliato.",
+      "seoTitle": "Perdita della mano nel jass: carte gettate | JassWiki",
       "titel": "Perdita della mano"
     },
     "text": "Molti errori costano una presa. Chi getta le carte sul tavolo perde tutta la mano.\n\nNon si rigioca. La squadra in fallo non riceve punti e gli avversari possono segnare un match (siehe Begriff \"expressions_matsch\"). Chi getta le carte per la rabbia di averle brutte ne fa quindi le peggiori della serata.\n\nUn saggio (siehe Begriff \"expressions_weis\") sbagliato viene cancellato. Poi gli avversari scelgono se continuare o ridare le carte. Se il tavolo vuole una penalità più alta, la stabilisce prima della partita."
@@ -4613,6 +4663,7 @@
     "id": "zusammenwerfen",
     "metadata": {
       "seoDescription": "Con lo «Zusammenwerfen» le due squadre interrompono la mano e si ridanno le carte. Quando lo si fa e perché tutti devono essere d'accordo.",
+      "seoTitle": "Zusammenwerfen nel jass: le due squadre smettono | JassWiki",
       "titel": "Zusammenwerfen"
     },
     "text": "«Zusammenwerfen» significa che le due squadre preferiscono dimenticare questa mano. Forse nel dare le carte qualcosa è andato storto, forse sono distribuite così male che nessuno ci prova gusto. Non ci sono punti, si rimescola e si ridanno le carte.\n\nServe l'accordo di entrambe le squadre. Chi getta le carte da solo ha perso la mano (siehe Begriff \"spielverlust\")."

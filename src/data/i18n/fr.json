@@ -353,6 +353,7 @@
     "id": "expressions_ablupf",
     "metadata": {
       "seoDescription": "L'« Ablupf », c'est la coupe des cartes et ce qui en sort. Pourquoi certains jasseurs y voient le moment le plus important du jeu.",
+      "seoTitle": "Ablupf au jass : la coupe et ce qui en sort | JassWiki",
       "titel": "Ablupf"
     },
     "text": "L'« Ablupf » désigne la coupe des cartes et, en même temps, ce qui en sort. Si le joueur en main a un bon jeu, c'était un bon « Ablupf ». S'il en a un mauvais, l'« Ablupf » était bon aussi, mais pour les adversaires.\n\nIl faut couper (siehe Begriff \"abheben\") dans toutes les sortes de jass. C'est le joueur à gauche du donneur qui s'en charge. Il soulève au moins trois cartes.\n\nCertains jasseurs tiennent l'« Ablupf » pour le moment le plus important de tout le jeu. Ils coupent avec un zèle superstitieux et des rituels théâtraux. Les cartes n'en laissent rien paraître."
@@ -366,7 +367,8 @@
     ],
     "id": "expressions_am_druecker",
     "metadata": {
-      "seoDescription": "« Am Drücker », c'est l'équipe qui a choisi l'atout. Ce que fait maintenant le partenaire et ce que révèle la première carte.",
+      "seoDescription": "« Am Drücker », c'est l'équipe qui a choisi l'atout. Ce que fait le partenaire du preneur et ce que révèle la première carte.",
+      "seoTitle": "Am Drücker au jass : l'équipe du preneur | JassWiki",
       "titel": "Am Drücker"
     },
     "text": "« Am Drücker » se dit de l'équipe (siehe Begriff \"expressions_team\") qui a choisi l'atout. C'est le preneur qui donne le ton. Son partenaire met ses propres plans de côté et joue pour lui.\n\nPour cela, il doit lire ce que montre le preneur. Si celui-ci choisit obenabe (siehe Begriff \"expressions_obenabe\") et commence par l'as de Schellen, il est probablement fort en Schellen. Toute carte de Schellen qu'on lui apporte plus tard est alors une aide."
@@ -384,7 +386,8 @@
     ],
     "id": "expressions_banner",
     "metadata": {
-      "seoDescription": "Le Banner est le dix du jeu suisse alémanique : il vaut 10 points, mais n'est que moyen pour prendre les plis. Pourquoi on le donne volontiers.",
+      "seoDescription": "Le Banner est le dix du jeu suisse alémanique : 10 points, mais moyen pour prendre les plis. On le met donc volontiers dans un pli de son partenaire.",
+      "seoTitle": "Banner au jass : le dix qui vaut 10 points | JassWiki",
       "titel": "Banner"
     },
     "text": "Le Banner est le dix du jeu suisse alémanique. Il vaut 10 points. Dans une couleur ordinaire, seul l'as rapporte plus, avec 11. Pour prendre les plis, c'est une carte moyenne : l'as, le roi, l'Ober et l'Under sont au-dessus de lui.\n\n[[karten: rosen-banner, schellen-banner, eichel-banner, schilten-banner | Les quatre Banner. Sur chacun flotte un drapeau | Banner]]\n\nIl vaut beaucoup et il est mal protégé : on le met donc de préférence dans un pli qui appartient déjà au partenaire. Cela s'appelle charger, en allemand «schmieren» (siehe Begriff \"expressions_schmieren\"). Dans le jeu français, c'est le dix et il n'a pas de nom particulier."
@@ -490,6 +493,7 @@
     "id": "expressions_bock",
     "metadata": {
       "seoDescription": "Le « Bock » est la plus haute carte encore en jeu dans une couleur. Comment le titre passe de l'as au roi et pourquoi faire d'abord tomber les atouts.",
+      "seoTitle": "Bock au jass : la plus haute carte d'une couleur | JassWiki",
       "titel": "Bock"
     },
     "text": "Le « Bock », aussi appelé « Bockkarte », est la plus haute carte encore en jeu dans une couleur. Dans sa couleur, il bat toutes les autres cartes. Seul un atout (siehe Begriff \"expressions_trumpffarbe\") peut le couper.\n\n## De l'as au six\n\nLe titre s'hérite. Au début, l'as est le « Bock ». Une fois l'as joué, le roi prend la relève. Quand l'as, le roi et l'Ober sont joués, c'est au tour de l'Under. La succession va jusqu'au six : quand les huit autres cartes d'une couleur sont jouées, même le six est un « Bock ». En undenufe (siehe Begriff \"expressions_undenufe\"), l'ordre est inversé : là, le six est le « Bock » dès le début.\n\n[[karten: rosen-ober!, rosen-koenig, rosen-ass | L'as et le roi sont joués. L'Ober de Rosen est maintenant le « Bock » | Ober de Rosen comme Bock]]\n\nDans la couleur d'atout, deux autres cartes sont tout en haut : le bour (siehe Begriff \"expressions_trumpf_bauer\") et le nell (siehe Begriff \"expressions_nell\"). L'as doit y attendre son tour derrière eux.\n\n## Compter les cartes\n\nPersonne ne dit à un joueur si sa carte est un « Bock », car les arrangements et les signes sont interdits à la table. Il ne reste qu'à compter les cartes. Chaque couleur a neuf cartes. Qui sait lesquelles ont été jouées connaît le « Bock ».\n\n## D'abord faire tomber les atouts\n\nTant qu'un adversaire a encore de l'atout, le « Bock » d'une autre couleur n'est qu'une promesse. Le six d'atout suffit à la rompre. C'est pourquoi l'équipe du preneur commence par faire tomber les atouts (siehe Begriff \"schieber_taktiken_austrumpfen\"). Quand les adversaires n'ont plus d'atout, la promesse devient un pli."
@@ -504,6 +508,7 @@
     "id": "expressions_braettli",
     "metadata": {
       "seoDescription": "Les « Brättli » au jass : le six, le sept, le huit et le neuf, le plus souvent à 0 point. Quand le neuf, le huit et le six brillent malgré tout.",
+      "seoTitle": "Brättli au jass : du six au neuf | JassWiki",
       "titel": "Brättli"
     },
     "text": "Les « Brättli » sont les quatre cartes basses d'une couleur : le six, le sept, le huit et le neuf. Dans une couleur ordinaire, ils valent 0 point quand on joue avec un atout.\n\n[[karten: eichel-6, eichel-7, eichel-8, eichel-9 | Quatre « Brättli » en Eichel | Brättli]]\n\nTrois d'entre eux ont pourtant leur grand moment. À l'atout, le neuf devient le nell (siehe Begriff \"expressions_nell\") et vaut 14 points. En obenabe et en undenufe, le huit vaut 8 points. En undenufe (siehe Begriff \"expressions_undenufe\"), le six est même la carte la plus haute et vaut 11. Au Chibre, le sept attend encore le sien.\n\nTous les quatre servent à la défausse (siehe Begriff \"schieber_taktiken_verwerfen\") : un « Brättli » dit quelque chose au partenaire et, le plus souvent, ne coûte aucun point."
@@ -594,6 +599,7 @@
     "id": "expressions_haerdoepfel",
     "metadata": {
       "seoDescription": "Au jass, les « Härdöpfel » sont les zéros sur l'ardoise, surtout à l'Aucho. Qui en reçoit et combien il peut y en avoir.",
+      "seoTitle": "Härdöpfel au jass : les zéros sur l'ardoise | JassWiki",
       "titel": "Härdöpfel"
     },
     "text": "Un « Härdöpfel » (pomme de terre) est un zéro (siehe Begriff \"expressions_nuller\"), donc un trait dont il faut se débarrasser. Le nom s'emploie surtout à l'Aucho (siehe Begriff \"variants_strategic_aucho_vier\"). On y marque un « Härdöpfel » quand on perd sa donne. Qui perd même la donne avec le «Lukas» (siehe Begriff \"expressions_lukas\") en reçoit deux. Cela n'a jamais nourri personne."
@@ -631,6 +637,7 @@
     "id": "expressions_hindersi",
     "metadata": {
       "seoDescription": "« Hindersi » désigne les sortes de jass où gagne celui qui fait le moins de points. Lesquelles en font partie et quelle règle y est différente.",
+      "seoTitle": "Hindersi : les jass où le plus petit score gagne | JassWiki",
       "titel": "Hindersi"
     },
     "text": "« Hindersi » veut dire « à reculons ». On appelle ainsi les sortes de jass où gagne celui qui fait le moins de points ou de plis. Le Molotow (siehe Begriff \"variants_molotow\") et la Misère (siehe Begriff \"expressions_misere\") en font partie.\n\nUn as y est un fardeau : il fait le pli et apporte les points avec lui. On recherche des cartes basses et un voisin qui doit prendre.\n\nUne règle est plus souple que d'habitude. On peut sous-couper (siehe Begriff \"untertrumpfen\") dès qu'on n'a pas la couleur jouée."
@@ -746,6 +753,7 @@
     "id": "expressions_klemmen",
     "metadata": {
       "seoDescription": "« Klemmen », c'est garder en main une carte forte alors qu'elle ferait le pli. À quoi cela sert et ce que cela peut coûter.",
+      "seoTitle": "Klemmen au jass : garder son Bock en main | JassWiki",
       "titel": "Klemmen"
     },
     "text": "« Klemmen », c'est pouvoir faire le pli et ne pas le faire. La carte forte, le plus souvent un «Bock» (siehe Begriff \"expressions_bock\"), reste en main pour un meilleur moment. Qui garde ainsi l'as d'Eichel espère un pli avec plus de points ou veut laisser plus tard l'entame à son partenaire.\n\nL'attente a son prix. Si plus personne ne joue Eichel, l'as n'a jamais sa chance et finit dans le pli d'un autre. La patience coûte alors onze points."
@@ -802,6 +810,7 @@
     "id": "expressions_lukas",
     "metadata": {
       "seoDescription": "Le « Lukas » est le talon de l'Aucho : neuf cartes que personne n'a. Au « Kehr », on les retourne. En dernier recours, le donneur joue avec.",
+      "seoTitle": "Lukas à l'Aucho : le talon de neuf cartes | JassWiki",
       "titel": "Lukas"
     },
     "text": "À l'Aucho (siehe Begriff \"variants_strategic_aucho_vier\") à quatre, le donneur ne distribue qu'aux trois autres. Les neuf cartes qui restent forment un talon sur la table. Ce talon s'appelle « Lukas ».\n\nSi un joueur demande un «Kehr» (siehe Begriff \"expressions_kehr\"), le donneur retourne le « Lukas » carte après carte jusqu'à ce que la couleur convienne à quelqu'un comme atout. Si personne ne veut choisir l'atout ni demander de « Kehr », le donneur peut lui-même jouer avec le « Lukas », seul contre trois. S'il gagne, il marque quatre traits. S'il perd, il reçoit deux «Härdöpfel» (siehe Begriff \"expressions_haerdoepfel\")."
@@ -915,6 +924,8 @@
     ],
     "id": "expressions_nachschmeissen",
     "metadata": {
+      "seoDescription": "Si le joueur en main choisit lui-même et entame avec un as, le partenaire donne au premier pli le roi de cette couleur. En undenufe : le sept sur le six.",
+      "seoTitle": "Nachschmeissen au jass : le roi sur l'as | JassWiki",
       "titel": "Nachschmeissen"
     },
     "text": "Définition :\n• « Nachschmeissen » signifie : le joueur en main (siehe Begriff \"expressions_vorhand\") fait lui-même le choix et joue un as comme première carte. Son partenaire donne alors le roi de la même couleur, pour que le pli passe. Souvent, c'est une carte qui aurait fait elle-même un pli plus tard. Le signal fonctionne parce que le preneur est ici aussi «am Drücker» (siehe Begriff \"expressions_am_druecker\") et mène lui-même le premier pli.\n\nCondition :\n• On ne fait le « Nachschmeissen » que si le joueur en main fait lui-même le choix. Le signal s'applique au premier pli et dans la première couleur entamée.\n• Si le joueur en main chibre (siehe Begriff \"expressions_schieben\"), il n'y a pas de « Nachschmeissen » : celui qui a chibré joue la première carte et le preneur joue sa carte comme à n'importe quel autre pli.\n\nExemple :\n• Si le joueur en main choisit obenabe (siehe Begriff \"expressions_obenabe\") et entame avec l'as de Schellen, cela signale qu'il a un jeu fort dans la première couleur entamée (siehe Begriff \"expressions_kartenfarben\"), donc en Schellen. Si son partenaire tient le roi de Schellen, il le joue pour que le pli passe.\n\nImportant :\n• Le joueur en main qui fait le choix et cherche un roi joue d'abord la couleur correspondante. En undenufe, c'est la même chose avec le six et le sept : sur le six entamé, le partenaire donne le sept."
@@ -937,6 +948,7 @@
     "id": "expressions_nell",
     "metadata": {
       "seoDescription": "Le nell est le neuf de la couleur d'atout : deuxième carte la plus haute, 14 points. Il bat même l'as d'atout.",
+      "seoTitle": "Nell au jass : le neuf d'atout à 14 points | JassWiki",
       "titel": "Nell"
     },
     "text": "Le nell est le neuf de la couleur d'atout (siehe Begriff \"expressions_trumpffarbe\"). Il vaut 14 points et c'est la deuxième carte la plus haute du jeu. Seul le bour (siehe Begriff \"expressions_trumpf_bauer\") peut le battre. L'as d'atout perd contre le nell.\n\n[[karten: schellen-9! | Le nell quand Schellen est atout : le neuf de Schellen, 14 points | Nell]]\n\nLa promotion vaut pour une donne. Dans les autres couleurs, le neuf vaut 0 point et ne bat que le huit, le sept et le six."
@@ -951,6 +963,7 @@
     "id": "expressions_nuller",
     "metadata": {
       "seoDescription": "Un zéro (« Nuller ») annule un trait sur l'ardoise. Il s'appelle aussi « Sack » ou « Härdöpfel ». Quand on en reçoit un.",
+      "seoTitle": "Zéro (Nuller) au jass : le trait qui s'efface | JassWiki",
       "titel": "Zéro (Nuller)"
     },
     "text": "Un zéro (en allemand « Nuller ») est l'inverse du trait. Il annule un trait : un trait déjà inscrit sur l'ardoise, ou le suivant. On le reçoit quand on prend une donne et qu'on manque son but, par exemple à l'Aucho (siehe Begriff \"variants_strategic_aucho_vier\").\n\nÀ la table, le zéro s'appelle aussi «Sack» (siehe Begriff \"expressions_sack\") ou «Härdöpfel» (siehe Begriff \"expressions_haerdoepfel\")."
@@ -1007,6 +1020,7 @@
     "id": "expressions_partie",
     "metadata": {
       "seoDescription": "Une donne se termine après neuf plis, une partie seulement quand une équipe a atteint le but et l'a déclaré. La différence en bref.",
+      "seoTitle": "Partie et donne au jass : la différence | JassWiki",
       "titel": "Partie"
     },
     "text": "Une donne dure neuf plis. Une partie se compose de plusieurs donnes et dure jusqu'à ce qu'une équipe ait atteint le but convenu. Au Chibre, c'est souvent 1000 ou 2500 points.\n\nSeule la partie se gagne. On peut perdre trois donnes, faire ensuite un match (siehe Begriff \"expressions_matsch\") et être de nouveau dans la course. Une fois le but atteint, il faut encore le déclarer, «sich bedanken» (siehe Begriff \"bedanken\"). Alors seulement, la partie est terminée."
@@ -1074,6 +1088,7 @@
     "id": "expressions_rest",
     "metadata": {
       "seoDescription": "Au jass, on dit « le reste » quand on est sûr de faire tous les plis restants. Ce que dit alors la règle et ce que coûte un « reste » dit trop vite.",
+      "seoTitle": "Dire « le reste » au jass : tous les plis sûrs | JassWiki",
       "titel": "Reste"
     },
     "text": "« Le reste », dit celui qui est sûr de faire tous les plis restants, seul ou avec son partenaire. Il abat ses cartes et la donne est terminée. Cela fait gagner du temps et fait bonne impression.\n\nDit trop vite, cela coûte cher : si un adversaire peut encore faire un pli, tous les plis restants reviennent aux adversaires. La règle exacte figure sous «Faire le reste» (siehe Begriff \"rest_machen\")."
@@ -1088,6 +1103,7 @@
     "id": "expressions_sack",
     "metadata": {
       "seoDescription": "Au jass, on reçoit un « Sack » quand on manque son but. C'est la même chose qu'un zéro ou un « Härdöpfel ».",
+      "seoTitle": "Sack au jass : un autre mot pour le zéro | JassWiki",
       "titel": "Sack"
     },
     "text": "« Sack » (sac) est un autre mot pour le zéro (siehe Begriff \"expressions_nuller\"). On le reçoit quand on manque le but qu'on s'était fixé. On le porte jusqu'à ce qu'on le rattrape dans l'une des donnes suivantes. Qui en a deux sait d'où vient le mot."
@@ -1106,6 +1122,7 @@
     "id": "expressions_schieben",
     "metadata": {
       "seoDescription": "Chibrer, « schieben » : le joueur en main laisse le choix à son partenaire. Au Coiffeur, le choix fait le tour de la table et passe aussi aux adversaires.",
+      "seoTitle": "Chibrer au jass : laisser le choix à un autre | JassWiki",
       "titel": "Chibrer (Schieben)"
     },
     "text": "Chibrer, en allemand « schieben », veut dire : celui qui a le droit de choisir laisse ce choix à un autre. Au Chibre (siehe Begriff \"general_schieber\"), c'est son partenaire. Celui-ci doit alors choisir, il ne peut pas chibrer à son tour. Le jeu doit son nom à ce moment de politesse.\n\nOn dit alors « chibre » et rien d'autre. Celui qui ajoute qu'il n'a vraiment rien commet déjà un «Spielverrat» (siehe Begriff \"spielverrat\").\n\nAu Coiffeur (siehe Begriff \"variants_family_coiffeur_schieber\") selon les règles de Dani Müller, le choix passe de joueur en joueur, donc d'abord à un adversaire. Si les quatre chibrent, il revient au joueur en main (siehe Begriff \"expressions_vorhand\"), qui doit alors choisir.\n\nNotre étude (siehe Begriff \"schieber_studie_schieben_ansagen_austrumpfen\") sur le Chibre montre quand il vaut la peine de chibrer."
@@ -1120,6 +1137,7 @@
     "id": "expressions_schlecken",
     "metadata": {
       "seoDescription": "Le « schlecken » fait partie du Zwick : celui qui coupe peut regarder jusqu'à cinq cartes en partant du dessous et garder les bonnes.",
+      "seoTitle": "Schlecken au Zwick : les cartes du dessous | JassWiki",
       "titel": "Schlecken"
     },
     "text": "Le « schlecken » fait partie du Zwick (siehe Begriff \"variants_multi_player_zwick_jass\"). Celui qui a coupé regarde la carte du dessous de son «Ablupf» (siehe Begriff \"expressions_ablupf\") et la garde si elle lui plaît. Il peut faire ce « schlecken » avec cinq cartes au plus. S'il y renonce complètement, c'est au tour du donneur.\n\nAilleurs, on appelle cela « spicken »."
@@ -1138,6 +1156,7 @@
     "id": "expressions_schmieren",
     "metadata": {
       "seoDescription": "Charger, « schmieren », c'est mettre des points dans un pli qui appartient déjà au partenaire. Avec quelles cartes et quand cela tourne mal.",
+      "seoTitle": "Charger au jass : des points pour le partenaire | JassWiki",
       "titel": "Charger (Schmieren)"
     },
     "text": "Charger, en allemand « schmieren », est permis à la table de jass et même souhaité. On met une carte qui vaut beaucoup de points dans le pli que le partenaire fait de toute façon. Le Banner (siehe Begriff \"expressions_banner\") s'y prête le mieux : il vaut 10 points et fait rarement un pli à lui seul.\n\nIl faut un pli sûr. Il est sûr quand on joue en dernier et que le partenaire est maître du pli, ou quand il a joué un «Bock» (siehe Begriff \"expressions_bock\") et que les adversaires n'ont plus d'atout. Dans tous les autres cas, on risque de charger pour l'adversaire."
@@ -1156,6 +1175,7 @@
     "id": "expressions_schnorren",
     "metadata": {
       "seoDescription": "Le « schnorren » : des remarques qui en disent trop sur les cartes. Ce qui en fait partie, de la phrase au soupir, la sanction et les sujets permis.",
+      "seoTitle": "Schnorren au jass : parler de ses cartes | JassWiki",
       "titel": "Schnorren"
     },
     "text": "« Schnorren », c'est dire pendant la donne quelque chose qui trahit les cartes. C'est le cas de « Joue donc Schellen » et de « J'ai un bon atout ». Un profond soupir compte également, tout comme la longue hésitation avant une carte qu'on devait jouer de toute façon.\n\nC'est interdit parce qu'un seul camp en profite. Le « schnorren » est un «Spielverrat» (siehe Begriff \"spielverrat\") : les adversaires peuvent exiger que la donne soit annulée, y compris les points déjà marqués.\n\nOn peut parler du temps qu'il fait, et de la saucisse aussi. Dès qu'il s'agit des cartes, on se tait."
@@ -1227,6 +1247,7 @@
     "id": "expressions_stechkarten",
     "metadata": {
       "seoDescription": "Les cartes de prise sont des cartes qui peuvent faire un pli. Lesquelles, cela dépend du choix et change à chaque pli.",
+      "seoTitle": "Cartes de prise au jass : ce qui fait un pli | JassWiki",
       "titel": "Cartes de prise (Stechkarten)"
     },
     "text": "Une carte de prise, en allemand « Stechkarte », est une carte avec laquelle on peut faire un pli. C'est le choix qui détermine les cartes de prise : à l'atout, c'est d'abord le bour (siehe Begriff \"expressions_trumpf_bauer\"), en obenabe l'as, en undenufe le six.\n\nLe rang n'est pas fixé pour toute la donne. Une fois l'as joué, le roi prend sa place. La plus haute carte qui reste dans une couleur s'appelle «Bock» (siehe Begriff \"expressions_bock\")."
@@ -1244,7 +1265,8 @@
     ],
     "id": "expressions_stich",
     "metadata": {
-      "seoDescription": "Au jass, un pli, ce sont quatre cartes, une de chaque joueur. Qui le gagne, ce qu'il vaut et qui entame ensuite.",
+      "seoDescription": "À quatre, un pli compte quatre cartes et la donne se termine après neuf plis. Qui le gagne, qui entame ensuite et ce que rapporte le dernier.",
+      "seoTitle": "Pli au jass : quatre cartes, neuf plis par donne | JassWiki",
       "titel": "Pli"
     },
     "text": "Un pli est un tour de table : un joueur entame, les autres posent chacun une carte. À quatre, cela fait quatre cartes. Après neuf plis, la donne est terminée.\n\nL'atout (siehe Begriff \"expressions_trumpffarbe\") le plus haut gagne le pli. S'il n'y en a pas, c'est la carte la plus haute de la couleur jouée. Celui qui fait le pli prend les cartes et entame le pli suivant. Pour cela, il lui faut de nouveau une bonne carte.\n\nLe dernier pli rapporte 5 points (siehe Begriff \"general_scoring_rules\") de plus. Faire les neuf plis, c'est un match (siehe Begriff \"expressions_matsch\")."
@@ -1297,6 +1319,7 @@
     "id": "expressions_team",
     "metadata": {
       "seoDescription": "Au Chibre, deux partenaires sont assis face à face, gagnent ensemble et perdent ensemble. Ils ne peuvent en parler qu'après la donne.",
+      "seoTitle": "Équipe au Chibre : deux partenaires face à face | JassWiki",
       "titel": "Équipe"
     },
     "text": "Au Chibre, les deux joueurs assis face à face forment une équipe. Ils additionnent leurs plis, gagnent ensemble et perdent ensemble.\n\nLa difficulté : ils ne peuvent pas dire un mot sur les cartes. On ne communique que par les cartes elles-mêmes, en appelant (siehe Begriff \"schieber_taktiken_anziehen\") et en se défaussant (siehe Begriff \"schieber_taktiken_verwerfen\"). Le pli suivant montre si le partenaire a compris. On en discute après la donne, et le plus souvent longuement.\n\nDans certaines sortes de jass, on joue aussi à trois contre trois."
@@ -1360,6 +1383,8 @@
     ],
     "id": "expressions_trumpf_bauer_kombinationen",
     "metadata": {
+      "seoDescription": "« Bour troisième » : le bour et deux autres atouts. Comment on compte la longueur de l'atout et quelle enchère y correspond au Sidi-Barrani.",
+      "seoTitle": "Bour troisième au jass : compter ses atouts | JassWiki",
       "titel": "Bour troisième, nell quatrième"
     },
     "text": "« Bour troisième », « nell quatrième », en allemand « Puur zu dritt », « Nell zu viert » : c'est ainsi qu'un jasseur décrit la force de son atout. Le nombre indique combien de cartes de la couleur d'atout il tient en tout, la carte nommée comprise.\n\n## Ce que le nombre indique\n\n| Expression | Cartes de la couleur d'atout en main |\n|---|---|\n| troisième | la carte nommée et 2 autres |\n| quatrième | la carte nommée et 3 autres |\n| cinquième | la carte nommée et 4 autres |\n| sixième | la carte nommée et 5 autres |\n\n« Bour troisième » veut donc dire : le [bour](/begriffe/kartenbezeichnungen/trumpf-bauer/) et deux autres cartes d'atout, trois en tout. « Nell quatrième » veut dire : le [nell](/begriffe/kartenbezeichnungen/nell/) et trois autres, quatre en tout. L'expression ne précise pas quelles sont les autres cartes. On compte la longueur de l'atout. La carte nommée dit jusqu'où il monte.\n\n## À quoi sert ce décompte\n\nIl indique au joueur, avant son choix, la force de son jeu. La règle empirique pour la [couleur d'atout](/ansagen/trumpffarbe/) : avec le bour troisième ou le nell quatrième, on a un atout fort en main.\n\nLes points d'annonce s'obtiennent autrement. Il y a deux sortes d'[annonces](/weis-regeln/weispunkte/) : trois à neuf cartes de la même couleur qui se suivent et quatre cartes de même rang. En comptant ses atouts, on sait ce qu'on peut encore prendre. En annonçant, on pose sur la table une suite de même couleur ou quatre cartes de même rang.\n\n## Aux enchères\n\nAu [Sidi-Barrani](/varianten/sidi-barrani/), à chacun de ces décomptes correspond une enchère fixe : 60 pour le bour troisième, 80 pour le bour quatrième, 50 pour le nell troisième, 70 pour le nell quatrième. Chaque carte supplémentaire augmente l'enchère de vingt points."
@@ -1908,6 +1933,7 @@
     "id": "hingelegter_matsch",
     "metadata": {
       "seoDescription": "Avec neuf plis sûrs en main, le preneur peut abattre son jeu. Si l'un d'eux n'est pas sûr, les adversaires marquent un match à rebours.",
+      "seoTitle": "Match abattu au jass : neuf plis sûrs | JassWiki",
       "titel": "Match abattu"
     },
     "text": "Certains jeux se jouent tout seuls. Quand le preneur a neuf plis sûrs en main, il abat ses cartes face visible sur la table et dit « hingelegt ! » (abattu). La donne est terminée et le match (siehe Begriff \"expressions_matsch\") est fait.\n\nLes neuf plis doivent être sûrs. Si les adversaires peuvent en faire un seul, même dans le cas le plus improbable, ils marquent un match à rebours (siehe Begriff \"kontermatsch\"). Avant le grand numéro, mieux vaut regarder deux fois."
@@ -2196,6 +2222,8 @@
     ],
     "id": "jass_elo_meta",
     "metadata": {
+      "seoDescription": "Le Jass-Elo de la Fédération Suisse de Jass mesure la force au Chibre par la différence de traits, quels que soient partenaire et adversaires. Début à 100.",
+      "seoTitle": "Jass-Elo : mesurer la force de jeu au Chibre | JassWiki",
       "titel": "Jass-Elo"
     },
     "text": "Le Jass-Elo est un système d'évaluation basé sur l'Elo pour le [Chibre](/schieber/). Il reflète la force de jeu individuelle d'un jasseur, indépendamment du partenaire et des adversaires. Au lieu de la seule victoire ou défaite, il utilise la [différence de traits](/begriffe/punktebegriffe/strich/), une mesure plus fine de la performance. Il a été développé par la Fédération Suisse de Jass (JVS) et il est en service sur jassguru.ch. Là, le chiffre tiré des parties jouées à une vraie table s'appelle l'Elo de table (« Tisch-Elo »).\n\n## Pourquoi un système d'évaluation ?\n\nAu Chibre, les chances de gagner d'un joueur dépendent fortement du tirage au sort des partenaires et des adversaires. Les listes habituelles de traits et de points documentent des résultats, mais ne disent rien de la force de jeu individuelle. Le système Elo comble cette lacune. Il vient des échecs et s'utilise aujourd'hui dans beaucoup de sports et de ligues d'e-sport :\n\n- Avant chaque partie, il y a une attente : combien de points une équipe devrait faire, d'après l'expérience.\n- Après la partie, on mesure la performance réelle.\n- Qui fait mieux que prévu voit son Elo monter. Qui fait moins bien perd des points.\n\nIl en résulte un chiffre mis à jour en continu : un indicateur objectif de la force de jeu, indépendant du partenaire et des adversaires.\n\n## Le problème\n\nLes classements cumulés sont précieux, mais ils ne répondent pas à la question centrale : quelle est vraiment, aujourd'hui, la force d'un jasseur ?\n\nLe Chibre est un jeu d'équipe : le jeu du partenaire compte aussi. Outre la chance aux cartes, le tirage au sort est le facteur décisif. Des partenaires de force différente et des rencontres déséquilibrées faussent la portée des résultats. Un système d'évaluation doit donc être neutre envers le partenaire et corriger en fonction de l'attente.\n\nS'y ajoute l'inertie des valeurs cumulées. Quand les données sont nombreuses, une seule partie ne change presque rien au bilan, un jasseur fort devient pratiquement impossible à rattraper et la forme actuelle reste invisible. Le Jass-Elo évalue chaque partie séparément, par rapport à l'attente. La forme du moment devient ainsi visible et la stabilité à long terme est préservée.\n\n## Comparaison avec les échecs\n\nLe système Elo vient des échecs et mesure la force de jeu d'après le résultat binaire (victoire, défaite, nulle). Une partie de jass fournit plus d'informations : la [différence de traits](/begriffe/punktebegriffe/strich/) issue du [« Berg »](/regeln/bergpreis/), de la victoire, du [match](/begriffe/punktebegriffe/matsch/), du match à rebours et du [rubicon](/regeln/punktezaehlung/schneider/). Le Jass-Elo reprend l'idée de base de l'Elo, mais l'élargit. Au lieu de la victoire ou de la défaite, c'est la part des traits obtenus qui compte : une valeur continue, qui tient compte de la domination dans une partie. La composition des équipes entre dans la valeur de départ par les points Elo communs.\n\n## Paramètres\n\n| Paramètre | Valeur |\n|---|---|\n| Facteur K | 32 |\n| Échelle S | 1000 |\n| Elo de départ | 100 |\n\nLa large échelle S = 1000 tient compte du fait qu'au Chibre, la part de chance est plus grande et que les valeurs Elo sont plus proches les unes des autres. Elle agrandit les écarts. Pour la même raison, l'Elo de départ est de 100 (et non de 1000) : les différences restent ainsi intuitives. Le facteur K détermine la vitesse d'adaptation. La FIDE l'a introduit en 1970 avec la valeur 32 (aux échecs, il est échelonné : 40 pour les jeunes, 20 pour les joueurs ordinaires, 10 pour les joueurs expérimentés). Au jass, on peut se passer de cet échelonnement, car de nouvelles équipes se forment sans cesse. Un facteur K fixe de 32 dès la première partie garde le classement dynamique et récompense en même temps la constance.\n\n## Formules\n\nElo de l'équipe, moyenne des deux partenaires :\n\n$$R_{\\text{Team}} = \\frac{R_1 + R_2}{2}$$\n\nValeur attendue pour l'équipe A :\n\n$$E_A = \\frac{1}{1 + 10^{(R_B - R_A)/1000}}$$\n\nDifférence de traits attendue et réelle :\n\n$$\\text{Diff. attendue} = (2E_A - 1)\\cdot \\text{TotalTraits} \\qquad \\text{Diff. réelle} = \\text{Traits}_A - \\text{Traits}_B$$\n\nÉcart et performance de l'équipe A :\n\n$$\\text{Deviation} = \\text{Diff. réelle} - \\text{Diff. attendue} \\qquad S_A = \\max\\left(0,\\ \\min\\left(1,\\ 0.5 + \\frac{\\text{Deviation}}{2 \\times 7}\\right)\\right)$$\n\nMise à jour de l'Elo (équipe et joueur) :\n\n$$\\Delta_A = K\\,(S_A - E_A), \\qquad \\Delta_B = -\\Delta_A, \\qquad \\Delta_{\\text{Joueur}} = \\frac{\\Delta_{\\text{Team}}}{2}, \\qquad K = 32$$\n\nOn admet que la victoire la plus large possible est de 7 à 0 (1 trait de « Berg », 2 de victoire, 2 de match et 2 de rubicon). Des différences de traits plus grandes par partie sont négligeables. maxDiff = 7 sert donc de différence de traits maximale attendue et le résultat est limité à la plage de 0 à 1.\n\nLe 32 se rapporte à la variation de l'Elo de l'équipe. Comme chaque joueur en reçoit la moitié, la variation effective par joueur correspond à un facteur K de 16. Exemple : si l'équipe A obtient une variation de +8, ses deux joueurs reçoivent chacun +4 points et les deux joueurs de l'équipe B chacun −4.\n\n## Propriétés\n\n- Somme nulle : la somme de toutes les variations d'Elo d'une partie est 0.\n- Récompense et sanction continues : l'écart par rapport à la valeur attendue détermine l'ampleur de la variation.\n- Équitable pour les équipes : les plus fortes perdent des points si elles font moins bien que prévu, les plus faibles en gagnent si elles font mieux.\n- Réactif et constant à la fois : le facteur K réagit à chaque partie, mais récompense la constance à long terme.\n- Échelle intuitive et niveau global, comparable d'un groupe à l'autre.\n\n## Mise en pratique\n\nLes nouveaux joueurs commencent à 100. Les données de base sont la composition des équipes, les traits et les horodatages. Toutes les parties sont traitées dans l'ordre chronologique. Les résultats sont enregistrés par joueur, indépendamment des groupes, puis repris dans les groupes de jass et les tournois.\n\n**Exemple en direct :** un vrai classement de groupe avec le Jass-Elo se trouve sur [jassguru.ch](https://jassguru.ch/view/group/Tz0wgIHMTlhvTtFastiJ/).\n\n## Exemples\n\n- Le favori gagne de peu ($S_A \\approx E_A$) : petites variations.\n- L'outsider dépasse l'attente ($S_A \\gg E_A$) : nette progression pour l'équipe outsider.\n- Égalité de traits, par exemple 3 à 3 ($S_A = 0.5$) : l'équipe favorite perd un peu, l'outsider gagne un peu.\n\n## Domaines d'application\n\nStatistiques de groupe (comparables même quand partenaires et adversaires changent), tournois (un deuxième classement objectif, comme le brut et le net au golf, ou des tournois purement Elo), classements éternels sur plusieurs années, équité dans les formats en ligne et évaluation individuelle objective en ligue et en groupe.\n\n## Perspective : extension basée sur les points\n\nDans beaucoup de tournois et de formats en ligne, on joue aux points plutôt qu'aux traits. Le Jass-Elo s'y transpose directement, à condition d'exprimer le résultat par une formule d'écart analogue :\n\n$$\\text{Deviation} = (\\text{Points}_A - \\text{Points}_B) - (2E_A - 1)\\cdot \\text{TargetPoints}$$\n\n$$S_A = \\max\\left(0,\\ \\min\\left(1,\\ 0.5 + \\frac{\\text{Deviation}}{2 \\times \\text{TargetPoints}}\\right)\\right)$$\n\nTargetPoints est le nombre de points visé par tour (par exemple 2000 ou 5000). On neutralise ainsi les coefficients et les différents nombres de points visés. Comme jassguru.ch enregistre aussi bien le bilan des traits que celui des points, on peut en plus calibrer le facteur K pour chaque règlement, d'après la dispersion de $S - E$ :\n\n$$K_{\\text{Règle}} = K_{\\text{Réf}} \\cdot \\frac{\\sigma_{\\text{Réf}}}{\\sigma_{\\text{Règle}}}$$\n\nIci, $\\sigma$ est l'écart type empirique de $S - E$ et le modèle à traits sert de référence. Il en résulte un Jass-Elo universel, qui convient aussi bien aux tournois à traits qu'aux tournois à points.\n\n## Niveaux d'Elo\n\nSur jassguru.ch, des niveaux symboliques complètent l'Elo. Ils sont échelonnés par pas de 5 points pour l'Elo de table et par pas de 10 points pour l'Elo en ligne de l'Arena. Dans les deux échelles, le Jassstudent commence à 100, l'Elo de départ :\n\n| Elo de table | Elo en ligne (Arena) | Niveau |\n|---|---|---|\n| ≥ 150 | ≥ 200 | Göpf Egg 👼 |\n| ≥ 145 | ≥ 190 | Jassgott 🔱 |\n| ≥ 140 | ≥ 180 | Jasskönig 👑 |\n| ≥ 135 | ≥ 170 | Grossmeister 🏆 |\n| ≥ 130 | ≥ 160 | Jasser mit Auszeichnung 🎖️ |\n| ≥ 125 | ≥ 150 | Diamantjasser II 💎 |\n| ≥ 120 | ≥ 140 | Diamantjasser I 💍 |\n| ≥ 115 | ≥ 130 | Goldjasser 🥇 |\n| ≥ 110 | ≥ 120 | Silberjasser 🥈 |\n| ≥ 105 | ≥ 110 | Bronzejasser 🥉 |\n| ≥ 100 | ≥ 100 | Jassstudent (départ) 👨‍🎓 |\n| ≥ 95 | ≥ 90 | Kleeblatt vierblättrig 🍀 |\n| ≥ 90 | ≥ 80 | Kleeblatt dreiblättrig ☘️ |\n| ≥ 85 | ≥ 70 | Sprössling 🌱 |\n| ≥ 80 | ≥ 60 | Hahn 🐓 |\n| ≥ 75 | ≥ 50 | Huhn 🐔 |\n| ≥ 70 | ≥ 40 | Küken 🐥 |\n| ≥ 65 | ≥ 30 | Chlaus 🎅 |\n| ≥ 60 | ≥ 20 | Chäs 🧀 |\n| ≥ 55 | ≥ 10 | Ente 🦆 |\n| ≥ 50 | ≥ 0 | Gurke 🥒 |\n| < 50 | < 0 | Just Egg 🥚 |\n\n## Sources\n\n- Classement Elo, Wikipédia\n- FIDE Handbook: Rating Regulations (2023)\n- Arpad E. Elo (1978) : The Rating of Chessplayers, Past and Present. Arco Publishing.\n- Mark E. Glickman (1999) : Parameter estimation in large dynamic paired comparison experiments. Journal of the Royal Statistical Society, Series C, 48(3), 377 à 394.\n- Mark E. Glickman (1995) : The Glicko System. Boston University."
@@ -2531,6 +2559,7 @@
     "id": "karte_zu_frueh",
     "metadata": {
       "seoDescription": "Au jass, il est interdit de tenir sa prochaine carte prête avant le début du pli. Pendant le pli, c'est permis tant que ce n'est pas un signe.",
+      "seoTitle": "Carte prête trop tôt au jass : que dit la règle ? | JassWiki",
       "titel": "Prendre sa carte en main trop tôt"
     },
     "text": "La prochaine carte reste parmi les autres jusqu'au début du nouveau pli. Il est interdit de la sortir avant. Qui le fait montre à tous qu'il n'a plus besoin de réfléchir.\n\nUne fois le pli en cours, on peut tenir sa carte prête, tant que cela ne devient pas un signe. Sinon, c'est une trahison du jeu, en allemand «Spielverrat» (siehe Begriff \"spielverrat\")."
@@ -2579,6 +2608,7 @@
     "id": "liegengelassene_stiche",
     "metadata": {
       "seoDescription": "Qui fait un pli le retourne aussitôt. Au jass, un pli encore découvert à la fin du pli suivant revient aux adversaires.",
+      "seoTitle": "Pli laissé sur la table au jass : à qui est-il ? | JassWiki",
       "titel": "Plis laissés sur la table"
     },
     "text": "Qui fait un pli le ramasse et le retourne aussitôt. S'il est encore découvert à la fin du pli suivant, ses cartes reviennent aux adversaires.\n\nCela paraît sévère. Mais un pli découvert est une antisèche pour toute la table."
@@ -2628,6 +2658,7 @@
     "id": "mischen",
     "metadata": {
       "seoDescription": "Avant chaque donne, le donneur mélange. Qui peut lui demander de recommencer et à partir de quand il est trop tard pour réclamer.",
+      "seoTitle": "Mélanger au jass : qui mélange, quand réclamer | JassWiki",
       "titel": "Mélanger"
     },
     "text": "Avant chaque donne, le donneur mélange soigneusement les cartes. Tout le monde à la table peut exiger qu'il recommence, même son partenaire.\n\nIl faut réclamer avant la coupe (siehe Begriff \"abheben\"). Ensuite, le mélange est considéré comme accepté, si mauvais que soit le jeu qu'on reçoit."
@@ -2733,7 +2764,8 @@
     ],
     "id": "regeln_verschlagen",
     "metadata": {
-      "seoDescription": "« Verschlagen » : jouer exprès la mauvaise couleur pour qu'une carte forte ne gêne pas le partenaire. Est-ce permis au jass ?",
+      "seoDescription": "« Verschlagen », c'est ne pas fournir exprès : son « Bock » perd sa valeur de prise et le partenaire fait les plis restants. La règle de table s'applique.",
+      "seoTitle": "Verschlagen au jass : la mauvaise couleur exprès | JassWiki",
       "titel": "Verschlagen"
     },
     "text": "Le « Verschlagen » est un «Nichtfarben» (siehe Begriff \"nichtfarben\") volontaire : on joue la mauvaise couleur pour que la carte perde sa valeur de prise. La règle de table (siehe Begriff \"regeln_tischregel\") décide si c'est permis.\n\nCela se produit quand le partenaire pourrait faire tous les plis restants et que l'on tient soi-même un «Bock» (siehe Begriff \"expressions_bock\") sec (siehe Begriff \"expressions_solokarte\") qui lui barre la route. Sans valeur de prise, l'obstacle disparaît. La sanction devient ainsi un avantage."
@@ -2823,6 +2855,8 @@
     ],
     "id": "schieber_taktiken_advanced",
     "metadata": {
+      "seoDescription": "Comment les partenaires se comprennent par les cartes au Chibre : « Nell vor Puur », « Hoch-tief », bour sec, « Nachschmeissen » et défausse au Slalom.",
+      "seoTitle": "Signaux au Chibre : conventions entre partenaires | JassWiki",
       "titel": "Communication et signaux"
     },
     "text": "Dans une équipe de jass bien rodée, les partenaires communiquent par les cartes. Un joueur avancé renseigne son partenaire sur ce qu'il tient, par le choix et l'ordre de ses cartes. À l'inverse, il lit dans les cartes du partenaire ce que celui-ci tient.\n\nChez les joueurs avancés, les conventions suivantes s'appliquent :\n\n## Nell vor Puur\n\nSi le joueur en main tient à la fois le bour et le nell, il joue d'abord le nell au premier pli. Le partenaire en déduit : qui ouvre avec le nell signale le bour. Sans le bour, on ouvre avec un autre atout.\n\nPour en savoir plus : «Nell vor Puur» (siehe Begriff \"schieber_taktiken_nell_vor_puur\").\n\n## Montrer combien d'atouts on tient\n\nLe partenaire du preneur montre par l'ordre de ses atouts combien il en tient. Cette convention s'appelle «Hoch-Tief» (siehe Begriff \"schieber_taktiken_hoch_tief\").\n\n- **Avec exactement deux atouts**, il joue d'abord le **plus haut** au premier pli.\n- **Avec trois atouts ou plus**, il joue d'abord le **plus bas**.\n\nLe nell et le bour font exception.\n\n**Pourquoi est-ce important ?**\n\nLa plupart des matchs échouent parce qu'on fait trop tomber les atouts. Si le partenaire joue d'abord la carte la plus basse, on peut parier qu'il tient trois atouts ou plus.\n\nUne erreur fréquente : jouer d'abord le Banner au lieu de l'atout le plus bas détruit ce signal. Le preneur ne peut renoncer en toute sûreté à faire tomber les atouts une deuxième fois que s'il a vu la carte la plus basse.\n\nImportant : la convention « Hoch-Tief » / « Tief-höher » s'applique aussi quand on a chibré. Dans ce cas, le joueur en main joue l'atout le plus bas s'il en tient trois ou plus, et le plus haut s'il en tient deux.\n\n**Exceptions :** le nell et le bour font exception. Si le joueur en main joue par exemple le bour, le partenaire garde le nell. Si l'on a chibré, le joueur en main joue le nell dans tous les cas. S'il tient le bour second, il joue d'abord l'autre atout. C'est ce que montre l'étude «Chibrer, choisir, faire tomber les atouts» (siehe Begriff \"schieber_studie_schieben_ansagen_austrumpfen\").\n\n## Le bour sec\n\nEn règle générale, on ne joue pas le bour sec. Il faut cependant l'indiquer à son partenaire. Pour cela, on joue un «Brättli» (siehe Begriff \"expressions_braettli\"), c'est-à-dire un six, un sept, un huit ou un neuf. Si l'on n'a pas le bour (ni aucun autre atout), on ne doit pas jouer de « Brättli ».\n\n**Pourquoi est-ce important ?**\n\nComme l'obligation de fournir ne s'applique pas au bour, on peut le jouer plus tard dans la donne. Mais ce n'est un avantage que si le preneur a vu le « Brättli ».\n\n## Nachschmeissen\n\nEn obenabe, undenufe, Quer, Slalom et Trio, la convention suivante s'applique, **mais seulement au premier pli** et seulement quand le joueur en main (siehe Begriff \"expressions_vorhand\") fait lui-même le choix : si le preneur entame avec un as, le partenaire donne le roi de la même couleur. En undenufe, c'est la même chose avec le six : le partenaire donne alors le sept. Si le joueur en main chibre, il n'y a pas de « Nachschmeissen » : celui qui a chibré joue la première carte et le preneur joue sa carte comme à n'importe quel autre pli.\n\n**Pourquoi est-ce important ?**\n\nAu premier pli, le preneur cherche chez son partenaire le roi ou le sept et peut jouer sa «Wand» (siehe Begriff \"expressions_wand\") jusqu'au bout. Si la carte attendue ne vient pas, c'est aussi une information : le partenaire ne l'a pas et le preneur sait à quoi s'en tenir.\n\nPour en savoir plus : «Nachschmeissen» (siehe Begriff \"expressions_nachschmeissen\").\n\n## La défausse au Slalom\n\nAu Slalom, la première carte dont le partenaire se défausse indique comment passer la main. Une carte basse veut dire : passer la main en bas. Une carte haute : passer la main en haut.\n\n**Pourquoi est-ce important ?**\n\nAu Slalom, c'est souvent la seule façon de dire au partenaire s'il faut passer la main en haut ou en bas. La carte montre ce qu'elle veut dire : basse veut dire en bas, haute veut dire en haut. Avec la couleur défaussée, on ne fait de toute façon aucun pli.\n\nLes détails se trouvent dans l'article «Défausse au Slalom» (siehe Begriff \"schieber_taktiken_verwerfen_slalom\")."
@@ -2844,6 +2878,8 @@
     ],
     "id": "schieber_taktiken_anziehen",
     "metadata": {
+      "seoDescription": "Appeler, c'est entamer la couleur où l'on est fort. Le partenaire l'apprend et les cartes hautes qu'on tient deviennent plus facilement des « Böcke ».",
+      "seoTitle": "Appeler au jass : entamer sa couleur forte | JassWiki",
       "titel": "Appeler (Anziehen)"
     },
     "text": "Avec la [défausse](/taktiken-und-strategien/kommunikation-signale/verwerfen/), l'appel est la tactique la plus importante au jass, surtout pour l'équipe qui est [« am Drücker »](/begriffe/grundbegriffe/am-druecker/).\n\nAppeler, en allemand « anziehen », veut dire entamer la [couleur](/grundlagen-kultur/jasskarten/) dans laquelle on est soi-même fort. Cela a deux effets :\n\n1. On montre au partenaire quelle est la couleur forte.\n2. Au sens littéral, on fait « sortir » les cartes de cette couleur. Les cartes hautes qu'on tient soi-même dans cette couleur ont ainsi plus de chances de devenir des [« Böcke »](/begriffe/kartenbezeichnungen/bock/).\n\n## Exemple 1 : le roi sans l'as\n\nUn joueur a le roi et d'autres cartes d'une couleur. Il appelle la couleur en espérant que le partenaire a l'as ou qu'un des adversaires le joue (dans l'idéal, de sorte que le partenaire puisse le couper avec un atout). La couleur a alors été appelée, le roi devient un « Bock », et les autres cartes de la couleur peut-être aussi.\n\n## Exemple 2 : appeler malgré l'as\n\nLe joueur A et son partenaire B ont encore chacun un atout, les adversaires n'en ont plus. A tient l'as et trois cartes basses d'une couleur, B n'a plus de cartes dans cette couleur. A appelle d'abord la couleur avec une carte basse. B coupe et appelle sa propre couleur, dans laquelle A n'a plus de cartes. A coupe avec son atout, puis joue l'as. La couleur a été jouée deux fois. Les deux dernières cartes de A deviennent très probablement des « Böcke »."
@@ -2882,7 +2918,7 @@
     "id": "schieber_taktiken_austrumpfen",
     "metadata": {
       "seoDescription": "Le preneur fait tomber les atouts pour que ses « Böcke » fassent des plis. Pourquoi, combien de fois, par quoi commencer et à quoi on voit que c'est fini.",
-      "seoTitle": "Faire tomber les atouts : combien de fois, quand arrêter ?",
+      "seoTitle": "Faire tomber les atouts au jass : quand arrêter ? | JassWiki",
       "titel": "Faire tomber les atouts"
     },
     "text": "Faire tomber les atouts veut dire jouer atout jusqu'à ce que les adversaires n'en aient plus. C'est la première tâche du preneur, et c'est elle qui décide si ses « Böcke » feront des plis plus tard.\n\n## À quoi cela sert\n\nUn «Bock» (siehe Begriff \"expressions_bock\") est une carte qui fait le pli dès que sa couleur est jouée. Tant qu'un adversaire tient encore un atout, ce « Bock » n'est pas sûr : l'adversaire fournit au premier « Bock » et coupe le deuxième.\n\n[[karten: rosen-ass, schellen-ass | Deux « Böcke » dans d'autres couleurs. Ils font le pli dès que les adversaires n'ont plus d'atout | Deux Böcke]]\n\nOn joue donc d'abord atout. Chaque atout qu'un adversaire doit jouer ne pourra plus couper de « Bock » plus tard.\n\n## Qui fait tomber les atouts\n\nLe preneur et son partenaire. Ils ont choisi la couleur parce qu'ils y sont forts, et ils veulent que leurs « Böcke » fassent des plis.\n\nSi un adversaire entame avec un atout haut, c'est autre chose : il joue ainsi son pli le plus sûr, parce que son atout le plus haut est à ce moment-là le « Bock ».\n\n## Quand\n\nDans les premiers plis. Celui qui fait le pli rejoue aussitôt atout, tant que les adversaires peuvent encore en avoir un. À partir du troisième pli, ce sont les « Böcke » et les points qui comptent.\n\n## Combien de fois : deux\n\nIl y a neuf atouts. Si le preneur en tient lui-même quatre, les cinq autres se répartissent entre les trois autres joueurs, à peine deux chacun. En règle générale, deux tours les font tous tomber. D'où la règle empirique : **faire tomber les atouts deux fois.**\n\n[[karten: eichel-7, eichel-9, eichel-under, eichel-koenig | Quatre atouts dans la main du preneur. Il en reste cinq aux trois autres, à peine deux par joueur | Jeu du preneur]]\n\nUne troisième fois coûte souvent le match (siehe Begriff \"expressions_matsch\"), parce qu'on fait aussi tomber les atouts de son propre partenaire. À la fin, on reste seul avec le dernier atout, et les « Böcke » du partenaire vont aux adversaires.\n\n## Par quoi commencer\n\nPar le nell, quand on a aussi le bour en main. C'est ce que veut la convention «Nell vor Puur» (siehe Begriff \"schieber_taktiken_nell_vor_puur\"). Elle coûte un atout haut et dit en échange au partenaire où se trouve le bour.\n\n## Quand arrêter\n\nC'est le partenaire qui le dit. Par l'ordre de ses atouts, il montre au premier pli d'atout combien il en tient, et le preneur calcule ainsi s'il en reste un chez les adversaires. Cette convention s'appelle «Hoch-Tief» (siehe Begriff \"schieber_taktiken_hoch_tief\").\n\nSi l'on ne sait pas où se trouve le dernier atout, une règle simple s'applique à la table : s'il est plutôt chez le partenaire, on arrête. Un atout chez l'adversaire coûte un pli, un atout qu'on fait tomber chez le partenaire coûte le match."
@@ -2967,6 +3003,8 @@
     ],
     "id": "schieber_taktiken_nell_vor_puur",
     "metadata": {
+      "seoDescription": "Au Chibre, qui ouvre avec le nell signale le bour à son partenaire. Les mesures montrent une exception quand on choisit soi-même : le nell sans bour ni as.",
+      "seoTitle": "Nell vor Puur : le signal du bour au Chibre | JassWiki",
       "titel": "« Nell vor Puur »"
     },
     "text": "Définition :\n« Nell vor Puur », le nell avant le bour, est un signal convenu entre partenaires au Chibre. Le bour est l'Under de la couleur d'atout et la carte la plus haute du jeu, le nell est le neuf de la couleur d'atout et la deuxième plus haute. Si le joueur en main les tient tous les deux, il joue d'abord le nell au premier pli.\n\nLe message :\nCelui qui ouvre avec le nell signale le bour. Sans le bour, on commence donc par une autre carte d'atout, le plus souvent haute. Le partenaire sait ainsi où se trouve le bour.\n\nL'exception en chiffres :\nSi le joueur en main a lui-même choisi l'atout et tient le nell sans le bour et sans l'as, il ouvre avec le nell. Le nell rapporte en moyenne 3 à 11 points de plus qu'un petit atout. C'est ce que montre l'étude «Chibrer, choisir, faire tomber les atouts» (siehe Begriff \"schieber_studie_schieben_ansagen_austrumpfen\"). Le partenaire apprend vite la situation : si le nell fait le pli et que le joueur en main continue de faire tomber les atouts avec un autre atout, c'est qu'il lui manque le bour.\n\nPourquoi est-ce important ?\nAinsi, il n'y a pas de surprise. Si l'équipe décide, après avoir fait tomber les atouts une fois, de ne pas rejouer atout, le partenaire peut être sûr que le bour n'est pas chez l'adversaire.\n\nÀ distinguer :\nLe nell et le bour sont exclus de la convention « Hoch-Tief ». Leur ordre au premier pli suit uniquement la règle « Nell vor Puur »."
@@ -2988,6 +3026,8 @@
     ],
     "id": "schieber_taktiken_querverwerfen",
     "metadata": {
+      "seoDescription": "Au « Querverwerfen », la couleur défaussée en indique une autre : qui se défausse d'abord de Rosen cherche Eichel. Pour et contre d'une convention rare.",
+      "seoTitle": "Querverwerfen : une couleur en montre une autre | JassWiki",
       "titel": "Querverwerfen"
     },
     "text": "Le « Querverwerfen », la défausse « en travers », est une tactique particulière : les partenaires conviennent de se défausser d'une couleur précise pour signaler leur force dans une autre.\n\nExemple : si un partenaire se défausse d'abord de [Rosen](/begriffe/kartenbezeichnungen/rosen/), il indique qu'il cherche [Eichel](/begriffe/kartenbezeichnungen/eichel/).\n\nL'avantage de cette tactique est qu'on peut indiquer sa couleur forte tôt dans la donne. L'inconvénient est que, selon les cas, **il faut se défausser de sa deuxième couleur la plus forte** pour respecter la convention adoptée.\n\nEn règle générale, la [défausse](/taktiken-und-strategien/kommunikation-signale/verwerfen/) (et l'[appel](/taktiken-und-strategien/kommunikation-signale/anziehen/)) des différents joueurs montre de toute façon chez qui se trouvent les « Böcke » des couleurs concernées, même sans cette tactique. Le « Querverwerfen » n'est donc pratiqué qu'à peu de tables."
@@ -3009,6 +3049,8 @@
     ],
     "id": "schieber_taktiken_scoring",
     "metadata": {
+      "seoDescription": "Au Chibre, le score compte aussi, en plus du jeu en main. Un exemple en 2'500 points montre quand un undenufe quadruple permet à l'adversaire de gagner.",
+      "seoTitle": "Tactique de points au Chibre : suivre le score | JassWiki",
       "titel": "Tactiques de points"
     },
     "text": "Au Chibre en particulier, il faut suivre le score : on y joue aux [traits](/begriffe/punktebegriffe/strich/), c'est-à-dire avec des points d'objectif fixés pour le [« Berg »](/regeln/bergpreis/), la victoire et le [rubicon](/regeln/punktezaehlung/schneider/).\n\nC'est surtout vrai quand des multiplicateurs sont en jeu. L'une des erreurs les plus fréquentes est de ne regarder que son propre jeu et de choisir en conséquence.\n\n**MAIS :** il ne sert à rien de faire 100 points en undenufe quadruple si l'on n'atteint pas soi-même le but et qu'on amène ainsi l'adversaire à portée de victoire. Il en va de même pour le [Bergpreis](/regeln/bergpreis/) et le [rubicon](/regeln/punktezaehlung/schneider/).\n\n## Exemple de calcul\n\nOn joue en 2'500 points. Eichel compte 1×, undenufe 4×. L'équipe A, qui choisit, a 2'000 points, les adversaires de l'équipe B 2'200. Avec 100 × 4 en undenufe, l'équipe A atteint 2'400 points. Mais avec 57 × 4, l'équipe B arrive à 2'428 points. La victoire lui est presque assurée.\n\n**Conclusion :** choisir undenufe dans cette situation ne vaut la peine que si les 125 points nécessaires à la victoire sont réalistes. Sinon, il aurait mieux valu un choix avec un multiplicateur bas, pour survivre une donne de plus et atteindre le but la fois suivante, avec plus de points au compteur."
@@ -3030,6 +3072,8 @@
     ],
     "id": "schieber_taktiken_verwerfen",
     "metadata": {
+      "seoDescription": "Qui n'a pas la couleur jouée se défausse de sa couleur la plus faible. La convention en cinq phrases, avec un exemple pour la défense.",
+      "seoTitle": "Défausse au jass : la couleur la plus faible | JassWiki",
       "titel": "Défausse"
     },
     "text": "La défausse est la première tactique que tout jasseur apprend et la plus importante : celui qui n'a plus la couleur entamée joue une carte de la couleur dans laquelle il est le plus faible. Comme en règle générale toute la table suit cette convention, on voit au fil de la donne dans quelle couleur chacun est fort.\n\n## La convention en cinq phrases\n\n1. Celui qui n'a plus la couleur entamée se défausse de la couleur dans laquelle il est le plus faible.\n2. S'il se défausse ensuite aussi de la deuxième couleur la plus faible, le partenaire connaît la couleur forte.\n3. On garde le «Bock» (siehe Begriff \"expressions_bock\") en main.\n4. De la couleur forte du partenaire, on garde une carte. On en aura probablement besoin pour donner la main au partenaire.\n5. En défense, les partenaires veillent à garder des couleurs différentes.\n\n## Se défausser en défense\n\nSi l'adversaire choisit l'atout, l'objectif prioritaire est toujours d'empêcher le [match](/begriffe/punktebegriffe/matsch/). Le plus important est d'observer précisément dans quel ordre le partenaire se défausse des couleurs.\n\n**Exemple :** le joueur A a l'as de [Rosen](/begriffe/kartenbezeichnungen/rosen/) ainsi que le roi et d'autres cartes de [Schilten](/begriffe/kartenbezeichnungen/schilten/). Son partenaire B se défausse d'abord de Schilten, puis d'[Eichel](/begriffe/kartenbezeichnungen/eichel/). À ce moment-là au plus tard, il est clair que Rosen est la couleur la plus forte de B. A mise désormais sur Schilten et sacrifiera probablement, vers la fin de la donne, son as de Rosen au profit du roi de Schilten.\n\n## D'autres façons de se défausser\n\n- **Slalom et Quer :** avec les choix [Slalom](/ansagen/slalom-zickzack/) et [Quer](/ansagen/quer/), la défausse est plus exigeante. Les articles [Défausse au Slalom](/taktiken-und-strategien/kommunikation-signale/verwerfen-beim-slalom/) et [Défausse au Quer](/taktiken-und-strategien/kommunikation-signale/verwerfen-bei-quer/) montrent comment elle fonctionne.\n- **Querverwerfen :** certains jasseurs se défaussent « en travers » quand ils sont [« am Drücker »](/begriffe/grundbegriffe/am-druecker/). Ils se défaussent alors d'abord de la couleur « en travers » de la couleur forte. Plus de détails dans l'article [Querverwerfen](/taktiken-und-strategien/kommunikation-signale/querverwerfen/)."
@@ -3047,6 +3091,8 @@
     ],
     "id": "schieber_taktiken_verwerfen_quer",
     "metadata": {
+      "seoDescription": "Au Quer, le partenaire garde les cartes pour la deuxième moitié, jouée dans l'autre sens. Début en haut : il se défausse par exemple de l'as et du roi.",
+      "seoTitle": "Défausse au Quer : garder pour la deuxième moitié | JassWiki",
       "titel": "Défausse au Quer"
     },
     "text": "Au [Quer](/ansagen/quer/), on part du principe que le preneur, s'il est en main, joue ses premiers plis en [obenabe](/ansagen/obenabe/) ou en [undenufe](/ansagen/undenufe/).\n\nSon partenaire a donc besoin de [« Böcke »](/begriffe/kartenbezeichnungen/bock/) pour la deuxième moitié des plis. Là, on joue dans l'autre sens. Si le preneur a commencé en haut, le partenaire garde les cartes basses, qui prennent en bas. Il se défausse de ce qui ne rapporte rien en bas, par exemple l'as et le roi. Si le preneur a commencé en bas, le partenaire garde les cartes hautes et se défausse de ce qui ne rapporte rien en haut."
@@ -3068,6 +3114,8 @@
     ],
     "id": "schieber_taktiken_verwerfen_slalom",
     "metadata": {
+      "seoDescription": "Au Slalom, la première carte défaussée indique où passer la main : plus haute que le Banner veut dire en haut, plus basse veut dire en bas. Et la défense.",
+      "seoTitle": "Défausse au Slalom : haut veut dire en haut | JassWiki",
       "titel": "Défausse au Slalom"
     },
     "text": "Au [Slalom](/ansagen/slalom-zickzack/), la défausse est plus exigeante que dans les autres variantes, en attaque comme en défense.\n\n## Se défausser en attaque\n\nAu Slalom aussi, la première fois qu'on ne peut pas jouer une couleur, on se défausse de sa couleur la plus faible.\n\n**MAIS :** au Slalom, la façon de passer la main ne dépend pas seulement de la couleur, mais aussi du sens, en haut ou en bas. Il existe donc une convention supplémentaire :\n\n- Si la carte défaussée est **plus haute** que le [Banner](/begriffe/kartenbezeichnungen/banner/), elle signale de la force **en haut** : on souhaite que le partenaire passe la main en haut.\n- Si la carte défaussée est **plus basse** que le Banner, elle signale de la force **en bas** : on souhaite que le partenaire passe la main en bas.\n\nLes jasseurs qui entendent parler de cette convention pour la première fois posent le plus souvent la même question : « Pourquoi se défausser d'une carte haute quand on veut du haut, et pas d'une basse ? Le haut, c'est justement ce qu'on veut ! » Au Slalom, une couleur défaussée n'a de toute façon aucune valeur, jouer haut ou bas n'a donc pas d'importance. Mais haut = haut et bas = bas se retient nettement plus facilement. C'est ainsi que la convention s'est imposée.\n\nStatistiquement, un joueur qui choisit le Slalom « en haut » a en outre plus souvent son dernier « Bock » en haut lui aussi. Il passe donc la main au pli 6 ou 8 (et inversement). Le partenaire s'attend par conséquent plutôt à ce que la main soit passée en bas si l'on a commencé en haut, et il le signale ainsi.\n\n## Se défausser en défense\n\nAu Slalom, il est encore plus important que les partenaires ne gardent pas la même couleur. En même temps, il est plus difficile que dans toute autre variante de garder les bons [« Böcke »](/begriffe/kartenbezeichnungen/bock/) ou de les créer au fil de la donne, pour éviter le [match](/begriffe/punktebegriffe/matsch/). L'erreur la plus fréquente en défense est de vouloir garder le plus possible de « Böcke » en haut et en bas dans différentes couleurs. Il est plus habile de garder systématiquement **une** couleur, si possible celle dont le partenaire se défausse.\n\nAutre point important : qu'un Slalom commence en haut ou en bas est décisif, surtout en défense. Si l'on a commencé en haut, deux des trois derniers plis se prennent naturellement en haut (et inversement). Quand un Slalom commence en haut, on mise donc, dans le doute, sur des « Böcke » du haut, et inversement."
@@ -3124,6 +3172,7 @@
     "id": "spiel_annullieren",
     "metadata": {
       "seoDescription": "Si une donne est annulée, plus rien ne compte, pas même les points d'annonce. Le même donneur redonne. Dans quels cas cela arrive.",
+      "seoTitle": "Annuler la donne au jass : plus rien ne compte | JassWiki",
       "titel": "Annuler la donne"
     },
     "text": "Une donne annulée n'a jamais existé. On n'en marque pas les points et on biffe les points d'annonce déjà inscrits sur l'ardoise. Le même donneur redonne.\n\nCela arrive par exemple après un «Spielverrat» (siehe Begriff \"spielverrat\"), si les adversaires l'exigent. Quand les deux équipes s'accordent pour redonner, cela s'appelle «Zusammenwerfen» (siehe Begriff \"zusammenwerfen\")."
@@ -3176,6 +3225,7 @@
     "id": "spielverlust",
     "metadata": {
       "seoDescription": "Au jass, qui jette ses cartes sur la table perd toute la donne. Ce que les adversaires peuvent marquer et ce que dit la règle sur l'annonce erronée.",
+      "seoTitle": "Perte de la donne au jass : cartes jetées | JassWiki",
       "titel": "Perte de la donne"
     },
     "text": "Beaucoup d'erreurs coûtent un pli. Qui jette ses cartes sur la table perd toute la donne.\n\nOn ne la rejoue pas. L'équipe fautive ne reçoit aucun point et les adversaires peuvent marquer un match (siehe Begriff \"expressions_matsch\"). Qui jette ses cartes par dépit parce qu'elles sont mauvaises en fait donc les pires de la soirée.\n\nUne annonce (siehe Begriff \"expressions_weis\") erronée est biffée. Les adversaires choisissent ensuite entre continuer et redonner. Si la table veut une sanction plus lourde, elle la fixe avant la partie."
@@ -4613,6 +4663,7 @@
     "id": "zusammenwerfen",
     "metadata": {
       "seoDescription": "Au « Zusammenwerfen », les deux équipes arrêtent la donne et on redonne. Quand on le fait et pourquoi tous doivent être d'accord.",
+      "seoTitle": "Zusammenwerfen au jass : arrêt d'un commun accord | JassWiki",
       "titel": "Zusammenwerfen"
     },
     "text": "« Zusammenwerfen » veut dire que les deux équipes préfèrent oublier cette donne. Peut-être que quelque chose s'est mal passé en distribuant, peut-être que les cartes sont si mal réparties que personne n'y prend plaisir. On ne marque aucun point, on mélange et on redonne.\n\nIl faut l'accord des deux équipes. Qui jette ses cartes tout seul a perdu la donne (siehe Begriff \"spielverlust\")."
