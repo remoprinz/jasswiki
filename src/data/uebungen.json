@@ -1,5 +1,5 @@
 {
-  "stand": "2026-12-17",
+  "stand": "2026-12-20",
   "alleAufgaben": "https://jassguru.ch/jass-des-tages/archiv/",
   "artikel": {
     "schieber_taktiken_advanced": {
@@ -44,6 +44,8 @@
     },
     "expressions_stechkarten": {
       "thema": "Stechen",
+      "themaSeite": "https://jassguru.ch/jass-des-tages/thema/stechen/",
+      "themaAnker": "Blätter zum Stechen üben",
       "anzahl": 1,
       "fest": "2026-11-12",
       "video": {
@@ -64,6 +66,8 @@
     },
     "expressions_bock": {
       "thema": "Bock aufbauen",
+      "themaSeite": "https://jassguru.ch/jass-des-tages/thema/bock-aufbauen/",
+      "themaAnker": "Blätter zum Bock-Aufbauen üben",
       "anzahl": 1,
       "fest": "2026-10-15",
       "video": {
@@ -84,6 +88,8 @@
     },
     "schieber_taktiken_verwerfen": {
       "thema": "Verwerfen",
+      "themaSeite": "https://jassguru.ch/jass-des-tages/thema/verwerfen/",
+      "themaAnker": "Blätter zum Verwerfen üben",
       "anzahl": 1,
       "fest": "2026-10-30",
       "video": {
@@ -104,6 +110,8 @@
     },
     "schieber_taktiken_anziehen": {
       "thema": "Anziehen",
+      "themaSeite": "https://jassguru.ch/jass-des-tages/thema/anziehen/",
+      "themaAnker": "Blätter zum Anziehen üben",
       "anzahl": 1,
       "fest": "2026-10-09",
       "video": {
@@ -124,6 +132,8 @@
     },
     "expressions_schmieren": {
       "thema": "Schmieren",
+      "themaSeite": "https://jassguru.ch/jass-des-tages/thema/schmieren/",
+      "themaAnker": "Blätter zum Schmieren üben",
       "anzahl": 1,
       "fest": "2026-10-18",
       "video": {
@@ -144,6 +154,8 @@
     },
     "expressions_klemmen": {
       "thema": "Klemmen",
+      "themaSeite": "https://jassguru.ch/jass-des-tages/thema/klemmen/",
+      "themaAnker": "Blätter zum Klemmen üben",
       "anzahl": 1,
       "fest": "2026-11-16",
       "video": {
@@ -164,6 +176,8 @@
     },
     "expressions_nachschmeissen": {
       "thema": "Nachschmeissen",
+      "themaSeite": "https://jassguru.ch/jass-des-tages/thema/nachschmeissen/",
+      "themaAnker": "Blätter zum Nachschmeissen üben",
       "anzahl": 3,
       "video": null,
       "blaetter": [
@@ -186,6 +200,8 @@
     },
     "schieber_taktiken_austrumpfen": {
       "thema": "Austrumpfen",
+      "themaSeite": "https://jassguru.ch/jass-des-tages/thema/austrumpfen/",
+      "themaAnker": "Blätter zum Austrumpfen üben",
       "anzahl": 1,
       "fest": "2026-11-14",
       "video": {
@@ -206,6 +222,8 @@
     },
     "schieber_taktiken_nell_vor_puur": {
       "thema": "Nell vor Puur",
+      "themaSeite": "https://jassguru.ch/jass-des-tages/thema/austrumpfen/",
+      "themaAnker": "Blätter zum Austrumpfen üben",
       "anzahl": 1,
       "fest": "2026-11-06",
       "video": {

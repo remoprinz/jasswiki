@@ -100,6 +100,8 @@ export function artikelUrl(item, baseUrl = 'https://jasswiki.ch') {
 export function validateUrl(url) {
   const cleanUrl = url.replace(/^\//, '').replace(/\/$/, '');
   const segments = cleanUrl.split('/');
+  // Sprachfassungen tragen die Sprache als erstes Segment (/fr/…, /it/…, /en/…).
+  if (segments.length > 1 && ['fr', 'it', 'en'].includes(segments[0])) segments.shift();
 
   for (let i = 0; i < segments.length - 1; i++) {
     if (segments[i] === segments[i + 1]) {
