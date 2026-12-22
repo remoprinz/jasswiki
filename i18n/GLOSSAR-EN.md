@@ -270,3 +270,28 @@ Sätze am Tisch: “Fifty”, “Fifty too”, “To the ace”, “Good”, “
 | Passe, Passen (EDJV) | Passe, Passen | Passe | | App | 4 Passen of 4 rounds each |
 | Schaufel-Dame | Schaufel-Dame, the queen of spades | | | Spielname bleibt | |
 | Namenserklärungen | Coiffeur (hairdresser), Glücksjass (Jass of luck), Hindersi (backwards), Mittlere (the middle one), Schnüffler (the sniffer), Boden (bottom), zwicken (pinch), Stich (trick) | | | einmal je Artikel, bewusste Ergänzung | |
+
+## Nachtrag aus den Jassarten, Teil 2 (22.12.2026, 19 Artikel)
+
+SCHIRI hat am 22.12.2026 bestätigt: Die App gilt (meld, marriage, match), der Schweizer Name steht beim ersten Vorkommen und im Titel.
+
+| Deutsch | Englisch | App sagt | pagat sagt | Entscheid und Grund | Beispielsatz |
+|---|---|---|---|---|---|
+| bieten, steigern, Gebot, Meistbietender | bid, bid, highest bidder | | bid | englische Kartensprache | The lowest bid is 110. |
+| doppeln, kontern | double, redouble | | | Bridge-Englisch, Schweizer Wort kontern einmal dahinter | Doubling doubles only the target points. |
+| Zielpunkte (Sidi-Barrani) | target points | target | | nach App target | |
+| Zehner, Fünfer (Gebot) | tens, fives | | | Vorschlag, mit Erklärsatz | |
+| zu zweit … zu sechst (Karten einer Farbe) | second, third, fourth, fifth, sixth | | | wie Puur third | Nell fourth |
+| König, Bauern, Bauernpartei, Königspartei (Rollen) | König, Bauern, Bauernpartei, Königspartei | | | Rollen bleiben deutsch, einmal erklärt | |
+| Trumpf machen (Aucho) | make trump | | | Vorschlag | |
+| Kehr, Lukas | Kehr (a turning-up of the stock), Lukas | | | Namen bleiben | |
+| erben | inherit | | | | The dealer inherits. |
+| verzichten (Bieter) | give up a round | | | | |
+| ablegen (Bieter) | lay down | | | | |
+| Einsatz, Pot | stake, pot | | | | |
+| Leih halten | hold Leih | | | offen | |
+| Doppelkart | double deck | | | | |
+| klopfen, schwimmen, schieben (Hose abe) | knock, swim, push | | | schieben gibt hier keine Wahl weiter, darum push | |
+| Mehrling, Paar, Drilling | group, pair, three of a kind | | | | |
+| Ansage (Chratze) | call | | | | |
+| Verbreitet ist auch | Also common is, is also common | | | Marke für verbreitete Praxis | |
