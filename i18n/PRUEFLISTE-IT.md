@@ -76,7 +76,7 @@ Ogni riga riporta la parola tedesca, la nostra scelta in italiano, una frase tra
 
 | Tedesco | La nostra scelta | Frase d'esempio | Articolo (indirizzo su jasswiki.ch) | Perché la domanda | Altra forma | Sì / io dico … |
 |---|---|---|---|---|---|---|
-| Nachschmeissen | «Nachschmeissen», fare seguire |  | non ancora in un articolo | parola dell'app, verbo creato da noi. Una carta dell'app dice «Sbloccare» | sbloccare | |
+| Nachschmeissen | «Nachschmeissen», fare seguire | Ne fanno parte il «Nell vor Puur», tirare briscola dall'alto o dal basso, lo scarto e il «Nachschmeissen». | /grundlagen-kultur/jass-ki/ (jass_ki) | parola dell'app, verbo creato da noi. Una carta dell'app dice «Sbloccare» | sbloccare | |
 | schmieren | caricare | B carica il suo Banner: è lo «schmieren» | /varianten/sidi-barrani/ (variants_strategic_sidi_barrani) | ripreso dalla briscola |  | |
 | am Drücker, Wand, Brättli | in tedesco, tra virgolette |  | non ancora in un articolo | parole tedesche mantenute |  | |
 | Hoch-Tief, Tief-höher | «Hoch-Tief», «Tief-höher» |  | non ancora in un articolo | parola tedesca mantenuta | alto-basso | |
@@ -146,3 +146,10 @@ Ogni riga riporta la parola tedesca, la nostra scelta in italiano, una frase tra
 | Deutschschweizer Blatt, «deutsche Jasskarten» | mazzo svizzero-tedesco, «carte da jass tedesche» | Le figure del mazzo svizzero-tedesco risalgono a Jakob Peyer. | /geschichte/schweizer-kartenmacher/ (history_swiss_production) | più forme in uso | carte tedesche | |
 | kaisern, Kaiserspiel | giocare al Kaiser, il gioco del Kaiser | Nella Svizzera centrale si giocava al Kaiser, dove l'Under prende il re ancora oggi. | /geschichte/woher-kommen-spielkarten/ (history_origin) | tradotto da noi |  | |
 | Zurzach-Jasser, «aus dem Fundament verstehen» | «Zurzach-Jasser», capire «dalle fondamenta» | Schweizerisches Idiotikon, volume III, colonne 69 e 70, «Jass» e «Zurzach-Jasser», colonna 514, «chaisere». | /geschichte/vom-luxusgut-zur-massenware/ (history_industrialization) | parola tedesca mantenuta, espressione tradotta da noi |  | |
+
+### Tattica, seguito
+
+| Tedesco | La nostra scelta | Frase d'esempio | Articolo (indirizzo su jasswiki.ch) | Perché la domanda | Altra forma | Sì / io dico … |
+|---|---|---|---|---|---|---|
+| Anziehen (Partnerzeichen) | il richiamo, richiamare | Chi conosce le regole impara il gioco con il partner: lo scarto, il richiamo e tirare briscola. | /jassen-lernen/ (jassen_lernen) | forma creata da noi | chiamare un seme | |
+| Jass-KI | l'IA del jass | Albis 001 è la prima generazione dell'IA del jass. | /grundlagen-kultur/jass-ki/ (jass_ki) | parola dell'app |  | |

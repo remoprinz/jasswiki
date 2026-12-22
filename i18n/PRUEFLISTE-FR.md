@@ -25,10 +25,10 @@ Chaque ligne donne le mot allemand, notre choix en français, une phrase tirée 
 | Allemand | Notre choix | Phrase d'exemple | Article (adresse sur jasswiki.ch) | Pourquoi la question | Autre forme | Oui / je dis … |
 |---|---|---|---|---|---|---|
 | Under, Ober, Banner | Under, Ober, Banner | Huitième donne : le plus d'Ober possible | /varianten/guggitaler/ (variants_family_guggitaler) | noms allemands des cartes conservés. Jeu français : valet, dame, dix | valet, dame, dix | |
-| Puur (Trumpf-Under) | bour | L'Under devient le bour, le neuf le nell. | /ansagen/trumpffarbe/ (expressions_trumpffarbe) | orthographe, minuscule | bourg, Puur | |
+| Puur (Trumpf-Under) | bour | Seul le bour peut être retenu à l'atout. | /grundlagen-kultur/jass-ki/ (jass_ki) | orthographe, minuscule | bourg, Puur | |
 | Nell (Trumpf-Neun) | nell | L'Under devient le bour, le neuf le nell. | /ansagen/trumpffarbe/ (expressions_trumpffarbe) | orthographe | nel, näll | |
 | blutter Puur, blutte Karte | bour sec, carte sèche | On en arrive là lorsque le partenaire pourrait faire tous les plis restants et que son propre «Bock» sec lui barre la route. | /regeln/fehler-verstoesse/verschlagen/ (regeln_verschlagen) | « sec » vient de la langue générale des cartes |  | |
-| Bock (höchste verbliebene Karte einer Farbe) | « Bock » | Qui enchérit nomme une couleur comme atout ou « Bock ». | /varianten/bolschewik-4-spieler/ (variants_strategic_bolschewik) | mot allemand conservé | carte maîtresse | |
+| Bock (höchste verbliebene Karte einer Farbe) | « Bock » | Son propre nell devient ainsi le « Bock ». | /grundlagen-kultur/jass-ki/ (jass_ki) | mot allemand conservé | carte maîtresse | |
 | Schilten im französischen Blatt der App | Schilten (wiki), « Pique » (appli) | Les quatre : Eichel, Rosen, Schellen ou Schilten. | /ansagen/trumpffarbe/ (expressions_trumpffarbe) | diffère de l'appli |  | |
 
 ### Déroulement du jeu
@@ -76,7 +76,7 @@ Chaque ligne donne le mot allemand, notre choix en français, une phrase tirée 
 
 | Allemand | Notre choix | Phrase d'exemple | Article (adresse sur jasswiki.ch) | Pourquoi la question | Autre forme | Oui / je dis … |
 |---|---|---|---|---|---|---|
-| Nachschmeissen | « Nachschmeissen », faire suivre |  | pas encore dans un article | mot de l'appli, verbe créé par nous. Une carte de l'appli dit « Débloquer » | débloquer | |
+| Nachschmeissen | « Nachschmeissen », faire suivre | En font partie le « Nell vor Puur », faire tomber les atouts par le haut ou par le bas, la défausse et le « Nachschmeissen ». | /grundlagen-kultur/jass-ki/ (jass_ki) | mot de l'appli, verbe créé par nous. Une carte de l'appli dit « Débloquer » | débloquer | |
 | schmieren | charger | B charge son Banner : c'est le « schmieren » | /varianten/sidi-barrani/ (variants_strategic_sidi_barrani) | repris de la belote |  | |
 | am Drücker | « am Drücker » |  | pas encore dans un article | mot allemand conservé | avoir la main | |
 | Wand (Kartenreihe) | « Wand » |  | pas encore dans un article | mot allemand conservé |  | |
@@ -128,7 +128,7 @@ Chaque ligne donne le mot allemand, notre choix en français, une phrase tirée 
 | Quer, Guschti, Mary, Mitte, Slalom (Namen der Ansagen) | noms allemands conservés | Quelle est la différence entre le Guschti et la Mary ? | /ansagen/quer/ (expressions_guschti) | mots allemands conservés |  | |
 | Zwischendurch, Gusti, Tännli, Mezzo, Zickzack | « Zwischendurch », « Gusti », « Tännli », « Mezzo », « Zickzack » | D'autres noms sont « Tännli » et « Mezzo ». | /ansagen/mitte/ (expressions_mitte) | mots allemands conservés |  | |
 | oben übergeben, unten übergeben (Slalom) | « passer la main en haut », « passer la main en bas » | Il existe pour cela une convention répandue pour la défausse : une carte au-dessus du Banner veut dire « passer la main en haut », une carte en dessous « passer la main en bas ». | /ansagen/slalom-zickzack/ (expressions_slalom) | forme créée par nous |  | |
-| Verwerfen | défausse, se défausser | Pour la défausse, on choisit entre la défausse classique et le « Querverwerfen » | /jassapps/online-jass/jass-app-ch/ (jassapps_jass_fuer_windows) | mot de l'appli |  | |
+| Verwerfen | défausse, se défausser | Qui se défausse n'a plus la couleur jouée. | /grundlagen-kultur/jass-ki/ (jass_ki) | mot de l'appli |  | |
 | Eine Ansage ohne Trumpf | un choix sans atout | Un choix sans atout avec l'ordre inversé. | /ansagen/undenufe/ (expressions_undenufe) | choisi par nous pour réserver « annonce » aux annonces |  | |
 
 ### Menus du site
@@ -146,3 +146,10 @@ Chaque ligne donne le mot allemand, notre choix en français, une phrase tirée 
 | Deutschschweizer Blatt, «deutsche Jasskarten» | jeu suisse alémanique, « cartes de jass allemandes » | Les figures du jeu suisse alémanique remontent à Jakob Peyer. | /geschichte/schweizer-kartenmacher/ (history_swiss_production) | plusieurs formes courantes | cartes allemandes | |
 | kaisern, Kaiserspiel | jouer au Kaiser, le jeu du Kaiser | En Suisse centrale, on jouait au Kaiser, où l'Under prend le roi jusqu'à aujourd'hui. | /geschichte/woher-kommen-spielkarten/ (history_origin) | traduit par nous |  | |
 | Zurzach-Jasser, «aus dem Fundament verstehen» | « Zurzach-Jasser », comprendre « à fond » | Schweizerisches Idiotikon, volume III, colonnes 69 et 70, « Jass » et « Zurzach-Jasser », colonne 514, « chaisere ». | /geschichte/vom-luxusgut-zur-massenware/ (history_industrialization) | mot allemand conservé, tournure traduite par nous |  | |
+
+### Tactique, suite
+
+| Allemand | Notre choix | Phrase d'exemple | Article (adresse sur jasswiki.ch) | Pourquoi la question | Autre forme | Oui / je dis … |
+|---|---|---|---|---|---|---|
+| Anziehen (Partnerzeichen) | l'appel, appeler | Les ethnologues l'appellent ligne Brünig-Napf-Reuss. | /regeln/kartenverteilung/jass-regionen/ (general_geography_regions) | forme créée par nous | appeler une couleur | |
+| Jass-KI | l'IA de jass | À quel point l'IA de jass est-elle forte ? | /grundlagen-kultur/jass-ki/ (jass_ki) | mot de l'appli |  | |

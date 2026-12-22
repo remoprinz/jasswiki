@@ -1487,5 +1487,29 @@
       "uebersetzt": "2026-12-22",
       "lektorat": "offen"
     }
+  },
+  "jassen_lernen": {
+    "deHash": "1965f264a47a0d5da54ffa49beae8b1864fa4f52f6942aa4ac3b2eca54657ebf",
+    "deStand": "b82d926",
+    "fr": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "offen"
+    },
+    "it": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "offen"
+    }
+  },
+  "jass_ki": {
+    "deHash": "fb941ded0621ee5bbcf9b516945357128de6e12b2595c83de93b5e27ebd32110",
+    "deStand": "b82d926",
+    "fr": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "offen"
+    },
+    "it": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "offen"
+    }
   }
 }
