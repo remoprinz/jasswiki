@@ -1,38 +1,38 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://jasswiki.ch/</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
     <loc>https://jasswiki.ch/jassen/</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.95</priority>
   </url>
   <url>
     <loc>https://jasswiki.ch/taxonomie/</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.95</priority>
   </url>
   <url>
     <loc>https://jasswiki.ch/quellen/</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://jasswiki.ch/quellenverzeichnis/</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://jasswiki.ch/jass-des-tages/</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-20</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -428,9 +428,12 @@
   </url>
   <url>
     <loc>https://jasswiki.ch/weis-regeln/weispunkte/</loc>
-    <lastmod>2026-10-01</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="de" href="https://jasswiki.ch/weis-regeln/weispunkte/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://jasswiki.ch/fr/weis-regeln/weispunkte/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://jasswiki.ch/weis-regeln/weispunkte/"/>
   </url>
   <url>
     <loc>https://jasswiki.ch/regeln/fehler-verstoesse/falscher-spieler/</loc>
@@ -620,7 +623,7 @@
   </url>
   <url>
     <loc>https://jasswiki.ch/regeln/fehler-verstoesse/karte-faellt-runter/</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -770,7 +773,7 @@
   </url>
   <url>
     <loc>https://jasswiki.ch/regeln/spielende/spielverlust/</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -806,19 +809,19 @@
   </url>
   <url>
     <loc>https://jasswiki.ch/varianten/einzel/</loc>
-    <lastmod>2026-06-28</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://jasswiki.ch/varianten/gluecksjass/</loc>
-    <lastmod>2026-08-14</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://jasswiki.ch/varianten/guggitaler/</loc>
-    <lastmod>2026-08-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -830,7 +833,7 @@
   </url>
   <url>
     <loc>https://jasswiki.ch/varianten/bodentrumpf-4-spieler/</loc>
-    <lastmod>2026-06-16</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -842,31 +845,31 @@
   </url>
   <url>
     <loc>https://jasswiki.ch/varianten/ramset/</loc>
-    <lastmod>2026-08-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://jasswiki.ch/varianten/rumba/</loc>
-    <lastmod>2026-08-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://jasswiki.ch/varianten/zwick/</loc>
-    <lastmod>2026-08-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://jasswiki.ch/varianten/arschloechle/</loc>
-    <lastmod>2026-08-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://jasswiki.ch/varianten/hindersi-3-spieler/</loc>
-    <lastmod>2026-08-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -878,25 +881,25 @@
   </url>
   <url>
     <loc>https://jasswiki.ch/varianten/schaufel/</loc>
-    <lastmod>2026-02-02</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://jasswiki.ch/varianten/stich/</loc>
-    <lastmod>2026-02-02</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://jasswiki.ch/varianten/zuger/</loc>
-    <lastmod>2026-02-02</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://jasswiki.ch/varianten/aucho-3-spieler/</loc>
-    <lastmod>2026-02-02</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -908,7 +911,7 @@
   </url>
   <url>
     <loc>https://jasswiki.ch/varianten/aucho-2-spieler/</loc>
-    <lastmod>2026-02-02</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -920,7 +923,7 @@
   </url>
   <url>
     <loc>https://jasswiki.ch/varianten/bolschewik-4-spieler/</loc>
-    <lastmod>2026-02-02</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -932,7 +935,7 @@
   </url>
   <url>
     <loc>https://jasswiki.ch/varianten/differenzler-offen/</loc>
-    <lastmod>2026-08-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -944,25 +947,25 @@
   </url>
   <url>
     <loc>https://jasswiki.ch/varianten/handjass/</loc>
-    <lastmod>2026-06-16</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://jasswiki.ch/varianten/handjass-taktiken-3-spieler/</loc>
-    <lastmod>2026-08-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://jasswiki.ch/varianten/handjass-taktiken-blinder/</loc>
-    <lastmod>2026-08-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://jasswiki.ch/varianten/palette/</loc>
-    <lastmod>2026-06-28</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -974,13 +977,13 @@
   </url>
   <url>
     <loc>https://jasswiki.ch/varianten/schafhauser-3-spieler/</loc>
-    <lastmod>2026-08-14</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://jasswiki.ch/varianten/schellenjass/</loc>
-    <lastmod>2026-08-14</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -992,37 +995,37 @@
   </url>
   <url>
     <loc>https://jasswiki.ch/varianten/mittlere/</loc>
-    <lastmod>2026-06-16</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://jasswiki.ch/varianten/cinq-cents/</loc>
-    <lastmod>2026-08-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://jasswiki.ch/varianten/handjass-taktiken-2-spieler/</loc>
-    <lastmod>2026-02-02</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://jasswiki.ch/varianten/schaggi-haas/</loc>
-    <lastmod>2026-08-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://jasswiki.ch/varianten/schmaus/</loc>
-    <lastmod>2026-08-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://jasswiki.ch/varianten/schnueffler-2-spieler/</loc>
-    <lastmod>2026-02-02</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -1061,6 +1064,9 @@
     <lastmod>2026-11-22</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="de" href="https://jasswiki.ch/weis-regeln/stoeck/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://jasswiki.ch/fr/weis-regeln/stoeck/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://jasswiki.ch/weis-regeln/stoeck/"/>
   </url>
   <url>
     <loc>https://jasswiki.ch/regeln/punktezaehlung/zaehlweise-striche/</loc>
@@ -1082,19 +1088,19 @@
   </url>
   <url>
     <loc>https://jasswiki.ch/varianten/molotow/</loc>
-    <lastmod>2026-08-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://jasswiki.ch/varianten/chratze/</loc>
-    <lastmod>2026-02-02</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://jasswiki.ch/varianten/kaiserjass/</loc>
-    <lastmod>2026-02-02</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -1269,7 +1275,7 @@
   </url>
   <url>
     <loc>https://jasswiki.ch/regeln/</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
@@ -1281,7 +1287,7 @@
   </url>
   <url>
     <loc>https://jasswiki.ch/weis-regeln/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
@@ -1299,7 +1305,7 @@
   </url>
   <url>
     <loc>https://jasswiki.ch/varianten/</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
@@ -1341,7 +1347,7 @@
   </url>
   <url>
     <loc>https://jasswiki.ch/regeln/fehler-verstoesse/</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
   </url>
@@ -1353,7 +1359,7 @@
   </url>
   <url>
     <loc>https://jasswiki.ch/regeln/spielende/</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
   </url>
@@ -1401,14 +1407,32 @@
   </url>
   <url>
     <loc>https://jasswiki.ch/regeln/karten-und-werte/</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
   </url>
   <url>
     <loc>https://jasswiki.ch/regeln/ausmachen/</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://jasswiki.ch/fr/weis-regeln/weispunkte/</loc>
+    <lastmod>2026-09-28</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="de" href="https://jasswiki.ch/weis-regeln/weispunkte/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://jasswiki.ch/fr/weis-regeln/weispunkte/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://jasswiki.ch/weis-regeln/weispunkte/"/>
+  </url>
+  <url>
+    <loc>https://jasswiki.ch/fr/weis-regeln/stoeck/</loc>
+    <lastmod>2026-09-28</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="de" href="https://jasswiki.ch/weis-regeln/stoeck/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://jasswiki.ch/fr/weis-regeln/stoeck/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://jasswiki.ch/weis-regeln/stoeck/"/>
   </url>
 </urlset>

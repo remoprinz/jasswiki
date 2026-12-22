@@ -249,18 +249,48 @@ async function generateSitemap() {
     urls.splice(0, urls.length, ...urls.filter((u) => !weiterleitungen.has(u.loc.replace(BASE_URL, '').replace(/\/$/, ''))));
     if (urls.length < vorher) console.log(`   ${vorher - urls.length} Adresse(n) mit Weiterleitung ausgelassen.`);
 
+    // DIE SPRACHFASSUNGEN (LEUCHTTURMs Plan «Reichweite», Paket C2, KELLE 20.12.2026): Jede Übersetzung, die das
+    // Manifest führt und die nicht als neu zu übersetzen markiert ist, steht mit eigener Adresse in der Sitemap.
+    // Die deutsche Seite und ihre Fassungen nennen einander paarweise (hreflang mit reinen Sprachcodes, x-default
+    // deutsch), genau wie im Kopf der Seiten (src/components/wissen/SprachWahl.tsx).
+    const SPRACHEN = ["fr", "it", "en"];
+    const manifest = JSON.parse(await fs.readFile(path.resolve(__dirname, "src/data/i18n/manifest.json"), "utf-8"));
+    const proLoc = new Map(urls.map((u) => [u.loc, u]));
+    let fassungen = 0;
+    for (const [id, eintrag] of Object.entries(manifest)) {
+      const artikel = allContent[id];
+      if (!artikel || id.startsWith("_")) continue;
+      const pfad = artikelAdresse(artikel);
+      const de = proLoc.get(`${BASE_URL}${pfad}`);
+      if (!de) continue;
+      const da = SPRACHEN.filter((s) => eintrag[s] && !eintrag[s].neu);
+      if (da.length === 0) continue;
+      const sprachen = [
+        { hreflang: "de", href: de.loc },
+        ...da.map((s) => ({ hreflang: s, href: `${BASE_URL}/${s}${pfad}` })),
+        { hreflang: "x-default", href: de.loc },
+      ];
+      de.sprachen = sprachen;
+      for (const s of da) {
+        urls.push({ loc: `${BASE_URL}/${s}${pfad}`, lastmod: eintrag[s].uebersetzt || de.lastmod, changefreq: de.changefreq, priority: de.priority, sprachen });
+        fassungen += 1;
+      }
+    }
+    if (fassungen > 0) console.log(`   ${fassungen} Sprachfassung(en) aufgenommen.`);
+
     console.log(`✅ ${urls.length} URLs generiert.`);
 
     // XML generieren
     const xml = `<?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1" xmlns:xhtml="http://www.w3.org/1999/xhtml">
 ${urls
   .map(
     (url) => `  <url>
     <loc>${url.loc}</loc>
     <lastmod>${url.lastmod}</lastmod>
     <changefreq>${url.changefreq}</changefreq>
-    <priority>${url.priority}</priority>${(url.bilder ?? []).map((b) => `
+    <priority>${url.priority}</priority>${(url.sprachen ?? []).map((s) => `
+    <xhtml:link rel="alternate" hreflang="${s.hreflang}" href="${s.href}"/>`).join("")}${(url.bilder ?? []).map((b) => `
     <image:image><image:loc>${b}</image:loc></image:image>`).join('')}
   </url>`
   )
