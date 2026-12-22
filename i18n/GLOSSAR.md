@@ -205,3 +205,12 @@ Von SCHIRI am 22.12.26 bestätigt und von FEILE getragen (Siegel `~/Mitte/Texte/
 | Austrumpfen | faire tomber les atouts | tirare briscola | gesetzt | SCHIRI 22.12., kein Wechsel |
 
 Offen für den Tessiner Lektor: «passo» für «ich schiebe», «ottengono un segno», «dichiarare» für «sich bedanken».
+
+## JassGuru (22.12.26, FEILE gesiegelt)
+
+| DE | FR | IT | Status | Quelle, Begründung |
+|---|---|---|---|---|
+| Lobby (Arena) | le Lobby («dans le Lobby») | la Lobby («nella Lobby») | gesetzt | FEILE 22.12., Katalog der App |
+| Knopfnamen der App | wörtlich aus jasstafel src/texte/fr und it | ebenso | gesetzt | KELLE 1 22.12. |
+
+Für den Tessiner Lektor zusätzlich offen: «serie» für die Passe im Turnier. Die App nennt Schilten «Pique» / «Picche» (Vorlage «Pique double» / «Picche doppie»), das Wiki sagt «Schilten».
