@@ -533,6 +533,33 @@
     },
     "text": "Einzel-Coiffeur is Coiffeur without a partner. Everyone plays all eight contracts themselves and bears every choice alone. That includes the weak hand they park in Eichel.\n\nAt a glance:\n• Players: 3 or 4, each for themselves\n• Cards: 36 Jass cards, 9 per player with four, 12 with three\n• Rounds: everyone plays each of the eight contracts once, which makes 24 rounds with three and 32 with four\n• Aim: the highest total after all eight contracts\n• Special feature: the points count from single to eightfold\n\n## The eight contracts\n\n| Contract | Multiplier |\n|---|---|\n| Eichel | 1 |\n| Rosen | 2 |\n| Schellen | 3 |\n| Schilten | 4 |\n| Obenabe (siehe Begriff \"expressions_obenabe\") | 5 |\n| Undenufe (siehe Begriff \"expressions_undenufe\") | 6 |\n| Joker | 7 |\n| Joker | 8 |\n\nFor a Joker the player chooses trump (siehe Begriff \"expressions_trumpffarbe\") in any suit, Obenabe or Undenufe. According to Dani Müller, the eight contracts are the same as in the \"Coiffeur-Schieber\" (siehe Begriff \"variants_family_coiffeur_schieber\"): four suits, Obenabe, Undenufe and two Jokers. The players set the multipliers before the first round. The chart shows the order of the Coiffeur-Schieber.\n\n## How a round goes\n\n• Choosing works as in the Coiffeur-Schieber. The \"leading hand\" (siehe Begriff \"expressions_vorhand\") chooses a contract they still have open themselves\n• Everyone decides alone and plays against all the others\n• Whoever has chosen \"leads to the first trick\" (siehe Begriff \"ausspiel\")\n\n## Counting and scoring\n\n• Each player has their own column\n• After the round, whoever chose writes their card points times the contract's multiplier in their column\n• Whoever makes 60 points at Undenufe writes 360. The same 60 points in Eichel stay 60\n• At the end the columns are added up. Whoever has the highest total wins\n\nAlso common is Göpf Egg's order with Schilten threefold and Schellen fourfold. The order chosen is a \"table rule\" (siehe Begriff \"regeln_tischregel\")."
   },
+  "variants_family_gluecksjass": {
+    "faqs": [
+      {
+        "answer": "Everyone plays for themselves, the leading hand sets trump, and everything counts single. After twelve rounds, whoever has the most points wins.",
+        "question": "How do you play Glücksjass?"
+      },
+      {
+        "answer": "Three or four. With four, everyone receives 9 cards, with three 12.",
+        "question": "How many players does Glücksjass need?"
+      },
+      {
+        "answer": "The leading hand, the player to the dealer's right.",
+        "question": "Who sets trump in Glücksjass?"
+      },
+      {
+        "answer": "Twelve. With four, everyone deals three times, with three, four times.",
+        "question": "How many rounds does a game of Glücksjass have?"
+      }
+    ],
+    "id": "variants_family_gluecksjass",
+    "metadata": {
+      "seoDescription": "Glücksjass for three or four: everyone for themselves, the leading hand sets trump, everything counts single. How to deal, score and win in twelve rounds.",
+      "seoTitle": "Glücksjass: rules, play and scoring | JassWiki",
+      "titel": "Glücksjass"
+    },
+    "text": "Glücksjass (Jass of luck) keeps the promise of its name: whoever gets the better cards usually wins. Everyone plays for themselves, everything counts single, and after twelve rounds the winner is decided.\n\nAt a glance:\n• Players: 3 or 4, each for themselves\n• Cards: 9 per player with four, 12 with three\n• Trump: set by the leading hand\n• Aim: the most points after twelve rounds\n• Special feature: every round counts single\n\n## Dealing\n\n• For the first round, the player to the scorekeeper's left deals\n• With four, everyone receives three times three cards, with three, three times four\n• After that, the next player in the direction of play deals each time. With four, everyone deals three times this way, with three, four times\n\n## How a round goes\n\n• The \"leading hand\" (siehe Begriff \"expressions_vorhand\"), the player to the dealer's right, sets the \"trump suit\" (siehe Begriff \"expressions_trumpffarbe\")\n• Every trump suit counts single\n• The table may add Obenabe (siehe Begriff \"expressions_obenabe\") and Undenufe (siehe Begriff \"expressions_undenufe\"). They count single too\n\n## Scoring\n\n• After each round, the scorekeeper writes each player's card points and valid melds (siehe Begriff \"expressions_weis\") in their own column\n• From the second round on, a running total is kept. That way everyone sees where they stand\n\n## End of the game\n\n• After twelve rounds the game (siehe Begriff \"expressions_partie\") is over. Whoever has the most points wins. Whoever has the fewest has lost\n• For the new game, the player to the loser's left deals. That makes the loser the leading hand, who sets the first trump. A small consolation"
+  },
   "variants_learning_bodentrumpf_vier": {
     "faqs": [
       {
@@ -586,6 +613,87 @@
       "titel": "Molotow"
     },
     "text": "At Molotow, nobody knows at the start which suit will become trump. Trump is set by the first player who lacks the suit led. From then on it applies to everyone.\n\nWhoever collects the fewest points wins. That makes Molotow one of the \"Hindersi variants\" (siehe Begriff \"expressions_hindersi\"), in which you try to take few points. The name goes back to the Russian politician Molotov.\n\nAt a glance:\n• Players: 3 to 6, best with 4 or 5\n• Cards: 36 Jass cards, 9 per player with four\n• Trump: arises only during play\n• Aim: as few points as possible\n• Special feature: melds count in reverse, the last round counts double\n\n## The trump\n\n• The round begins without trump, like Obenabe (siehe Begriff \"expressions_obenabe\")\n• The first player who lacks the suit led makes the suit of the card they play the \"trump suit\" (siehe Begriff \"expressions_trumpffarbe\")\n• This suit stays trump until the end of the round\n• Exactly this moment is tactically tricky\n\n## Melds and marriage, counted in reverse\n\n| What | Counts | For the player |\n|---|---|---|\n| Meld (siehe Begriff \"expressions_weis\") from your own hand | minus | good |\n| Meld that only comes together in the trick | plus | bad |\n| Marriage (siehe Begriff \"weis_rules_stock\") | minus | good |\n\n## How a round goes\n\n• Everyone gets the same number of cards: 12 with three, 9 with four, 6 with six\n• Tricks are won as in ordinary Jass\n• Whoever wins the trick scores its points\n• \"Undertrumping\" (siehe Begriff \"untertrumpfen\") is allowed as soon as you lack the suit led\n\n## End of the game\n\n• The last round of the game counts double\n• How many rounds are played, the players agree beforehand as a \"table rule\" (siehe Begriff \"regeln_tischregel\")\n• Whoever has the fewest points wins\n\nAlso common is a version for four that is scored with marks and zeros, like Mittlere (siehe Begriff \"variants_three_player_mittlere\"). It is described on [pagat.com](https://www.pagat.com/jass/mittlere.html)."
+  },
+  "variants_multi_player_ramset": {
+    "faqs": [
+      {
+        "answer": "Each person receives 5 cards. The top card of the stock shows trump. Whoever plays tries to take as many tricks as possible. Every trick brings 1 mark. Whoever takes no trick gets a Härdöpfel.",
+        "question": "How do you play Ramset?"
+      },
+      {
+        "answer": "2 to 6 players and 32 cards, that is, the 36 Jass cards without the sixes. Each person receives 5 cards.",
+        "question": "How many players and cards are needed for Ramset?"
+      },
+      {
+        "answer": "The seven of Schellen, in the French deck the seven of clubs. It is the second-highest card whatever suit is trump. Only the ace of trumps ranks above it.",
+        "question": "What is the Belli in Ramset?"
+      },
+      {
+        "answer": "An extra hand that lies on the table with up to 5 players. The leading hand may be the first to swap their hand for it.",
+        "question": "What is the Blinder in Ramset?"
+      }
+    ],
+    "id": "variants_multi_player_ramset",
+    "metadata": {
+      "seoDescription": "Ramset for 2 to 6 players: how to swap with the Blinder, beat with the Belli and score every trick as a mark.",
+      "seoTitle": "Ramset Jass: rules, play and scoring | JassWiki",
+      "titel": "Ramset"
+    },
+    "text": "In some regions Ramset is played, quite literally, for sausages: by old tradition, people play for sausages in country inns in the last week of the year. Tricks are counted instead of points.\n\nAt a glance:\n• Players: 2 to 6, each person for themselves\n• Cards: 32, the 36 Jass cards without the sixes, 5 per person\n• Aim: take tricks, every trick is a mark\n• Special feature: the Belli (siehe Begriff \"expressions_belli\") as the second-highest card, and with up to 5 players a Blinder (siehe Begriff \"expressions_blinder\")\n\n## Dealing and trump\n\n• Each person receives 5 cards\n• With up to 5 players, a Blinder also lies on the table, a hand that belongs to no one\n• The top card of the \"stock\" (siehe Begriff \"expressions_stapel\") is turned up and shows the \"trump suit\" (siehe Begriff \"bodentrumpf\")\n• The dealer may rob (siehe Begriff \"expressions_rauben\") this trump card\n\n## Playing and swapping\n\n• Before the round, each person decides whether to play\n• The \"leading hand\" (siehe Begriff \"expressions_vorhand\") may be the first to swap their hand for the Blinder\n\n## Winning tricks\n\nIn trumps, the ace ranks highest. Right after it comes the Belli: the seven of Schellen, in the French deck the seven of clubs. It is the second-highest card whatever suit is trump. Then follow the king, Ober, Under, Banner (siehe Begriff \"expressions_banner\"), nine, eight and seven of the \"trump suit\" (siehe Begriff \"expressions_trumpffarbe\"). If Schellen is trump, its seven is the Belli and therefore ranks second.\n\n• If the leading hand holds the ace of trumps, they lead with it\n• Whoever has the suit led plays it. A player who no longer has the suit may trump. This is stricter than the usual \"Leih halten\" (siehe Begriff \"expressions_leih_halten\")\n\n## Counting and scoring\n\n• Tricks are counted instead of card points\n• Every trick brings 1 mark (siehe Begriff \"schreiben\")\n• Whoever plays and takes no trick gets a Härdöpfel (siehe Begriff \"expressions_haerdoepfel\")\n\nHow many marks the game is played to, the players agree as a \"table rule\" (siehe Begriff \"regeln_tischregel\") before the first round."
+  },
+  "variants_multi_player_rumba": {
+    "faqs": [
+      {
+        "answer": "Each person first receives 5 cards. The top card of the stock shows trump. Whoever trusts themselves to take 3 tricks declares a Rumba. Otherwise someone takes on a simple game and needs at least 2 tricks. Whoever can beat the trick must beat it.",
+        "question": "How do you play Rumba?"
+      },
+      {
+        "answer": "3 to 5 players, usually 4.",
+        "question": "How many players are needed for Rumba?"
+      },
+      {
+        "answer": "The declarer gets 10 minus points. A lost simple game costs 5 minus points.",
+        "question": "What does a lost Rumba cost?"
+      },
+      {
+        "answer": "Because of the obligation to beat: whoever can beat the trick must beat it. So how a round goes depends mainly on the cards.",
+        "question": "Why does luck decide in Rumba?"
+      }
+    ],
+    "id": "variants_multi_player_rumba",
+    "metadata": {
+      "seoDescription": "Rumba for 3 to 5 players: how cards are dealt, when you take on a Rumba or a simple game, and how tricks and minus points count.",
+      "seoTitle": "Rumba Jass: rules, play and scoring | JassWiki",
+      "titel": "Rumba"
+    },
+    "text": "In Rumba, whoever can beat the trick must beat it. That leaves little to think about during play. Luck tips the balance. You only have to think once: whether you trust yourself with a Rumba.\n\nAt a glance:\n• Players: 3 to 5, usually 4, each person for themselves\n• Cards: 36 Jass cards, 5 per person to begin with\n• Aim: take the required tricks as the declarer, the player who takes on the game\n• Special feature: the obligation to beat, and in trumps the order of Obenabe\n\n## Dealing and trump\n\n• A \"trick-taking game\" (siehe Begriff \"ausspiel\") with 36 cards is played\n• Each person first receives 5 cards\n• The top card of the \"stock\" (siehe Begriff \"expressions_stapel\") shows the \"trump suit\" (siehe Begriff \"bodentrumpf\")\n• In trumps, the order of Obenabe (siehe Begriff \"expressions_obenabe\") applies: ace, king, Ober, Under, Banner (siehe Begriff \"expressions_banner\"), nine, eight, seven, six\n\n## Who takes on the game\n\n• Once trump is known, the dealer asks each person whether they play\n• First it is settled whether anyone takes on a Rumba. Whoever declares a Rumba must take at least 3 tricks with their 5 \"cards in hand\" (siehe Begriff \"expressions_handkarten\")\n• If nobody wants a Rumba, a simple game is asked for. Whoever takes it on must take at least 2 tricks\n\n## How a round goes\n\nWhoever can beat the trick must beat it.\n\n## Counting and scoring\n\n| Game | won | lost |\n|---|---|---|\n| Rumba | 2 plus points per trick | 10 minus points |\n| simple game | 1 plus point per trick | 5 minus points |\n\nThe other players get 1 plus point per trick."
+  },
+  "variants_multi_player_zwick_jass": {
+    "faqs": [
+      {
+        "answer": "It is played with four and 28 cards. Whoever cuts may schleck. Then the stock is passed on until someone turns up a card and so sets trump. Every trick is a mark. Whoever is first to pinch 16 marks and work off all their Vögel wins.",
+        "question": "How do you play Zwick Jass?"
+      },
+      {
+        "answer": "Whoever has cut looks at up to 5 cards of their Ablupf from the bottom and keeps the valuable ones. If they decline completely, the dealer may schleck.",
+        "question": "What does schlecken mean in Zwick Jass?"
+      },
+      {
+        "answer": "A Vogel stands for 5 zeros. It goes to whoever plays and takes no trick.",
+        "question": "What is a Vogel in Zwick Jass?"
+      },
+      {
+        "answer": "Then whoever turned up trump gets 5 marks.",
+        "question": "What happens in Zwick Jass if nobody plays?"
+      }
+    ],
+    "id": "variants_multi_player_zwick_jass",
+    "metadata": {
+      "seoDescription": "Zwick Jass for four: how you schleck when cutting, pass the stock on, turn up trump and win with 16 marks and all your Vögel worked off.",
+      "seoTitle": "Zwick Jass: rules, play and scoring | JassWiki",
+      "titel": "Zwick"
+    },
+    "text": "In Zwick Jass you may look at cards before the round that belong to no one yet. Whoever cuts may “schlecken” (lick): they look at the bottom card of their cut-off packet, the “Ablupf”, and keep it if it is good.\n\nAt a glance:\n• Players: usually 4, each person for themselves\n• Cards: 28 Jass cards, without the sixes and eights\n• Aim: be the first to 16 marks with all Vögel worked off\n• Special feature: schlecken, passing the stock, four Bellis as trick-winning cards\n\n## Dealing and schlecken\n\n• The dealer puts the shuffled cards face down as a \"stack\" (siehe Begriff \"expressions_stapel\"). The player to their left \"cuts\" (siehe Begriff \"abheben\")\n• Whoever has cut may schleck (siehe Begriff \"expressions_schlecken\") up to 5 cards of their Ablupf (siehe Begriff \"expressions_ablupf\"): each time they look at the bottom card and keep it if it is valuable\n• If they decline completely, the dealer may schleck up to 5 cards from the same Ablupf\n\n## Winning tricks\n\nThe ace of trumps always ranks highest. Then come the four Bellis (siehe Begriff \"expressions_belli\"): the sevens of Schellen, Schilten, Rosen and Eichel (siehe Begriff \"expressions_kartenfarben\"). Then follow the king, Ober, Under, Banner (siehe Begriff \"expressions_banner\") and nine of the \"trump suit\" (siehe Begriff \"expressions_trumpffarbe\").\n\n## Turning up trump and passing\n\n• The dealer passes the stock to the next player\n• That player turns up the top card and may choose its suit as trump. If it does not suit them, they turn up the next one\n• If they expect to take no trick, they \"pass the stock on\" (siehe Begriff \"expressions_schieben\")\n• Whoever turns up a card and so sets trump must play\n• If nobody else plays, they get 5 marks\n\n## Counting and scoring\n\n• Every trick brings 1 mark (siehe Begriff \"schreiben\")\n• Whoever plays and takes no trick gets a Vogel (siehe Begriff \"expressions_vogel\"), a bird. It stands for 5 zeros (siehe Begriff \"expressions_nuller\"), which have to be worked off again\n\n## End of the game\n\nWhoever is first to pinch (zwicken) 16 marks and has worked off all their Vögel has won."
   },
   "variants_specialty_hindersi_drei": {
     "faqs": [
@@ -964,6 +1072,33 @@
       "titel": "Handjass for two"
     },
     "text": "With two, Handjass keeps its essence: whoever makes more points scores a mark. Whoever makes too few gets a Sack. Play continues until someone has 7 marks.\n\nAt a glance:\n• Players: 2\n• Cards: 36 Jass cards, 9 per person and 3 for Bessern\n• Aim: be the first to reach 7 marks\n• Special feature: 1 mark per round, below 21 points there is a Sack\n\n## Dealing with Bessern\n\n• The dealer first gives each player 9 cards, in 3 rounds of 3\n• The 19th card is turned up and shows the \"trump suit\" (siehe Begriff \"bodentrumpf\"). Whoever has the six of trumps may rob (siehe Begriff \"expressions_rauben\") this card\n• The next 6 cards are dealt one at a time, 3 for each person. With them the players \"improve\" (siehe Begriff \"expressions_bessern\")\n• Whoever improves swaps all 3: first they lay down 3 of their own cards, then they pick up the 3 new ones. Whoever declines may look at the 3 face-down cards\n• The remaining cards form the stock (siehe Begriff \"expressions_stapel\"). You may look at its bottom card\n\n## Playing or dropping out\n\nFirst the dealer's opponent decides, then the dealer: play or drop out. If one drops out, there is no play and the other scores the mark. Play is as in \"Handjass for four\" (siehe Begriff \"variants_strategic_handjass\"), with melds (siehe Begriff \"expressions_weis\") and the marriage (siehe Begriff \"weis_rules_stock\").\n\n## Scoring\n\n• Whoever makes more points scores 1 mark (siehe Begriff \"schreiben\"), provided they have at least 21 points\n• Whoever stays below 21 points gets a Sack (siehe Begriff \"expressions_sack\")\n• If both stay below 21, both get a Sack and no one scores\n• Once someone has 7 marks, the game is over. The other one has lost\n\nAlso common is the limit of 26 points instead of 21, as [pagat.com](https://www.pagat.com/jass/handjass.html) describes it. There, two players play with a Blinder instead of Bessern, as in \"Handjass with the Blinder\" (siehe Begriff \"variants_strategic_handjass_blinder\")."
+  },
+  "variants_two_player_schnueffler": {
+    "faqs": [
+      {
+        "answer": "With two and 36 cards: each person gets 12, the remaining 12 form the stock. Whoever wins a trick takes the face-up stock card, the other the card below it.",
+        "question": "How do you play Schnüffler?"
+      },
+      {
+        "answer": "Whoever wins a trick takes the face-up stock card, the other the card below it, face down. That way you sniff your way through the stock trick by trick.",
+        "question": "What does sniffing mean in Schnüffler?"
+      },
+      {
+        "answer": "Yes, with the six of trumps, as long as there are cards in the stock.",
+        "question": "Can you rob the trump card in Schnüffler?"
+      },
+      {
+        "answer": "Usually to 500 or 1000 points.",
+        "question": "To how many points do you play Schnüffler?"
+      }
+    ],
+    "id": "variants_two_player_schnueffler",
+    "metadata": {
+      "seoDescription": "Schnüffler, the Jass for two: how cards are dealt, who takes the stock card after each trick, when to rob and how many points you play to.",
+      "seoTitle": "Schnüffler: rules, play and scoring | JassWiki",
+      "titel": "Schnüffler (2 players)"
+    },
+    "text": "In Schnüffler (the sniffer), every trick brings two things: points and a new card. Whoever wins tricks sniffs their way through the stock (siehe Begriff \"expressions_stapel\") card by card.\n\nAt a glance:\n• Players: 2\n• Cards: 36 Jass cards, 12 per person, 12 in the stock\n• Aim: usually 500 or 1000 points\n• Special feature: whoever wins the trick takes the face-up stock card\n\n## Dealing and trump\n\n• Each person receives 12 cards, in 3 rounds of 4\n• The remaining 12 cards lie face down on the table as the stock. The new cards come from it.\n• The top stock card is turned up and shows the \"trump suit\" (siehe Begriff \"bodentrumpf\")\n• Whoever has the six of trumps may rob (siehe Begriff \"expressions_rauben\") the turned-up trump card as long as there are cards in the stock\n\n## How a round goes\n\n• The \"leading hand\" (siehe Begriff \"expressions_vorhand\") leads to the first trick, that is, the dealer's opponent\n• Whoever wins a trick takes the face-up stock card. The other takes the card below it, face down. Then the next one is turned up\n• Once the stock is used up, the round is played out with the \"cards in hand\" (siehe Begriff \"expressions_handkarten\")\n\n## What matters\n\n• The face-up stock card shows what the next trick will bring\n• With every new card, the hand changes. So you decide trick by trick what to keep and what to give away\n\n## End of the game\n\nThe game is usually played to 500 or 1000 points."
   },
   "weis_rules_stock": {
     "faqs": [
