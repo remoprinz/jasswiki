@@ -240,3 +240,22 @@ Prüfliste für die Muttersprachler: `i18n/PRUEFLISTE-FR.md` und `i18n/PRUEFLIST
 | Spielverlust | perte de la donne | perdita della mano | Vorschlag | |
 | Spiel annullieren | annuler la donne | annullare la mano | Vorschlag | |
 | mischen, abheben, Abheben | mélanger, couper, la coupe | mescolare, alzare, l'alzata | Vorschlag | |
+
+## Rest, Paket b: Wys und Punkte (22.12.26)
+
+| DE | FR | IT | Status | Quelle, Begründung |
+|---|---|---|---|---|
+| Schneider (Artikeltitel), im Schneider sein | Rubicon (Schneider), être rubicon | Schneider, essere «Schneider» | gesetzt | App: FR rubicon, IT «Schneider» |
+| Kontermatsch (Artikeltitel) | Match à rebours | Kontermatsch | gesetzt | App |
+| «hingelegt!» | « hingelegt ! » (abattu) | «hingelegt!» (carte giù) | offen | Ruf am Tisch, Prüfliste |
+| Matschprämie, Matchbonus | prime de match, « Matchbonus » | premio del match, «Matchbonus» | Vorschlag | |
+| Multiplikator (Matsch-Artikel) | multiplicateur | moltiplicatore | Vorschlag | DE führt Faktor und Multiplikator, IT folgt dem deutschen Wort |
+| Nuller (Artikeltitel) | Zéro (Nuller) | Zero (Nuller) | Vorschlag | |
+| Minuspunkte | points négatifs | punti negativi | Vorschlag | |
+| offene / verdeckte Ansage (Artikeltitel) | Pronostic ouvert / caché | Pronostico aperto / coperto | gesetzt | wie Jassarten |
+| Schreibweise, Korrekturregeln, Rechte Tafelseite | Écriture des points, Règles de correction, Côté droit de l'ardoise | Come si segnano i punti, Regole di correzione, Lato destro della lavagna | Vorschlag | |
+| oben, Mitte, unten (Tafel) | en haut, au milieu, en bas | in alto, al centro, in basso | Vorschlag | |
+| Kreide | craie | gesso | Vorschlag | |
+| Querstrich (Rampo) | trait en travers | segno di traverso | Vorschlag | |
+| Jassteppich, Zettel | tapis de jass, billet | tappeto da jass, biglietto | Vorschlag | |
+| Härdöpfel, Sack, Vogel | « Härdöpfel » (pomme de terre), « Sack » (sac), « Vogel » (oiseau) | «Härdöpfel» (patata), «Sack» (sacco), «Vogel» (uccello) | offen | Wörter vom Tisch, Bedeutung einmal in Klammern |

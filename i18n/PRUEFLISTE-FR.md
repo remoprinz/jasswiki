@@ -10,7 +10,7 @@ Chaque ligne donne le mot allemand, notre choix en français, une phrase tirée 
 
 | Allemand | Notre choix | Phrase d'exemple | Article (adresse sur jasswiki.ch) | Pourquoi la question | Autre forme | Oui / je dis … |
 |---|---|---|---|---|---|---|
-| Weis, Wys | annonce | Elle tranche au premier pli, car une annonce ne compte que là. | /regeln/ausmachregel/ (ausmachregel) | mot de l'appli, peut-être autre chose à la table en Romandie | « wys » | |
+| Weis, Wys | annonce | Oui, avec les Stöck ou, au premier pli, avec une annonce. | /regeln/punktezaehlung/schneider/ (schneider) | mot de l'appli, peut-être autre chose à la table en Romandie | « wys » | |
 | Dreiblatt, Vierblatt … Neunblatt | suite de trois, suite de quatre … suite de neuf | Combien de points rapporte une suite de quatre ? | /weis-regeln/weispunkte/ (expressions_weis) | forme créée par nous, descriptive. La belote dit « tierce », « cinquante », « cent » | tierce, cinquante, cent | |
 | Vier Gleiche | carré | Dans le jeu court, les carrés sont fréquents. | /varianten/pandur/ (variants_strategic_pandur) | plusieurs formes courantes | quatre pareilles, quatre cartes égales | |
 | Stöck | les Stöck, au pluriel | Les annonces et les Stöck sont supprimés | /varianten/coiffeur/ (variants_family_coiffeur_schieber) | mot allemand conservé, au pluriel | le stöck, « stock » | |
@@ -35,7 +35,7 @@ Chaque ligne donne le mot allemand, notre choix en français, une phrase tirée 
 
 | Allemand | Notre choix | Phrase d'exemple | Article (adresse sur jasswiki.ch) | Pourquoi la question | Autre forme | Oui / je dis … |
 |---|---|---|---|---|---|---|
-| Spiel (eine Verteilung) | donne | Sorte de jass · Ce qui change à la donne | /regeln/kartenverteilung/sonderregeln-beim-verteilen/ (general_dealing_special) | mot de l'appli | tour, main | |
+| Spiel (eine Verteilung) | donne | On le découvre seulement après la donne. | /begriffe/punktebegriffe/verdeckte-ansage/ (expressions_verdeckte_ansage) | mot de l'appli | tour, main | |
 | Vorhand | le joueur en main | Le joueur en main « entame le premier pli » | /varianten/hindersi-4-spieler/ (variants_specialty_hindersi_vier) | plusieurs formes courantes | la main, celui qui a la main | |
 | ansagen (Trumpf, Spielart) | choisir, le choix | Coiffeur · Celui qui a choisi la variante | /regeln/spielablauf/ausspiel/ (ausspiel) | choisi par nous pour réserver « annoncer » aux annonces | faire atout, appeler | |
 | Ansager (wer die Spielart wählt) | le preneur | Qui a enchéri en dernier est le preneur. | /varianten/sidi-barrani/ (variants_strategic_sidi_barrani) | mot de l'appli |  | |
@@ -48,7 +48,7 @@ Chaque ligne donne le mot allemand, notre choix en français, une phrase tirée 
 | Verschlagen (absichtliches Nichtfarben) | « Verschlagen » | Le « Verschlagen » est un «Nichtfarben» volontaire : on joue la mauvaise couleur pour que la carte perde sa valeur de prise. | /regeln/fehler-verstoesse/verschlagen/ (regeln_verschlagen) | mot allemand conservé |  | |
 | Zusammenwerfen | « Zusammenwerfen » | Que veut dire « Zusammenwerfen » au jass ? | /regeln/spielende/zusammenwerfen/ (zusammenwerfen) | mot allemand conservé, aucune source | jeter les cartes d'un commun accord | |
 | Rest machen, «Rest» | faire le reste, « le reste » | Elle le reste jusqu'à la fin de la donne. | /varianten/molotow/ (variants_molotow) | traduit par nous, mot dit à la table | « le solde », « tout est à moi » | |
-| hingelegter Matsch | match abattu | Si le preneur est sûr des neuf plis dès avant le premier pli, c'est un «match abattu». | /regeln/spielende/rest-machen/ (rest_machen) | mot de l'appli |  | |
+| hingelegter Matsch | match abattu | Que se passe-t-il si le match abattu n'est pas sûr ? | /regeln/punktezaehlung/hingelegter-matsch/ (hingelegter_matsch) | mot de l'appli |  | |
 | vorspielen, vorgeben | jouer avant son tour | Que veut dire jouer avant son tour au jass ? | /regeln/spielablauf/vorspielen/ (vorspielen) | forme créée par nous |  | |
 | Spiel vergeben | maldonne | En cas de maldonne, le joueur suivant donne. | /varianten/bieter/ (variants_strategic_bieder) | terme général des jeux de cartes, le jeu de mots allemand se perd |  | |
 | «Immer der Ohrfeige nach» (Merkspruch Spielrichtung) | « Toujours dans le sens de la gifle » | Qui n'arrive pas à s'en souvenir peut s'aider du dicton : « Toujours dans le sens de la gifle. » Cela vaut pour les droitiers. | /regeln/kartenverteilung/jasskarten-verteilmethoden/ (general_dealing_methods) | dicton traduit par nous |  | |
@@ -61,16 +61,16 @@ Chaque ligne donne le mot allemand, notre choix en français, une phrase tirée 
 |---|---|---|---|---|---|---|
 | Tafel | ardoise | Qu'est-ce qu'une appli d'ardoise de jass ? | /jassapps/tisch-jass/jasstafel/ (jassapps_jasstafel) | mot de l'appli | tableau, tabelle | |
 | Strich | trait | Les deux autres marquent chacun un trait | /varianten/aucho-3-spieler/ (variants_strategic_aucho_drei) | mot de l'appli |  | |
-| Schneider | rubicon | Le même ordre vaut pour le «Berg» et pour le rubicon. | /regeln/ausmachregel/ (ausmachregel) | mot de l'appli | « Schneider » | |
-| Kontermatsch | match à rebours | Comment le rubicon et le match à rebours sont-ils désormais comptés ? | /regeln/offizielle-jassregeln/ (regeln_offizielle_jassregeln) | mot de l'appli | contre-match | |
+| Schneider | rubicon | Que veut dire rubicon (Schneider) au jass ? | /regeln/punktezaehlung/schneider/ (schneider) | mot de l'appli | « Schneider » | |
+| Kontermatsch | match à rebours | C'est le match à rebours (« Kontermatsch »). | /regeln/punktezaehlung/kontermatsch/ (kontermatsch) | mot de l'appli | contre-match | |
 | Berg | « Berg » | Si l'on joue en 2000 points, le « Berg » est à 1000. | /regeln/bergpreis/ (bergpreis) | mot allemand conservé | la montagne | |
 | Bergpreis | Bergpreis | Le Bergpreis revient à l'équipe qui atteint la première la moitié du but. | /regeln/bergpreis/ (bergpreis) | mot allemand conservé | prix de la montagne | |
-| Faktor (Schieber) | multiplicateur, au Coiffeur coefficient | Chibre : comme ci-dessus, avec le multiplicateur de la couleur d'atout | /weis-regeln/stoeck/ (weis_rules_stock) | deux mots différents dans les articles | coefficient partout | |
+| Faktor (Schieber) | multiplicateur, au Coiffeur coefficient | Le multiplicateur vaut aussi pour la prime. | /begriffe/punktebegriffe/matsch/ (expressions_matsch) | deux mots différents dans les articles | coefficient partout | |
 | sich bedanken | déclarer avoir atteint le but (« sich bedanken ») | On déclare avoir atteint le « Berg », «sich bedanken», et on marque un trait. | /regeln/bergpreis/ (bergpreis) | aucun mot de table attesté | « merci », remercier | |
 | Ausmachregel | règle de fin de partie | Qu'est-ce que la règle de fin de partie au jass ? | /regeln/ausmachregel/ (ausmachregel) | forme créée par nous |  | |
 | Schreibpunkte (Pandur) | points de marque | But : être le premier à 17 points de marque | /varianten/pandur/ (variants_strategic_pandur) | forme créée par nous |  | |
 | Zielpunkte (Sidi-Barrani) | points d'objectif | Le contre double seulement les points d'objectif | /varianten/sidi-barrani/ (variants_strategic_sidi_barrani) | forme créée par nous |  | |
-| Nuller, abverdienen | zéro, effacer | Un « Härdöpfel » est un zéro, le pendant du trait. | /varianten/bieter/ (variants_strategic_bieder) | choisi par nous |  | |
+| Nuller, abverdienen | zéro, effacer | « Sack » (sac) est un autre mot pour le zéro. | /begriffe/punktebegriffe/sack/ (expressions_sack) | choisi par nous |  | |
 
 ### Tactique
 
@@ -110,3 +110,14 @@ Chaque ligne donne le mot allemand, notre choix en français, une phrase tirée 
 | Hose abe: klopfen, schwimmen | frapper, « nager » |  | pas encore dans un article | traduit par nous |  | |
 | Spielverrat | « Spielverrat » | Qu'est-ce que le « Spielverrat » au jass ? | /regeln/sonderregeln/spielverrat/ (spielverrat) | mot allemand conservé | trahison du jeu | |
 | Jasstafel (App-Art), Computerspieler | ardoise de jass, joueur virtuel | Joueurs · Trois joueurs virtuels ou d'autres jasseurs | /jassapps/online-jass/jassstube/ (jassapps_jassstube) | forme créée par nous |  | |
+
+### Points et marque, suite
+
+| Allemand | Notre choix | Phrase d'exemple | Article (adresse sur jasswiki.ch) | Pourquoi la question | Autre forme | Oui / je dis … |
+|---|---|---|---|---|---|---|
+| « hingelegt ! » (Ruf beim hingelegten Matsch) | « hingelegt ! » (abattu) | Le preneur a neuf plis sûrs, abat son jeu face visible et dit « hingelegt ! ». | /regeln/punktezaehlung/hingelegter-matsch/ (hingelegter_matsch) | mot allemand conservé, mot dit à la table | « abattu ! » | |
+| Matchbonus, Matschprämie | prime de match, « Matchbonus » | À la table, la prime s'appelle aussi « Matchbonus ». | /begriffe/punktebegriffe/matsch/ (expressions_matsch) | mot allemand conservé | bonus de match | |
+| im Schneider sein | être rubicon | Est rubicon (en allemand « Schneider ») qui, à la fin, n'a pas même atteint la moitié du but. | /regeln/punktezaehlung/schneider/ (schneider) | mot de l'appli, tournure choisie par nous | être capot | |
+| Oben, Mitte, unten auf der Tafel | en haut, au milieu, en bas | Cela fait un trait au milieu pour 50, deux traits en bas pour 40 et à droite le chiffre 7. | /regeln/schreiben/schreibweise/ (weis_rules_notation_basics) | traduit par nous |  | |
+| Querstrich (Rampo) | trait en travers | Un trait en travers sur l'ardoise au Schellenjass. | /begriffe/punktebegriffe/rampo/ (expressions_rampo) | forme créée par nous | barre | |
+| Jassteppich | tapis de jass | Le papier est placé face cachée sous le tapis de jass | /varianten/differenzler-verdeckt/ (variants_strategic_differenzler_verdeckt) | traduit par nous |  | |

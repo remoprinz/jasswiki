@@ -179,6 +179,20 @@
     },
     "text": "On dit « fort » aux enchères (siehe Begriff \"bietrunde\") quand cela devient trop cher. « Je passe » veut dire la même chose.\n\nSelon la sorte de jass, c'est plus ou moins définitif.\n\n| Sorte de jass | Ce que fait « fort » |\n|---|---|\n| Pandur (siehe Begriff \"variants_strategic_pandur\") | Qui est dehors reste dehors |\n| Sidi-Barrani (siehe Begriff \"variants_strategic_sidi_barrani\") | De même. Le retour dans les enchères, comme règle de table, est aussi répandu |\n| Bieter (siehe Begriff \"variants_strategic_bieder\") | Avant la première enchère, il n'engage à rien. On peut encore entrer dans les enchères dès que quelqu'un enchérit. En Suisse centrale, tout « fort » est définitif |"
   },
+  "expressions_haerdoepfel": {
+    "faqs": [
+      {
+        "answer": "Des zéros sur l'ardoise. À l'Aucho, en reçoit un qui perd sa donne. Qui perd la donne avec le « Lukas » en reçoit deux.",
+        "question": "Que sont les « Härdöpfel » au jass ?"
+      }
+    ],
+    "id": "expressions_haerdoepfel",
+    "metadata": {
+      "seoDescription": "« Härdöpfel » est le nom des zéros sur l'ardoise au jass, surtout à l'Aucho. Qui en reçoit et combien il peut y en avoir.",
+      "titel": "Härdöpfel"
+    },
+    "text": "Un « Härdöpfel » (pomme de terre) est un zéro (siehe Begriff \"expressions_nuller\"), donc un trait qui doit repartir. Le nom appartient surtout à l'Aucho (siehe Begriff \"variants_strategic_aucho_vier\"). Là, marque un « Härdöpfel » qui perd sa donne. Qui perd même la donne avec le «Lukas» (siehe Begriff \"expressions_lukas\") en reçoit deux. Personne n'en est rassasié."
+  },
   "expressions_leih_halten": {
     "faqs": [
       {
@@ -198,6 +212,137 @@
     },
     "text": "« Leih halten » est un autre mot pour « farben » : qui a la couleur jouée la fournit.\n\nAu Chibre (siehe Begriff \"general_schieber\") et dans la plupart des sortes de jass, deux libertés s'y ajoutent. On peut couper même si l'on a la couleur. Et si atout est entamé, le bour (siehe Begriff \"expressions_trumpf_bauer\") peut rester en main. C'est le seul à ne pas se plier à cette règle.\n\nLe Ramset (siehe Begriff \"variants_multi_player_ramset\") est plus sévère : on y coupe seulement quand on n'a plus la couleur.\n\nQui devrait « leih halten » et ne le fait pas commet un « Nichtfarben » (siehe Begriff \"nichtfarben\")."
   },
+  "expressions_matsch": {
+    "faqs": [
+      {
+        "answer": "Une équipe fait les neuf plis d'une donne.",
+        "question": "Qu'est-ce qu'un match au jass ?"
+      },
+      {
+        "answer": "257 points. Cela fait 157 des cartes et du dernier pli, plus 100 de prime de match.",
+        "question": "Combien de points rapporte un match ?"
+      },
+      {
+        "answer": "Un match donne 1 trait, un match à rebours 2.",
+        "question": "Combien de traits donne un match ?"
+      },
+      {
+        "answer": "Au match à rebours, c'est l'équipe qui n'a pas choisi l'atout qui fait tous les plis.",
+        "question": "Quelle est la différence entre match et match à rebours ?"
+      },
+      {
+        "answer": "Quatre fois 257 points, soit 1028. Le multiplicateur vaut aussi pour la prime.",
+        "question": "Combien de points rapporte un match quadruple ?"
+      }
+    ],
+    "id": "expressions_matsch",
+    "metadata": {
+      "seoDescription": "Un match, ce sont les neuf plis. Il vaut 157 points plus 100 de prime, donc 257. Ce que rapporte le match à rebours et comment on compte en traits.",
+      "seoTitle": "Match au jass : les neuf plis, 257 points | Jass-Wiki",
+      "titel": "Match"
+    },
+    "text": "Match veut dire : une équipe (siehe Begriff \"expressions_team\") fait les neuf plis. Aux adversaires il ne reste rien, pas même une excuse.\n\n## Ce qu'il vaut\n\n| | Points |\n|---|---|\n| Cartes et dernier pli | 157 |\n| Prime de match | 100 |\n| Ensemble | 257 |\n\nÀ la table, la prime s'appelle aussi « Matchbonus ». Une table peut convenir d'un autre montant avant la partie. D'autres sortes de jass ont leurs propres primes.\n\nSi l'on joue avec un multiplicateur, il vaut aussi pour la prime. Un match quadruple rapporte donc quatre fois 257 points, soit 1028.\n\n## En traits\n\nUn match donne 1 trait. Si c'est l'équipe qui n'a pas du tout choisi l'atout qui le fait, il s'appelle match à rebours (siehe Begriff \"kontermatsch\") et donne 2 traits."
+  },
+  "expressions_minuspunkte": {
+    "faqs": [
+      {
+        "answer": "Des points qui se déduisent de son propre score, par exemple au Zuger ou pour la dame de pique.",
+        "question": "Que sont les points négatifs au jass ?"
+      },
+      {
+        "answer": "Le zéro est leur pendant quand on compte en traits. Qui en reçoit un perd un trait.",
+        "question": "Quelle est la différence entre les points négatifs et un zéro ?"
+      }
+    ],
+    "id": "expressions_minuspunkte",
+    "metadata": {
+      "seoDescription": "Les points négatifs se déduisent de son propre score. Il y en a au Zuger, au jass de la dame de pique et au Schellenjass. Ce qu'est un zéro.",
+      "seoTitle": "Points négatifs au jass : où il y en a | Jass-Wiki",
+      "titel": "Points négatifs"
+    },
+    "text": "La plupart des sortes de jass connaissent des points qu'on veut. Quelques-unes connaissent aussi les autres.\n\n| Sorte de jass | Ce qui donne des points négatifs |\n|---|---|\n| Zuger (siehe Begriff \"variants_specialty_zuger_drei\") | Qui reste sous 21 points en reçoit 10 |\n| Schaufel-Dame (siehe Begriff \"variants_specialty_schaufel_dame\") | Qui a la dame de pique dans ses plis en reçoit 100 |\n| Schellenjass (siehe Begriff \"variants_strategic_schellenjass\") | Ici, ils font plaisir : qui fait les neuf Schellen peut s'en déduire 9 |\n\nAu Différenzler (siehe Begriff \"variants_strategic_differenzler\"), on note à la place l'écart avec son propre pronostic. Trop est là aussi faux que trop peu.\n\nQui compte en traits connaît, au lieu des points négatifs, le zéro (siehe Begriff \"expressions_nuller\")."
+  },
+  "expressions_nuller": {
+    "faqs": [
+      {
+        "answer": "Il annule un trait sur l'ardoise. On en reçoit un quand on manque le but qu'on s'était fixé. D'autres noms sont « Sack » et « Härdöpfel ».",
+        "question": "Qu'est-ce qu'un zéro (Nuller) au jass ?"
+      }
+    ],
+    "id": "expressions_nuller",
+    "metadata": {
+      "seoDescription": "Un zéro (« Nuller ») annule un trait sur l'ardoise. Il s'appelle aussi « Sack » ou « Härdöpfel ». Quand on en reçoit un.",
+      "titel": "Zéro (Nuller)"
+    },
+    "text": "Un zéro (en allemand « Nuller ») est un trait qu'il faut rendre. Qui en reçoit un biffe un trait qu'il avait déjà. On en reçoit un quand on prend une donne et qu'on manque le but, par exemple à l'Aucho (siehe Begriff \"variants_strategic_aucho_vier\").\n\nÀ la table, le zéro s'appelle aussi «Sack» (siehe Begriff \"expressions_sack\") ou «Härdöpfel» (siehe Begriff \"expressions_haerdoepfel\")."
+  },
+  "expressions_offene_ansage": {
+    "faqs": [
+      {
+        "answer": "Au Différenzler, chacun dit à haute voix combien de points il veut faire. Tous connaissent les chiffres des autres.",
+        "question": "Qu'est-ce que le pronostic ouvert au jass ?"
+      },
+      {
+        "answer": "Le joueur en main. Le donneur donne le sien en dernier.",
+        "question": "Qui donne son pronostic en premier au Différenzler ouvert ?"
+      }
+    ],
+    "id": "expressions_offene_ansage",
+    "metadata": {
+      "seoDescription": "Au Différenzler à pronostic ouvert, chacun dit à haute voix combien de points il veut faire. Le joueur en main commence, le donneur parle en dernier.",
+      "seoTitle": "Pronostic ouvert au Différenzler | Jass-Wiki",
+      "titel": "Pronostic ouvert"
+    },
+    "text": "Au Différenzler à pronostic ouvert (siehe Begriff \"variants_strategic_differenzler_offen\"), chacun dit à haute voix combien de points il fera. Ensuite, les trois adversaires savent exactement comment lui gâcher le calcul.\n\nLe joueur en main (siehe Begriff \"expressions_vorhand\") commence, le donneur donne son pronostic en dernier. C'est lui qui a la tâche la plus facile : il connaît les trois autres chiffres et sait qu'il y a 157 points à prendre à chaque donne."
+  },
+  "expressions_rampo": {
+    "faqs": [
+      {
+        "answer": "Un trait en travers sur l'ardoise au Schellenjass. Il marque une égalité entre les joueurs qui ont le plus de Schellen.",
+        "question": "Qu'est-ce qu'un « Rampo » au jass ?"
+      }
+    ],
+    "id": "expressions_rampo",
+    "metadata": {
+      "seoDescription": "Au Schellenjass, le « Rampo » est le trait en travers pour une égalité : deux joueurs ou plus sont en tête avec autant de Schellen.",
+      "seoTitle": "Rampo au Schellenjass : le trait en travers | Jass-Wiki",
+      "titel": "Rampo"
+    },
+    "text": "Au Schellenjass (siehe Begriff \"variants_strategic_schellenjass\"), perd qui a le plus de Schellen. Si deux joueurs ou plus en ont autant et en même temps le plus, le marqueur tire un trait en travers sur l'ardoise. C'est le « Rampo ».\n\nRien n'est encore décidé pour autant. Le « Rampo » reste en place jusqu'à ce que l'un des joueurs concernés le lève à la donne suivante."
+  },
+  "expressions_sack": {
+    "faqs": [
+      {
+        "answer": "Un autre mot pour un zéro. On le reçoit quand on manque le but qu'on s'était fixé.",
+        "question": "Qu'est-ce qu'un « Sack » au jass ?"
+      }
+    ],
+    "id": "expressions_sack",
+    "metadata": {
+      "seoDescription": "Reçoit un « Sack » au jass qui manque son but. C'est la même chose qu'un zéro ou un « Härdöpfel ».",
+      "titel": "Sack"
+    },
+    "text": "« Sack » (sac) est un autre mot pour le zéro (siehe Begriff \"expressions_nuller\"). On le reçoit quand on manque le but qu'on s'était fixé. On le porte jusqu'à ce qu'on le rattrape dans une des donnes suivantes. Qui en a deux sait d'où vient le mot."
+  },
+  "expressions_striche": {
+    "faqs": [
+      {
+        "answer": "Pour la victoire 2, pour le « Berg » 1, pour un match 1, pour le rubicon et le match à rebours 2 chacun.",
+        "question": "Combien de traits y a-t-il au Chibre ?"
+      },
+      {
+        "answer": "Cela dépend de la place : en haut 100 points, au milieu 50, en bas 20.",
+        "question": "Que signifie un trait sur l'ardoise de jass ?"
+      }
+    ],
+    "id": "expressions_striche",
+    "metadata": {
+      "seoDescription": "Victoire 2, Berg 1, match 1, rubicon 2, match à rebours 2 : ainsi compte le Chibre en traits. Et ce qu'un trait sur l'ardoise de jass veut encore dire.",
+      "seoTitle": "Les traits au jass : ce qui en donne et combien | Jass-Wiki",
+      "titel": "Trait"
+    },
+    "text": "Au jass, un trait est deux choses : un prix et un signe sur l'ardoise.\n\n## Le trait comme prix\n\nAu Chibre (siehe Begriff \"general_schieber\"), on joue aux points et on fait les comptes en traits.\n\n| Pour quoi | Traits |\n|---|---|\n| Victoire | 2 |\n| «Berg» (siehe Begriff \"bergpreis\") | 1 |\n| Match (siehe Begriff \"expressions_matsch\") | 1 |\n| Rubicon (siehe Begriff \"schneider\") | 2 |\n| Match à rebours (siehe Begriff \"kontermatsch\") | 2 |\n\nLes règles plus anciennes ne donnent qu'1 trait pour le rubicon et le match à rebours. Plus de détails sous «Décompte des traits» (siehe Begriff \"zaehlweise_striche\").\n\n## Le trait sur l'ardoise\n\nLes points aussi se marquent (siehe Begriff \"weis_rules_notation_basics\") en traits. Là, la place compte : en haut, un trait vaut 100 points, au milieu 50 et en bas 20."
+  },
   "expressions_trio": {
     "faqs": [
       {
@@ -216,6 +361,40 @@
       "titel": "Trio/3×3"
     },
     "text": "Le Trio, c'est un menu en trois plats : trois plis à l'atout (siehe Begriff \"expressions_trumpffarbe\"), trois en Obenabe (siehe Begriff \"expressions_obenabe\"), trois en Undenufe (siehe Begriff \"expressions_undenufe\"). Celui qui choisit fixe l'ordre. On l'appelle aussi 3×3.\n\n## Ce qui compte\n\nOn compte du début à la fin comme à l'atout : le bour (siehe Begriff \"expressions_trumpf_bauer\") vaut 20 points, le nell (siehe Begriff \"expressions_nell\") 14. Les as valent 11 points, quel que soit le début. Il est aussi courant que les six valent 11 points à la place des as. La table le fixe comme règle de table.\n\n## Le bour doit suivre\n\nTant que l'atout est en jeu, on peut garder le bour en main. Dans les six autres plis, c'est un Under ordinaire. Si sa couleur est entamée et qu'il ne reste que lui, il doit être joué.\n\n## La forme plus stricte\n\nAvec un ordre libre, le Trio convient à beaucoup de jeux. Certaines tables fixent donc l'atout au milieu, aux plis 4 à 6. Celui qui choisit décide alors seulement si l'on commence par le haut ou par le bas.\n\n## Source\n\nDani Müller présente le Trio dans [« Stöck Wys Stich »](/referenzen/) comme option du Chibre élargi."
+  },
+  "expressions_verdeckte_ansage": {
+    "faqs": [
+      {
+        "answer": "Au Différenzler, chacun écrit son nombre de points sur un billet. On le découvre seulement après la donne.",
+        "question": "Qu'est-ce que le pronostic caché au jass ?"
+      },
+      {
+        "answer": "Avec le pronostic ouvert, chacun entend les chiffres des autres. Avec le pronostic caché, on ne les apprend qu'à la fin.",
+        "question": "Quelle est la différence avec le pronostic ouvert ?"
+      }
+    ],
+    "id": "expressions_verdeckte_ansage",
+    "metadata": {
+      "seoDescription": "Au Différenzler à pronostic caché, chacun écrit son nombre de points sur un billet. Il reste jusqu'à la fin sous le tapis de jass.",
+      "seoTitle": "Pronostic caché au Différenzler | Jass-Wiki",
+      "titel": "Pronostic caché"
+    },
+    "text": "Au Différenzler à pronostic caché (siehe Begriff \"variants_strategic_differenzler_verdeckt\"), chacun écrit sur un billet combien de points il veut faire. Le billet va sous le tapis de jass et y reste jusqu'à ce que la donne soit finie.\n\nCe que les autres ont en tête, il faut le lire dans leurs cartes. Qui donne un as a probablement déjà assez. Ou il veut qu'on le croie."
+  },
+  "expressions_vogel": {
+    "faqs": [
+      {
+        "answer": "Un « V » sur l'ardoise. Au Chibre, il vaut 500 points, au Zwick-Jass cinq zéros.",
+        "question": "Qu'est-ce qu'un « Vogel » au jass ?"
+      }
+    ],
+    "id": "expressions_vogel",
+    "metadata": {
+      "seoDescription": "Un « Vogel » est un V sur l'ardoise de jass. Au Chibre, il vaut 500 points, au Zwick-Jass cinq zéros.",
+      "seoTitle": "« Vogel » au jass : le V sur l'ardoise | Jass-Wiki",
+      "titel": "Vogel"
+    },
+    "text": "Un « Vogel » (oiseau) est un « V » sur l'ardoise de jass. Il ressemble à un oiseau dessiné par un enfant. S'il fait plaisir dépend de la sorte de jass.\n\n- **Au Chibre** (siehe Begriff \"general_schieber\"), il vaut 500 points.\n- **Au Zwick-Jass** (siehe Begriff \"variants_multi_player_zwick_jass\"), il vaut cinq zéros (siehe Begriff \"expressions_nuller\"). On le reçoit quand on joue et qu'on ne fait pas un seul pli. Il faut alors l'effacer."
   },
   "expressions_weis": {
     "faqs": [
@@ -553,6 +732,47 @@
     },
     "text": "Au Chibre, le joueur en main peut confier à son partenaire la décision la plus importante de la donne : avec un jeu faible, il lui passe le choix de l'atout. C'est de là que le jass le plus populaire de Suisse tient son nom. La première carte, il la joue tout de même lui-même.\n\nEn bref :\n• Joueurs : 4, en 2 équipes de 2. Les partenaires se font face\n• Cartes : 36 cartes de jass, 9 par joueur\n• But : être la première équipe à atteindre le total convenu et à le déclarer (« sich bedanken »)\n• Points : 157 à chaque donne, plus les annonces, les Stöck et le match\n• Particularité : le choix de l'atout peut être passé au partenaire\n\n## Avant la première donne\n\nLes joueurs forment des équipes de 2 (siehe Begriff \"expressions_team\") et les partenaires se font face. On joue dans le sens inverse des aiguilles d'une montre, donc vers la droite. Avant la première carte, la table fixe l'objectif. Ce sont souvent 1000 ou 2500 points. Elle décide aussi quels choix d'atout sont admis et s'ils comptent avec des coefficients. Ce qui est convenu ainsi est une règle de table (siehe Begriff \"regeln_tischregel\").\n\n## Déroulement d'une donne\n\n• **Donner :** le donneur mélange (siehe Begriff \"mischen\"). Le joueur à sa gauche « coupe » (siehe Begriff \"abheben\"). Puis chacun reçoit 9 cartes, « trois par trois » (siehe Begriff \"spiel_geben\"), en commençant par le joueur à droite du donneur. Après chaque donne, c'est le joueur suivant à droite qui donne\n• **Choisir :** le joueur en main (siehe Begriff \"expressions_vorhand\") est assis à droite du donneur. Il désigne l'une des quatre couleurs comme atout (siehe Begriff \"expressions_trumpffarbe\") ou choisit l'Obenabe (siehe Begriff \"expressions_obenabe\") ou l'Undenufe (siehe Begriff \"expressions_undenufe\"). C'est le premier mot qui compte (siehe Begriff \"trumpfansage\")\n• **Chibrer :** avec un jeu faible, le joueur en main dit « chibre » (siehe Begriff \"expressions_schieben\"). Son partenaire doit alors choisir. Tout mot de plus sur ses propres cartes est du « Spielverrat » (siehe Begriff \"spielverrat\")\n• **Entamer :** le joueur en main joue la première carte, même si c'est son partenaire qui a choisi. S'il la joue sans rien dire, la couleur de cette carte est atout. Qui fait un pli entame le suivant\n• **Fournir la couleur :** qui a la couleur jouée la fournit ou coupe. S'il ne l'a pas, il joue n'importe quelle carte (siehe Begriff \"nichtfarben\"). Si atout est entamé, chacun fournit atout s'il en a. Seul le bour (siehe Begriff \"expressions_trumpf_bauer\") peut être gardé\n• **Sous-couper :** si une autre couleur est entamée et qu'un atout est déjà dans le pli, un nouvel atout doit être plus haut. Couper est facultatif. Qui n'a plus que des atouts peut « couper plus bas » (siehe Begriff \"untertrumpfen\")\n• **Prendre le pli :** le pli (siehe Begriff \"expressions_stich\") revient à l'atout le plus haut. Sans atout dans le pli, c'est la carte la plus haute de la couleur jouée qui l'emporte, en Undenufe la plus basse\n• **Compter :** après 9 plis, chaque équipe compte ses points et les marque\n\n[[karten: schellen-9!, schellen-under!, schellen-ass | Les trois cartes les plus hautes à l'atout Schellen. L'atout suit son propre ordre : en tête l'Under comme bour, puis le neuf comme nell, puis l'as | Atout Schellen]]\n\nBeaucoup de tables ajoutent d'autres choix : le Slalom (siehe Begriff \"expressions_slalom\"), le Quer (siehe Begriff \"expressions_guschti\") ou le Trio (siehe Begriff \"expressions_trio\"). Cela aussi relève de la règle de table.\n\n## Compter les points\n\nChaque donne rapporte 157 points : 152 pour les cartes (siehe Begriff \"general_card_values\") et 5 pour le « dernier pli » (siehe Begriff \"general_scoring_rules\"). Qui a compté ses points connaît aussi ceux des adversaires : ils ont le reste jusqu'à 157.\n\n| Carte | Couleur d'atout | Autres couleurs | Obenabe | Undenufe |\n|---|---|---|---|---|\n| As | 11 | 11 | 11 | 0 |\n| Roi | 4 | 4 | 4 | 4 |\n| Ober | 3 | 3 | 3 | 3 |\n| Under | 20 (bour) | 2 | 2 | 2 |\n| Banner | 10 | 10 | 10 | 10 |\n| Neuf | 14 (nell) | 0 | 0 | 0 |\n| Huit | 0 | 0 | 8 | 8 |\n| Sept | 0 | 0 | 0 | 0 |\n| Six | 0 | 0 | 0 | 11 |\n\nLe nell (siehe Begriff \"expressions_nell\") est le neuf de la couleur d'atout. En Obenabe et en Undenufe, ce sont les huit qui comptent à la place du bour et du nell, 8 points chacun. Le décompte des cartes au Slalom, au Quer et au Trio figure sous « Compter les points au Chibre » (siehe Begriff \"matsch\").\n\nSi une équipe fait les 9 plis, c'est un match (siehe Begriff \"expressions_matsch\"). Il rapporte une prime de 100 points, soit 257 en tout. Si c'est l'équipe qui n'a pas choisi l'atout qui le réussit, on parle de match à rebours (siehe Begriff \"kontermatsch\").\n\nAvec des coefficients, un choix compte plusieurs fois. Le plus répandu est le classique : Eichel et Rosen comptent simple, Schellen et Schilten double, l'Obenabe et l'Undenufe triple. Le coefficient s'applique aux points des cartes, aux annonces, aux Stöck et au match. Dans une couleur qui compte double, les Stöck rapportent donc 40.\n\n## Annonces et Stöck\n\nUne annonce (siehe Begriff \"expressions_weis\") est une suite d'au moins 3 cartes de la même couleur ou quatre cartes de même rang. Elle s'annonce avec la première carte que le joueur joue. Seule l'équipe qui détient la plus haute annonce de la table, prise isolément, marque, mais elle marque alors toutes ses annonces. Une annonce compte même pour une équipe qui perd ensuite tous les plis.\n\nUne suite de trois vaut 20 points, une suite de quatre 50. Chaque carte de plus dans la suite ajoute 50, jusqu'à la suite de neuf à 300. Un carré vaut 100, quatre nells 150 et quatre bours 200.\n\nLes Stöck (siehe Begriff \"weis_rules_stock\") sont le roi et l'Ober de la couleur d'atout dans une même main. On les signale avec la deuxième des deux cartes. Ils rapportent 20 points et comptent dans tous les cas, même si les adversaires détiennent l'annonce la plus haute.\n\n[[karten: rosen-ober, rosen-koenig | Les Stöck à l'atout Rosen : Ober et roi de la couleur d'atout, 20 points | Stöck]]\n\n## Marquer et but de la partie\n\nOn marque (siehe Begriff \"schreiben\") juste après chaque donne. Sur l'ardoise (siehe Begriff \"weis_rules_notation_basics\"), un trait en haut vaut 100 points, au milieu 50 et en bas 20. Le reste s'inscrit en chiffres sur le « côté droit de l'ardoise » (siehe Begriff \"weis_rules_notation_numbers\"). 157 points font donc un trait en haut, un au milieu et un 7 à droite.\n\nUne partie (siehe Begriff \"expressions_partie\") dure jusqu'à ce qu'une équipe ait atteint le but et le déclare, « sich bedanken » (siehe Begriff \"bedanken\"). Elle peut le faire à tout moment, même au milieu d'un pli. S'il lui manque alors un seul point, la partie est perdue. Si les deux équipes atteignent le but dans le même pli, la règle de fin de partie (siehe Begriff \"ausmachregel\") tranche : Stöck avant annonce, annonce avant pli. Qui a assez de points peut aussi se taire et jouer pour le match. Si les adversaires déclarent les premiers, la partie est perdue.\n\nLe décompte se fait en traits (siehe Begriff \"zaehlweise_striche\"). Le « Berg » (siehe Begriff \"bergpreis\") revient à l'équipe qui atteint la première la moitié du but. Une équipe est rubicon (siehe Begriff \"schneider\") si elle se trouve sous la moitié quand les adversaires déclarent.\n\n| Pour quoi | Traits |\n|---|---|\n| Victoire | 2 |\n| Berg | 1 |\n| Match | 1 |\n| Rubicon | 2 |\n| Match à rebours | 2 |\n\nLes traits s'additionnent : une victoire avec rubicon vaut 4.\n\n## Penser à deux\n\nQui jasse bien tient compte de 18 cartes : ses 9 et les 9 de son partenaire. Il réfléchit à ce que tient son partenaire, joue pour lui et charge, le « schmieren » (siehe Begriff \"expressions_schmieren\"), des points dans les plis que le partenaire fera à coup sûr. Les partenaires communiquent uniquement par les cartes : en attirant (siehe Begriff \"schieber_taktiken_anziehen\") et en défaussant (siehe Begriff \"schieber_taktiken_verwerfen\").\n\n## Tactique pour aller plus loin\n\n• **Choisir :** l'étude « Chibrer, choisir, faire tomber les atouts » (siehe Begriff \"schieber_studie_schieben_ansagen_austrumpfen\"), les tactiques de points (siehe Begriff \"schieber_taktiken_scoring\") selon le score\n• **Atout :** faire tomber les atouts (siehe Begriff \"schieber_taktiken_austrumpfen\"), « Faire tomber les atouts haut ou bas » (siehe Begriff \"schieber_taktiken_hoch_tief\"), « Nell avant bour » (siehe Begriff \"schieber_taktiken_nell_vor_puur\")\n• **Signes entre partenaires :** la vue d'ensemble (siehe Begriff \"schieber_taktiken_advanced\"), le « Querverwerfen » (siehe Begriff \"schieber_taktiken_querverwerfen\"), « Défausse au Slalom » (siehe Begriff \"schieber_taktiken_verwerfen_slalom\"), « Défausse au Quer » (siehe Begriff \"schieber_taktiken_verwerfen_quer\")\n\n## Jouer au Chibre en ligne\n\nDans l'Arena de JassGuru (siehe Begriff \"jassapps_jassguru\"), on joue au Chibre en ligne : avec ses amis de jass ou avec l'IA de jass (siehe Begriff \"jass_ki\") Albis 001 comme partenaire et adversaire."
   },
+  "general_scoring_rules": {
+    "faqs": [
+      {
+        "answer": "Chaque donne vaut 157 points : 152 des cartes et 5 pour le dernier pli.",
+        "question": "Combien de points compte une donne de jass ?"
+      },
+      {
+        "answer": "Il vaut 5 points. Ils sont déjà compris dans les 157.",
+        "question": "Que vaut le dernier pli ?"
+      },
+      {
+        "answer": "Les annonces, les Stöck avec 20 points et, en cas de match, 100 points.",
+        "question": "Qu'est-ce qui s'ajoute aux 157 points ?"
+      }
+    ],
+    "id": "general_scoring_rules",
+    "metadata": {
+      "seoDescription": "Chaque donne vaut 157 points : 152 des cartes et 5 pour le dernier pli. S'y ajoutent annonces, Stöck et, en cas de match, 100 points.",
+      "seoTitle": "Points au jass : 157 et ce qui s'y ajoute | Jass-Wiki",
+      "titel": "Compter les points"
+    },
+    "text": "Le chiffre le plus important au jass est 157. C'est le nombre de points de chaque donne : 152 dans les cartes et 5 pour le dernier pli. Qui a compté les siens connaît donc aussi ceux des adversaires. Il lui suffit de savoir soustraire.\n\nCe que vaut chaque carte se trouve sous les valeurs des cartes (siehe Begriff \"general_card_values\").\n\n## Ce qui peut s'y ajouter\n\n| Pour quoi | Points |\n|---|---|\n| Annonce (siehe Begriff \"expressions_weis\") : trois cartes ou plus d'une couleur à la suite, ou quatre cartes égales | dès 20 |\n| Stöck (siehe Begriff \"weis_rules_stock\") : roi et Ober de la couleur d'atout dans le même jeu | 20 |\n| Match (siehe Begriff \"expressions_matsch\") : les neuf plis | 100 |\n\nCes points s'ajoutent aux 157. Les 5 du dernier pli, en revanche, y sont déjà compris. Le «Cinq Cents» (siehe Begriff \"variants_two_player_cinq_cents\") et les sortes de jass à double jeu de cartes comptent autrement.\n\n## À qui revient le pli\n\nS'il y a de l'atout (siehe Begriff \"expressions_trumpffarbe\") dans le pli, le plus haut atout gagne. Sinon, gagne la carte la plus forte de la couleur jouée : en obenabe (siehe Begriff \"expressions_obenabe\") la plus haute, en undenufe (siehe Begriff \"expressions_undenufe\") la plus basse. Un as d'une autre couleur ne prend alors pas le pli."
+  },
+  "hingelegter_matsch": {
+    "faqs": [
+      {
+        "answer": "Le preneur a neuf plis sûrs, abat son jeu face visible et dit « hingelegt ! ». La donne n'est pas jouée.",
+        "question": "Qu'est-ce qu'un match abattu ?"
+      },
+      {
+        "answer": "Les adversaires marquent un match à rebours, même si un pli pour eux était très improbable.",
+        "question": "Que se passe-t-il si le match abattu n'est pas sûr ?"
+      }
+    ],
+    "id": "hingelegter_matsch",
+    "metadata": {
+      "seoDescription": "Neuf plis sûrs en main : le preneur peut alors abattre son jeu. Si l'un d'eux n'est pas sûr, les adversaires marquent un match à rebours.",
+      "titel": "Match abattu"
+    },
+    "text": "Certains jeux se jouent tout seuls. Si le preneur a neuf plis sûrs en main, il abat ses cartes face visible sur la table et dit « hingelegt ! » (abattu). La donne est terminée et le match (siehe Begriff \"expressions_matsch\") est fait.\n\nLes neuf doivent être sûrs. Si un adversaire pouvait faire un pli, même dans le cas le plus improbable, les adversaires marquent un match à rebours (siehe Begriff \"kontermatsch\"). Avant le grand numéro, mieux vaut regarder deux fois."
+  },
   "jassapps_jass_fuer_windows": {
     "faqs": [
       {
@@ -705,6 +925,40 @@
       "titel": "Prendre sa carte en main trop tôt"
     },
     "text": "La prochaine carte reste dans le jeu jusqu'à ce que le nouveau pli ait commencé. La prendre en main avant est interdit. Qui le fait montre à tous qu'il n'a plus besoin de réfléchir.\n\nSi le pli est déjà en cours, on peut tenir sa carte prête, tant que cela ne devient pas un signe. Sinon, c'est du «Spielverrat» (siehe Begriff \"spielverrat\")."
+  },
+  "kartenpunkte_nicht_gezaehlt": {
+    "faqs": [
+      {
+        "answer": "La donne n'est pas rejouée. Les deux équipes estiment leurs points et se mettent d'accord. Ensemble, cela doit faire 157.",
+        "question": "Que vaut-il si personne n'a compté les points ?"
+      }
+    ],
+    "id": "kartenpunkte_nicht_gezaehlt",
+    "metadata": {
+      "seoDescription": "La donne est finie, les cartes sont rassemblées et personne n'a compté. Ce qui vaut alors au jass : estimer et se mettre d'accord.",
+      "seoTitle": "Points pas comptés : que vaut-il au jass ? | Jass-Wiki",
+      "titel": "Points non comptés"
+    },
+    "text": "Si personne n'a compté et que les cartes sont déjà rassemblées, chaque équipe estime ses points. Puis on se met d'accord sur un chiffre. La donne n'est pas rejouée, aussi belle qu'elle ait été.\n\nPour estimer, un calcul aide : les deux chiffres ensemble font 157. Qui revendique 110 pour lui en laisse 47 aux autres."
+  },
+  "kontermatsch": {
+    "faqs": [
+      {
+        "answer": "L'équipe qui n'a pas fixé l'atout fait les neuf plis.",
+        "question": "Qu'est-ce qu'un match à rebours ?"
+      },
+      {
+        "answer": "257 points comme un match, en traits 2 au lieu de 1.",
+        "question": "Combien vaut un match à rebours ?"
+      }
+    ],
+    "id": "kontermatsch",
+    "metadata": {
+      "seoDescription": "Match à rebours : l'équipe qui n'a pas fixé l'atout fait tous les plis. Il vaut 257 points et, au Chibre, 2 traits.",
+      "seoTitle": "Match à rebours au jass : sens et décompte | Jass-Wiki",
+      "titel": "Match à rebours"
+    },
+    "text": "Une équipe choisit l'atout et ne fait pas un seul pli. L'autre fait les neuf. C'est le match à rebours (« Kontermatsch »). Il est rare. Qui le subit en parle encore plus rarement.\n\nEn points, il compte comme tout match (siehe Begriff \"expressions_matsch\") : 157 plus 100 de prime, donc 257. En traits, il compte double : 2 au lieu de 1."
   },
   "liegengelassene_stiche": {
     "faqs": [
@@ -893,6 +1147,48 @@
       "titel": "Faire le reste"
     },
     "text": "Si tous les plis restants sont sûrs, on peut abréger la donne. On dit « le reste » et on abat ses cartes face visible. Cela vaut aussi si on n'y arrive qu'avec le partenaire.\n\nSi ce n'est pas juste, tous les plis restants reviennent aux adversaires. Il suffit pour cela que l'un d'eux puisse en théorie encore faire un pli, par exemple avec une carte «geklemmt» (siehe Begriff \"expressions_klemmen\").\n\nSi le preneur est sûr des neuf plis dès avant le premier pli, c'est un «match abattu» (siehe Begriff \"hingelegter_matsch\"). La sanction y est encore plus lourde."
+  },
+  "schneider": {
+    "faqs": [
+      {
+        "answer": "Une équipe n'a pas même atteint la moitié du but à la fin. À 2500 points, la limite est à 1250.",
+        "question": "Que veut dire rubicon (Schneider) au jass ?"
+      },
+      {
+        "answer": "Le vainqueur marque pour cela 2 traits.",
+        "question": "Combien de traits donne le rubicon ?"
+      },
+      {
+        "answer": "Oui, avec les Stöck ou, au premier pli, avec une annonce. Si cela suffit, la règle de fin de partie le dit.",
+        "question": "Peut-on se sauver du rubicon ?"
+      }
+    ],
+    "id": "schneider",
+    "metadata": {
+      "seoDescription": "Est rubicon qui, à la fin, n'a pas même la moitié du but. Le vainqueur marque deux traits. Comment s'en sortir encore par les annonces.",
+      "seoTitle": "Rubicon au jass : limite, traits, sauvetage | Jass-Wiki",
+      "titel": "Rubicon (Schneider)"
+    },
+    "text": "Est rubicon (en allemand « Schneider ») qui, à la fin, n'a pas même atteint la moitié du but. Perdre est déjà assez dur. Perdre ainsi coûte en plus.\n\nSi l'on joue en 2500 points, la limite est à 1250. Ce qui compte, c'est le moment où l'adversaire déclare avoir atteint le but (siehe Begriff \"bedanken\"). Une table peut convenir d'une autre limite avant la première donne.\n\n## Ce que cela coûte\n\nLe vainqueur marque pour cela 2 traits. Si l'on joue pour de l'argent, l'équipe rubicon paie la mise double. Le rubicon est d'usage au Chibre (siehe Begriff \"general_schieber\"), au Kreuzjass, au Bieter (siehe Begriff \"variants_strategic_bieder\") et au Sidi-Barrani (siehe Begriff \"variants_strategic_sidi_barrani\").\n\n## Sortir du rubicon par les annonces\n\nOn peut encore s'en sortir par les annonces. Une annonce ne compte qu'au premier pli, les Stöck peuvent être signalés à tout moment. Ce qui suffit encore, la règle de fin de partie (siehe Begriff \"ausmachregel\") le dit.\n\n| Ce qui est convenu | Avec quoi l'adversaire gagne | Ce qui aide les perdants |\n|---|---|---|\n| Stöck, Wys, Stich | avec le pli | Stöck et annonce comptent encore |\n| Stöck, Stich, Wys | avec le pli | Seuls les Stöck comptent encore, l'annonce arrive trop tard |\n| l'un ou l'autre | avec les Stöck | Plus rien |\n\nLes Stöck valent 20 points. Le roi et l'Ober peuvent alors être encore en main."
+  },
+  "schreiben": {
+    "faqs": [
+      {
+        "answer": "Jusqu'à ce qu'on doive poser sa première carte dans la donne suivante.",
+        "question": "Jusqu'à quand peut-on marquer au jass ?"
+      },
+      {
+        "answer": "Si un seul marque, pendant toute la donne suivante.",
+        "question": "Combien de temps peut-on exiger une correction ?"
+      }
+    ],
+    "id": "schreiben",
+    "metadata": {
+      "seoDescription": "Après chaque donne, on note les points. Jusqu'à quand on peut marquer, combien de temps on peut réclamer et qui peut voir l'ardoise.",
+      "seoTitle": "Marquer les points au jass : jusqu'à quand ? | Jass-Wiki",
+      "titel": "Marquer"
+    },
+    "text": "Au jass, la craie a plus de pouvoir que le bour. Ce qui est sur l'ardoise vaut, jusqu'à ce que quelqu'un réclame à temps.\n\n## Quand on marque\n\nOn marque juste après la donne. Le marqueur a le temps jusqu'à ce qu'il doive poser sa première carte dans la donne suivante. Ensuite, il est trop tard.\n\n## Quand on réclame\n\nSi un seul marque, par exemple au Coiffeur (siehe Begriff \"variants_family_coiffeur_schieber\"), au Pandur (siehe Begriff \"variants_strategic_pandur\") ou au Handjass (siehe Begriff \"variants_strategic_handjass\"), chacun peut exiger une correction (siehe Begriff \"weis_rules_notation_correction\") pendant toute la donne suivante.\n\n## À quoi ressemble l'ardoise\n\nTous doivent pouvoir la lire. Chacun peut l'exiger. Où vont les traits se trouve sous «Écriture des points» (siehe Begriff \"weis_rules_notation_basics\"). Ce qui va sur le côté droit se trouve sous «Côté droit de l'ardoise» (siehe Begriff \"weis_rules_notation_numbers\").\n\nSur «jassguru.ch» (siehe Begriff \"jassapps_jassguru\"), on marque avec le téléphone au lieu de la craie. Chacun à la table voit le score."
   },
   "spiel_annullieren": {
     "faqs": [
@@ -2190,6 +2486,82 @@
     },
     "text": "Qui pose sa carte avant que ce soit son tour joue avant son tour. La carte reste sur la table, on n'a pas le droit de la reprendre. Ceux qui jouent encore avant lui la connaissent déjà. C'est une sanction suffisante.\n\nEn dialecte, on dit aussi « vorgeben ».\n\n## Si c'était en plus la mauvaise couleur\n\nCe sont alors les règles du «Nichtfarben» (siehe Begriff \"nichtfarben\") qui s'appliquent : le pli revient aux adversaires, la carte est échangée contre la bonne. Les deux cartes perdent leur valeur de prise et gardent leurs points. Le pli suivant est entamé par le joueur assis à droite du joueur fautif.\n\n## Au dernier pli\n\nIci, jouer avant son tour est permis. Chacun n'a plus qu'une carte, l'ordre ne change plus rien."
   },
+  "weis_rules_kreuzweis": {
+    "faqs": [
+      {
+        "answer": "Une carte fait partie à la fois d'une suite et d'un carré, par exemple le roi de Rosen dans une suite de trois et dans quatre rois. Les deux annonces valent, dans l'exemple ensemble 120 points.",
+        "question": "Qu'est-ce qu'un Kreuzweis ?"
+      },
+      {
+        "answer": "Avec la première carte que l'on joue, on nomme la plus précieuse des deux annonces. La deuxième, on l'annonce dès qu'il est établi que sa propre équipe détient la plus haute annonce de la table.",
+        "question": "Comment annonce-t-on un Kreuzweis ?"
+      },
+      {
+        "answer": "Dans chaque sorte de jeu qui admet les annonces. Certaines tables ne l'admettent pas et le conviennent avant la partie.",
+        "question": "Le Kreuzweis vaut-il partout ?"
+      }
+    ],
+    "id": "weis_rules_kreuzweis",
+    "metadata": {
+      "seoDescription": "Une carte fait partie à la fois d'une suite et d'un carré, les deux annonces comptent. Exemple suite de trois et quatre rois, 120 points. Comment annoncer.",
+      "seoTitle": "Kreuzweis au jass : une carte dans deux annonces | Jass-Wiki",
+      "titel": "Kreuzweis"
+    },
+    "text": "On parle de Kreuzweis lorsqu'une carte fait partie à la fois d'une suite et d'un carré. Les deux annonces (siehe Begriff \"expressions_weis\") valent, chacune pour soi. Si l'équipe marque, elle marque les deux.\n\n[[karten: rosen-ober, rosen-koenig!, rosen-ass | La suite de trois en Rosen, 20 points | Kreuzweis, première annonce]]\n\n[[karten: eichel-koenig, rosen-koenig!, schellen-koenig, schilten-koenig | Les quatre rois, 100 points. Le roi de Rosen figure dans les deux annonces | Kreuzweis, deuxième annonce]]\n\nLe roi de Rosen appartient aux deux. Ensemble, le Kreuzweis vaut 120 points.\n\n## Comment on annonce le Kreuzweis\n\nAvec la première carte qu'il joue, le joueur annonce la plus précieuse des deux annonces. La deuxième, il l'annonce dès qu'il est établi que son équipe détient la plus haute annonce de la table et peut marquer. Les deux annonces doivent être valables chacune pour soi : la suite de trois comme suite sans trou d'une couleur, le carré avec les quatre couleurs.\n\nLes Stöck (siehe Begriff \"weis_rules_stock\") restent hors de cette règle : le roi et l'Ober de la couleur d'atout peuvent en même temps faire partie d'une suite, les Stöck comptent toujours pour eux-mêmes.\n\n## Où le Kreuzweis vaut\n\nLe Kreuzweis vaut dans chaque sorte de jeu qui admet les annonces. Certaines tables ne l'admettent pas. Qui joue ainsi le convient avant la partie (siehe Begriff \"regeln_tischregel\")."
+  },
+  "weis_rules_notation_basics": {
+    "faqs": [
+      {
+        "answer": "Avec des traits : en haut 100 points, au milieu 50, en bas 20. Le reste va sous forme de chiffre sur le côté droit.",
+        "question": "Comment marque-t-on les points sur l'ardoise de jass ?"
+      },
+      {
+        "answer": "Un trait au milieu, deux en bas et à droite le chiffre 7.",
+        "question": "Comment marque-t-on 97 points ?"
+      }
+    ],
+    "id": "weis_rules_notation_basics",
+    "metadata": {
+      "seoDescription": "En haut, un trait vaut 100 points, au milieu 50, en bas 20. Voici comment on marque au Chibre sur l'ardoise de jass, avec exemple.",
+      "seoTitle": "Marquer au jass : les traits sur l'ardoise | Jass-Wiki",
+      "titel": "Écriture des points"
+    },
+    "text": "Sur l'ardoise de jass, chaque trait n'a pas la même valeur. Tout dépend de l'endroit où il se trouve.\n\n| Où sur l'ardoise | Un trait vaut |\n|---|---|\n| En haut | 100 points |\n| Au milieu | 50 points |\n| En bas | 20 points |\n\nEn haut et en bas, on écrit de gauche à droite. Ce qui ne peut pas s'écrire en traits va sous forme de chiffre sur le côté droit (siehe Begriff \"weis_rules_notation_numbers\").\n\n## Un exemple\n\nUne équipe a fait 97 points. Cela fait un trait au milieu pour 50, deux traits en bas pour 40 et à droite le chiffre 7.\n\nOn marque (siehe Begriff \"schreiben\") juste après la donne. Tous doivent pouvoir le lire."
+  },
+  "weis_rules_notation_correction": {
+    "faqs": [
+      {
+        "answer": "Si un seul marque, pendant toute la donne suivante.",
+        "question": "Combien de temps peut-on corriger une erreur de marque au jass ?"
+      }
+    ],
+    "id": "weis_rules_notation_correction",
+    "metadata": {
+      "seoDescription": "Si un seul marque au jass, chacun peut exiger une correction pendant toute la donne suivante. Ce qui vaut encore.",
+      "seoTitle": "Erreur de marque : jusqu'à quand corriger ? | Jass-Wiki",
+      "titel": "Règles de correction"
+    },
+    "text": "Si un seul marque au jass, les autres font bien de le surveiller de près. Une erreur, ils peuvent la faire corriger pendant toute la donne suivante.\n\n- **Qui :** chacun qui soupçonne une erreur peut exiger une correction.\n- **Combien de temps :** pendant toute la donne suivante. Ensuite, ce qui est écrit reste.\n- **L'ardoise :** tous les points depuis le début doivent pouvoir s'y lire. Cela aussi, chacun peut l'exiger à tout moment.\n\nSi les deux équipes marquent, c'est la règle du côté droit de l'ardoise (siehe Begriff \"weis_rules_notation_numbers\") qui vaut."
+  },
+  "weis_rules_notation_numbers": {
+    "faqs": [
+      {
+        "answer": "Un seul chiffre : le reste qui ne peut pas s'écrire en traits. Il peut aussi être négatif.",
+        "question": "Qu'y a-t-il à droite sur l'ardoise de jass ?"
+      },
+      {
+        "answer": "Si les deux marqueurs l'ont inscrit, seulement avec une preuve claire.",
+        "question": "Peut-on changer le chiffre après coup ?"
+      }
+    ],
+    "id": "weis_rules_notation_numbers",
+    "metadata": {
+      "seoDescription": "Sur le côté droit de l'ardoise de jass, il n'y a toujours qu'un chiffre. Il peut aussi être négatif. Quand on peut encore le changer.",
+      "seoTitle": "Côté droit de l'ardoise : un seul chiffre | Jass-Wiki",
+      "titel": "Côté droit de l'ardoise"
+    },
+    "text": "À droite sur l'ardoise de jass, il y a place pour un seul chiffre. S'il change, on efface l'ancien. S'il y en avait deux, il y aurait aussi deux avis.\n\nLe chiffre est le reste qui ne peut pas s'écrire en traits (siehe Begriff \"weis_rules_notation_basics\"). Il peut être positif ou négatif, par exemple 8 ou -12.\n\nSi les deux marqueurs ont inscrit le chiffre, il vaut. On ne peut ensuite le changer que si l'erreur est clairement prouvée."
+  },
   "weis_rules_stock": {
     "faqs": [
       {
@@ -2256,6 +2628,25 @@
       "titel": "Stöck"
     },
     "text": "Les Stöck sont le roi et l'Ober de la couleur d'atout réunis dans le même jeu. Ils valent 20 points et forment l'annonce aux règles propres : on les signale avec la deuxième des deux cartes, et ils comptent pour leur équipe même quand les adversaires détiennent l'annonce la plus haute ou ne lui laissent aucun pli. Cet article décrit les règles de la [Fédération Suisse de Jass](https://jassverband.ch). Si une table convient d'autre chose avant le début du jeu, cela vaut pour elle comme règle de table (siehe Begriff \"regeln_tischregel\").\n\n## Ce que sont les Stöck\n\n[[karten: rosen-ober, rosen-koenig | Les Stöck à l'atout Rosen : roi et Ober de la couleur d'atout, 20 points | Stöck]]\n\nLe roi et l'Ober ne deviennent les Stöck que parce que leur couleur est l'atout (siehe Begriff \"expressions_trumpffarbe\"). Si l'atout change à la donne suivante, ce sont de nouveau deux cartes ordinaires. En obenabe (siehe Begriff \"expressions_obenabe\") et en undenufe (siehe Begriff \"expressions_undenufe\"), il n'y a donc pas de Stöck.\n\nEn allemand, à la table, on dit **die Stöck**, au singulier comme au pluriel.\n\n## Quand et comment signaler les Stöck\n\nPour ses autres annonces, le joueur choisit lui-même lesquelles il déclare. Les Stöck, il les signale toujours.\n\nUne annonce ordinaire se fait lorsque le joueur joue sa première carte de la donne, quelle qu'elle soit. Les Stöck ne se signalent qu'avec la deuxième de leurs deux cartes. Qui joue le roi et détient encore l'Ober ne dit encore rien. Ce n'est qu'avec la deuxième carte qu'il dit « Stöck », quel que soit le pli où cela se produit.\n\n| Quand | Ce qui vaut |\n|---|---|\n| La première des deux cartes est jouée | Ne rien dire encore. On les signale avec la deuxième |\n| La deuxième des deux cartes est jouée | « Stöck », et les 20 vont aussitôt sur l'ardoise |\n| Le joueur suivant a couvert la deuxième carte | Trop tard, les Stöck sont perdus |\n| Le partenaire remarque que les Stöck n'ont pas été signalés | Il se tait. Seul celui qui détient les Stöck peut les signaler. Si le partenaire le dit à sa place, les Stöck sont perdus |\n| La deuxième carte est la dernière du pli | On peut les signaler jusqu'à ce que le pli soit retourné. C'est ainsi que la Fédération le lit, parce que la même chose vaut pour l'annonce ordinaire |\n\nSi la deuxième carte est couverte ou la donne terminée, les Stöck sont perdus, pendant la donne comme après. C'est ce que prévoit le règlement officiel suisse du jass (*Offizielles Schweizer Jassreglement*).\n\nDeux exceptions permettent de les signaler plus tôt :\n\n• **Les Stöck sont contenus dans une autre annonce.** Qui détient une suite à l'atout qui contient le roi et l'Ober, par exemple une suite de trois à l'as d'atout, peut, avec sa première carte, annoncer la suite et signaler les Stöck. Les Stöck, il les marque dans tous les cas, la suite si son équipe détient la plus haute annonce de la table\n• **Les Stöck suffisent pour terminer.** S'il manque à une équipe 20 points ou moins pour atteindre le but, elle peut montrer les Stöck d'avance à tout moment, même avant qu'une des deux cartes soit jouée, mais au plus tard avec la deuxième. Pour le Bergpreis (siehe Begriff \"bergpreis\") vaut également Stöck avant annonce avant pli (voir plus bas), c'est pourquoi les Stöck peuvent aussi y être montrés d'avance\n\n[[karten: rosen-ober, rosen-koenig, rosen-ass | Suite de trois à l'as d'atout, 20 points, avec les Stöck dedans, encore 20. La suite s'annonce et les Stöck se signalent avec la première carte que le joueur pose dans la donne. Ensemble 40, si son équipe détient la plus haute annonce de la table | Suite de trois avec Stöck]]\n\nLes Stöck comptent en plus de toute autre annonce, le roi et l'Ober peuvent donc figurer dans les deux. Pour la suite et le carré, c'est le Kreuzweis (siehe Begriff \"weis_rules_kreuzweis\") qui le règle.\n\n## Les Stöck restent hors de la comparaison des annonces\n\nPour toutes les autres annonces, seule l'équipe qui détient la plus haute annonce individuelle marque (siehe Begriff \"expressions_weis\"). Les Stöck restent hors de cette comparaison :\n\n| Situation | Annonce ordinaire | Stöck |\n|---|---|---|\n| Les adversaires détiennent l'annonce plus haute | perdue | comptent |\n| La propre équipe ne fait aucun pli, les adversaires font le match (siehe Begriff \"expressions_matsch\") | compte aujourd'hui, était perdue selon les anciennes règles | comptent, autrefois comme aujourd'hui |\n| L'atout compte double | avec le multiplicateur | avec le multiplicateur, donc 40 |\n\nSelon les anciennes règles du jass, en vigueur jusqu'à la fin du XXe siècle, une équipe ne pouvait marquer son annonce que si elle faisait au moins un pli. Les Stöck pouvaient toujours être marqués, l'annonce seulement une fois le pli acquis. C'est pourquoi certaines tables connaissent encore aujourd'hui l'ordre « Stöck, Stich, Wys » (Stöck, pli, annonce) : le pli était acquis, l'annonce pas encore.\n\nAu chibre (siehe Begriff \"general_schieber\") avec multiplicateurs, le multiplicateur de la couleur d'atout vaut de la même manière pour les points des cartes, l'annonce et les Stöck : avec une couleur d'atout qui compte double, les Stöck marquent 40.\n\n## Stöck, Wys, Stich\n\nLa formule nomme la règle de fin de partie (siehe Begriff \"ausmachregel\") : si les deux équipes atteignent le but au premier pli de la dernière donne, c'est l'ordre Stöck avant annonce avant pli qui tranche, peu importe qui s'est le premier déclaré arrivé au but, «sich bedanken» (siehe Begriff \"bedanken\").\n\n| Situation avant la dernière donne, but 1000 | Équipe A | Équipe B |\n|---|---|---|\n| Avant la donne | 981 | 971 |\n| Le premier pli, 30 points, va à B | 981 | 1001 |\n| A montre les Stöck | 1001 | 1001 |\n| Qui gagne | **A, car les Stöck passent avant le pli** | |\n\nSi les Stöck seuls suffisent pour atteindre le but, leur équipe gagne. S'ils ne suffisent qu'avec une annonce, la comparaison ordinaire vaut pour cette annonce : une suite de quatre des adversaires bat Stöck et suite de trois ensemble.\n\nCet ordre ne vaut qu'au premier pli. Dès qu'on a joué au deuxième pli, gagne qui déclare le premier avoir atteint le but avec assez de points, et qui signale ses Stöck seulement après la déclaration des adversaires arrive trop tard. C'est pourquoi il vaut la peine de montrer les Stöck d'avance dès qu'ils suffisent pour atteindre le but. D'autres ordres, par exemple Stöck, Stich, Wys, une table les convient avant la partie.\n\n## Les Stöck dans certaines sortes de jass\n\n• **Chibre :** comme ci-dessus, avec le multiplicateur de la couleur d'atout\n• **Bieter** (siehe Begriff \"variants_strategic_bieder\") : si le « König », le joueur seul, renonce à une donne, les deux adversaires, la « Bauernpartei », ajoutent leurs Stöck aux 257 points. Le « König » ne marque ses Stöck que s'il joue\n• **Hindersi** (siehe Begriff \"variants_specialty_hindersi_vier\") : seuls les points des cartes y comptent. Annonces et Stöck restent hors jeu"
+  },
+  "zaehlweise_striche": {
+    "faqs": [
+      {
+        "answer": "La victoire 2, le « Berg » 1, un match 1, le rubicon et le match à rebours 2 chacun.",
+        "question": "Qu'est-ce qui donne des traits au Chibre ?"
+      },
+      {
+        "answer": "Parce que les deux réussissent rarement. Les règles plus anciennes ne donnent qu'1 trait pour cela.",
+        "question": "Pourquoi le rubicon et le match à rebours donnent-ils 2 traits ?"
+      }
+    ],
+    "id": "zaehlweise_striche",
+    "metadata": {
+      "seoDescription": "Ce qui donne des traits au Chibre : victoire 2, Berg 1, match 1, rubicon 2, match à rebours 2. Avec un exemple de calcul.",
+      "seoTitle": "Traits au Chibre : victoire 2, Berg 1 | Jass-Wiki",
+      "titel": "Décompte des traits"
+    },
+    "text": "Au Chibre (siehe Begriff \"general_schieber\"), on peut perdre une partie et rentrer quand même chez soi avec des traits. Il y en a aussi en cours de route.\n\n| Pour quoi | Traits |\n|---|---|\n| Victoire | 2 |\n| «Berg» (siehe Begriff \"bergpreis\") | 1 |\n| Match (siehe Begriff \"expressions_matsch\") | 1 |\n| Rubicon (siehe Begriff \"schneider\") | 2 |\n| Match à rebours (siehe Begriff \"kontermatsch\") | 2 |\n\nÀ la fin, on additionne tous les traits. Un exemple : l'équipe A obtient le « Berg » et gagne la partie, cela fait 3 traits. L'équipe B a fait deux matchs en cours de route, cela fait 2. L'équipe A a un trait d'avance.\n\n## Pourquoi le rubicon et le match à rebours donnent 2\n\nLes règles plus anciennes ne donnent qu'1 trait pour chacun. La Fédération Suisse de Jass en donne 2, parce que les deux réussissent rarement. Qui veut faire autrement le convient avant la première donne."
   },
   "zusammenwerfen": {
     "faqs": [

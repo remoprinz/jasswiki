@@ -179,6 +179,20 @@
     },
     "text": "«Fort» si dice nelle offerte (siehe Begriff \"bietrunde\") quando diventa troppo caro. «Passo» vuol dire lo stesso.\n\nQuanto sia definitivo dipende dal tipo di jass.\n\n| Tipo di jass | Che effetto ha «fort» |\n|---|---|\n| Pandur (siehe Begriff \"variants_strategic_pandur\") | Chi è fuori resta fuori |\n| Sidi-Barrani (siehe Begriff \"variants_strategic_sidi_barrani\") | Lo stesso. È diffuso anche, come regola del tavolo, il rientro nelle offerte |\n| Bieter (siehe Begriff \"variants_strategic_bieder\") | Prima della prima offerta non vincola. Si può ancora entrare nelle offerte appena qualcuno offre. Nella Svizzera centrale ogni «fort» è definitivo |"
   },
+  "expressions_haerdoepfel": {
+    "faqs": [
+      {
+        "answer": "Zeri sulla lavagna. Nell'Aucho ne riceve uno chi perde la sua mano. Chi perde la mano con il «Lukas» ne riceve due.",
+        "question": "Che cosa sono gli «Härdöpfel» nel jass?"
+      }
+    ],
+    "id": "expressions_haerdoepfel",
+    "metadata": {
+      "seoDescription": "«Härdöpfel» si chiamano nel jass gli zeri sulla lavagna, soprattutto nell'Aucho. Chi li riceve e quanti possono diventare.",
+      "titel": "Härdöpfel"
+    },
+    "text": "Un «Härdöpfel» (patata) è uno zero (siehe Begriff \"expressions_nuller\"), cioè un segno che deve sparire. Il nome appartiene soprattutto all'Aucho (siehe Begriff \"variants_strategic_aucho_vier\"). Lì segna un «Härdöpfel» chi perde la sua mano. Chi perde perfino la mano con il «Lukas» (siehe Begriff \"expressions_lukas\") ne riceve due. Nessuno se ne sazia."
+  },
   "expressions_leih_halten": {
     "faqs": [
       {
@@ -198,6 +212,137 @@
     },
     "text": "«Leih halten» è un altro modo di dire «farben»: chi ha il seme giocato risponde al seme.\n\nNello Schieber (siehe Begriff \"general_schieber\") e nella maggior parte dei tipi di jass si aggiungono due libertà. Si può tagliare anche se si ha il seme. E se si esce di briscola, il Puur (siehe Begriff \"expressions_trumpf_bauer\") può restare in mano. È l'unico che non si piega a questa regola.\n\nPiù severo è il Ramset (siehe Begriff \"variants_multi_player_ramset\"): lì si può tagliare solo quando non si ha più il seme.\n\nChi dovrebbe «leih halten» e non lo fa commette un «Nichtfarben» (siehe Begriff \"nichtfarben\")."
   },
+  "expressions_matsch": {
+    "faqs": [
+      {
+        "answer": "Una squadra fa tutte e nove le prese di una mano.",
+        "question": "Che cos'è un match nel jass?"
+      },
+      {
+        "answer": "257 punti. Sono 157 dalle carte e dall'ultima presa, più 100 di premio del match.",
+        "question": "Quanti punti dà un match?"
+      },
+      {
+        "answer": "Un match dà 1 segno, un «Kontermatsch» 2.",
+        "question": "Quanti segni dà un match?"
+      },
+      {
+        "answer": "Nel «Kontermatsch» fa tutte le prese la squadra che non ha scelto la briscola.",
+        "question": "Qual è la differenza tra match e «Kontermatsch»?"
+      },
+      {
+        "answer": "Quattro volte 257 punti, cioè 1028. Il moltiplicatore vale anche per il premio.",
+        "question": "Quanti punti dà un match quadruplo?"
+      }
+    ],
+    "id": "expressions_matsch",
+    "metadata": {
+      "seoDescription": "Un match sono tutte le nove prese. Vale 157 punti più 100 di premio, quindi 257. Che cosa porta il Kontermatsch e come si conta in segni.",
+      "seoTitle": "Match nel jass: tutte le nove prese, 257 punti | Jass-Wiki",
+      "titel": "Match"
+    },
+    "text": "Match significa: una squadra (siehe Begriff \"expressions_team\") fa tutte e nove le prese. Agli avversari non resta niente, nemmeno una scusa.\n\n## Quanto vale\n\n| | Punti |\n|---|---|\n| Carte e ultima presa | 157 |\n| Premio del match | 100 |\n| Insieme | 257 |\n\nAl tavolo il premio si chiama anche «Matchbonus». Un tavolo può stabilire un altro importo prima della partita. Altri tipi di jass hanno premi propri.\n\nSe si gioca con un moltiplicatore, vale anche per il premio. Un match quadruplo porta quindi quattro volte 257 punti, cioè 1028.\n\n## In segni\n\nUn match dà 1 segno. Se lo fa la squadra che non ha scelto affatto la briscola, si chiama «Kontermatsch» (siehe Begriff \"kontermatsch\") e dà 2 segni."
+  },
+  "expressions_minuspunkte": {
+    "faqs": [
+      {
+        "answer": "Punti che si tolgono dal proprio punteggio, per esempio nello Zuger o per la donna di picche.",
+        "question": "Che cosa sono i punti negativi nel jass?"
+      },
+      {
+        "answer": "Lo zero è il loro equivalente quando si conta in segni. Chi ne riceve uno perde un segno.",
+        "question": "Qual è la differenza tra punti negativi e uno zero?"
+      }
+    ],
+    "id": "expressions_minuspunkte",
+    "metadata": {
+      "seoDescription": "I punti negativi si tolgono dal proprio punteggio. Ci sono nello Zuger, nel jass della donna di picche e nello Schellenjass. Che cos'è uno zero.",
+      "seoTitle": "Punti negativi nel jass: dove ci sono | Jass-Wiki",
+      "titel": "Punti negativi"
+    },
+    "text": "La maggior parte dei tipi di jass conosce punti che si vogliono. Alcuni conoscono anche gli altri.\n\n| Tipo di jass | Per che cosa ci sono punti negativi |\n|---|---|\n| Zuger (siehe Begriff \"variants_specialty_zuger_drei\") | Chi resta sotto i 21 punti ne riceve 10 |\n| Schaufel-Dame (siehe Begriff \"variants_specialty_schaufel_dame\") | Chi ha la donna di picche nelle sue prese ne riceve 100 |\n| Schellenjass (siehe Begriff \"variants_strategic_schellenjass\") | Qui fanno piacere: chi fa tutti e nove gli Schellen può togliersene 9 |\n\nNel Differenzler (siehe Begriff \"variants_strategic_differenzler\") si annota invece quanto si è rimasti lontani dal proprio pronostico. Troppo è lì sbagliato quanto troppo poco.\n\nChi conta in segni conosce, al posto dei punti negativi, lo zero (siehe Begriff \"expressions_nuller\")."
+  },
+  "expressions_nuller": {
+    "faqs": [
+      {
+        "answer": "Annulla un segno sulla lavagna. Lo si riceve quando si manca l'obiettivo che ci si era dati. Altri nomi sono «Sack» e «Härdöpfel».",
+        "question": "Che cos'è uno zero (Nuller) nel jass?"
+      }
+    ],
+    "id": "expressions_nuller",
+    "metadata": {
+      "seoDescription": "Uno zero («Nuller») annulla un segno sulla lavagna. Si chiama anche «Sack» o «Härdöpfel». Quando lo si riceve.",
+      "titel": "Zero (Nuller)"
+    },
+    "text": "Uno zero (in tedesco «Nuller») è un segno che si deve restituire. Chi ne riceve uno cancella un segno che aveva già. Lo si riceve quando si prende un gioco e si manca l'obiettivo, per esempio nell'Aucho (siehe Begriff \"variants_strategic_aucho_vier\").\n\nAl tavolo lo zero si chiama anche «Sack» (siehe Begriff \"expressions_sack\") o «Härdöpfel» (siehe Begriff \"expressions_haerdoepfel\")."
+  },
+  "expressions_offene_ansage": {
+    "faqs": [
+      {
+        "answer": "Nel Differenzler ognuno dice ad alta voce quanti punti vuole fare. Tutti conoscono i numeri degli altri.",
+        "question": "Che cos'è il pronostico aperto nel jass?"
+      },
+      {
+        "answer": "Chi è di mano. Il mazziere dà il suo per ultimo.",
+        "question": "Chi dà per primo il pronostico nel Differenzler aperto?"
+      }
+    ],
+    "id": "expressions_offene_ansage",
+    "metadata": {
+      "seoDescription": "Nel Differenzler con pronostico aperto ognuno dice ad alta voce quanti punti vuole fare. Comincia chi è di mano, il mazziere parla per ultimo.",
+      "seoTitle": "Pronostico aperto nel Differenzler | Jass-Wiki",
+      "titel": "Pronostico aperto"
+    },
+    "text": "Nel Differenzler con pronostico aperto (siehe Begriff \"variants_strategic_differenzler_offen\") ognuno dice ad alta voce quanti punti farà. Dopo, tutti e tre gli avversari sanno esattamente come rovinargli il conto.\n\nChi è di mano (siehe Begriff \"expressions_vorhand\") comincia, il mazziere dà il suo pronostico per ultimo. È lui ad avere il compito più comodo: conosce gli altri tre numeri e sa che in ogni mano ci sono 157 punti da prendere."
+  },
+  "expressions_rampo": {
+    "faqs": [
+      {
+        "answer": "Un segno di traverso sulla lavagna nello Schellenjass. Indica una parità tra i giocatori con più Schellen.",
+        "question": "Che cos'è un «Rampo» nel jass?"
+      }
+    ],
+    "id": "expressions_rampo",
+    "metadata": {
+      "seoDescription": "Nello Schellenjass il «Rampo» è il segno di traverso per una parità: due o più giocatori sono in testa con gli stessi Schellen.",
+      "seoTitle": "Rampo nello Schellenjass: il segno di traverso | Jass-Wiki",
+      "titel": "Rampo"
+    },
+    "text": "Nello Schellenjass (siehe Begriff \"variants_strategic_schellenjass\") perde chi ha più Schellen. Se due o più giocatori ne hanno tanti quanti e nello stesso tempo il maggior numero, il segnapunti traccia un segno di traverso sulla lavagna. È il «Rampo».\n\nCon questo non è ancora deciso niente. Il «Rampo» resta finché uno dei giocatori coinvolti lo scioglie nella mano successiva."
+  },
+  "expressions_sack": {
+    "faqs": [
+      {
+        "answer": "Un'altra parola per uno zero. Lo si riceve quando si manca l'obiettivo che ci si era dati.",
+        "question": "Che cos'è un «Sack» nel jass?"
+      }
+    ],
+    "id": "expressions_sack",
+    "metadata": {
+      "seoDescription": "Riceve un «Sack» nel jass chi manca il suo obiettivo. È la stessa cosa di uno zero o di un «Härdöpfel».",
+      "titel": "Sack"
+    },
+    "text": "«Sack» (sacco) è un'altra parola per lo zero (siehe Begriff \"expressions_nuller\"). Lo si riceve quando si manca l'obiettivo che ci si era dati. Lo si porta finché lo si recupera in una delle mani successive. Chi ne ha due sa da dove viene la parola."
+  },
+  "expressions_striche": {
+    "faqs": [
+      {
+        "answer": "Per la vittoria 2, per il «Berg» 1, per un match 1, per «Schneider» e «Kontermatsch» 2 ciascuno.",
+        "question": "Quanti segni ci sono nello Schieber?"
+      },
+      {
+        "answer": "Dipende dal posto: in alto 100 punti, al centro 50, in basso 20.",
+        "question": "Che cosa significa un segno sulla lavagna del jass?"
+      }
+    ],
+    "id": "expressions_striche",
+    "metadata": {
+      "seoDescription": "Vittoria 2, Berg 1, match 1, Schneider 2, Kontermatsch 2: così conta lo Schieber in segni. E che cos'altro vuol dire un segno sulla lavagna.",
+      "seoTitle": "I segni nel jass: per che cosa e quanti | Jass-Wiki",
+      "titel": "Segno"
+    },
+    "text": "Nel jass un segno è due cose: un premio e un tratto sulla lavagna.\n\n## Il segno come premio\n\nNello Schieber (siehe Begriff \"general_schieber\") si gioca a punti e si fanno i conti in segni.\n\n| Per che cosa | Segni |\n|---|---|\n| Vittoria | 2 |\n| «Berg» (siehe Begriff \"bergpreis\") | 1 |\n| Match (siehe Begriff \"expressions_matsch\") | 1 |\n| «Schneider» (siehe Begriff \"schneider\") | 2 |\n| «Kontermatsch» (siehe Begriff \"kontermatsch\") | 2 |\n\nLe regole più vecchie danno per «Schneider» e «Kontermatsch» solo 1 segno. Di più sotto «Conteggio dei segni» (siehe Begriff \"zaehlweise_striche\").\n\n## Il segno sulla lavagna\n\nAnche i punti si segnano (siehe Begriff \"weis_rules_notation_basics\") con i segni. Lì conta il posto: in alto un segno vale 100 punti, al centro 50 e in basso 20."
+  },
   "expressions_trio": {
     "faqs": [
       {
@@ -216,6 +361,40 @@
       "titel": "Trio/3×3"
     },
     "text": "Il Trio è un menù in tre portate: tre prese con briscola (siehe Begriff \"expressions_trumpffarbe\"), tre in Obenabe (siehe Begriff \"expressions_obenabe\"), tre in Undenufe (siehe Begriff \"expressions_undenufe\"). L'ordine lo decide chi sceglie. Si chiama anche 3×3.\n\n## Che cosa conta\n\nSi conta per tutta la mano come con la briscola: il Puur (siehe Begriff \"expressions_trumpf_bauer\") vale 20 punti, il Nell (siehe Begriff \"expressions_nell\") 14. Gli assi valgono 11 punti, qualunque sia l'inizio. È diffuso anche che i sei valgano 11 punti al posto degli assi. Il tavolo lo stabilisce come regola del tavolo.\n\n## Il Puur va giocato\n\nFinché vale la briscola, il Puur si può tenere in mano. Nelle altre sei prese è un Under qualunque. Se si esce nel suo seme e si ha ormai solo lui, va giocato.\n\n## La forma più rigorosa\n\nCon un ordine libero il Trio va bene con molte carte in mano. Alcuni tavoli fissano perciò la briscola nel mezzo, alle prese da 4 a 6. Chi sceglie decide allora solo se si comincia dall'alto o dal basso.\n\n## Fonte\n\nDani Müller presenta il Trio in [«Stöck Wys Stich»](/referenzen/) come opzione dello Schieber esteso."
+  },
+  "expressions_verdeckte_ansage": {
+    "faqs": [
+      {
+        "answer": "Nel Differenzler ognuno scrive il suo punteggio su un biglietto. Lo si scopre solo dopo la mano.",
+        "question": "Che cos'è il pronostico coperto nel jass?"
+      },
+      {
+        "answer": "Con il pronostico aperto ognuno sente i numeri degli altri. Con quello coperto li si scopre solo alla fine.",
+        "question": "Qual è la differenza con il pronostico aperto?"
+      }
+    ],
+    "id": "expressions_verdeckte_ansage",
+    "metadata": {
+      "seoDescription": "Nel Differenzler con pronostico coperto ognuno scrive il suo punteggio su un biglietto. Resta fino alla fine sotto il tappeto da jass.",
+      "seoTitle": "Pronostico coperto nel Differenzler | Jass-Wiki",
+      "titel": "Pronostico coperto"
+    },
+    "text": "Nel Differenzler con pronostico coperto (siehe Begriff \"variants_strategic_differenzler_verdeckt\") ognuno scrive su un biglietto quanti punti vuole fare. Il biglietto va sotto il tappeto da jass e resta lì finché la mano è finita.\n\nChe cosa hanno in mente gli altri bisogna leggerlo nelle loro carte. Chi regala un asso probabilmente ne ha già abbastanza. Oppure vuole che lo si creda."
+  },
+  "expressions_vogel": {
+    "faqs": [
+      {
+        "answer": "Una «V» sulla lavagna. Nello Schieber vale 500 punti, nello Zwick-Jass cinque zeri.",
+        "question": "Che cos'è un «Vogel» nel jass?"
+      }
+    ],
+    "id": "expressions_vogel",
+    "metadata": {
+      "seoDescription": "Un «Vogel» è una V sulla lavagna del jass. Nello Schieber vale 500 punti, nello Zwick-Jass cinque zeri.",
+      "seoTitle": "«Vogel» nel jass: la V sulla lavagna | Jass-Wiki",
+      "titel": "Vogel"
+    },
+    "text": "Un «Vogel» (uccello) è una «V» sulla lavagna del jass. Sembra un uccello disegnato da un bambino. Se fa piacere dipende dal tipo di jass.\n\n- **Nello Schieber** (siehe Begriff \"general_schieber\") vale 500 punti.\n- **Nello Zwick-Jass** (siehe Begriff \"variants_multi_player_zwick_jass\") vale cinque zeri (siehe Begriff \"expressions_nuller\"). Lo si riceve quando si gioca e non si fa nemmeno una presa. Allora lo si deve cancellare."
   },
   "expressions_weis": {
     "faqs": [
@@ -553,6 +732,47 @@
     },
     "text": "Nello Schieber chi è di mano può lasciare al partner la decisione più importante della mano: con carte deboli gli passa la scelta della briscola. Da qui prende il nome il jass più amato della Svizzera. La prima carta però la gioca comunque lui.\n\nIn breve:\n• Giocatori: 4, in 2 squadre da 2. I partner siedono uno di fronte all'altro\n• Carte: 36 carte da jass, 9 per giocatore\n• Obiettivo: essere la prima squadra a raggiungere il punteggio concordato e dichiararlo («sich bedanken»)\n• Punti: 157 in ogni mano, più saggi, mazza e match\n• Particolarità: la scelta della briscola si può passare al partner\n\n## Prima della prima mano\n\nI giocatori formano squadre da 2 (siehe Begriff \"expressions_team\") e i partner siedono uno di fronte all'altro. Si gioca in senso antiorario, cioè verso destra. Prima di giocare la prima carta il tavolo fissa l'obiettivo. Spesso sono 1000 o 2500 punti. Decide anche quali scelte sono ammesse e se contano con fattori. Ciò che si stabilisce così è regola del tavolo (siehe Begriff \"regeln_tischregel\").\n\n## Come si gioca una mano\n\n• **Dare le carte:** il mazziere mescola (siehe Begriff \"mischen\"). Il giocatore alla sua sinistra «alza» (siehe Begriff \"abheben\"). Poi ognuno riceve 9 carte, «tre alla volta» (siehe Begriff \"spiel_geben\"), a partire dal giocatore a destra del mazziere. Dopo ogni mano le carte le dà il giocatore successivo a destra\n• **Scegliere:** chi è di mano (siehe Begriff \"expressions_vorhand\") siede a destra del mazziere. Sceglie come briscola uno dei quattro semi (siehe Begriff \"expressions_trumpffarbe\"), oppure Obenabe (siehe Begriff \"expressions_obenabe\") o Undenufe (siehe Begriff \"expressions_undenufe\"). Vale la prima parola (siehe Begriff \"trumpfansage\")\n• **Passare:** con carte deboli chi è di mano dice «passo» (siehe Begriff \"expressions_schieben\"). Allora deve scegliere il partner. Ogni parola in più sulle proprie carte è «Spielverrat» (siehe Begriff \"spielverrat\")\n• **Uscire:** chi è di mano gioca la prima carta, anche se a scegliere è stato il partner. Se la gioca senza dire nulla, il seme di quella carta è briscola. Chi fa una presa esce alla successiva\n• **Rispondere al seme:** chi ha il seme giocato risponde al seme o taglia. Se non ce l'ha, posa una carta qualsiasi (siehe Begriff \"nichtfarben\"). Se si esce di briscola, chi ne ha una risponde con una briscola. Si può tenere solo il Puur (siehe Begriff \"expressions_trumpf_bauer\")\n• **«Untertrumpfen»:** se si è usciti con un altro seme e nella presa c'è già una briscola, un'altra briscola dev'essere più alta. Tagliare è facoltativo. Chi ha ormai solo briscole può «giocare una briscola più bassa» (siehe Begriff \"untertrumpfen\")\n• **Fare la presa:** la presa (siehe Begriff \"expressions_stich\") va alla briscola più alta. Senza briscola nella presa, va alla carta più alta del seme giocato, nell'Undenufe alla più bassa\n• **Contare:** dopo 9 prese ogni squadra conta i suoi punti e li segna\n\n[[karten: schellen-9!, schellen-under!, schellen-ass | Le tre carte più alte con briscola Schellen. La briscola ha un ordine proprio: in cima l'Under come Puur, poi il nove come Nell, poi l'asso | Briscola Schellen]]\n\nMolti tavoli aggiungono altre scelte: Slalom (siehe Begriff \"expressions_slalom\"), Quer (siehe Begriff \"expressions_guschti\") o Trio (siehe Begriff \"expressions_trio\"). Anche questo è regola del tavolo.\n\n## Contare i punti\n\nOgni mano vale 157 punti: 152 delle carte (siehe Begriff \"general_card_values\") e 5 per l'«ultima presa» (siehe Begriff \"general_scoring_rules\"). Chi ha contato i propri punti conosce anche quelli degli avversari: hanno il resto fino a 157.\n\n| Carta | Seme di briscola | Altri semi | Obenabe | Undenufe |\n|---|---|---|---|---|\n| Asso | 11 | 11 | 11 | 0 |\n| Re | 4 | 4 | 4 | 4 |\n| Ober | 3 | 3 | 3 | 3 |\n| Under | 20 (Puur) | 2 | 2 | 2 |\n| Banner | 10 | 10 | 10 | 10 |\n| Nove | 14 (Nell) | 0 | 0 | 0 |\n| Otto | 0 | 0 | 8 | 8 |\n| Sette | 0 | 0 | 0 | 0 |\n| Sei | 0 | 0 | 0 | 11 |\n\nIl Nell (siehe Begriff \"expressions_nell\") è il nove del seme di briscola. In Obenabe e in Undenufe al posto di Puur e Nell contano gli otto, 8 punti ciascuno. Come contano le carte nello Slalom, nel Quer e nel Trio lo spiega la voce «Contare i punti nello Schieber» (siehe Begriff \"matsch\").\n\nSe una squadra fa tutte le 9 prese, è un match (siehe Begriff \"expressions_matsch\"). Porta 100 punti di premio, quindi 257 in tutto. Se lo fa la squadra che non ha scelto la briscola, si chiama «Kontermatsch» (siehe Begriff \"kontermatsch\").\n\nCon i fattori una scelta conta più volte. Il più diffuso è il classico: Eichel e Rosen contano una volta, Schellen e Schilten il doppio, Obenabe e Undenufe il triplo. Il fattore vale per i punti delle carte, i saggi, la mazza e il match. In un seme che conta doppio la mazza vale quindi 40.\n\n## Saggi e mazza\n\nUn saggio (siehe Begriff \"expressions_weis\") è una sequenza di almeno 3 carte dello stesso seme o quattro carte uguali. Si dichiara con la prima carta che il giocatore gioca. Segna solo la squadra con il saggio singolo più alto al tavolo, e in quel caso segna tutti i suoi saggi. Un saggio conta anche per una squadra che poi perde tutte le prese.\n\nUna sequenza di tre vale 20 punti, una di quattro 50. Ogni carta in più nella sequenza aggiunge 50, fino alla sequenza di nove da 300. Quattro carte uguali valgono 100, quattro Nell 150 e quattro Puur 200.\n\nLa mazza (siehe Begriff \"weis_rules_stock\") è formata dal re e dall'Ober del seme di briscola nella stessa mano. Si annuncia con la seconda delle due carte. Vale 20 punti e conta in ogni caso, anche se gli avversari hanno il saggio più alto.\n\n[[karten: rosen-ober, rosen-koenig | La mazza con briscola Rosen: Ober e re del seme di briscola, 20 punti | Mazza]]\n\n## Segnare e obiettivo della partita\n\nSi segna (siehe Begriff \"schreiben\") subito dopo ogni mano. Sulla lavagna (siehe Begriff \"weis_rules_notation_basics\") un segno in alto vale 100 punti, in mezzo 50 e in basso 20. Il resto si scrive in cifre sul «lato destro della lavagna» (siehe Begriff \"weis_rules_notation_numbers\"). 157 punti sono quindi un segno in alto, uno in mezzo e un 7 a destra.\n\nUna partita (siehe Begriff \"expressions_partie\") dura finché una squadra ha raggiunto l'obiettivo e lo dichiara, «sich bedanken» (siehe Begriff \"bedanken\"). Può farlo in ogni momento, anche a metà di una presa. Se in quel momento manca anche un solo punto, la partita è persa. Se entrambe le squadre arrivano all'obiettivo nella stessa presa, decide la regola di chiusura (siehe Begriff \"ausmachregel\"): mazza prima del saggio, saggio prima della presa. Chi ha già abbastanza punti può anche tacere e giocare per il match. Se gli avversari dichiarano per primi, la partita è persa.\n\nI conti si fanno in segni (siehe Begriff \"zaehlweise_striche\"). Il «Berg» (siehe Begriff \"bergpreis\") va alla squadra che arriva per prima alla metà dell'obiettivo. È «Schneider» (siehe Begriff \"schneider\") la squadra che sta sotto la metà quando gli avversari dichiarano.\n\n| Per che cosa | Segni |\n|---|---|\n| Vittoria | 2 |\n| Berg | 1 |\n| Match | 1 |\n| Schneider | 2 |\n| Kontermatsch | 2 |\n\nI segni si sommano: una vittoria con «Schneider» vale 4.\n\n## Pensare in due\n\nChi gioca bene a jass tiene conto di 18 carte: le sue 9 e le 9 del partner. Pensa a quali carte ha il partner, gioca per lui e carica, lo «schmieren» (siehe Begriff \"expressions_schmieren\"), punti nelle prese che il partner farà di sicuro. I partner si intendono solo con le carte: attirando (siehe Begriff \"schieber_taktiken_anziehen\") e scartando (siehe Begriff \"schieber_taktiken_verwerfen\").\n\n## Tattica per approfondire\n\n• **Scegliere:** lo studio «Passare, scegliere, tirare briscola» (siehe Begriff \"schieber_studie_schieben_ansagen_austrumpfen\"), le tattiche di punteggio (siehe Begriff \"schieber_taktiken_scoring\") in base al punteggio\n• **Briscola:** tirare briscola (siehe Begriff \"schieber_taktiken_austrumpfen\"), «Tirare briscola alto o basso» (siehe Begriff \"schieber_taktiken_hoch_tief\"), «Nell prima del Puur» (siehe Begriff \"schieber_taktiken_nell_vor_puur\")\n• **Segnali tra partner:** la panoramica (siehe Begriff \"schieber_taktiken_advanced\"), il «Querverwerfen» (siehe Begriff \"schieber_taktiken_querverwerfen\"), «Scarto nello Slalom» (siehe Begriff \"schieber_taktiken_verwerfen_slalom\"), «Scarto nel Quer» (siehe Begriff \"schieber_taktiken_verwerfen_quer\")\n\n## Giocare a Schieber online\n\nNell'Arena di JassGuru (siehe Begriff \"jassapps_jassguru\") si gioca a Schieber online: con i propri amici di jass o con l'IA del jass (siehe Begriff \"jass_ki\") Albis 001 come partner e avversario."
   },
+  "general_scoring_rules": {
+    "faqs": [
+      {
+        "answer": "Ogni mano vale 157 punti: 152 dalle carte e 5 per l'ultima presa.",
+        "question": "Quanti punti ha una mano di jass?"
+      },
+      {
+        "answer": "Vale 5 punti. Sono già compresi nei 157.",
+        "question": "Quanto vale l'ultima presa?"
+      },
+      {
+        "answer": "I saggi, la mazza con 20 punti e, con un match, 100 punti.",
+        "question": "Che cosa si aggiunge ai 157 punti?"
+      }
+    ],
+    "id": "general_scoring_rules",
+    "metadata": {
+      "seoDescription": "Ogni mano vale 157 punti: 152 dalle carte e 5 per l'ultima presa. Si aggiungono saggi, mazza e, con un match, 100 punti.",
+      "seoTitle": "Punti nel jass: 157 e ciò che si aggiunge | Jass-Wiki",
+      "titel": "Contare i punti"
+    },
+    "text": "Il numero più importante nel jass è 157. Tanti sono i punti di ogni mano: 152 nelle carte e 5 per l'ultima presa. Chi ha contato i propri conosce quindi anche quelli degli avversari. Deve solo saper sottrarre.\n\nQuanto vale ogni carta si trova sotto i valori delle carte (siehe Begriff \"general_card_values\").\n\n## Che cosa si può aggiungere\n\n| Per che cosa | Punti |\n|---|---|\n| Saggio (siehe Begriff \"expressions_weis\"): tre o più carte di un seme in sequenza, oppure quattro uguali | da 20 |\n| Mazza (siehe Begriff \"weis_rules_stock\"): re e Ober del seme di briscola nella stessa mano | 20 |\n| Match (siehe Begriff \"expressions_matsch\"): tutte le nove prese | 100 |\n\nQuesti punti si aggiungono ai 157. I 5 dell'ultima presa invece sono già compresi. Il «Cinq Cents» (siehe Begriff \"variants_two_player_cinq_cents\") e i tipi di jass con doppio mazzo contano diversamente.\n\n## A chi va la presa\n\nSe nella presa c'è una briscola (siehe Begriff \"expressions_trumpffarbe\"), vince la briscola più alta. Altrimenti vince la carta più forte del seme giocato: in Obenabe (siehe Begriff \"expressions_obenabe\") la più alta, in Undenufe (siehe Begriff \"expressions_undenufe\") la più bassa. Un asso di un altro seme allora non prende."
+  },
+  "hingelegter_matsch": {
+    "faqs": [
+      {
+        "answer": "Chi ha scelto ha nove prese sicure, mette giù le carte scoperte e dice «hingelegt!». La mano non viene giocata.",
+        "question": "Che cos'è un match dichiarato?"
+      },
+      {
+        "answer": "Gli avversari segnano un «Kontermatsch», anche se una presa per loro era molto improbabile.",
+        "question": "Che cosa succede se il match dichiarato non è sicuro?"
+      }
+    ],
+    "id": "hingelegter_matsch",
+    "metadata": {
+      "seoDescription": "Nove prese sicure in mano: allora chi ha scelto può mettere giù le carte. Se una non è sicura, gli avversari segnano un «Kontermatsch».",
+      "titel": "Match dichiarato"
+    },
+    "text": "Ci sono mani che si giocano da sole. Se chi ha scelto ha in mano nove prese sicure, mette giù le carte scoperte sul tavolo e dice «hingelegt!» (carte giù). La mano è finita e il match (siehe Begriff \"expressions_matsch\") è fatto.\n\nDevono essere sicure tutte e nove. Se un avversario potesse fare una presa anche nel caso più improbabile, gli avversari segnano un «Kontermatsch» (siehe Begriff \"kontermatsch\"). Prima del grande numero conviene guardare due volte."
+  },
   "jassapps_jass_fuer_windows": {
     "faqs": [
       {
@@ -705,6 +925,40 @@
       "titel": "Prendere in mano la carta troppo presto"
     },
     "text": "La carta successiva resta tra le carte in mano finché la nuova presa non è cominciata. Prenderla in mano prima è vietato. Chi lo fa mostra a tutti che non ha più bisogno di riflettere.\n\nSe la presa è già in corso, si può tenere pronta la propria carta, purché non diventi un segnale. Altrimenti è «Spielverrat» (siehe Begriff \"spielverrat\")."
+  },
+  "kartenpunkte_nicht_gezaehlt": {
+    "faqs": [
+      {
+        "answer": "La mano non viene rigiocata. Le due squadre stimano i loro punti e si mettono d'accordo. Insieme devono fare 157.",
+        "question": "Che cosa vale se nessuno ha contato i punti?"
+      }
+    ],
+    "id": "kartenpunkte_nicht_gezaehlt",
+    "metadata": {
+      "seoDescription": "La mano è finita, le carte sono raccolte e nessuno ha contato. Che cosa vale allora nel jass: stimare e mettersi d'accordo.",
+      "seoTitle": "Punti non contati: che cosa vale nel jass? | Jass-Wiki",
+      "titel": "Punti non contati"
+    },
+    "text": "Se nessuno ha contato e le carte sono già raccolte, ogni squadra stima i suoi punti. Poi ci si accorda su un numero. La mano non viene rigiocata, per quanto bella sia stata.\n\nPer stimare aiuta un calcolo: i due numeri insieme fanno 157. Chi rivendica 110 per sé ne lascia 47 agli altri."
+  },
+  "kontermatsch": {
+    "faqs": [
+      {
+        "answer": "La squadra che non ha deciso la briscola fa tutte e nove le prese.",
+        "question": "Che cos'è un «Kontermatsch»?"
+      },
+      {
+        "answer": "257 punti come un match, in segni 2 invece di 1.",
+        "question": "Quanto vale un «Kontermatsch»?"
+      }
+    ],
+    "id": "kontermatsch",
+    "metadata": {
+      "seoDescription": "«Kontermatsch»: la squadra che non ha deciso la briscola fa tutte le prese. Vale 257 punti e nello Schieber 2 segni.",
+      "seoTitle": "Kontermatsch nel jass: significato e punteggio | Jass-Wiki",
+      "titel": "Kontermatsch"
+    },
+    "text": "Una squadra sceglie la briscola e non fa nemmeno una presa. L'altra le fa tutte e nove. Si chiama «Kontermatsch». È raro. Chi lo subisce ne parla ancora più di rado.\n\nIn punti conta come ogni match (siehe Begriff \"expressions_matsch\"): 157 più 100 di premio, quindi 257. In segni conta doppio: 2 invece di 1."
   },
   "liegengelassene_stiche": {
     "faqs": [
@@ -893,6 +1147,48 @@
       "titel": "Fare il resto"
     },
     "text": "Se tutte le prese restanti sono sicure, si può abbreviare la mano. Si dice «il resto» e si mettono giù le carte scoperte. Vale anche se ci si riesce solo insieme al partner.\n\nSe non è vero, tutte le prese restanti vanno agli avversari. Basta che uno di loro possa in teoria fare ancora una presa, per esempio con una carta «geklemmt» (siehe Begriff \"expressions_klemmen\").\n\nSe chi ha scelto è sicuro di tutte e nove le prese già prima della prima presa, è un «match dichiarato» (siehe Begriff \"hingelegter_matsch\"). Lì la penalità è ancora più alta."
+  },
+  "schneider": {
+    "faqs": [
+      {
+        "answer": "Una squadra alla fine non ha raggiunto nemmeno la metà dell'obiettivo. A 2500 punti il limite è a 1250.",
+        "question": "Che cosa significa «Schneider» nel jass?"
+      },
+      {
+        "answer": "Il vincitore segna per questo 2 segni.",
+        "question": "Quanti segni dà lo «Schneider»?"
+      },
+      {
+        "answer": "Sì, con la mazza o, alla prima presa, con un saggio. Se basta, lo dice la regola di chiusura.",
+        "question": "Ci si può salvare dallo «Schneider»?"
+      }
+    ],
+    "id": "schneider",
+    "metadata": {
+      "seoDescription": "È «Schneider» chi alla fine non ha nemmeno la metà dell'obiettivo. Il vincitore segna due segni. Come uscirne ancora con i saggi.",
+      "seoTitle": "Schneider nel jass: limite, segni, salvezza | Jass-Wiki",
+      "titel": "Schneider"
+    },
+    "text": "È «Schneider» chi alla fine non ha raggiunto nemmeno la metà dell'obiettivo. Perdere è già abbastanza duro. Perdere così costa in più.\n\nSe si gioca a 2500 punti, il limite è a 1250. Conta il momento in cui l'avversario dichiara di aver raggiunto l'obiettivo (siehe Begriff \"bedanken\"). Un tavolo può stabilire un altro limite prima della prima mano.\n\n## Quanto costa\n\nIl vincitore segna per questo 2 segni. Se si gioca per soldi, la squadra «Schneider» paga la posta doppia. Lo «Schneider» è in uso nello Schieber (siehe Begriff \"general_schieber\"), nel Kreuzjass, nel Bieter (siehe Begriff \"variants_strategic_bieder\") e nel Sidi-Barrani (siehe Begriff \"variants_strategic_sidi_barrani\").\n\n## Uscire dallo «Schneider» con i saggi\n\nCi si può ancora salvare con i saggi. Un saggio conta solo alla prima presa, la mazza si può annunciare in qualsiasi momento. Che cosa basta ancora, lo dice la regola di chiusura (siehe Begriff \"ausmachregel\").\n\n| Che cosa si è stabilito | Con che cosa vince l'avversario | Che cosa aiuta i perdenti |\n|---|---|---|\n| Stöck, Wys, Stich | con la presa | mazza e saggio contano ancora |\n| Stöck, Stich, Wys | con la presa | Conta ancora solo la mazza, il saggio arriva troppo tardi |\n| l'uno o l'altro | con la mazza | Più niente |\n\nLa mazza vale 20 punti. Il re e l'Ober possono essere ancora in mano."
+  },
+  "schreiben": {
+    "faqs": [
+      {
+        "answer": "Finché si deve posare la prima carta nella mano successiva.",
+        "question": "Fino a quando si può segnare nel jass?"
+      },
+      {
+        "answer": "Se segna uno solo, durante tutta la mano successiva.",
+        "question": "Per quanto tempo si può chiedere una correzione?"
+      }
+    ],
+    "id": "schreiben",
+    "metadata": {
+      "seoDescription": "Dopo ogni mano si annotano i punti. Fino a quando si può segnare, per quanto tempo si può reclamare e chi può vedere la lavagna.",
+      "seoTitle": "Segnare i punti nel jass: fino a quando? | Jass-Wiki",
+      "titel": "Segnare"
+    },
+    "text": "Nel jass il gesso ha più potere del Puur. Ciò che è sulla lavagna vale, finché qualcuno reclama in tempo.\n\n## Quando si segna\n\nSi segna subito dopo la mano. Il segnapunti ha tempo finché deve posare la sua prima carta nella mano successiva. Dopo è troppo tardi.\n\n## Quando si reclama\n\nSe segna uno solo, per esempio nel Coiffeur (siehe Begriff \"variants_family_coiffeur_schieber\"), nel Pandur (siehe Begriff \"variants_strategic_pandur\") o nell'Handjass (siehe Begriff \"variants_strategic_handjass\"), ognuno può chiedere una correzione (siehe Begriff \"weis_rules_notation_correction\") durante tutta la mano successiva.\n\n## Come si presenta la lavagna\n\nTutti devono poterla leggere. Ognuno può chiederlo. Dove vanno i segni si trova sotto «Come si segnano i punti» (siehe Begriff \"weis_rules_notation_basics\"). Che cosa va sul lato destro si trova sotto «Lato destro della lavagna» (siehe Begriff \"weis_rules_notation_numbers\").\n\nSu «jassguru.ch» (siehe Begriff \"jassapps_jassguru\") si segna con il telefono invece che con il gesso. Ognuno al tavolo vede il punteggio."
   },
   "spiel_annullieren": {
     "faqs": [
@@ -2190,6 +2486,82 @@
     },
     "text": "Chi posa la sua carta prima che tocchi a lui gioca prima del proprio turno. La carta resta sul tavolo, non la si può riprendere. Chi gioca ancora prima di lui la conosce già. È penalità sufficiente.\n\nIn dialetto si dice anche «vorgeben».\n\n## Se in più era il seme sbagliato\n\nAllora valgono le regole del «Nichtfarben» (siehe Begriff \"nichtfarben\"): la presa va agli avversari, la carta viene scambiata con quella giusta. Entrambe le carte perdono il valore di presa e mantengono i loro punti. Alla presa successiva esce il giocatore seduto a destra del giocatore in fallo.\n\n## All'ultima presa\n\nQui giocare prima del turno è permesso. Ognuno ha ormai una sola carta, l'ordine non cambia più nulla."
   },
+  "weis_rules_kreuzweis": {
+    "faqs": [
+      {
+        "answer": "Una carta fa parte nello stesso tempo di una sequenza e di quattro uguali, per esempio il re di Rosen in una sequenza di tre e nei quattro re. Valgono entrambi i saggi, nell'esempio insieme 120 punti.",
+        "question": "Che cos'è un Kreuzweis?"
+      },
+      {
+        "answer": "Con la prima carta che si gioca si nomina il saggio più prezioso. Il secondo lo si dichiara appena è stabilito che la propria squadra ha il saggio più alto al tavolo.",
+        "question": "Come si dichiara un Kreuzweis?"
+      },
+      {
+        "answer": "In ogni modalità di gioco che ammette i saggi. Alcuni tavoli non lo ammettono e lo stabiliscono prima della partita.",
+        "question": "Il Kreuzweis vale ovunque?"
+      }
+    ],
+    "id": "weis_rules_kreuzweis",
+    "metadata": {
+      "seoDescription": "Una carta fa parte nello stesso tempo di una sequenza e di quattro uguali, contano entrambi i saggi. Esempio sequenza di tre e quattro re, 120 punti.",
+      "seoTitle": "Kreuzweis nel jass: una carta in due saggi | Jass-Wiki",
+      "titel": "Kreuzweis"
+    },
+    "text": "Si parla di Kreuzweis quando una carta fa parte nello stesso tempo di una sequenza e di quattro uguali. Valgono entrambi i saggi (siehe Begriff \"expressions_weis\"), ciascuno per sé. Se la squadra segna, li segna tutti e due.\n\n[[karten: rosen-ober, rosen-koenig!, rosen-ass | La sequenza di tre in Rosen, 20 punti | Kreuzweis, primo saggio]]\n\n[[karten: eichel-koenig, rosen-koenig!, schellen-koenig, schilten-koenig | I quattro re, 100 punti. Il re di Rosen sta in entrambi i saggi | Kreuzweis, secondo saggio]]\n\nIl re di Rosen appartiene a entrambi. Insieme il Kreuzweis vale 120 punti.\n\n## Come si dichiara il Kreuzweis\n\nCon la prima carta che gioca, il giocatore dichiara il più prezioso dei due saggi. Il secondo lo dichiara appena è stabilito che la sua squadra ha il saggio più alto al tavolo e può segnare. Entrambi i saggi devono essere validi ciascuno per sé: la sequenza di tre come sequenza senza buchi di un seme, i quattro uguali con tutti e quattro i semi.\n\nLa mazza (siehe Begriff \"weis_rules_stock\") resta fuori da questa regola: il re e l'Ober del seme di briscola possono stare nello stesso tempo in una sequenza, la mazza conta sempre per sé.\n\n## Dove vale il Kreuzweis\n\nIl Kreuzweis vale in ogni modalità di gioco che ammette i saggi. Alcuni tavoli non lo ammettono. Chi gioca così lo stabilisce prima della partita (siehe Begriff \"regeln_tischregel\")."
+  },
+  "weis_rules_notation_basics": {
+    "faqs": [
+      {
+        "answer": "Con i segni: in alto 100 punti, al centro 50, in basso 20. Il resto va come numero sul lato destro.",
+        "question": "Come si segnano i punti sulla lavagna del jass?"
+      },
+      {
+        "answer": "Un segno al centro, due in basso e a destra il numero 7.",
+        "question": "Come si segnano 97 punti?"
+      }
+    ],
+    "id": "weis_rules_notation_basics",
+    "metadata": {
+      "seoDescription": "In alto un segno vale 100 punti, al centro 50, in basso 20. Così si segna nello Schieber sulla lavagna del jass, con esempio.",
+      "seoTitle": "Segnare i punti nel jass: i segni sulla lavagna | Jass-Wiki",
+      "titel": "Come si segnano i punti"
+    },
+    "text": "Sulla lavagna del jass non ogni segno vale lo stesso. Dipende da dove si trova.\n\n| Dove sulla lavagna | Un segno vale |\n|---|---|\n| In alto | 100 punti |\n| Al centro | 50 punti |\n| In basso | 20 punti |\n\nIn alto e in basso si scrive da sinistra a destra. Ciò che non si può scrivere con i segni va come numero sul lato destro (siehe Begriff \"weis_rules_notation_numbers\").\n\n## Un esempio\n\nUna squadra ha fatto 97 punti. Sono un segno al centro per 50, due segni in basso per 40 e a destra il numero 7.\n\nSi segna (siehe Begriff \"schreiben\") subito dopo la mano. Tutti devono poterlo leggere."
+  },
+  "weis_rules_notation_correction": {
+    "faqs": [
+      {
+        "answer": "Se segna uno solo, durante tutta la mano successiva.",
+        "question": "Per quanto tempo si può correggere un errore di segnatura nel jass?"
+      }
+    ],
+    "id": "weis_rules_notation_correction",
+    "metadata": {
+      "seoDescription": "Se nel jass segna uno solo, ognuno può chiedere una correzione durante tutta la mano successiva. Che cos'altro vale.",
+      "seoTitle": "Errore sulla lavagna: fino a quando correggere? | Jass-Wiki",
+      "titel": "Regole di correzione"
+    },
+    "text": "Se nel jass segna uno solo, gli altri fanno bene a tenerlo d'occhio. Un errore lo possono far correggere durante tutta la mano successiva.\n\n- **Chi:** ognuno che sospetta un errore può chiedere una correzione.\n- **Per quanto tempo:** durante tutta la mano successiva. Dopo resta ciò che è scritto.\n- **La lavagna:** tutti i punti dall'inizio devono poterci essere letti. Anche questo ognuno può chiederlo in qualsiasi momento.\n\nSe segnano entrambe le squadre, vale la regola del lato destro della lavagna (siehe Begriff \"weis_rules_notation_numbers\")."
+  },
+  "weis_rules_notation_numbers": {
+    "faqs": [
+      {
+        "answer": "Un solo numero: il resto che non si può scrivere con i segni. Può essere anche negativo.",
+        "question": "Che cosa c'è a destra sulla lavagna del jass?"
+      },
+      {
+        "answer": "Se entrambi i segnapunti lo hanno scritto, solo con una prova chiara.",
+        "question": "Si può cambiare il numero in seguito?"
+      }
+    ],
+    "id": "weis_rules_notation_numbers",
+    "metadata": {
+      "seoDescription": "Sul lato destro della lavagna del jass c'è sempre un solo numero. Può essere anche negativo. Quando lo si può ancora cambiare.",
+      "seoTitle": "Lato destro della lavagna: posto per un numero | Jass-Wiki",
+      "titel": "Lato destro della lavagna"
+    },
+    "text": "A destra sulla lavagna del jass c'è posto per un solo numero. Se cambia, il vecchio si cancella. Se ce ne fossero due, ci sarebbero anche due opinioni.\n\nIl numero è il resto che non si può scrivere con i segni (siehe Begriff \"weis_rules_notation_basics\"). Può essere positivo o negativo, per esempio 8 o -12.\n\nSe entrambi i segnapunti hanno scritto il numero, vale. Dopo lo si può cambiare solo se l'errore è provato in modo chiaro."
+  },
   "weis_rules_stock": {
     "faqs": [
       {
@@ -2256,6 +2628,25 @@
       "titel": "Mazza (Stöck)"
     },
     "text": "La mazza (in tedesco **Stöck**) è formata dal re e dall'Ober del seme di briscola nella stessa mano. Vale 20 punti ed è il saggio con regole proprie: si annuncia con la seconda delle due carte e conta per la sua squadra anche quando gli avversari hanno il saggio più alto o non le lasciano nessuna presa. Questo articolo descrive le regole della [Federazione Svizzera di Jass](https://jassverband.ch). Ciò che un tavolo stabilisce diversamente prima dell'inizio del gioco vale per esso come regola del tavolo (siehe Begriff \"regeln_tischregel\").\n\n## Che cos'è la mazza\n\n[[karten: rosen-ober, rosen-koenig | La mazza con briscola Rosen: re e Ober del seme di briscola, 20 punti | Mazza]]\n\nIl re e l'Ober diventano la mazza soltanto perché il loro seme è briscola (siehe Begriff \"expressions_trumpffarbe\"). Se la briscola cambia con la mano successiva, tornano a essere due carte qualsiasi. In Obenabe (siehe Begriff \"expressions_obenabe\") e in Undenufe (siehe Begriff \"expressions_undenufe\") quindi la mazza non c'è.\n\nIn tedesco, al tavolo, si dice **die Stöck**, al singolare come al plurale.\n\n## Quando e come si annuncia la mazza\n\nPer gli altri saggi il giocatore sceglie lui quali dichiarare. La mazza la annuncia sempre.\n\nUn saggio ordinario si dichiara quando il giocatore gioca la sua prima carta della mano, qualunque essa sia. La mazza si annuncia solo con la seconda delle sue due carte. Chi gioca il re e ha ancora l'Ober non dice ancora niente. Solo con la seconda carta dice «Stöck», in qualunque presa ciò avvenga.\n\n| Quando | Che cosa vale |\n|---|---|\n| La prima delle due carte è giocata | Non dire ancora niente. Si annuncia con la seconda |\n| La seconda delle due carte è giocata | «Stöck», e i 20 vanno subito sulla lavagna |\n| Il giocatore successivo ha coperto la seconda carta | Troppo tardi, la mazza decade |\n| Il partner si accorge che l'annuncio manca | Tace. Può annunciare solo chi ha la mazza. Se lo dice il partner al suo posto, la mazza decade |\n| La seconda carta è l'ultima della presa | L'annuncio vale finché la presa è girata. Così lo legge la Federazione, perché per il saggio ordinario vale lo stesso |\n\nSe la seconda carta è coperta o la mano è finita, la mazza decade, durante la mano come dopo. Così prevede il regolamento ufficiale svizzero del jass (*Offizielles Schweizer Jassreglement*).\n\nDue eccezioni permettono di annunciarla prima:\n\n• **La mazza è contenuta in un altro saggio.** Chi ha una sequenza di briscola che contiene il re e l'Ober, per esempio una sequenza di tre all'asso di briscola, con la sua prima carta può dichiarare la sequenza e annunciare la mazza. La mazza la segna in ogni caso, la sequenza se la sua squadra ha il saggio più alto al tavolo\n• **La mazza basta per chiudere.** Se a una squadra mancano 20 punti o meno per l'obiettivo, può mostrare in anticipo la mazza in qualsiasi momento, anche prima che una delle due carte sia giocata, ma al più tardi con la seconda. Anche per il Bergpreis (siehe Begriff \"bergpreis\") vale mazza prima di saggio prima di presa (vedi sotto), perciò anche lì la mazza si può mostrare in anticipo\n\n[[karten: rosen-ober, rosen-koenig, rosen-ass | Sequenza di tre all'asso di briscola, 20 punti, con dentro la mazza, altri 20. La sequenza si dichiara e la mazza si annuncia con la prima carta che il giocatore posa nella mano. Insieme 40, se la sua squadra ha il saggio più alto al tavolo | Sequenza di tre con mazza]]\n\nLa mazza conta in più rispetto a qualsiasi altro saggio, perciò il re e l'Ober possono stare in entrambi. Per la sequenza e i quattro uguali lo regola il Kreuzweis (siehe Begriff \"weis_rules_kreuzweis\").\n\n## La mazza resta fuori dal confronto dei saggi\n\nPer tutti gli altri saggi segna solo la squadra con il saggio singolo più alto (siehe Begriff \"expressions_weis\"). La mazza resta fuori da questo confronto:\n\n| Situazione | Saggio ordinario | Mazza |\n|---|---|---|\n| Gli avversari hanno il saggio più alto | decade | conta |\n| La propria squadra non fa nessuna presa, gli avversari fanno il match (siehe Begriff \"expressions_matsch\") | oggi conta, secondo le vecchie regole decadeva | conta, allora come oggi |\n| La briscola conta doppio | con il fattore | con il fattore, quindi 40 |\n\nSecondo le vecchie regole del jass, in vigore fino alla fine del XX secolo, una squadra poteva segnare il suo saggio solo se faceva almeno una presa. La mazza si poteva segnare sempre, il saggio solo quando la presa era fatta. Perciò alcuni tavoli conoscono ancora oggi l'ordine «Stöck, Stich, Wys» (mazza, presa, saggio): la presa era certa, il saggio non ancora.\n\nNello Schieber (siehe Begriff \"general_schieber\") con i fattori il fattore del seme di briscola vale allo stesso modo per i punti delle carte, il saggio e la mazza: con un seme di briscola che conta doppio, la mazza vale 40.\n\n## Stöck, Wys, Stich\n\nIl detto indica la regola di chiusura (siehe Begriff \"ausmachregel\"): se entrambe le squadre raggiungono l'obiettivo alla prima presa dell'ultima mano, decide l'ordine mazza prima di saggio prima di presa, indipendentemente da chi ha dichiarato per primo di aver raggiunto l'obiettivo, «sich bedanken» (siehe Begriff \"bedanken\").\n\n| Situazione prima dell'ultima mano, obiettivo 1000 | Squadra A | Squadra B |\n|---|---|---|\n| Prima della mano | 981 | 971 |\n| La prima presa, 30 punti, va a B | 981 | 1001 |\n| A mostra la mazza | 1001 | 1001 |\n| Chi vince | **A, perché la mazza viene prima della presa** | |\n\nSe la mazza da sola basta per l'obiettivo, vince la sua squadra. Se basta solo insieme a un saggio, per questo saggio vale il confronto ordinario: una sequenza di quattro degli avversari batte mazza e sequenza di tre insieme.\n\nQuest'ordine vale soltanto alla prima presa. Appena si è usciti alla seconda presa, vince chi dichiara per primo di aver raggiunto l'obiettivo con abbastanza punti, e chi annuncia la sua mazza solo dopo la dichiarazione degli avversari arriva troppo tardi. Perciò conviene mostrare in anticipo la mazza appena basta per l'obiettivo. Altri ordini, per esempio Stöck, Stich, Wys, il tavolo li stabilisce prima della partita.\n\n## La mazza in singoli tipi di jass\n\n• **Schieber:** come sopra, con il fattore del seme di briscola\n• **Bieter** (siehe Begriff \"variants_strategic_bieder\"): se il «König», il giocatore singolo, rinuncia a una mano, i due avversari, la «Bauernpartei», aggiungono la loro mazza ai 257 punti. Il «König» segna la sua mazza solo se gioca\n• **Hindersi** (siehe Begriff \"variants_specialty_hindersi_vier\"): lì contano soltanto i punti delle carte. Saggi e mazza restano fuori dal gioco"
+  },
+  "zaehlweise_striche": {
+    "faqs": [
+      {
+        "answer": "Per la vittoria 2, per il «Berg» 1, per un match 1, per «Schneider» e «Kontermatsch» 2 ciascuno.",
+        "question": "Per che cosa ci sono segni nello Schieber?"
+      },
+      {
+        "answer": "Perché entrambi riescono di rado. Le regole più vecchie danno per questo solo 1 segno.",
+        "question": "Perché «Schneider» e «Kontermatsch» danno 2 segni?"
+      }
+    ],
+    "id": "zaehlweise_striche",
+    "metadata": {
+      "seoDescription": "Per che cosa ci sono segni nello Schieber: vittoria 2, Berg 1, match 1, Schneider 2, Kontermatsch 2. Con un esempio di calcolo.",
+      "seoTitle": "Segni nello Schieber: vittoria 2, Berg 1 | Jass-Wiki",
+      "titel": "Conteggio dei segni"
+    },
+    "text": "Nello Schieber (siehe Begriff \"general_schieber\") si può perdere una partita e tornare a casa lo stesso con dei segni. Ce ne sono infatti anche strada facendo.\n\n| Per che cosa | Segni |\n|---|---|\n| Vittoria | 2 |\n| «Berg» (siehe Begriff \"bergpreis\") | 1 |\n| Match (siehe Begriff \"expressions_matsch\") | 1 |\n| «Schneider» (siehe Begriff \"schneider\") | 2 |\n| «Kontermatsch» (siehe Begriff \"kontermatsch\") | 2 |\n\nAlla fine si sommano tutti i segni. Un esempio: la squadra A ottiene il «Berg» e vince la partita, sono 3 segni. La squadra B ha fatto strada facendo due match, sono 2. La squadra A è avanti di un segno.\n\n## Perché «Schneider» e «Kontermatsch» danno 2\n\nLe regole più vecchie danno per entrambi solo 1 segno. La Federazione Svizzera di Jass ne dà 2, perché entrambi riescono di rado. Chi vuole fare diversamente lo stabilisce prima della prima mano."
   },
   "zusammenwerfen": {
     "faqs": [
