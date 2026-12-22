@@ -1,4 +1,4 @@
-# Glossar DE · EN (DOLMETSCHER), von FEILE gesiegelt (22.12.2026)
+# jasswiki.ch: Glossar Englisch (DE · EN), von FEILE gesiegelt (22.12.2026)
 
 Stand: 22.12.2026 · DOLMETSCHER · Zweig dolmetscher/en, Datei i18n/GLOSSAR-EN.md
 
@@ -309,3 +309,41 @@ Neu als Grundsatz: «in» vor Ansagen und Jassarten, «earns» für Striche. Elf
 | Forschungs-Kürzel | a research code | siehe Zeile im Nachtrag aus Paket 1 |
 | König (Bieter) | the König, mit they/their | |
 | Artikel vor Jassarten | ohne Artikel: «In Schieber», «Schieber is played by 4 players» | |
+
+## Nachtrag 2: Jassarten Teil 2, Regeln und Spielablauf (DOLMETSCHER, von FEILE gesiegelt 22.12.2026)
+
+| Deutsch | Englisch | Entscheid und Grund |
+|---|---|---|
+| bieten, steigern, Gebot, Meistbietender | bid, bid, bid, highest bidder | englische Kartensprache |
+| doppeln, kontern | double, redouble | Bridge-Englisch, kontern einmal in Klammern dahinter |
+| Zielpunkte (Sidi-Barrani) | target points | nach App target |
+| Zehner, Fünfer (Gebot) | round bid (a multiple of ten), bid ending in 5 | FEILE: «tens, fives» liest sich als Karten |
+| zu zweit bis zu sechst (Karten einer Farbe) | second, third, fourth, fifth, sixth | wie Puur third, einmal erklärt («the card shown plus one more») |
+| Hilfe (Sidi-Barrani) | help bid | FEILE |
+| König, Bauern, Bauernpartei, Königspartei (Rollen) | bleiben deutsch | einmal erklärt (king, peasants, the peasants' team, the king's team), they/their |
+| Trumpf machen (Aucho) | make trump | bestätigt |
+| Kehr, Lukas | Kehr (a turning-up of the stock), Lukas | Namen bleiben |
+| erben | inherit | The dealer inherits. |
+| verzichten, ablegen (Bieter) | give up a round, lay down | bestätigt |
+| ablegen (Bessern, Schaggi-Haas) | discard | FEILE |
+| Einsatz, Pot | stake, pot | englische Kartensprache |
+| Leih halten | follow suit, known as "Leih halten" | FEILE: entschieden |
+| Doppelkart | double deck | |
+| klopfen, schwimmen, schieben (Hose abe) | knock, swim, push | schieben gibt hier keine Wahl weiter |
+| Mehrling, Paar, Drilling | group, pair, three of a kind | |
+| Ansage (Chratze) | call | |
+| Serienjass | series Jass | FEILE |
+| fehlbarer Spieler | the player at fault | |
+| Karte tauschen (Nichtfarben) | exchange the card | |
+| vorspielen, vorgeben | play out of turn (“vorspielen”, “vorgeben”) | englische Kartensprache |
+| Zusammenwerfen | throwing in (“Zusammenwerfen”) | englische Kartensprache |
+| Rest machen | claim the rest, Ruf “Rest” | wie Bridge «claim» |
+| hingelegter Matsch | laid-down match | App |
+| klemmen, geklemmt | hold up, held back | FEILE: Bridge-Begriff, statt «trapped» |
+| Verschlagen | Verschlagen (deliberate revoke) | Name bleibt |
+| sich für den Berg bedanken | claim the Berg with “sich bedanken” | «go out» würde das Partieende behaupten |
+| Kartengrenze | card divide | FEILE: «border» liest sich als Rand der Karte |
+| Spielverlust | loss of the round | |
+| Einspruch erheben, reklamieren | object | |
+| Was gilt, wenn … | What happens if … | FEILE: als Frage und im Suchtext. Als Tabellenkopf bleibt «What applies» |
+| wer die Farbe hat, wer gewinnt | a player who …, the first to …, if you … | FEILE: «Whoever» höchstens einmal je Abschnitt |
