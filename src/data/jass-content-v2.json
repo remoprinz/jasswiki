@@ -3005,7 +3005,7 @@
   },
   "falscher_spieler": {
     "id": "falscher_spieler",
-    "text": "Hat der Falsche ausgespielt, nimmt er die Karte zurück in die Hand. Dann spielt aus, wer an der Reihe war. So etwas kommt vor, meist nach einem guten Witz.\n\n## Was es kostet\n\n- Die zurückgenommene Karte verliert den Stechwert (siehe Begriff \"stechwert_verlieren\") und behält ihre Punkte.\n- Die Punkte dieses Stichs gehören den Gegnern des fehlbaren Spielers.\n- Den nächsten Stich spielt aus, wer rechts vom fehlbaren Spieler sitzt.\n\nEinen Sonderfall gibt es: Ein Spieler des anderen Teams ist bereits im Stich und der Spieler rechts von ihm hat falsch ausgespielt. Dann bleibt der Spieler des anderen Teams im Stich.\n\n## Wo es anders ist\n\nIn manchen Jassarten wäre eine Karte ohne Stechwert ein Vorteil. Dort behält sie ihn: beim Differenzler, beim Schellenjass und in den Hindersi-Jassarten (siehe Begriff \"expressions_hindersi\") wie Molotow. Dafür entscheiden die Gegner, ob der fehlbare Spieler den nächsten Stich ausspielen muss oder der Spieler rechts von ihm.",
+    "text": "Hat der Falsche ausgespielt, nimmt er die Karte zurück in die Hand. Dann spielt aus, wer an der Reihe war. So etwas kommt vor, meist nach einem guten Witz.\n\n## Was es kostet\n\n- Die zurückgenommene Karte verliert den Stechwert (siehe Begriff \"stechwert_verlieren\") und behält ihre Punkte.\n- Die Punkte dieses Stichs gehören den Gegnern des fehlbaren Spielers.\n- Den nächsten Stich spielt der Gegner rechts vom fehlbaren Spieler aus.\n\nEinen Sonderfall gibt es: Macht der Gegner links vom fehlbaren Spieler den Stich ohnehin, spielt er den nächsten Stich aus. Sonst käme sein Partner zum Ausspielen, der ihm gegenübersitzt.\n\n## Wo es anders ist\n\nIn manchen Jassarten wäre eine Karte ohne Stechwert ein Vorteil. Dort behält sie ihn: beim Differenzler, beim Schellenjass und in den Hindersi-Jassarten (siehe Begriff \"expressions_hindersi\") wie Molotow. Dafür entscheiden die Gegner, ob der fehlbare Spieler den nächsten Stich ausspielen muss oder der Spieler rechts von ihm.",
     "metadata": {
       "id": "falscher_spieler_meta",
       "category": {
@@ -3028,7 +3028,7 @@
       "difficulty": 2,
       "taxonomy_tier": 3,
       "datePublished": "2025-11-22",
-      "dateModified": "2026-12-13",
+      "dateModified": "2026-12-22",
       "seoTitle": "Falscher Spieler spielt aus: was gilt beim Jassen? | Jass-Wiki",
       "seoDescription": "Beim Jassen hat der Falsche ausgespielt: Die Karte geht zurück und verliert den Stechwert. Wer weiterspielt und was beim Differenzler anders ist."
     },
@@ -5112,7 +5112,7 @@
   },
   "nichtfarben": {
     "id": "nichtfarben",
-    "text": "Wer die ausgespielte Farbe hat, muss sie spielen oder trumpfen. Wer etwas anderes legt, begeht ein Nichtfarben. Das kostet mindestens den Stich. Meist ist eine Karte schuld, die sich hinter einer anderen versteckt hat.\n\nDie Farbe zu spielen heisst am Tisch farben, Farbe angeben oder «Leih halten» (siehe Begriff \"expressions_leih_halten\").\n\n## Was erlaubt ist\n\n- **Trumpfen:** Einen Trumpf darf man in den meisten Jassarten auch spielen, wenn man die Farbe hat. Die Grenze setzt das Untertrumpfen (siehe Begriff \"untertrumpfen\").\n- **Den Puur behalten:** Wird Trumpf ausgespielt, darf der Puur (siehe Begriff \"expressions_trumpf_bauer\") in der Hand bleiben.\n- **Beliebig spielen:** Wer die Farbe nicht hat, legt, was er will. Die Grenze beim Untertrumpfen gilt auch hier.\n\n## Was es kostet\n\n| Bemerkt | Was gilt |\n|---|---|\n| bevor der Stich gekehrt ist | Der Stich geht an die Gegner. Die falsche Karte wird gegen die richtige getauscht. Beide verlieren den Stechwert (siehe Begriff \"stechwert_verlieren\") und behalten ihre Punkte |\n| nachdem der Stich gekehrt ist | Dieser Stich und alle weiteren gehen an die Gegner, auch wenn daraus ein Matsch (siehe Begriff \"expressions_matsch\") oder Kontermatsch (siehe Begriff \"kontermatsch\") wird |\n\nHat der Spieler mehrere Karten der richtigen Farbe, muss er beim Tauschen die höchste geben. Ausgenommen ist der Puur.\n\nDen nächsten Stich spielt aus, wer rechts vom fehlbaren Spieler sitzt. Ist der Spieler links von ihm schon im Stich, spielt dieser weiter.\n\n## Wo die Strafe entfällt\n\nBei Spielarten wie der Misère (siehe Begriff \"expressions_misere\") will man keinen Stich machen. Eine Karte ohne Stechwert wäre ein Geschenk. Darum entfällt diese Regel.\n\n## Wie streng man ist\n\nViele Runden nehmen es lockerer: Die beiden Karten verlieren den Stechwert, aber die späteren Stiche bleiben dort, wo sie gewonnen wurden.",
+    "text": "Wer die ausgespielte Farbe hat, muss sie spielen oder trumpfen. Wer etwas anderes legt, begeht ein Nichtfarben. Das kostet mindestens den Stich. Meist ist eine Karte schuld, die sich hinter einer anderen versteckt hat.\n\nDie Farbe zu spielen heisst am Tisch farben, Farbe angeben oder «Leih halten» (siehe Begriff \"expressions_leih_halten\").\n\n## Was erlaubt ist\n\n- **Trumpfen:** Einen Trumpf darf man in den meisten Jassarten auch spielen, wenn man die Farbe hat. Die Grenze setzt das Untertrumpfen (siehe Begriff \"untertrumpfen\").\n- **Den Puur behalten:** Wird Trumpf ausgespielt, darf der Puur (siehe Begriff \"expressions_trumpf_bauer\") in der Hand bleiben.\n- **Beliebig spielen:** Wer die Farbe nicht hat, legt, was er will. Die Grenze beim Untertrumpfen gilt auch hier.\n\n## Was es kostet\n\n| Bemerkt | Was gilt |\n|---|---|\n| bevor der Stich gekehrt ist | Der Stich geht an die Gegner. Die falsche Karte wird gegen die richtige getauscht. Beide verlieren den Stechwert (siehe Begriff \"stechwert_verlieren\") und behalten ihre Punkte |\n| nachdem der Stich gekehrt ist | Dieser Stich und alle weiteren gehen an die Gegner, auch wenn daraus ein Matsch (siehe Begriff \"expressions_matsch\") oder Kontermatsch (siehe Begriff \"kontermatsch\") wird |\n\nHat der Spieler mehrere Karten der richtigen Farbe, muss er beim Tauschen die höchste geben. Ausgenommen ist der Puur.\n\nDen nächsten Stich spielt der Gegner rechts vom fehlbaren Spieler aus. Macht der Gegner links vom fehlbaren Spieler den Stich ohnehin, spielt er den nächsten aus.\n\n## Wo die Strafe entfällt\n\nBei Spielarten wie der Misère (siehe Begriff \"expressions_misere\") will man keinen Stich machen. Eine Karte ohne Stechwert wäre ein Geschenk. Darum entfällt diese Regel.\n\n## Wie streng man ist\n\nViele Runden nehmen es lockerer: Die beiden Karten verlieren den Stechwert, aber die späteren Stiche bleiben dort, wo sie gewonnen wurden.",
     "metadata": {
       "id": "nichtfarben_meta",
       "category": {
@@ -5163,7 +5163,7 @@
       "difficulty": 2,
       "taxonomy_tier": 3,
       "datePublished": "2025-11-22",
-      "dateModified": "2026-12-13",
+      "dateModified": "2026-12-22",
       "seoTitle": "Nichtfarben beim Jassen: Regel und Strafe | Jass-Wiki",
       "seoDescription": "Wer die ausgespielte Farbe hat, muss sie spielen oder trumpfen. Was gilt, wenn jemand nicht gefarbt hat und man es sofort oder erst später merkt."
     },
