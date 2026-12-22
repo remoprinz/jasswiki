@@ -1487,5 +1487,173 @@
       "uebersetzt": "2026-12-22",
       "lektorat": "offen"
     }
+  },
+  "jassen_lernen": {
+    "deHash": "1965f264a47a0d5da54ffa49beae8b1864fa4f52f6942aa4ac3b2eca54657ebf",
+    "deStand": "b82d926",
+    "fr": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "offen"
+    },
+    "it": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "offen"
+    }
+  },
+  "jass_ki": {
+    "deHash": "fb941ded0621ee5bbcf9b516945357128de6e12b2595c83de93b5e27ebd32110",
+    "deStand": "b82d926",
+    "fr": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "offen"
+    },
+    "it": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "offen"
+    }
+  },
+  "history_etymology": {
+    "deHash": "0620b420c8c277bc275eb7c2574e9f3562ca673590af2835fcf623e59f3a3c45",
+    "deStand": "b82d926",
+    "fr": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "offen"
+    },
+    "it": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "offen"
+    }
+  },
+  "history_first_mention": {
+    "deHash": "5e6ce4a587932bd361c0ed6f39f3383dee4e010039a50864aa21e0b3c7cb99dc",
+    "deStand": "b82d926",
+    "fr": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "offen"
+    },
+    "it": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "offen"
+    }
+  },
+  "history_linguistics": {
+    "deHash": "ea54ce282e5103bd39fba0c0133a695c828a13c4178aa41ff759879a526d7ed7",
+    "deStand": "b82d926",
+    "fr": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "offen"
+    },
+    "it": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "offen"
+    }
+  },
+  "history_ramstein_reglement": {
+    "deHash": "996c1df1660a7b0e870294c64d0471272da1d12d7694a9ca8b97e30445039813",
+    "deStand": "b82d926",
+    "fr": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "offen"
+    },
+    "it": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "offen"
+    }
+  },
+  "history_social_significance": {
+    "deHash": "56b55af6989fb3fe8bf4f5028124b3fcea68710a5bbfed7ccbe87e5fe0f66f25",
+    "deStand": "b82d926",
+    "fr": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "offen"
+    },
+    "it": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "offen"
+    }
+  },
+  "history_unesco": {
+    "deHash": "bb8a199de75a5caea55a9e729c6cb0feae419df2d34d377fba5c25982fc378e3",
+    "deStand": "b82d926",
+    "fr": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "offen"
+    },
+    "it": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "offen"
+    }
+  },
+  "history_unesco_convention": {
+    "deHash": "482679ac0d30cf27d7e8e413590b18a1ca25e991bdf94b96b11db3352235cb91",
+    "deStand": "b82d926",
+    "fr": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "offen"
+    },
+    "it": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "offen"
+    }
+  },
+  "history_etymology_matsch": {
+    "deHash": "e98f99e1bc275f0d8618871487c001e38c534a5fdd436c7597a9876dee582719",
+    "deStand": "b82d926",
+    "fr": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "offen"
+    },
+    "it": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "offen"
+    }
+  },
+  "history_koch_1891": {
+    "deHash": "2349b3ab5f92d4c5e1d2575e15633f54e25f80cce7a5246b2744a4aaead9ef88",
+    "deStand": "b82d926",
+    "fr": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "offen"
+    },
+    "it": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "offen"
+    }
+  },
+  "general_european_context": {
+    "deHash": "f6a85888df95e3a92840cb6bfd308caeff214d555f86af248a930c98cea9eeab",
+    "deStand": "b82d926",
+    "fr": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "offen"
+    },
+    "it": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "offen"
+    }
+  },
+  "samschtig_jass": {
+    "deHash": "e4de2974656a88152b01857a0858ed8db48165c1cd6bfa24406610c21433973e",
+    "deStand": "b82d926",
+    "fr": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "offen"
+    },
+    "it": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "offen"
+    }
+  },
+  "jass_elo_meta": {
+    "deHash": "85fc9561290d77ecda9c5fc9c242f92b2324dc5e8a617bc620dd8ba4cbed0a09",
+    "deStand": "b82d926",
+    "fr": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "offen"
+    },
+    "it": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "offen"
+    }
   }
 }
