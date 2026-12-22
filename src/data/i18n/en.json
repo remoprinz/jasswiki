@@ -533,6 +533,33 @@
     },
     "text": "Einzel-Coiffeur is Coiffeur without a partner. Everyone plays all eight contracts themselves and bears every choice alone. That includes the weak hand they park in Eichel.\n\nAt a glance:\n• Players: 3 or 4, each for themselves\n• Cards: 36 Jass cards, 9 per player with four, 12 with three\n• Rounds: everyone plays each of the eight contracts once, which makes 24 rounds with three and 32 with four\n• Aim: the highest total after all eight contracts\n• Special feature: the points count from single to eightfold\n\n## The eight contracts\n\n| Contract | Multiplier |\n|---|---|\n| Eichel | 1 |\n| Rosen | 2 |\n| Schellen | 3 |\n| Schilten | 4 |\n| Obenabe (siehe Begriff \"expressions_obenabe\") | 5 |\n| Undenufe (siehe Begriff \"expressions_undenufe\") | 6 |\n| Joker | 7 |\n| Joker | 8 |\n\nFor a Joker the player chooses trump (siehe Begriff \"expressions_trumpffarbe\") in any suit, Obenabe or Undenufe. According to Dani Müller, the eight contracts are the same as in the \"Coiffeur-Schieber\" (siehe Begriff \"variants_family_coiffeur_schieber\"): four suits, Obenabe, Undenufe and two Jokers. The players set the multipliers before the first round. The chart shows the order of the Coiffeur-Schieber.\n\n## How a round goes\n\n• Choosing works as in the Coiffeur-Schieber. The \"leading hand\" (siehe Begriff \"expressions_vorhand\") chooses a contract they still have open themselves\n• Everyone decides alone and plays against all the others\n• Whoever has chosen \"leads to the first trick\" (siehe Begriff \"ausspiel\")\n\n## Counting and scoring\n\n• Each player has their own column\n• After the round, whoever chose writes their card points times the contract's multiplier in their column\n• Whoever makes 60 points at Undenufe writes 360. The same 60 points in Eichel stay 60\n• At the end the columns are added up. Whoever has the highest total wins\n\nAlso common is Göpf Egg's order with Schilten threefold and Schellen fourfold. The order chosen is a \"table rule\" (siehe Begriff \"regeln_tischregel\")."
   },
+  "variants_molotow": {
+    "faqs": [
+      {
+        "answer": "Everyone plays for themselves and tries to take as few points as possible. Trump is set by the first player who lacks the suit led.",
+        "question": "How do you play Molotow?"
+      },
+      {
+        "answer": "The round begins without trump. The first player who lacks the suit led makes the suit of the card they play trump. It applies until the end of the round.",
+        "question": "How is trump decided in Molotow?"
+      },
+      {
+        "answer": "In reverse. A meld from your own hand and the marriage count minus and help you. A meld that only comes together in the trick counts plus.",
+        "question": "How do melds count in Molotow?"
+      },
+      {
+        "answer": "3 to 6, best with 4 or 5.",
+        "question": "How many players can play Molotow?"
+      }
+    ],
+    "id": "variants_molotow",
+    "metadata": {
+      "seoDescription": "Molotow for 3 to 6 players: whoever has the fewest points wins. Trump is set by the first player who lacks the suit led. Plus melds counted in reverse.",
+      "seoTitle": "Molotow Jass: rules, play and scoring | JassWiki",
+      "titel": "Molotow"
+    },
+    "text": "At Molotow, nobody knows at the start which suit will become trump. Trump is set by the first player who lacks the suit led. From then on it applies to everyone.\n\nWhoever collects the fewest points wins. That makes Molotow one of the \"Hindersi variants\" (siehe Begriff \"expressions_hindersi\"), in which you try to take few points. The name goes back to the Russian politician Molotov.\n\nAt a glance:\n• Players: 3 to 6, best with 4 or 5\n• Cards: 36 Jass cards, 9 per player with four\n• Trump: arises only during play\n• Aim: as few points as possible\n• Special feature: melds count in reverse, the last round counts double\n\n## The trump\n\n• The round begins without trump, like Obenabe (siehe Begriff \"expressions_obenabe\")\n• The first player who lacks the suit led makes the suit of the card they play the \"trump suit\" (siehe Begriff \"expressions_trumpffarbe\")\n• This suit stays trump until the end of the round\n• Exactly this moment is tactically tricky\n\n## Melds and marriage, counted in reverse\n\n| What | Counts | For the player |\n|---|---|---|\n| Meld (siehe Begriff \"expressions_weis\") from your own hand | minus | good |\n| Meld that only comes together in the trick | plus | bad |\n| Marriage (siehe Begriff \"weis_rules_stock\") | minus | good |\n\n## How a round goes\n\n• Everyone gets the same number of cards: 12 with three, 9 with four, 6 with six\n• Tricks are won as in ordinary Jass\n• Whoever wins the trick scores its points\n• \"Undertrumping\" (siehe Begriff \"untertrumpfen\") is allowed as soon as you lack the suit led\n\n## End of the game\n\n• The last round of the game counts double\n• How many rounds are played, the players agree beforehand as a \"table rule\" (siehe Begriff \"regeln_tischregel\")\n• Whoever has the fewest points wins\n\nAlso common is a version for four that is scored with marks and zeros, like Mittlere (siehe Begriff \"variants_three_player_mittlere\"). It is described on [pagat.com](https://www.pagat.com/jass/mittlere.html)."
+  },
   "variants_specialty_stich_differenzler": {
     "faqs": [
       {
@@ -559,6 +586,33 @@
       "titel": "Stich-Differenzler"
     },
     "text": "In Stich-Differenzler (Stich means trick), a trick with the six counts as much as one with the ace. Only the number of tricks matters. Everyone predicts beforehand how many they will take. Then the task is to take exactly that many.\n\nIt belongs to the family of the Differenzler (siehe Begriff \"variants_strategic_differenzler\").\n\nAt a glance:\n• Players: 2 or 3, each for themselves\n• Cards: 12 per player with two, 9 with three\n• Prediction: the number of your own tricks\n• Scoring: the difference between prediction and tricks taken\n• Aim: the smallest total difference\n\n## Dealing\n\n• Any player deals\n• With two, everyone receives three times four cards, with three, three times three\n• The remaining cards stay face down as the stock (siehe Begriff \"expressions_stapel\")\n\n## Prediction\n\n• Before the first trick, everyone says how many tricks they want to take\n• The prediction is binding\n\n## How a round goes\n\n• Play is with trump (siehe Begriff \"expressions_trumpffarbe\"). As a \"table rule\" (siehe Begriff \"regeln_tischregel\"), the players may also agree on Obenabe (siehe Begriff \"expressions_obenabe\") or Undenufe (siehe Begriff \"expressions_undenufe\")\n• At the end, everyone counts their tricks. Every trick counts the same, whatever cards are in it\n• Whoever is too strong gives away a trick on purpose. It also pays to spoil someone else's predicted number\n\n## Counting and end of the game\n\n• The difference between predicted and taken tricks is written down. Whoever hits exactly writes 0\n• How many rounds are played, the players agree before the first round\n• Whoever has the smallest total difference wins"
+  },
+  "variants_specialty_zuger_drei": {
+    "faqs": [
+      {
+        "answer": "Two players receive 12 cards each and play. The dealer sits out and, as the Papagei, scores 10 points. A tenth of the card points is written down.",
+        "question": "How do you play Zuger for three?"
+      },
+      {
+        "answer": "The dealer. They sit out and score 10 points in every round, however it turns out.",
+        "question": "What is the Papagei in Zuger?"
+      },
+      {
+        "answer": "Whoever stays below 21 card points goes under and writes 10 minus points.",
+        "question": "What applies in Zuger below 21 card points?"
+      },
+      {
+        "answer": "To 150 score points.",
+        "question": "To how many points do you play Zuger for three?"
+      }
+    ],
+    "id": "variants_specialty_zuger_drei",
+    "metadata": {
+      "seoDescription": "In Zuger for three, two play. The dealer sits out as the Papagei and scores 10 points. A tenth of the card points is written down, played to 150.",
+      "seoTitle": "Zuger for three: rules, play and scoring | JassWiki",
+      "titel": "Zuger"
+    },
+    "text": "In Zuger for three, the dealer earns most safely. They sit out, are called the Papagei (parrot) and score 10 points in every round, however it turns out.\n\nAt a glance:\n• Players: 3, of whom 2 play\n• Cards: 12 per player, the dealer sits out\n• Scoring: a tenth of the card points\n• Aim: 150 score points\n• Special feature: as the Papagei, the dealer scores 10 points\n\n## Dealing\n\n• Before dealing, the two others say whether they accept the round\n• The dealer gives the two others twelve cards each, three times four\n• The dealer sits out and, as the Papagei, scores 10 points (siehe Begriff \"schreiben\")\n\n## Scoring\n\n• A tenth of the card points is written down\n• Whoever stays below 21 card points goes under and writes 10 minus points\n• The Papagei always scores 10 points\n\n## End of the game\n\nThe game is played to 150 score points. As soon as a player reaches them, the game (siehe Begriff \"expressions_partie\") is over."
   },
   "variants_strategic_differenzler": {
     "faqs": [
@@ -694,6 +748,114 @@
       "titel": "Handjass"
     },
     "text": "In Handjass, everyone decides for themselves whether to play. Whoever has no faith in their cards says “fort” (gone) and watches. Whoever stays in and takes too little gets a Sack (sack).\n\nHandjass is also called Butzer or Sackjass. As Schläger it has its own scoring. It is played with four, everyone for themselves. There are separate versions for three and for two players, listed below.\n\nAt a glance:\n• Players: 4, each for themselves, also with three or two\n• Cards: 36 Jass cards, 9 per player\n• Aim: be the first to reach 7 marks\n• Special feature: whoever wants to drop out says so before the round\n\n## How a round goes\n\n• The dealer gives everyone nine cards, three times three\n• The bottom card of the \"stack\" (siehe Begriff \"expressions_stapel\") sets trump (siehe Begriff \"bodentrumpf\"). It stays with the dealer, even against the six of trumps, which in other games may \"rob\" (siehe Begriff \"expressions_rauben\") it\n• The \"leading hand\" (siehe Begriff \"expressions_vorhand\") decides first whether to play, then the others in turn\n• Whoever drops out says \"fort\" (siehe Begriff \"expressions_fort\") or “I pass”\n• Whoever is still unsure says “eventuell” (maybe) or “i lose” (I'm listening) and decides for good on the second time round\n• At least two players must “come in” with their hand (siehe Begriff \"expressions_handkarten\"). If fewer than two come in, the next player deals again\n\n## Counting and scoring\n\nCard points and melds (siehe Begriff \"expressions_weis\") count.\n\n| | Handjass, Butzer, Sackjass | Schläger |\n|---|---|---|\n| Marks per round with four | 2, for the two players with the most points | 3 |\n| Minimum | 21 points | 26 points |\n| Whoever stays below | a Sack (siehe Begriff \"expressions_sack\") | a Härdöpfel (siehe Begriff \"expressions_haerdoepfel\") |\n\nA Sack and a Härdöpfel (potato) are zeros, Nuller (siehe Begriff \"expressions_nuller\") in Swiss German. Whoever carries one works it off with their next mark (siehe Begriff \"schreiben\"). Also common is the limit of 26 points for all versions. That is how [pagat.com](https://www.pagat.com/jass/handjass.html) describes it, with 21 as the original number.\n\n## End of the game\n\nThe game is played to seven marks. Whoever reaches them has won and drops out. The others play on.\n\n## For three and for two\n\n| Version | What makes it different |\n|---|---|\n| \"Handjass with the Blinder\" (siehe Begriff \"variants_strategic_handjass_blinder\") | Three players, nine cards lie ready as the Blinder, a blind hand, for swapping |\n| \"Handjass for three with Bessern\" (siehe Begriff \"variants_strategic_handjass_bessern_drei\") | Three players, everyone may swap three cards for three face-down ones |\n| \"Handjass for two\" (siehe Begriff \"variants_two_player_handjass_bessern\") | Two players, with or without Bessern |"
+  },
+  "variants_strategic_handjass_bessern_drei": {
+    "faqs": [
+      {
+        "answer": "Everyone receives nine cards plus three face-down ones. Whoever wants to improve lays down three cards from their hand and picks up the three face-down ones. Then play and scoring are as in Handjass for four.",
+        "question": "How do you play Handjass for three with Bessern?"
+      },
+      {
+        "answer": "Yes, all three cards are always swapped.",
+        "question": "Do you have to swap all three cards when improving?"
+      },
+      {
+        "answer": "Whoever picks up the three new cards may still pass.",
+        "question": "Must you play if you have improved?"
+      },
+      {
+        "answer": "Whoever lays down too many or too few cards gets a Sack, and the opponents each score a mark.",
+        "question": "What happens if you lay down the wrong number of cards when improving?"
+      }
+    ],
+    "id": "variants_strategic_handjass_bessern_drei",
+    "metadata": {
+      "seoDescription": "Handjass for three with Bessern: nine cards per player, three face-down cards to swap, trump from the dealer's hand. How to swap, play and score.",
+      "seoTitle": "Handjass for three with Bessern: rules | JassWiki",
+      "titel": "Handjass for three"
+    },
+    "text": "Bessern (improving) in Handjass for three is a swap with your eyes blindfolded. First you give up three cards, then you see what you get for them.\n\nAt a glance:\n• Players: 3, each for themselves\n• Cards: 36 Jass cards, 9 per player, plus 3 face down for Bessern\n• Aim: be the first to reach 7 marks\n• Special feature: whoever improves always swaps all three cards\n\n## Dealing and trump\n\n• Everyone receives nine cards, three times three\n• The dealer's ninth card is turned up and shows trump (siehe Begriff \"bodentrumpf\"). It belongs to the dealer and stays with them, even against the six of trumps, which in other games may \"rob\" (siehe Begriff \"expressions_rauben\") it\n• Of the remaining nine cards, everyone receives three, face down\n\n## Bessern\n\n• Whoever improves (siehe Begriff \"expressions_bessern\") first lays down three cards from their hand (siehe Begriff \"expressions_handkarten\") and then picks up the three face-down ones\n• All three cards are always swapped\n• Whoever picks up the three new cards may still pass\n• Whoever declines to improve may look at the three face-down cards\n• Whoever lays down too many or too few cards gets a Sack (siehe Begriff \"expressions_sack\"). The opponents each score a mark (siehe Begriff \"schreiben\")\n\n## Playing and scoring\n\nThen play is as in \"Handjass for four\" (siehe Begriff \"variants_strategic_handjass\"). Everyone says whether they play or “fort”. The two players with the most points each score a mark, whoever stays below 21 points a Sack. Whoever first has seven marks has won.\n\nBessern also appears in \"Handjass for two\" (siehe Begriff \"variants_two_player_handjass_bessern\")."
+  },
+  "variants_strategic_handjass_blinder": {
+    "faqs": [
+      {
+        "answer": "Three players receive nine cards each, and the remaining nine lie on the table as the Blinder. The leading hand may swap their hand for the Blinder first, then the second player, then the third. Whoever takes it plays. Only the player with the most points scores a mark, provided they have at least 21 points.",
+        "question": "How do you play Handjass with the Blinder?"
+      },
+      {
+        "answer": "The nine cards left over after dealing. One player may swap their whole hand for them.",
+        "question": "What is the Blinder in Handjass?"
+      },
+      {
+        "answer": "Yes. Whoever takes the Blinder plays. The swap stands.",
+        "question": "Must you play if you take the Blinder?"
+      },
+      {
+        "answer": "Yes. Whoever plays and holds the six of trumps may rob the turned-up card as soon as everyone has decided. At the latest, they rob before their first card.",
+        "question": "May you rob in Handjass with the Blinder?"
+      }
+    ],
+    "id": "variants_strategic_handjass_blinder",
+    "metadata": {
+      "seoDescription": "Handjass for three with the Blinder: nine cards per player, nine lie ready to swap. Whoever takes them plays. How to swap, play and score.",
+      "seoTitle": "Handjass with the Blinder: rules and scoring | JassWiki",
+      "titel": "Handjass with the Blinder"
+    },
+    "text": "In Handjass with the Blinder, a fourth hand lies on the table that belongs to no one. Whoever takes it gives up their own in exchange and plays. The swap stands, even if the new hand is worse.\n\nThe Blinder (siehe Begriff \"expressions_blinder\"), a blind hand, also appears in Ramset (siehe Begriff \"variants_multi_player_ramset\"). In Handjass for three it has nine cards.\n\nAt a glance:\n• Players: 3, each for themselves\n• Cards: 36 Jass cards, 9 per player, 9 in the Blinder\n• Aim: be the first to reach 7 marks\n• Special feature: in each round only the player with the most points scores a mark\n\n## Dealing and trump\n\n• Everyone receives nine cards, three times three. The remaining nine form the Blinder\n• The top card of the Blinder is turned up and shows trump (siehe Begriff \"bodentrumpf\")\n• The bottom card of the Blinder stays face down\n• Whoever plays and holds the six of trumps may rob (siehe Begriff \"expressions_rauben\") the turned-up card. This is possible as soon as everyone has decided whether to play. At the latest, they rob before \"playing their first card\" (siehe Begriff \"ausspiel\")\n\n## Playing and swapping\n\n• As in \"Handjass for four\" (siehe Begriff \"variants_strategic_handjass\"), everyone says whether they play\n• Then the \"leading hand\" (siehe Begriff \"expressions_vorhand\") may swap all nine cards for the Blinder. If the leading hand declines, the second player has the turn, then the third\n• Only one player takes the Blinder. Whoever takes it plays. The swap stands\n• They may look at their discarded cards once more until they play their first card\n\n## Scoring\n\n• In each round only the player with the most points scores a mark (siehe Begriff \"schreiben\"), provided they have at least 21 points\n• Whoever stays below 21 points gets a Sack (siehe Begriff \"expressions_sack\"), as with four\n• If all players stay below 21 points, each gets a Sack. Then nobody scores a mark\n• Whoever first has seven marks has won"
+  },
+  "variants_three_player_mittlere": {
+    "faqs": [
+      {
+        "answer": "Three players receive twelve cards each. Trump becomes the suit of the first card with which someone fails to follow suit. Whoever makes the highest or the lowest score writes a mark, whoever is in the middle gets two zeros.",
+        "question": "How do you play Mittlere?"
+      },
+      {
+        "answer": "Whoever does not have the suit led plays a card of another suit. That suit is trump until the end of the round.",
+        "question": "How is trump decided in Mittlere?"
+      },
+      {
+        "answer": "Whoever takes 100 card points or more gets 2 zeros, and the other two each write 1 mark.",
+        "question": "What applies in Mittlere with 100 points?"
+      },
+      {
+        "answer": "After twelve rounds, whoever has the most marks wins. Zeros cancel out marks.",
+        "question": "Who wins at Mittlere?"
+      }
+    ],
+    "id": "variants_three_player_mittlere",
+    "metadata": {
+      "seoDescription": "Mittlere for three: trump becomes the suit of the first card with which someone fails to follow suit. Whoever ends up in the middle gets two zeros.",
+      "seoTitle": "Mittlere Jass: rules, play and scoring | JassWiki",
+      "titel": "Mittlere"
+    },
+    "text": "In Mittlere (the middle one), the middle is the worst place. Whoever makes the highest or the lowest score writes a mark. Whoever lands in between gets two zeros (Nuller).\n\nNobody chooses trump. It arises during play, as soon as the first player cannot follow a suit.\n\nAt a glance:\n• Players: 3, each for themselves. Mittlere exists only for three\n• Cards: 36 Jass cards, 12 per player\n• Aim: the highest or the lowest score in the round\n• Special feature: trump becomes the suit of the first card with which a player does not follow suit\n\n## How a round goes\n\n• Everyone receives twelve cards\n• At the start there is no trump. Tricks are won as at Obenabe (siehe Begriff \"expressions_obenabe\"), but counted as in a trump game: ace 11, Banner 10, king 4, Ober 3, Under 2. As soon as a suit is trump, the Puur counts 20 and the Nell 14 in it\n• Whoever has the suit led must play it\n• Whoever does not have it plays a card of another suit. That suit is trump (siehe Begriff \"expressions_trumpffarbe\") from then on, until the end of the round\n• From then on the duty to follow suit applies as in every trump game: you may trump even if you have the suit\n• Only card points count, including the \"last trick\" (siehe Begriff \"general_scoring_rules\"), 157 per round. Melds (siehe Begriff \"expressions_weis\") and the marriage (siehe Begriff \"weis_rules_stock\") stay out\n\n## Scoring\n\nIn each round, 2 marks (siehe Begriff \"schreiben\") and 2 zeros (siehe Begriff \"expressions_nuller\") are always handed out. The first case in the list that applies counts:\n\n| Case | Who writes what |\n|---|---|\n| A player takes all the tricks, a match (siehe Begriff \"expressions_matsch\") | they 2 marks, the other two 1 zero each |\n| A player takes no trick | they 2 zeros, the other two 1 mark each |\n| A player takes 100 card points or more | they 2 zeros, the other two 1 mark each |\n| Two players have the same number of points | those two 1 zero each, the third 2 marks |\n| Otherwise | the highest and the lowest score 1 mark each, the middle one 2 zeros |\n\nIf everyone can follow suit in all twelve tricks, the round stays without trump. It is cancelled.\n\n## End of the game\n\nA game (siehe Begriff \"expressions_partie\") has twelve rounds, and everyone deals four times. Marks and zeros cancel each other out. Whoever has the most marks at the end has won."
+  },
+  "variants_two_player_handjass_bessern": {
+    "faqs": [
+      {
+        "answer": "Each person gets 9 cards and 3 for Bessern, and the 19th card shows trump. Whoever makes more points scores 1 mark, provided they have at least 21.",
+        "question": "How do you play Handjass for two?"
+      },
+      {
+        "answer": "When you stay below 21 points. If both stay below, both get a Sack and no one scores.",
+        "question": "When do you get a Sack in Handjass for two?"
+      },
+      {
+        "answer": "Then there is no play and the other scores the mark.",
+        "question": "What happens if one player drops out?"
+      },
+      {
+        "answer": "As soon as someone has 7 marks. The other one has lost.",
+        "question": "When is the game over?"
+      }
+    ],
+    "id": "variants_two_player_handjass_bessern",
+    "metadata": {
+      "seoDescription": "Handjass for two: how cards are dealt and improved, when you rob with the six of trumps and who scores the mark at the end.",
+      "seoTitle": "Handjass for two: rules, play and scoring | JassWiki",
+      "titel": "Handjass for two"
+    },
+    "text": "With two, Handjass keeps its essence: whoever makes more points scores a mark. Whoever makes too few gets a Sack. Play continues until someone has 7 marks.\n\nAt a glance:\n• Players: 2\n• Cards: 36 Jass cards, 9 per person and 3 for Bessern\n• Aim: be the first to reach 7 marks\n• Special feature: 1 mark per round, below 21 points there is a Sack\n\n## Dealing with Bessern\n\n• The dealer first gives each player 9 cards, in 3 rounds of 3\n• The 19th card is turned up and shows the \"trump suit\" (siehe Begriff \"bodentrumpf\"). Whoever has the six of trumps may rob (siehe Begriff \"expressions_rauben\") this card\n• The next 6 cards are dealt one at a time, 3 for each person. With them the players \"improve\" (siehe Begriff \"expressions_bessern\")\n• Whoever improves swaps all 3: first they lay down 3 of their own cards, then they pick up the 3 new ones. Whoever declines may look at the 3 face-down cards\n• The remaining cards form the stock (siehe Begriff \"expressions_stapel\"). You may look at its bottom card\n\n## Playing or dropping out\n\nFirst the dealer's opponent decides, then the dealer: play or drop out. If one drops out, there is no play and the other scores the mark. Play is as in \"Handjass for four\" (siehe Begriff \"variants_strategic_handjass\"), with melds (siehe Begriff \"expressions_weis\") and the marriage (siehe Begriff \"weis_rules_stock\").\n\n## Scoring\n\n• Whoever makes more points scores 1 mark (siehe Begriff \"schreiben\"), provided they have at least 21 points\n• Whoever stays below 21 points gets a Sack (siehe Begriff \"expressions_sack\")\n• If both stay below 21, both get a Sack and no one scores\n• Once someone has 7 marks, the game is over. The other one has lost\n\nAlso common is the limit of 26 points instead of 21, as [pagat.com](https://www.pagat.com/jass/handjass.html) describes it. There, two players play with a Blinder instead of Bessern, as in \"Handjass with the Blinder\" (siehe Begriff \"variants_strategic_handjass_blinder\")."
   },
   "weis_rules_stock": {
     "faqs": [
