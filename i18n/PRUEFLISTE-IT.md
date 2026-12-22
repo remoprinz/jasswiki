@@ -24,10 +24,10 @@ Ogni riga riporta la parola tedesca, la nostra scelta in italiano, una frase tra
 
 | Tedesco | La nostra scelta | Frase d'esempio | Articolo (indirizzo su jasswiki.ch) | Perché la domanda | Altra forma | Sì / io dico … |
 |---|---|---|---|---|---|---|
-| Trumpf | briscola | L'asso di briscola perde contro il Nell. | /begriffe/kartenbezeichnungen/nell/ (expressions_nell) | parola dell'app, le notizie di jassverband.ch dicono «atout» | atout | |
+| Trumpf | briscola | Si esce con briscola solo per necessità. | /taktiken-und-strategien/differenzler/ (differenzler_taktik) | parola dell'app, le notizie di jassverband.ch dicono «atout» | atout | |
 | Under, Ober, Banner | Under, Ober, Banner | Asso 11, Banner 10, re 4, Ober 3, Under 2. | /regeln/kartenwerte/ (general_card_values) | nomi tedeschi delle carte mantenuti. Carte francesi: fante, donna, dieci | fante, donna, dieci | |
 | Puur, Nell | Puur, Nell | Quale carta si chiama Puur e quale Nell? | /grundlagen-kultur/jasskarten/ (expressions_kartenfarben) | parole tedesche come nell'app | buur, näll | |
-| blutter Puur, blutte Karte | Puur singolo, carta singola | Il «König» può allora saltare singole mani | /varianten/bieter/ (variants_strategic_bieder) | ripreso dal bridge | secco | |
+| blutter Puur, blutte Karte | Puur singolo, carta singola | È calcolato il valore di una singola mano. | /taktiken-und-strategien/austrumpfen/schieben-ansagen-austrumpfen/ (schieber_studie_schieben_ansagen_austrumpfen) | ripreso dal bridge | secco | |
 | Bock (höchste verbliebene Karte einer Farbe) | «Bock» | Chi sa quali sono state giocate conosce il «Bock». | /begriffe/kartenbezeichnungen/bock/ (expressions_bock) | parola tedesca mantenuta | carta franca | |
 | Schilten im französischen Blatt der App | Schilten (wiki), «Picche» (app) | Asso e re di Schilten portano almeno 15. | /varianten/sidi-barrani/ (variants_strategic_sidi_barrani) | diverso dall'app |  | |
 
@@ -36,10 +36,10 @@ Ogni riga riporta la parola tedesca, la nostra scelta in italiano, una frase tra
 | Tedesco | La nostra scelta | Frase d'esempio | Articolo (indirizzo su jasswiki.ch) | Perché la domanda | Altra forma | Sì / io dico … |
 |---|---|---|---|---|---|---|
 | Spiel (eine Verteilung) | mano | Ridare le carte: la mano viene annullata. | /weis-regeln/weispunkte/ (expressions_weis) | parola dell'app | smazzata | |
-| Vorhand | chi è di mano | Chi esce quando chi è di mano ha passato? | /begriffe/grundbegriffe/vorhand/ (expressions_vorhand) | parola dell'app |  | |
-| ansagen (Trumpf, Spielart) | scegliere, la scelta | Chi sceglie decide da quale si comincia. | /ansagen/slalom-zickzack/ (expressions_slalom) | scelto da noi per riservare «dichiarare» ai saggi. L'app chiama chi sceglie «Dichiaratore» | chiamare | |
+| Vorhand | chi è di mano | Solo quando chi è di mano sceglie da sé. | /taktiken-und-strategien/kommunikation-signale/nachschmeissen/ (expressions_nachschmeissen) | parola dell'app |  | |
+| ansagen (Trumpf, Spielart) | scegliere, la scelta | Solo quando chi è di mano sceglie da sé. | /taktiken-und-strategien/kommunikation-signale/nachschmeissen/ (expressions_nachschmeissen) | scelto da noi per riservare «dichiarare» ai saggi. L'app chiama chi sceglie «Dichiaratore» | chiamare | |
 | schieben, «geschoben» | passare, «passo» | Appena un passo decide, il confronto finisce: | /weis-regeln/weispunkte/ (expressions_weis) | parola detta al tavolo, tradotta da noi | «schiebo», «geschoben» | |
-| ausspielen | uscire, l'uscita | Chi arriva per primo a 17 vince ed esce. | /varianten/pandur/ (variants_strategic_pandur) | più forme in uso | aprire, attaccare | |
+| ausspielen | uscire, l'uscita | Si esce con briscola solo per necessità. | /taktiken-und-strategien/differenzler/ (differenzler_taktik) | più forme in uso | aprire, attaccare | |
 | Stich kehren | girare la presa | prima che la presa sia girata · La presa va agli avversari. | /regeln/fehler-verstoesse/nichtfarben/ (nichtfarben) | forma creata da noi | raccogliere la presa | |
 | abheben, Ablupf | alzare, l'alzata, «Ablupf» | L'alzata delle carte e il suo risultato. | /begriffe/grundbegriffe/ablupf/ (expressions_ablupf) | più forme in uso | tagliare il mazzo | |
 | Geber | mazziere | Lo stesso mazziere dà di nuovo le carte. | /regeln/fehler-verstoesse/karte-faellt-runter/ (karte_faellt_runter) | termine generale dei giochi di carte | chi dà le carte | |
@@ -76,11 +76,11 @@ Ogni riga riporta la parola tedesca, la nostra scelta in italiano, una frase tra
 
 | Tedesco | La nostra scelta | Frase d'esempio | Articolo (indirizzo su jasswiki.ch) | Perché la domanda | Altra forma | Sì / io dico … |
 |---|---|---|---|---|---|---|
-| Nachschmeissen | «Nachschmeissen», fare seguire | Ne fanno parte il «Nell vor Puur», tirare briscola dall'alto o dal basso, lo scarto e il «Nachschmeissen». | /grundlagen-kultur/jass-ki/ (jass_ki) | parola dell'app, verbo creato da noi. Una carta dell'app dice «Sbloccare» | sbloccare | |
+| Nachschmeissen | «Nachschmeissen», fare seguire | Che cosa significa «Nachschmeissen» nel jass? | /taktiken-und-strategien/kommunikation-signale/nachschmeissen/ (expressions_nachschmeissen) | parola dell'app, verbo creato da noi. Una carta dell'app dice «Sbloccare» | sbloccare | |
 | schmieren | caricare | B carica il suo Banner: è lo «schmieren» | /varianten/sidi-barrani/ (variants_strategic_sidi_barrani) | ripreso dalla briscola |  | |
-| am Drücker, Wand, Brättli | in tedesco, tra virgolette | I «Brättli» sono le quattro carte basse di un seme: il sei, il sette, l'otto e il nove. | /begriffe/kartenbezeichnungen/braettli/ (expressions_braettli) | parole tedesche mantenute |  | |
-| Hoch-Tief, Tief-höher | «Hoch-Tief», «Tief-höher» |  | non ancora in un articolo | parola tedesca mantenuta | alto-basso | |
-| Austrumpfen | tirare briscola | Quando si gioca con una briscola, prima bisogna tirare briscola. | /begriffe/grundbegriffe/wand/ (expressions_wand) | parola dell'app |  | |
+| am Drücker, Wand, Brättli | in tedesco, tra virgolette | Un «Brättli» vuol dire: ho il Puur singolo. | /taktiken-und-strategien/kommunikation-signale/austrumpfen-hoch-oder-tief/ (schieber_taktiken_hoch_tief) | parole tedesche mantenute |  | |
+| Hoch-Tief, Tief-höher | «Hoch-Tief», «Tief-höher» | Questa convenzione si chiama «Hoch-Tief». | /taktiken-und-strategien/kommunikation-signale/ (schieber_taktiken_advanced) | parola tedesca mantenuta | alto-basso | |
+| Austrumpfen | tirare briscola | Che cosa significa tirare briscola nel jass? | /taktiken-und-strategien/austrumpfen/ (schieber_taktiken_austrumpfen) | parola dell'app |  | |
 | Untertrumpfen | «Untertrumpfen», giocare una briscola più bassa | Nel jass si può giocare una briscola più bassa? | /regeln/regelgrundlagen/ (general_most_important_rules) | nessuna fonte, parola tedesca mantenuta | sottotagliare | |
 
 ### Tipi di jass
@@ -90,7 +90,7 @@ Ogni riga riporta la parola tedesca, la nostra scelta in italiano, una frase tra
 | Bieten, Gebot, Meistbietender | offrire, offerta, il miglior offerente | Il miglior offerente · Il suo partner · Ogni «Bauer» | /varianten/bieter/ (variants_strategic_bieder) | scelto da noi | licitare, licitazione | |
 | Doppeln, Kontern | contrare, surcontrare | Match in Bock, offerto e contrato · 1542 | /varianten/bolschewik-4-spieler/ (variants_strategic_bolschewik) | ripreso dal bridge |  | |
 | Bockmatsch (Bolschewik) | match in Bock | Match in Bock, offerto e contrato · 1542 | /varianten/bolschewik-4-spieler/ (variants_strategic_bolschewik) | forma creata da noi |  | |
-| Puur zu dritt, Nell zu viert | Puur terzo, Nell quarto | Di regola un Puur terzo o un Nell quarto fa una briscola forte. | /ansagen/trumpffarbe/ (expressions_trumpffarbe) | ripreso dal bridge |  | |
+| Puur zu dritt, Nell zu viert | Puur terzo, Nell quarto | Con il Puur terzo prendere porta in media 16 punti. | /taktiken-und-strategien/kommunikation-signale/austrumpfen-hoch-oder-tief/ (schieber_taktiken_hoch_tief) | ripreso dal bridge |  | |
 | Eröffnung, Hilfe, Ass-Ansage (Sidi-Barrani) | apertura, aiuto, offerta d'asso | L'offerta d'asso è però un'offerta come un'altra. | /varianten/sidi-barrani/ (variants_strategic_sidi_barrani) | forma creata da noi |  | |
 | Passe (EDJV-Turnier) | serie («Passen») | Un turno ha 16 mani, 4 serie («Passen») di 4 mani ciascuna | /varianten/differenzler-verdeckt/ (variants_strategic_differenzler_verdeckt) | scelto da noi | passata | |
 | Ansage beim Differenzler | pronostico | Che cos'è il pronostico aperto nel jass? | /begriffe/punktebegriffe/offene-ansage/ (expressions_offene_ansage) | scelto da noi |  | |
@@ -127,7 +127,7 @@ Ogni riga riporta la parola tedesca, la nostra scelta in italiano, una frase tra
 |---|---|---|---|---|---|---|
 | Quer, Guschti, Mary, Mitte, Slalom (Namen der Ansagen) | nomi tedeschi mantenuti | Qual è la differenza tra Guschti e Mary? | /ansagen/quer/ (expressions_guschti) | parole tedesche mantenute |  | |
 | Zwischendurch, Gusti, Tännli, Mezzo, Zickzack | «Zwischendurch», «Gusti», «Tännli», «Mezzo», «Zickzack» | La Mitte si chiama anche «Tännli» o «Mezzo». | /ansagen/mitte/ (expressions_mitte) | parole tedesche mantenute |  | |
-| oben übergeben, unten übergeben (Slalom) | «cedere la mano in alto», «cedere la mano in basso» | Per questo nello scarto c'è una convenzione diffusa: una carta sopra il Banner significa «cedere la mano in alto», una carta sotto «cedere la mano in basso». | /ansagen/slalom-zickzack/ (expressions_slalom) | forma creata da noi |  | |
+| oben übergeben, unten übergeben (Slalom) | «cedere la mano in alto», «cedere la mano in basso» | Nello Slalom questa è spesso l'unica possibilità di dire al partner se cedere la mano in alto o in basso. | /taktiken-und-strategien/kommunikation-signale/ (schieber_taktiken_advanced) | forma creata da noi |  | |
 | Verwerfen | scarto, scartare | Per saperne di più: «Scarto nello Slalom». | /ansagen/slalom-zickzack/ (expressions_slalom) | parola dell'app |  | |
 | Eine Ansage ohne Trumpf | una scelta senza briscola | Una scelta senza briscola, con l'ordine rovesciato. | /ansagen/undenufe/ (expressions_undenufe) | scelto da noi per riservare «dichiarare» ai saggi |  | |
 
@@ -185,3 +185,9 @@ Ogni riga riporta la parola tedesca, la nostra scelta in italiano, una frase tra
 | Knecht (quinto giocatore) | «Knecht» | Nello Schieber in cinque si chiama così il quinto giocatore, detto anche «Knecht». | /begriffe/grundbegriffe/joker-knecht/ (expressions_joker) | parola tedesca mantenuta |  | |
 | Narr (Schellen-Under) | giullare | Il giullare c'è anche lui: è l'Under di Schellen. | /begriffe/kartenbezeichnungen/schellen/ (color_schellen) | tradotto da noi | buffone | |
 | «am Schweizer Jasstisch» (Ecke, Schaufel) | al tavolo da jass svizzero-tedesco | In Germania si dice Karo, in francese carreau, al tavolo da jass svizzero-tedesco Ecke. | /begriffe/kartenbezeichnungen/ecke/ (color_ecke) | precisazione aggiunta da noi, perché in Ticino si dice quadri e picche |  | |
+| Querverwerfen | «Querverwerfen», lo scarto «di traverso» | Un segno di traverso sulla lavagna nello Schellenjass. | /begriffe/punktebegriffe/rampo/ (expressions_rampo) | parola tedesca mantenuta, spiegazione nostra | scarto incrociato | |
+| Trumpfstich | presa di briscola | Si taglia con la presa di briscola più piccola. | /taktiken-und-strategien/differenzler/ (differenzler_taktik) | forma creata da noi |  | |
+| tauchen (Differenzler) | tuffarsi | Se tutti si tuffano, si è pronosticato troppo poco. | /taktiken-und-strategien/differenzler/ (differenzler_taktik) | tradotto da noi | passare sotto, stare basso | |
+| «Winkelried spielen» | «giocare Winkelried» | Von Burg lo chiama «giocare Winkelried». | /taktiken-und-strategien/differenzler/ (differenzler_taktik) | espressione di Jürg von Burg, tradotta alla lettera |  | |
+| Puur zu zweit | Puur secondo | Con il Puur secondo prendere costa in media 11 punti. | /taktiken-und-strategien/kommunikation-signale/austrumpfen-hoch-oder-tief/ (schieber_taktiken_hoch_tief) | ripreso dal bridge |  | |
+| Klassiker (Schieber mit Faktoren) | Classico | Questi numeri vengono da partite vere nel Classico su JassGuru. | /taktiken-und-strategien/austrumpfen/schieben-ansagen-austrumpfen/ (schieber_studie_schieben_ansagen_austrumpfen) | nome dell'app |  | |

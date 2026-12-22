@@ -2219,5 +2219,221 @@
       "uebersetzt": "2026-12-22",
       "lektorat": "offen"
     }
+  },
+  "expressions_nachschmeissen": {
+    "deHash": "e5d9a62d9a381be2b358366fbc092d29088ce1086efd2fd4d9181e2498c7537e",
+    "deStand": "1eee344",
+    "fr": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "offen"
+    },
+    "it": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "offen"
+    }
+  },
+  "schieber_taktiken_advanced": {
+    "deHash": "4350a00e8401043c3e95b3faa89aa27ef780ff2c0018425febbc10c68a7a3bce",
+    "deStand": "1eee344",
+    "fr": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "offen"
+    },
+    "it": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "offen"
+    }
+  },
+  "schieber_taktiken_anziehen": {
+    "deHash": "a1eecb24ebe5f7d33de4706428a17b63e7ca7fa9bf0cc0a7451454fe10621e3c",
+    "deStand": "1eee344",
+    "fr": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "offen"
+    },
+    "it": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "offen"
+    }
+  },
+  "schieber_taktiken_hoch_tief": {
+    "deHash": "6a80e7bd2ea2369135c2d1bebb9f3a83a48cf630d7b58b13c2b5d1918d0ba77c",
+    "deStand": "1eee344",
+    "fr": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "offen"
+    },
+    "it": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "offen"
+    }
+  },
+  "schieber_taktiken_querverwerfen": {
+    "deHash": "b8d6996dfd2c41025ab64f7a9c79ac251ddcb0100c9e29bed8b5f71bcb4df5eb",
+    "deStand": "1eee344",
+    "fr": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "offen"
+    },
+    "it": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "offen"
+    }
+  },
+  "schieber_taktiken_scoring": {
+    "deHash": "6d9976f9b67a5d64a3c58a2639babe38a4f6395286983429ea0ad1c83e35400f",
+    "deStand": "1eee344",
+    "fr": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "offen"
+    },
+    "it": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "offen"
+    }
+  },
+  "schieber_taktiken_verwerfen": {
+    "deHash": "57547e71d9378cea5f54b8c2d3697b624977a6d9393957d6c7a85ffc2ea45b90",
+    "deStand": "1eee344",
+    "fr": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "offen"
+    },
+    "it": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "offen"
+    }
+  },
+  "schieber_taktiken_verwerfen_quer": {
+    "deHash": "771782b8c48153d12d54db7affe202575b25b59e5c056f70d095b4d54105a496",
+    "deStand": "1eee344",
+    "fr": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "offen"
+    },
+    "it": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "offen"
+    }
+  },
+  "schieber_taktiken_verwerfen_slalom": {
+    "deHash": "121560a9ca86cca6b3c6efdd3d65135a67741fe8bb20f1f7c20fe2f2105ce455",
+    "deStand": "1eee344",
+    "fr": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "offen"
+    },
+    "it": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "offen"
+    }
+  },
+  "schieber_taktiken_nell_vor_puur": {
+    "deHash": "f39b1826f919e0421dbb90c69cf5f111bf34395b1cd95a182001026ae4db2ce6",
+    "deStand": "1eee344",
+    "fr": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "offen"
+    },
+    "it": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "offen"
+    }
+  },
+  "schieber_taktiken_austrumpfen": {
+    "deHash": "9af377139be126d959fd969a7e6e0e1f77bb92f35b94ff0b43fc60943eee4116",
+    "deStand": "1eee344",
+    "fr": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "offen"
+    },
+    "it": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "offen"
+    }
+  },
+  "schieber_studie_schieben_ansagen_austrumpfen": {
+    "deHash": "5c7acc451872ac404e01c3fb93e79193e89aa819fc3b4049995103fec523fbc1",
+    "deStand": "1eee344",
+    "fr": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "offen"
+    },
+    "it": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "offen"
+    }
+  },
+  "differenzler_taktik": {
+    "deHash": "4c2ad323536a11f44068c7a378e11ed9c2f0c16b44c5ca2b20a89b50a01687d4",
+    "deStand": "1eee344",
+    "fr": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "offen"
+    },
+    "it": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "offen"
+    }
+  },
+  "variants_strategic_differenzler": {
+    "deHash": "75b9d0906d8b5e5189f655839161aec0dbb8fc08b60222bd002c37cbc7d79644",
+    "deStand": "1eee344",
+    "fr": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "offen"
+    },
+    "it": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "offen"
+    }
+  },
+  "jassapps_jassch": {
+    "deHash": "774ca1fd4204c0f69b58527f8efdb8db0935ce432b03dfc21883258f5115bba8",
+    "deStand": "1eee344",
+    "fr": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "offen"
+    },
+    "it": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "offen"
+    }
+  },
+  "jassapps_jasspro": {
+    "deHash": "e835b38efadac5a7597d81d04f6915ed244e0a643b0b34e55621cd1453e32e05",
+    "deStand": "1eee344",
+    "fr": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "offen"
+    },
+    "it": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "offen"
+    }
+  },
+  "jassapps_swissjass": {
+    "deHash": "e1b01e5ba4c3bac6a8098aff9871c68dbef0c7c5a2df10630505948cb13ef323",
+    "deStand": "1eee344",
+    "fr": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "offen"
+    },
+    "it": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "offen"
+    }
+  },
+  "jassapps_chasch_jasse": {
+    "deHash": "d626a62236811d53ce4d2f1c0e633dce18547fe09033e58cebffe188a5e4a054",
+    "deStand": "1eee344",
+    "fr": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "offen"
+    },
+    "it": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "offen"
+    }
   }
 }

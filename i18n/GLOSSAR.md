@@ -341,3 +341,34 @@ Angleichung im gesiegelten Bestand: `~/Mitte/Texte/jasswiki-glossar-angleichung-
 | zählt einfach, zweifach, dreifach, vierfach (Coiffeur) | compte une fois, deux fois, trois fois, quatre fois | conta una volta, due volte, tre volte, quattro volte | gesetzt | wie «compte cinq fois» |
 | am Schweizer Jasstisch (Ecke, Schaufel) | à la table de jass alémanique | al tavolo da jass svizzero-tedesco | Vorschlag | DE meint die Deutschschweiz, in der Romandie heisst es carreau, pique. Meldung an SCHIRI |
 | Narr (Schellen-Under) | bouffon | giullare | Vorschlag | |
+
+## Taktik und Rest (22.12.26, 18 Artikel)
+
+| DE | FR | IT | Status | Quelle, Begründung |
+|---|---|---|---|---|
+| Kommunikation & Signale (Artikeltitel) | Communication et signaux | Comunicazione e segnali | Vorschlag | |
+| Anziehen (Artikeltitel) | Appeler (Anziehen) | Chiamare (Anziehen) | gesetzt | SCHIRI 22.12., App |
+| Verwerfen, verwerfen | la défausse, se défausser (de) | lo scarto, scartare | gesetzt | App «Défausse» / «Scarto» |
+| Querverwerfen | « Querverwerfen », la défausse « en travers » | «Querverwerfen», lo scarto «di traverso» | offen | Prüfliste |
+| Punktetaktiken | Tactiques de points | Tattiche di punteggio | Vorschlag | |
+| Austrumpfen: hoch oder tief (Artikeltitel) | Faire tomber les atouts haut ou bas | Tirare briscola alto o basso | gesetzt | wie der Linktext im Schieber-Artikel |
+| hoch-tief, tief-höher | « hoch-tief » (haut-bas), « tief-höher » (bas-plus haut) | «hoch-tief» (alto-basso), «tief-höher» (basso-più alto) | offen | Name bleibt deutsch, Übersetzung einmal in Klammern |
+| Trumpfansager, Ansager | preneur | chi ha scelto (la briscola), chi sceglie | gesetzt | wie Bestand, IT ohne «dichiarare» |
+| Trumpfstich | pli d'atout | presa di briscola | Vorschlag | |
+| Puur zu zweit | bour second | Puur secondo | gesetzt | wie bour troisième / Puur terzo |
+| klein geben, kleiner Trumpf | donner petit, petit atout | dare piccolo, briscola piccola | Vorschlag | |
+| Klassiker (Schieber mit Faktoren) | Classique | Classico | gesetzt | App-Katalog |
+| oberstes / unterstes Fünftel | cinquième supérieur / inférieur | quinto superiore / inferiore | Vorschlag | |
+| Standardfehler | erreur type | errore standard | Vorschlag | |
+| Prototyp, der ältere Jassbot der App | le prototype, l'ancien bot de jass de l'appli | il prototipo, il vecchio bot di jass dell'app | gesetzt | Sprachregel 09.12. |
+| Online-Elo | Elo en ligne | Elo online | Vorschlag | |
+| Differenzler-Taktik | Tactique du Differenzler | Tattica del Differenzler | Vorschlag | FR ohne Akzent (FEILE) |
+| tauchen (Differenzler) | plonger (« tauchen ») | tuffarsi («tauchen») | offen | Prüfliste |
+| «Winkelried spielen» | « jouer Winkelried » | «giocare Winkelried» | offen | Ausdruck von Jürg von Burg |
+| EDJV | Eidgenössischer Differenzler Jass Verband (EDJV) | ebenso | gesetzt | Eigenname, Quellentitel deutsch mit Übersetzung in Klammern |
+| Jass-Lobbys (Swisslos) | Lobbys de jass | Lobby di jass | gesetzt | wie «le Lobby» |
+| Swisslos Interkantonale Landeslotterie | Swisslos Loterie intercantonale | Swisslos Lotteria Intercantonale | Vorschlag | Name der Anbieterin, Prüfliste |
+| Varianten der Anbieter (Einfach, Schaufel doppelt) | deutsch in Guillemets | ebenso | offen | FR-Fassung der Apps unbekannt |
+| öffentlicher Stammtisch (Chasch Jasse?) | table des habitués publique | tavolo fisso pubblico | gesetzt | SCHIRI 22.12. |
+| Computerfiguren | personnages virtuels | personaggi virtuali | Vorschlag | wie joueur virtuel |
+| Merkmal / Angabe (Tabelle) | Caractéristique / Détail | Caratteristica / Dettaglio | gesetzt | wie jassapps_jass_fuer_windows |
