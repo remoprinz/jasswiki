@@ -153,3 +153,6 @@ Chaque ligne donne le mot allemand, notre choix en français, une phrase tirée 
 |---|---|---|---|---|---|---|
 | Anziehen (Partnerzeichen) | l'appel, appeler | Les ethnologues l'appellent ligne Brünig-Napf-Reuss. | /regeln/kartenverteilung/jass-regionen/ (general_geography_regions) | forme créée par nous | appeler une couleur | |
 | Jass-KI | l'IA de jass | À quel point l'IA de jass est-elle forte ? | /grundlagen-kultur/jass-ki/ (jass_ki) | mot de l'appli |  | |
+| Ränge des Jass-Elo (Göpf Egg, Jassgott … Just Egg) | noms allemands de l'appli conservés | ≥ 100 · ≥ 100 · Jassstudent (départ) 👨‍🎓 | /grundlagen-kultur/jass-elo/ (jass_elo_meta) | l'appli n'a pas encore de noms français pour les niveaux |  | |
+| Tisch-Elo | Tisch-Elo | Tisch-Elo · Elo en ligne (Arena) · Niveau | /grundlagen-kultur/jass-elo/ (jass_elo_meta) | mot allemand de l'appli conservé | Elo de table | |
+| Strichdifferenz | différence de traits | À partir de l'écart entre la différence de traits réelle et la différence attendue, pondéré par le facteur K. | /grundlagen-kultur/jass-elo/ (jass_elo_meta) | forme créée par nous |  | |

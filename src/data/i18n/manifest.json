@@ -1643,5 +1643,17 @@
       "uebersetzt": "2026-12-22",
       "lektorat": "offen"
     }
+  },
+  "jass_elo_meta": {
+    "deHash": "85fc9561290d77ecda9c5fc9c242f92b2324dc5e8a617bc620dd8ba4cbed0a09",
+    "deStand": "b82d926",
+    "fr": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "offen"
+    },
+    "it": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "offen"
+    }
   }
 }

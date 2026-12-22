@@ -287,3 +287,18 @@ Prüfliste für die Muttersprachler: `i18n/PRUEFLISTE-FR.md` und `i18n/PRUEFLIST
 | Aktivdienst, Wirteverein, Strafgesetzbuch | service actif, Société des cafetiers, Code pénal suisse | servizio attivo, Società degli esercenti, Codice penale svizzero | Vorschlag | |
 | Zahlen mit Tausendertrennung | 80'000 | 80'000 | gesetzt | Schweizer Schreibweise wie DE |
 | Jahrhundert | XVIe siècle | XVI secolo | gesetzt | römisch, darum meldet die Zahlprüfung diese Stellen |
+
+## Kultur und Geschichte, zweiter Teil (22.12.26)
+
+| DE | FR | IT | Status | Quelle, Begründung |
+|---|---|---|---|---|
+| Jass-KI | IA de jass | IA del jass | gesetzt | wie jassapps_jassguru (FEILE 22.12.) |
+| Fachhochschule Nordwestschweiz | Haute école spécialisée du Nord-Ouest de la Suisse | Scuola universitaria professionale della Svizzera nordoccidentale | gesetzt | amtliche Namen |
+| Knöpfe Sofort jassen, Privater Tisch, Projekt AlphaJass | « Jasser tout de suite », « Table privée », « Projet AlphaJass » | «Gioca subito», «Tavolo privato», «Progetto AlphaJass» | gesetzt | App-Katalog |
+| Jass des Tages, Jasscoach, Albis 001, JassWars, JassMasters | bleiben | bleiben | gesetzt | Namen (App) |
+| Anziehen | l'appel, appeler | il richiamo, richiamare | offen | Prüfliste, Artikel folgt mit Taktik |
+| Ränge des Jass-Elo | deutsche App-Namen | deutsche App-Namen | offen | App hat keine FR/IT-Namen (shared/rating-tiers.ts) |
+| Tisch-Elo | Tisch-Elo | Tisch-Elo | Vorschlag | App |
+| Strichdifferenz | différence de traits | differenza di segni | Vorschlag | |
+| Formelwörter (Erwartete Diff., Striche) | Diff. attendue, Traits | Diff. attesa, Segni | Vorschlag | Variablen Deviation, TargetPoints, maxDiff bleiben |
+| Bauer im Wortspiel (jas, Puur, Bauer) | valet, « Bauer » le paysan | fante, «Bauer» il contadino | Vorschlag | Wortspiel jas = Bauer = Puur mit einer kurzen Erklärung übertragen |

@@ -24,7 +24,7 @@ Ogni riga riporta la parola tedesca, la nostra scelta in italiano, una frase tra
 
 | Tedesco | La nostra scelta | Frase d'esempio | Articolo (indirizzo su jasswiki.ch) | Perché la domanda | Altra forma | Sì / io dico … |
 |---|---|---|---|---|---|---|
-| Trumpf | briscola | Quanto valgono le carte con la briscola? | /regeln/punktezaehlung/schieber-varianten/ (matsch) | parola dell'app, le notizie di jassverband.ch dicono «atout» | atout | |
+| Trumpf | briscola | In olandese «nel» è il nove di briscola. | /geschichte/wortherkunft/woher-kommt-das-wort-jass/ (history_etymology) | parola dell'app, le notizie di jassverband.ch dicono «atout» | atout | |
 | Under, Ober, Banner | Under, Ober, Banner | Re e Ober del seme di briscola, 20 punti. | /weis-regeln/weispunkte/ (expressions_weis) | nomi tedeschi delle carte mantenuti. Carte francesi: fante, donna, dieci | fante, donna, dieci | |
 | Puur, Nell | Puur, Nell | Quale carta si chiama Puur e quale Nell? | /grundlagen-kultur/jasskarten/ (expressions_kartenfarben) | parole tedesche come nell'app | buur, näll | |
 | blutter Puur, blutte Karte | Puur singolo, carta singola | Il «König» può allora saltare singole mani | /varianten/bieter/ (variants_strategic_bieder) | ripreso dal bridge | secco | |
@@ -100,7 +100,7 @@ Ogni riga riporta la parola tedesca, la nostra scelta in italiano, una frase tra
 | Bieter und Schafhauser: König, Bauern, Bauernpartei | «König», «Bauern», «Bauernpartei» | La «Bauernpartei» segna il «match con premio» | /varianten/bieter/ (variants_strategic_bieder) | nomi tedeschi dei ruoli mantenuti | il re, i contadini | |
 | Ränge beim Arschlöchle | «König», «Vize-König», «Bürger», «Vize-Arschloch», «Arschloch» | Il «Vize-Arschloch» e il «Vize-König» scambiano una carta ciascuno. | /varianten/arschloechle/ (variants_multi_player_arschloechle) | nomi tedeschi dei ruoli mantenuti |  | |
 | Coiffeur-Schieber | «Coiffeur-Schieber» | Come al Coiffeur-Schieber, ma ognuno per sé. | /varianten/einzel/ (variants_family_einzel_coiffeur) | parola tedesca mantenuta |  | |
-| fällt herunter (Zuger) | va sotto | Tutto al riguardo si trova sotto i valori delle carte. | /grundlagen-kultur/jasskarten/ (expressions_kartenfarben) | scelto da noi |  | |
+| fällt herunter (Zuger) | va sotto | Che cosa valga oggi si trova sotto Untertrumpfen. | /geschichte/jassbuch-heinrich-koch-1891/ (history_koch_1891) | scelto da noi |  | |
 | Mehrling, Paar, Drilling | gruppo, coppia, tris | Si apre con una carta singola o con un gruppo, cioè una coppia, un tris o più carte dello stesso valore | /varianten/arschloechle/ (variants_multi_player_arschloechle) | ripreso dal poker |  | |
 | Ablupf, schlecken, rauben, Blinder, Kehr | in tedesco, tra virgolette | Che cosa significa «schlecken» nel jass Zwick? | /varianten/zwick/ (variants_multi_player_zwick_jass) | parole tedesche mantenute |  | |
 | Sack, Härdöpfel, Vogel, Papagei, Rampo, Belli | in tedesco, Papagei con «pappagallo» | Resta fuori, si chiama «Papagei» (pappagallo) e segna 10 punti in ogni mano, comunque vada. | /varianten/zuger/ (variants_specialty_zuger_drei) | parole tedesche mantenute |  | |
@@ -153,3 +153,6 @@ Ogni riga riporta la parola tedesca, la nostra scelta in italiano, una frase tra
 |---|---|---|---|---|---|---|
 | Anziehen (Partnerzeichen) | il richiamo, richiamare | Chi conosce le regole impara il gioco con il partner: lo scarto, il richiamo e tirare briscola. | /jassen-lernen/ (jassen_lernen) | forma creata da noi | chiamare un seme | |
 | Jass-KI | l'IA del jass | Albis 001 è la prima generazione dell'IA del jass. | /grundlagen-kultur/jass-ki/ (jass_ki) | parola dell'app |  | |
+| Ränge des Jass-Elo (Göpf Egg, Jassgott … Just Egg) | nomi tedeschi dell'app mantenuti | ≥ 100 · ≥ 100 · Jassstudent (partenza) 👨‍🎓 | /grundlagen-kultur/jass-elo/ (jass_elo_meta) | l'app non ha ancora nomi italiani per i livelli |  | |
+| Tisch-Elo | Tisch-Elo | Tisch-Elo · Elo online (Arena) · Livello | /grundlagen-kultur/jass-elo/ (jass_elo_meta) | parola tedesca dell'app mantenuta | Elo del tavolo | |
+| Strichdifferenz | differenza di segni | Dallo scarto tra la differenza di segni reale e quella attesa, ponderato con il fattore K. | /grundlagen-kultur/jass-elo/ (jass_elo_meta) | forma creata da noi |  | |
