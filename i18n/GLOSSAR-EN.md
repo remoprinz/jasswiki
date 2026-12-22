@@ -235,3 +235,38 @@ Der Auftrag nennt Wys, Stöck und Matsch als deutsche Eigennamen. Die App übers
 | gewertete Partie (Arena) | rated game | «unrated» | | App | |
 
 Sätze am Tisch: “Fifty”, “Fifty too”, “To the ace”, “Good”, “Hundred”, wie FR und IT übersetzt. Der Ruf “Stöck” und “geschoben” bleiben deutsch.
+
+## Nachtrag aus den Jassarten (22.12.2026, 23 Artikel)
+
+| Deutsch | Englisch | App sagt | pagat sagt | Entscheid und Grund | Beispielsatz |
+|---|---|---|---|---|---|
+| Variante (Zeile im Coiffeur) | contract | contract | contract | App. «Eicheln» im Coiffeur heisst wie überall Eichel | Each team plays each of the eight contracts once. |
+| Kolonne, Spalte | column | | | | the higher total in the middle column |
+| Zehntel | a tenth | | tenths | pagat | A tenth is written down. |
+| Pluspunkte, Minuspunkte, Strafpunkte | plus points, minus points, penalty points | | penalty points | | |
+| «im Zwang», «im Fass» | “im Zwang” (forced), “im Fass” (in the barrel) | | | Tischwort bleibt | |
+| Schreiber | scorekeeper | scorekeeper | scorer | App | |
+| Differenz-Total | total difference | | | | the smallest total difference |
+| Volltreffer | exact hit | | | | An exact hit takes off 10. |
+| Zettel, Jassteppich | slip of paper, Jass mat | | | | |
+| Gutschrift, gutschreiben | credit, be credited | | | | |
+| Stapel (gemischter Stoss) | stack | | | Vorschlag, «deck» bleibt dem Kartensatz | the bottom card of the stack |
+| Stock (Restkarten) | stock | | | englische Kartensprache | |
+| rauben | rob | | | englische Kartensprache (Spoil Five) | rob the turned-up card with the six of trumps |
+| «Sie bleibt beim Geber, auch gegen den Trumpf-Sechser» | It stays with the dealer, even against the six of trumps, which in other games may rob it | | | Erklärung des Raubens, bewusste Ergänzung | |
+| Rauben entfällt | Robbing drops out | | | wie «Melds drop out» | |
+| Ablupf, schlecken | “Ablupf” (the cut-off packet), “schlecken” (lick) | | | Tischwörter bleiben | |
+| Spiel vergeben | misdeal | | | englische Kartensprache | |
+| Umgang | go-round | | | Vorschlag | One go-round, that is 4 rounds, is a game. |
+| Spielübernehmer | declarer | | | Bridge-Englisch | |
+| Stechzwang | obligation to beat | | | Vorschlag | |
+| Blinder | Blinder (a blind hand) | | | Name bleibt, Erklärung einmal | |
+| Bessern, bessern | Bessern (improving), improve | | | Name bleibt | |
+| «fort», «eventuell», «i lose» | “fort” (gone), “eventuell” (maybe), “i lose” (I'm listening) | | | Rufe bleiben | |
+| Sack, Härdöpfel, Vogel, Papagei, Belli | Sack (sack), Härdöpfel (potato), Vogel (bird), Papagei (parrot), Belli | | Coiffeur: potatoes | Namen bleiben, Bedeutung einmal | |
+| Nuller | zero (Nuller) | | | gesetzt in den Jassarten | Marks and zeros cancel each other out. |
+| fällt herunter (Zuger) | goes under | | | Vorschlag | |
+| Schreibpunkte | score points | | | Vorschlag | |
+| Passe, Passen (EDJV) | Passe, Passen | Passe | | App | 4 Passen of 4 rounds each |
+| Schaufel-Dame | Schaufel-Dame, the queen of spades | | | Spielname bleibt | |
+| Namenserklärungen | Coiffeur (hairdresser), Glücksjass (Jass of luck), Hindersi (backwards), Mittlere (the middle one), Schnüffler (the sniffer), Boden (bottom), zwicken (pinch), Stich (trick) | | | einmal je Artikel, bewusste Ergänzung | |
