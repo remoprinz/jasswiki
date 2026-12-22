@@ -464,17 +464,17 @@
         "question": "Qu'est-ce que le « Blinder » au jass ?"
       },
       {
-        "answer": "Au Ramset et au Handjass à trois avec « Blinder ».",
+        "answer": "Au Ramset et au Handjass avec « Blinder ».",
         "question": "Dans quelles sortes de jass y a-t-il un « Blinder » ?"
       }
     ],
     "id": "expressions_blinder",
     "metadata": {
-      "seoDescription": "Le « Blinder » est un jeu de cartes qui n'appartient à personne. Au Ramset et au Handjass à trois, on peut l'échanger contre le sien.",
+      "seoDescription": "Le « Blinder » est un jeu de cartes qui n'appartient à personne. Au Ramset et au Handjass avec « Blinder », on peut l'échanger contre le sien.",
       "seoTitle": "Le « Blinder » au jass : Ramset et Handjass | JassWiki",
       "titel": "Blinder"
     },
-    "text": "Le « Blinder » est un jeu de cartes qui n'appartient à personne. Il est distribué avec les autres et reste sur la table. Qui n'est pas content de ses propres cartes peut les échanger contre celles du « Blinder ».\n\nAu Ramset (siehe Begriff \"variants_multi_player_ramset\"), le joueur en main (siehe Begriff \"expressions_vorhand\") peut échanger le premier. Au «Handjass à trois» (siehe Begriff \"variants_strategic_handjass_blinder\"), le « Blinder » compte neuf cartes. Si le joueur en main n'en veut pas, c'est au tour du deuxième, puis du troisième. Qui le prend doit participer à la donne. L'échange est définitif."
+    "text": "Le « Blinder » est un jeu de cartes qui n'appartient à personne. Il est distribué avec les autres et reste sur la table. Qui n'est pas content de ses propres cartes peut les échanger contre celles du « Blinder ».\n\nAu Ramset (siehe Begriff \"variants_multi_player_ramset\"), le joueur en main (siehe Begriff \"expressions_vorhand\") peut échanger le premier. Au «Handjass avec Blinder» (siehe Begriff \"variants_strategic_handjass_blinder\"), le « Blinder » compte neuf cartes. Si le joueur en main n'en veut pas, c'est au tour du deuxième, puis du troisième. Qui le prend doit participer à la donne. L'échange est définitif."
   },
   "expressions_bock": {
     "faqs": [
@@ -1934,10 +1934,6 @@
   "history_etymology_matsch": {
     "faqs": [
       {
-        "answer": "Dans les jeux de cartes de Suisse alémanique, « en Matsch mache » veut dire faire tous les plis d'une donne.",
-        "question": "Quelle est l'étymologie du mot Matsch ?"
-      },
-      {
         "answer": "Dans les jeux de cartes de Suisse alémanique, « en Matsch mache » veut dire faire tous les plis d'une donne. Au Chibre, cela rapporte d'habitude un bonus de 100 points (sauf en tournoi).",
         "question": "Que veut dire « en Matsch mache » au jass ?"
       },
@@ -2486,7 +2482,7 @@
         "question": "Combien de temps faut-il pour apprendre le jass ?"
       },
       {
-        "answer": "Par le Chibre. C'est la sorte de jass la plus répandue en Suisse et on y joue dans tout le pays selon les mêmes règles.",
+        "answer": "Par le Chibre. C'est la sorte de jass la plus répandue en Suisse.",
         "question": "Par quelle sorte de jass commencer ?"
       },
       {

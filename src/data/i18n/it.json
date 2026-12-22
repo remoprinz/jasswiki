@@ -464,17 +464,17 @@
         "question": "Che cos'è il «Blinder» nel jass?"
       },
       {
-        "answer": "Nel Ramset e nell'Handjass in tre con «Blinder».",
+        "answer": "Nel Ramset e nell'Handjass con «Blinder».",
         "question": "In quali tipi di jass c'è il «Blinder»?"
       }
     ],
     "id": "expressions_blinder",
     "metadata": {
-      "seoDescription": "Il «Blinder» è un gruppo di carte che non appartiene a nessuno. Nel Ramset e nell'Handjass in tre lo si può scambiare con le proprie carte.",
+      "seoDescription": "Il «Blinder» è un gruppo di carte che non appartiene a nessuno. Nel Ramset e nell'Handjass con «Blinder» lo si può scambiare con le proprie carte.",
       "seoTitle": "Il «Blinder» nel jass: Ramset e Handjass | JassWiki",
       "titel": "Blinder"
     },
-    "text": "Il «Blinder» è un gruppo di carte che non appartiene a nessuno. Viene distribuito con le altre e resta sul tavolo. Chi non è contento delle proprie carte può scambiarle con quelle del «Blinder».\n\nNel Ramset (siehe Begriff \"variants_multi_player_ramset\") chi è di mano (siehe Begriff \"expressions_vorhand\") può scambiare per primo. Nell'«Handjass in tre» (siehe Begriff \"variants_strategic_handjass_blinder\") nel «Blinder» ci sono nove carte. Se chi è di mano non lo vuole, tocca al secondo, poi al terzo. Chi lo prende deve partecipare alla mano. Lo scambio è definitivo."
+    "text": "Il «Blinder» è un gruppo di carte che non appartiene a nessuno. Viene distribuito con le altre e resta sul tavolo. Chi non è contento delle proprie carte può scambiarle con quelle del «Blinder».\n\nNel Ramset (siehe Begriff \"variants_multi_player_ramset\") chi è di mano (siehe Begriff \"expressions_vorhand\") può scambiare per primo. Nell'«Handjass con Blinder» (siehe Begriff \"variants_strategic_handjass_blinder\") nel «Blinder» ci sono nove carte. Se chi è di mano non lo vuole, tocca al secondo, poi al terzo. Chi lo prende deve partecipare alla mano. Lo scambio è definitivo."
   },
   "expressions_bock": {
     "faqs": [
@@ -1934,10 +1934,6 @@
   "history_etymology_matsch": {
     "faqs": [
       {
-        "answer": "Nei giochi di carte della Svizzera tedesca «en Matsch mache» significa fare tutte le prese di una mano.",
-        "question": "Qual è l'etimologia della parola Matsch?"
-      },
-      {
         "answer": "Nei giochi di carte della Svizzera tedesca «en Matsch mache» significa fare tutte le prese di una mano. Nello Schieber porta di solito un bonus di 100 punti (tranne nei tornei).",
         "question": "Che cosa significa «en Matsch mache» nel jass?"
       },
@@ -2486,7 +2482,7 @@
         "question": "Quanto tempo ci vuole per imparare il jass?"
       },
       {
-        "answer": "Con lo Schieber. È il tipo di jass più diffuso in Svizzera e si gioca in tutto il Paese con le stesse regole.",
+        "answer": "Con lo Schieber. È il tipo di jass più diffuso in Svizzera.",
         "question": "Con quale tipo di jass si comincia?"
       },
       {
