@@ -479,6 +479,222 @@
     },
     "text": "Jass, the Swiss card game, is quickest to learn with the Schieber, the most common Jass variant in Switzerland. The rules take ten minutes to explain. This path leads in six steps from the cards to your first round.\n\n## 1. Know the cards\n\nJass is played with 36 cards in four suits. The Swiss German cards show Eichel, Rosen, Schellen and Schilten (acorns, roses, bells and shields), the French cards diamonds, hearts, clubs and spades. Each suit has nine cards, from the six to the ace. The ten is called the Banner. In the French deck, the Ober is the queen and the Under is the jack. Both designs are shown in the article \"Jass cards\" (siehe Begriff \"expressions_kartenfarben\").\n\n## 2. Follow suit\n\nFour people each play one card in turn. These four cards are a trick. Play goes anticlockwise: each person is followed by the person to their right. The first card sets the suit of the trick. Whoever has the suit led must play it. This is called following suit and is the first of the \"basic rules\" (siehe Begriff \"general_most_important_rules\"). Whoever does not have the suit may play any card.\n\n## 3. Win the trick\n\nThe highest card of the suit led wins the trick. The order, from the highest card to the lowest:\n\n**Ace, king, Ober, Under, Banner, nine, eight, seven, six**\n\nWhoever wins the trick leads the next card. After nine tricks the round is over.\n\n## 4. Understand trump\n\nBefore the first trick, one suit becomes trump. Every trump card beats every card of another suit. The trump suit has its own order: the Under is the highest card and is called the Puur. The nine is the second highest and is called the Nell (siehe Begriff \"expressions_nell\").\n\n**Puur, Nell, ace, king, Ober, Banner, eight, seven, six**\n\nTwo rules go with it:\n\n- **Trumping:** If a suit other than trump is led, you may trump, even if you still have that suit. If a trump is already in the trick, yours must be higher. Trumping lower is called \"undertrumping\" (siehe Begriff \"untertrumpfen\") and is allowed when you have nothing but trumps left in your hand.\n- **Keeping the Puur:** If trump is led, you must follow with trump. Only the Puur (siehe Begriff \"expressions_trumpf_bauer\") may stay in your hand.\n\n## 5. Count points\n\nEach card has a point value: ace 11, Banner 10, king 4, Ober 3, Under 2. The cards from the six to the nine count 0. In the trump suit, the Puur counts 20 and the Nell 14. The last trick adds 5 points. So a round counts 157 points. All values are in the article \"Card values\" (siehe Begriff \"general_card_values\").\n\n## 6. Playing with four: the Schieber\n\nIn the Schieber (siehe Begriff \"general_schieber\"), two teams play against each other, with partners sitting opposite each other. Each person receives nine cards. This is how a round goes:\n\n1. **Choosing:** The person to the dealer's right is called the \"leading hand\" (siehe Begriff \"expressions_vorhand\"), Vorhand in Swiss German. They choose what is played: a trump suit, Obenabe (siehe Begriff \"expressions_obenabe\") or Undenufe (siehe Begriff \"expressions_undenufe\"). Obenabe and Undenufe are played without trump, and at Undenufe the lowest card wins. The point values for both are in the article \"Card values\" (siehe Begriff \"general_card_values\").\n2. **Passing:** If their hand suits no contract, the leading hand passes the choice to their partner. Then the partner chooses.\n3. **Leading:** The leading hand leads the first card, even if they passed.\n4. **Counting:** After nine tricks, each team counts its points. If a team takes all nine tricks, that is a match (siehe Begriff \"expressions_matsch\"), Matsch in Swiss German. It adds 100 points.\n\nA game consists of several rounds. It ends as soon as a team has reached the agreed score and \"goes out\" (siehe Begriff \"bedanken\"), in Swiss German “sich bedanken”.\n\n## Practise\n\n- **Jass des Tages (Jass of the day):** Every day jassguru.ch has a deal of nine cards with a goal. At 19:00 a Jasscoach solves the deal in a video. More on the [Jass des Tages](/jass-des-tages/) page.\n- **Playing online:** In the \"JassGuru Arena\" (siehe Begriff \"jassapps_jassguru\") you play Schieber with the \"Jass AI\" (siehe Begriff \"jass_ki\") Albis 001 as your partner, even as a guest. All the ways in are on the [Play Jass online](https://jassguru.ch/online-jassen/) page on jassguru.ch.\n\n## What comes next\n\nOnce you know the rules, you learn to play together with your partner: discarding (siehe Begriff \"schieber_taktiken_verwerfen\"), calling (siehe Begriff \"schieber_taktiken_anziehen\") and \"drawing trumps\" (siehe Begriff \"schieber_taktiken_austrumpfen\"). Every rule in detail is under [Jass rules](/regeln/)."
   },
+  "variants_family_coiffeur_schieber": {
+    "faqs": [
+      {
+        "answer": "Four players in two teams. Each team plays each of the eight contracts once, 16 rounds in total. Whoever chooses the contract leads. A tenth of the card points is written down. The better team receives the difference times the contract's multiplier. The higher total wins.",
+        "question": "How do you play Coiffeur?"
+      },
+      {
+        "answer": "Eichel counts single, Rosen double, Schellen threefold, Schilten fourfold. Obenabe counts fivefold, Undenufe sixfold, the two Jokers sevenfold and eightfold. Also common is Göpf Egg's order with Schilten threefold and Schellen fourfold.",
+        "question": "Which suit counts how much in Coiffeur?"
+      },
+      {
+        "answer": "A tenth of the points is written down. If the score ends in 4 to 9, it is rounded up, otherwise down: 64 points give 7, a whole round 16. If both teams have played the same contract, the better one receives the difference times the multiplier. So at Obenabe, 12 against 9 gives 15 plus points.",
+        "question": "How do you score in Coiffeur?"
+      },
+      {
+        "answer": "In Coiffeur only the card points count. Melds and the marriage drop out.",
+        "question": "Are there melds and a marriage in Coiffeur?"
+      }
+    ],
+    "id": "variants_family_coiffeur_schieber",
+    "metadata": {
+      "seoDescription": "Coiffeur for four in two teams: eight contracts with multipliers 1 to 8, the two Jokers, passing round the table and how tenths are written and compared.",
+      "seoTitle": "Coiffeur Jass: rules, multipliers and scoring | JassWiki",
+      "titel": "Coiffeur"
+    },
+    "text": "Coiffeur owes its name to a question. Whoever has to choose a contract asks “quoi faire?”, French for “what to do?”. A play on words turned this into Coiffeur, French for hairdresser. The question comes up in each of the 16 rounds of a game (siehe Begriff \"expressions_partie\").\n\nThe game was invented in western Switzerland. The form with eight contracts and multipliers arose in German-speaking Switzerland.\n\nAt a glance:\n• Players: 4, in two teams\n• Cards: 36 Jass cards, 9 per player\n• Rounds: each team plays each of the eight contracts once, 16 in total\n• Aim: the higher total in the middle column\n• Special feature: the contracts count from single to eightfold. Melds and the marriage drop out\n\n## The eight contracts\n\n| Contract | Multiplier |\n|---|---|\n| Eichel | 1 |\n| Rosen | 2 |\n| Schellen | 3 |\n| Schilten | 4 |\n| Obenabe (siehe Begriff \"expressions_obenabe\") | 5 |\n| Undenufe (siehe Begriff \"expressions_undenufe\") | 6 |\n| Joker | 7 |\n| Joker | 8 |\n\nFor a Joker (siehe Begriff \"expressions_joker\") the team chooses freely: a trump suit, Obenabe or Undenufe. Each team has both Jokers exactly once. Whoever chooses a Joker says whether it counts sevenfold or eightfold.\n\nMultipliers, procedure and scoring follow Dani Müller, “Stöck Wys Stich”, chapter Coiffeur-Schieber.\n\n## How a round goes\n\nAs in the Schieber (siehe Begriff \"general_schieber\"), the partners of a team (siehe Begriff \"expressions_team\") sit opposite each other.\n\n### Dealing\n\n• For the first round, the scorekeeper deals: 9 cards to each player, three times three\n• After that, the next player in the direction of play deals each time, no matter who took on the round\n• Once a team has played all its contracts and the opponents still have at least two open, the two players of the finished team deal in turn. That way the leading hand always sits with the team that is still choosing\n\n### Choosing and passing\n\n• The \"leading hand\" (siehe Begriff \"expressions_vorhand\"), the player to the dealer's right, chooses a contract or passes (siehe Begriff \"expressions_schieben\")\n• Passing goes round the table to the next player in the direction of play, that is, to an opponent. That player chooses a contract for their own team or passes on, up to the fourth player\n• If the fourth player passes too, it is the leading hand's turn again. The leading hand is now “im Zwang” (forced) or “im Fass” (in the barrel) and chooses a contract their own team still has open\n• Whoever chooses takes on the round for their team and \"leads to the first trick\" (siehe Begriff \"ausspiel\")\n• A team that has played all its contracts passes on every time. Only the opponents still choose\n\n### Joker\n\n• If a team chooses a contract it has already played, the choice counts as a Joker as long as one is open. If both are open, the team says which one it is\n• Once both Jokers are played, the team scores 0 points for such a choice in its lowest open contract\n\n## Counting and scoring\n\n• Only card points count, 157 per round including the \"last trick\" (siehe Begriff \"general_scoring_rules\"). Melds (siehe Begriff \"expressions_weis\") and the marriage (siehe Begriff \"weis_rules_stock\") drop out\n• The scorekeeper notes the points in the column of the team that took on the round, in the row of the contract played\n• A tenth is written down. If the score ends in 4 to 9, it is rounded up, if it ends in 0 to 3, rounded down: 64 points give 7, 103 points give 10, a whole round with 157 points gives 16\n• Once the other team has played this contract too, the direct comparison follows: the better team is credited in the middle column with the difference between the two numbers times the multiplier\n• Example Obenabe, fivefold: team A writes 12, team B 9. The difference of 3 times 5 gives team A 15 plus points\n\n## End of the game\n\nThe game ends as soon as both teams have played their eight contracts. The plus points in the middle column are added up. The team with the higher total has won.\n\n## Which contract when\n\n• The order of the contracts is free\n• The multiplier multiplies the difference to the other team. In row 8, every written point of lead counts eightfold\n• A strong hand belongs in a high row. Whoever holds strong Eichel plays them as a Joker, sevenfold or eightfold. Eichel single is kept for a weak hand\n• Whoever has already written Obenabe plays a second strong Obenabe hand as a Joker\n\n## Other versions\n\nAlso common is the order from Göpf Egg's “Puur Näll Ass” (1989), quoted on [pagat.com](https://www.pagat.com/jass/coiffeur.html): Schilten threefold, Schellen fourfold. There each team writes its rounded-down tenths times the multiplier. At the end the higher total wins. Many tables play further rows, such as Slalom (siehe Begriff \"expressions_slalom\") or Misère (siehe Begriff \"expressions_misere\"). Which of these apply, the players agree before the first round as a \"table rule\" (siehe Begriff \"regeln_tischregel\").\n\nWithout a partner you play the \"Einzel-Coiffeur\" (siehe Begriff \"variants_family_einzel_coiffeur\"), where everyone plays for themselves."
+  },
+  "variants_family_einzel_coiffeur": {
+    "faqs": [
+      {
+        "answer": "Like the Coiffeur-Schieber, but everyone for themselves. Everyone plays each of the eight contracts once and writes their card points times the multiplier in their own column.",
+        "question": "How do you play Einzel-Coiffeur?"
+      },
+      {
+        "answer": "The players set the multipliers before the first round. The order of the Coiffeur-Schieber is: Eichel 1, Rosen 2, Schellen 3, Schilten 4, Obenabe 5, Undenufe 6, the two Jokers 7 and 8.",
+        "question": "Which contract counts how much in Einzel-Coiffeur?"
+      },
+      {
+        "answer": "Everyone plays eight contracts. With three players that makes 24 rounds, with four 32.",
+        "question": "How many rounds does an Einzel-Coiffeur have?"
+      },
+      {
+        "answer": "Whoever has the highest total after all eight contracts.",
+        "question": "Who wins Einzel-Coiffeur?"
+      }
+    ],
+    "id": "variants_family_einzel_coiffeur",
+    "metadata": {
+      "seoDescription": "In Einzel-Coiffeur everyone plays all eight Coiffeur contracts alone, scored from single to eightfold. How to choose, score and win.",
+      "seoTitle": "Einzel-Coiffeur: rules, play and scoring | JassWiki",
+      "titel": "Einzel-Coiffeur"
+    },
+    "text": "Einzel-Coiffeur is Coiffeur without a partner. Everyone plays all eight contracts themselves and bears every choice alone. That includes the weak hand they park in Eichel.\n\nAt a glance:\n• Players: 3 or 4, each for themselves\n• Cards: 36 Jass cards, 9 per player with four, 12 with three\n• Rounds: everyone plays each of the eight contracts once, which makes 24 rounds with three and 32 with four\n• Aim: the highest total after all eight contracts\n• Special feature: the points count from single to eightfold\n\n## The eight contracts\n\n| Contract | Multiplier |\n|---|---|\n| Eichel | 1 |\n| Rosen | 2 |\n| Schellen | 3 |\n| Schilten | 4 |\n| Obenabe (siehe Begriff \"expressions_obenabe\") | 5 |\n| Undenufe (siehe Begriff \"expressions_undenufe\") | 6 |\n| Joker | 7 |\n| Joker | 8 |\n\nFor a Joker the player chooses trump (siehe Begriff \"expressions_trumpffarbe\") in any suit, Obenabe or Undenufe. According to Dani Müller, the eight contracts are the same as in the \"Coiffeur-Schieber\" (siehe Begriff \"variants_family_coiffeur_schieber\"): four suits, Obenabe, Undenufe and two Jokers. The players set the multipliers before the first round. The chart shows the order of the Coiffeur-Schieber.\n\n## How a round goes\n\n• Choosing works as in the Coiffeur-Schieber. The \"leading hand\" (siehe Begriff \"expressions_vorhand\") chooses a contract they still have open themselves\n• Everyone decides alone and plays against all the others\n• Whoever has chosen \"leads to the first trick\" (siehe Begriff \"ausspiel\")\n\n## Counting and scoring\n\n• Each player has their own column\n• After the round, whoever chose writes their card points times the contract's multiplier in their column\n• Whoever makes 60 points at Undenufe writes 360. The same 60 points in Eichel stay 60\n• At the end the columns are added up. Whoever has the highest total wins\n\nAlso common is Göpf Egg's order with Schilten threefold and Schellen fourfold. The order chosen is a \"table rule\" (siehe Begriff \"regeln_tischregel\")."
+  },
+  "variants_specialty_stich_differenzler": {
+    "faqs": [
+      {
+        "answer": "Before the round, everyone predicts how many tricks they will take. The difference between prediction and tricks taken is written down. The smallest total wins.",
+        "question": "How do you play Stich-Differenzler?"
+      },
+      {
+        "answer": "Only the tricks. Every trick counts the same, whatever cards are in it.",
+        "question": "What counts in Stich-Differenzler, points or tricks?"
+      },
+      {
+        "answer": "Two or three. With two, everyone receives 12 cards, with three 9.",
+        "question": "How many players does Stich-Differenzler need?"
+      },
+      {
+        "answer": "Whoever has the smallest total difference at the end.",
+        "question": "Who wins Stich-Differenzler?"
+      }
+    ],
+    "id": "variants_specialty_stich_differenzler",
+    "metadata": {
+      "seoDescription": "In Stich-Differenzler for two or three, everyone predicts how many tricks they will take. The difference is scored and the smallest total wins.",
+      "seoTitle": "Stich-Differenzler: rules, play and scoring | JassWiki",
+      "titel": "Stich-Differenzler"
+    },
+    "text": "In Stich-Differenzler (Stich means trick), a trick with the six counts as much as one with the ace. Only the number of tricks matters. Everyone predicts beforehand how many they will take. Then the task is to take exactly that many.\n\nIt belongs to the family of the Differenzler (siehe Begriff \"variants_strategic_differenzler\").\n\nAt a glance:\n• Players: 2 or 3, each for themselves\n• Cards: 12 per player with two, 9 with three\n• Prediction: the number of your own tricks\n• Scoring: the difference between prediction and tricks taken\n• Aim: the smallest total difference\n\n## Dealing\n\n• Any player deals\n• With two, everyone receives three times four cards, with three, three times three\n• The remaining cards stay face down as the stock (siehe Begriff \"expressions_stapel\")\n\n## Prediction\n\n• Before the first trick, everyone says how many tricks they want to take\n• The prediction is binding\n\n## How a round goes\n\n• Play is with trump (siehe Begriff \"expressions_trumpffarbe\"). As a \"table rule\" (siehe Begriff \"regeln_tischregel\"), the players may also agree on Obenabe (siehe Begriff \"expressions_obenabe\") or Undenufe (siehe Begriff \"expressions_undenufe\")\n• At the end, everyone counts their tricks. Every trick counts the same, whatever cards are in it\n• Whoever is too strong gives away a trick on purpose. It also pays to spoil someone else's predicted number\n\n## Counting and end of the game\n\n• The difference between predicted and taken tricks is written down. Whoever hits exactly writes 0\n• How many rounds are played, the players agree before the first round\n• Whoever has the smallest total difference wins"
+  },
+  "variants_strategic_differenzler": {
+    "faqs": [
+      {
+        "answer": "Differenzler is a Jass in which everyone plays for themselves and estimates before the round how many card points they will make. What is scored is the difference between prediction and result.",
+        "question": "What is Differenzler?"
+      },
+      {
+        "answer": "Each person estimates their card points from their hand and announces the number, openly or secretly. Then the tricks are played. The difference between prediction and result is written down.",
+        "question": "How do you play Differenzler?"
+      },
+      {
+        "answer": "Whoever has the smallest total difference at the end wins.",
+        "question": "Who wins at Differenzler?"
+      },
+      {
+        "answer": "Differenzler with open predictions, Differenzler with secret predictions, Differenzler for three and the Stich-Differenzler, in which the tricks count.",
+        "question": "Which versions of Differenzler are there?"
+      }
+    ],
+    "id": "variants_strategic_differenzler",
+    "metadata": {
+      "seoDescription": "In Differenzler everyone predicts their card points and the difference is scored. How a round goes and the versions: open, secret, for three, by tricks.",
+      "seoTitle": "Differenzler Jass: rules, prediction and scoring | JassWiki",
+      "titel": "Differenzler"
+    },
+    "text": "Differenzler is a Jass in which everyone plays for themselves. Before the round, each person estimates from their hand how many card points they will make. What is scored is the difference between prediction and result. Whoever has the smallest total difference at the end wins.\n\nAt a glance:\n• Players: 4, each for themselves, also possible with three\n• Cards: 36 Jass cards, 9 per person\n• Points per round: 157, of which 5 for the last trick\n• Prediction: your own estimated card points\n• Scoring: the difference between prediction and result\n• Aim: the smallest total difference\n\n## How a round goes\n\n• Each person estimates from their hand (siehe Begriff \"expressions_handkarten\") how many card points they will make by the end\n• The prediction is open or secret, depending on the version\n• Play is with a \"trump suit\" (siehe Begriff \"expressions_trumpffarbe\")\n• After the round, each person counts their card points\n• The difference between prediction and result is written down\n\n## The versions\n\n| Version | What makes it different |\n|---|---|\n| \"Differenzler with open predictions\" (siehe Begriff \"variants_strategic_differenzler_offen\") | Everyone hears what the others predict. The article on it contains the basic rules: trump, prediction, scoring, end of the game |\n| \"Differenzler with secret predictions\" (siehe Begriff \"variants_strategic_differenzler_verdeckt\") | Each person writes their number on a slip of paper that stays face down until the end of the round |\n| \"Differenzler for three\" (siehe Begriff \"variants_strategic_differenzler_drei\") | Each person receives twelve cards, and the dealer, as the last to predict, is credited points |\n| \"Stich-Differenzler\" (siehe Begriff \"variants_specialty_stich_differenzler\") | Tricks are predicted and counted instead of card points |\n\n## Estimating and playing\n\nThere are two rules of thumb for estimating, from the EDJV (Eidgenössischer Differenzler Jass Verband, the Swiss Differenzler association) and from Jürg von Burg. They are in the article \"Differenzler tactics\" (siehe Begriff \"differenzler_taktik\"), along with tips for play.\n\n## Differenzler online\n\nAccording to their own information, \"Jass.ch\" (siehe Begriff \"jassapps_jassch\") by Swisslos, \"SwissJass+\" (siehe Begriff \"jassapps_swissjass\"), wyys.ch and jassfreunde.ch offer Differenzler online. All offers are in the [Online Jass](/jassapps/online-jass/) overview. Differenzler is also the Jass variant of the TV show \"Samschtig-Jass\" (siehe Begriff \"samschtig_jass\")."
+  },
+  "variants_strategic_differenzler_drei": {
+    "faqs": [
+      {
+        "answer": "Everyone receives 12 cards and says out loud how many card points they will make. The leading hand begins, the dealer predicts last. The difference between prediction and result is written down. The smallest total difference has won.",
+        "question": "How do you play Differenzler for three?"
+      },
+      {
+        "answer": "12 cards, three times four. With four players it is 9.",
+        "question": "How many cards does each player receive in Differenzler for three?"
+      },
+      {
+        "answer": "They predict last. For every full 5 points by which the predictions together lie above or below 157, they are credited 1 point. If the predictions add up to 140, that is 3 points.",
+        "question": "What does the dealer get in Differenzler for three?"
+      },
+      {
+        "answer": "Whoever hits their prediction exactly takes off 10 points. With a prediction of 0, this needs a trick without card points.",
+        "question": "What does an exact hit bring in Differenzler for three?"
+      }
+    ],
+    "id": "variants_strategic_differenzler_drei",
+    "metadata": {
+      "seoDescription": "Differenzler for three: 12 cards per player, open predictions and a credit for the dealer. How to predict, play and write down the difference.",
+      "seoTitle": "Differenzler for three: rules and scoring | JassWiki",
+      "titel": "Differenzler for three"
+    },
+    "text": "With three players, everyone holds 12 cards, a third of the whole deck. The dealer predicts last. They gain when the predictions together miss 157.\n\nThe game is \"Differenzler with open predictions\" (siehe Begriff \"variants_strategic_differenzler_offen\") with three players. Its rules apply here too. This article names what is added for three.\n\nAt a glance:\n• Players: 3, each for themselves\n• Cards: 36 Jass cards, 12 per player instead of 9 as with four\n• Points per round: 157, of which 5 for the last trick\n• Prediction: out loud, in turn, the dealer last\n• Aim: the smallest total difference\n• Special feature: the dealer receives a credit when the predictions together differ from 157\n\n## How a round goes\n\n• Everyone receives 12 cards, three times four\n• The bottom card of the \"stack\" (siehe Begriff \"expressions_stapel\") sets trump (siehe Begriff \"expressions_trumpffarbe\"). It stays with the dealer, even against the six of trumps, which in other games may \"rob\" (siehe Begriff \"expressions_rauben\") it\n• Everyone estimates from their hand (siehe Begriff \"expressions_handkarten\") how many card points they will make, from 0 to 157\n• The \"leading hand\" (siehe Begriff \"expressions_vorhand\") predicts first, then the next player. The dealer predicts last. Everyone hears every prediction\n• Card points count, including the \"last trick\" (siehe Begriff \"general_scoring_rules\"). Melds (siehe Begriff \"expressions_weis\") and the marriage (siehe Begriff \"weis_rules_stock\") stay out. Even a match (siehe Begriff \"expressions_matsch\") counts 157\n• A player who does not have the suit led may undertrump (siehe Begriff \"untertrumpfen\"). You may look at your own turned-over tricks again\n\n## The credit for the dealer\n\nThe dealer knows all the other predictions before making their own. Their own counts towards the sum. So they steer the total themselves.\n\n• For every full 5 points by which the three predictions together lie above or below 157, they are credited 1 point\n• They take the credit off their difference after each round\n• Example: the predictions add up to 140. That is 17 points below 157, so 3 full fives. The dealer is credited 3 points\n\n## Scoring\n\n• After the round, everyone counts their card points. The difference between prediction and result is written down\n• Whoever hits their prediction exactly takes off 10 points\n• With a prediction of 0, the 10 points are given only for a trick without card points. Whoever predicts 0 and takes no trick writes a difference of 0\n\n## With the marriage\n\nAlso common is playing with the marriage (Stöck), according to [pagat.com](https://www.pagat.com/jass/differenzler.html). Whoever holds the king and Ober of trumps says “Stöck” with the second of the two cards. They then choose whether to add the 20 points to their card points or subtract them. That brings them closer to their prediction. Whoever plays this way agrees on it before the first round as a \"table rule\" (siehe Begriff \"regeln_tischregel\").\n\n## End of the game\n\nThe number of rounds is divisible by 3, so everyone deals equally often. How many there are, the players agree before the first round. The smallest total difference has won. How to estimate is under \"Differenzler tactics\" (siehe Begriff \"differenzler_taktik\")."
+  },
+  "variants_strategic_differenzler_offen": {
+    "faqs": [
+      {
+        "answer": "Everyone estimates from their hand how many card points they will make. They say the number out loud. The leading hand begins, the dealer predicts last. After the round, the difference between prediction and result is noted. After 16 rounds the smallest total difference wins.",
+        "question": "How do you play Differenzler with open predictions?"
+      },
+      {
+        "answer": "With open predictions everyone hears the others' numbers. With secret predictions everyone writes their number on a slip of paper that stays face down until the end of the round.",
+        "question": "What is the difference between open and secret predictions?"
+      },
+      {
+        "answer": "Whoever hits their prediction exactly takes off 10 points. With a prediction of 0, this needs a trick without card points.",
+        "question": "What does an exact hit bring in Differenzler?"
+      },
+      {
+        "answer": "Card points count, including the last trick, 157 per round. Melds and the marriage stay out.",
+        "question": "Do melds and the marriage count in Differenzler?"
+      }
+    ],
+    "id": "variants_strategic_differenzler_offen",
+    "metadata": {
+      "seoDescription": "Open Differenzler for three or four: everyone says out loud how many points they will make. The difference counts, an exact hit takes off 10.",
+      "seoTitle": "Open Differenzler: rules, play and scoring | JassWiki",
+      "titel": "Differenzler (open)"
+    },
+    "text": "In Differenzler with open predictions, everyone hears what the others are aiming for. That helps with estimating and even more with getting in their way.\n\nHere are the basic rules of Differenzler (siehe Begriff \"variants_strategic_differenzler\"): trump, prediction, scoring and end of the game. The other versions build on them.\n\nAt a glance:\n• Players: 4, each for themselves, also with three\n• Cards: 36 Jass cards, 9 per player, 12 with three\n• Points per round: 157, of which 5 for the last trick\n• Prediction: out loud, in turn, the dealer last\n• Aim: the smallest total difference after 16 rounds\n\n## Trump\n\n• The bottom card of the \"stack\" (siehe Begriff \"expressions_stapel\") sets trump (siehe Begriff \"expressions_trumpffarbe\"). It stays with the dealer, even against the six of trumps, which in other games may \"rob\" (siehe Begriff \"expressions_rauben\") it\n• All trump suits count single\n\n## Prediction\n\n• Each player estimates from their hand (siehe Begriff \"expressions_handkarten\") how many card points they will make, from 0 to 157\n• The \"leading hand\" (siehe Begriff \"expressions_vorhand\") predicts first, then the others in turn, the dealer last\n• Everyone hears every prediction. This is the \"open prediction\" (siehe Begriff \"expressions_offene_ansage\")\n\n## Playing\n\n• Card points count, including the \"last trick\" (siehe Begriff \"general_scoring_rules\"). Melds (siehe Begriff \"expressions_weis\") and the marriage (siehe Begriff \"weis_rules_stock\") stay out. Even a match (siehe Begriff \"expressions_matsch\") counts 157\n• You may look at your own turned-over tricks again\n• A player who does not have the suit led may undertrump (siehe Begriff \"untertrumpfen\")\n\n## Scoring\n\n• After the round, each player counts their card points\n• The scorekeeper notes for each player the difference between prediction and result\n• Whoever hits their prediction exactly takes off 10 points\n• With a prediction of 0, the 10 points are given only for a trick without card points. Whoever predicts 0 and takes no trick writes a difference of 0\n\n## End of the game\n\nAfter 16 rounds the scores are settled. With four players, everyone has then dealt four times. Whoever has the smallest total difference has won.\n\n## The other versions\n\nIn \"Differenzler with secret predictions\" (siehe Begriff \"variants_strategic_differenzler_verdeckt\"), everyone writes their number on a slip of paper that stays face down until the end of the round. In \"Differenzler for three\" (siehe Begriff \"variants_strategic_differenzler_drei\"), everyone holds twelve cards. The dealer receives a credit. How to estimate is under \"Differenzler tactics\" (siehe Begriff \"differenzler_taktik\")."
+  },
+  "variants_strategic_differenzler_verdeckt": {
+    "faqs": [
+      {
+        "answer": "Everyone estimates their card points from their hand and writes the number on a slip of paper. The slip lies face down under the Jass mat until the round is over. The difference between prediction and result is written down. After 16 rounds, whoever has the smallest total difference wins.",
+        "question": "How do you play Differenzler with secret predictions?"
+      },
+      {
+        "answer": "With open predictions everyone says their number out loud, the dealer last. With secret predictions everyone writes their number on a slip of paper that stays face down until after the round. All other rules are the same.",
+        "question": "What is the difference between open and secret predictions?"
+      },
+      {
+        "answer": "Whoever hits their prediction exactly takes off 10 points. In the EDJV tournament only the difference counts. An exact hit gives 0 there.",
+        "question": "What does an exact hit bring in secret Differenzler?"
+      },
+      {
+        "answer": "By the EDJV's rule of thumb, you count the points of your own trumps double and each ace of another suit as 11.",
+        "question": "How do you estimate in Differenzler?"
+      }
+    ],
+    "id": "variants_strategic_differenzler_verdeckt",
+    "metadata": {
+      "seoDescription": "Differenzler with secret predictions: everyone writes their estimate on a slip of paper, revealed after the round. Play, scoring and the rules of the EDJV.",
+      "seoTitle": "Secret Differenzler: rules, play and scoring | JassWiki",
+      "titel": "Differenzler (secret)"
+    },
+    "text": "In Differenzler with secret predictions, every estimate lies on a slip of paper under the Jass mat. Only their cards reveal what the others are aiming for. This is the form in which the Eidgenössischer Differenzler Jass Verband (EDJV), the Swiss Differenzler association, holds its final every year.\n\nThe rules of \"Differenzler with open predictions\" (siehe Begriff \"variants_strategic_differenzler_offen\") apply. Only the prediction is different.\n\nAt a glance:\n• Players: 4, each for themselves\n• Cards: 36 Jass cards, 9 per player\n• Points per round: 157, of which 5 for the last trick\n• Prediction: secret, on a slip of paper, from 0 to 157\n• Aim: the smallest total difference after 16 rounds\n• Special feature: the dealer, too, knows only their own number\n\n## The secret prediction\n\n• Everyone estimates from their hand (siehe Begriff \"expressions_handkarten\") how many card points they will make. They write the number on their slip\n• The slip goes face down under the Jass mat\n• With the first card led, the number is fixed\n• After the round, the slips are turned over. The scorekeeper notes each player's prediction, result and difference\n\nWith the \"open prediction\" (siehe Begriff \"expressions_offene_ansage\"), the dealer predicts last and knows the three other numbers. With secret predictions, everyone estimates for themselves.\n\n## Trump and play\n\n• The bottom card of the \"stack\" (siehe Begriff \"expressions_stapel\") sets trump (siehe Begriff \"expressions_trumpffarbe\"). It stays with the dealer, even against the six of trumps, which in other games may \"rob\" (siehe Begriff \"expressions_rauben\") it\n• All trump suits count single\n• The \"leading hand\" (siehe Begriff \"expressions_vorhand\") leads\n• You may keep back the \"Puur\" (siehe Begriff \"expressions_trumpf_bauer\") even when trump is led\n• A player who does not have the suit led may undertrump (siehe Begriff \"untertrumpfen\")\n• You may look at your own turned-over tricks again\n\n## Counting and scoring\n\n• Card points count, including the \"last trick\" (siehe Begriff \"general_scoring_rules\"). Melds (siehe Begriff \"expressions_weis\") and the marriage (siehe Begriff \"weis_rules_stock\") stay out. Even a match (siehe Begriff \"expressions_matsch\") counts 157\n• The difference between prediction and result is written down\n• Whoever hits their prediction exactly takes off 10 points\n• With a prediction of 0, the 10 points are given only for a trick without card points. Whoever predicts 0 and takes no trick writes a difference of 0\n\n## End of the game\n\nAfter 16 rounds the scores are settled. With four players, everyone has then dealt 4 times. Whoever has the smallest total difference has won.\n\n## In the EDJV tournament\n\nThe EDJV's [Reglement verdeckter Differenzler](https://www.edjv.ch/statuten-reglement/) (rules for secret Differenzler) is stricter on several points:\n\n• After estimating, the slips go to a neutral scorekeeper. The scorekeeper notes the numbers and releases the round\n• Every number is written with two digits on the slip, such as “00” or “07”\n• After the cut, the bottom card shows the trump suit. Then it goes back into play, the cards are shuffled again and cut once more\n• Only the difference is scored. An exact hit gives 0 there\n• A session has 16 rounds, in 4 Passen of 4 rounds each\n• Each card is played individually. Whoever lays down their cards must take all the remaining tricks. Otherwise they get 20 penalty points\n• Everyone plays towards their number. Whoever holds the Puur predicts more than 0\n\n## Estimating and playing\n\nThe EDJV's rule of thumb: the points of your own trumps count double, and each ace of another suit counts 11. More on this and Jürg von Burg's rule of thumb are under \"Differenzler tactics\" (siehe Begriff \"differenzler_taktik\").\n\nWhoever has a sure trick takes it early. At the end, the weak cards are left, with which you give away the last tricks. The Puur is the key card: because it may stay in the hand when trump is led, its owner plays it exactly when they are a trick short.\n\nAll versions are in the \"Differenzler\" (siehe Begriff \"variants_strategic_differenzler\") overview."
+  },
+  "variants_strategic_handjass": {
+    "faqs": [
+      {
+        "answer": "Four players receive nine cards each, and the bottom card of the stack shows trump. Everyone decides whether to play or to say “fort”. The two players with the most points score one mark each, whoever stays below 21 points a Sack. Whoever first has seven marks has won.",
+        "question": "How do you play Handjass?"
+      },
+      {
+        "answer": "At least two. If fewer come in, the next player deals again.",
+        "question": "How many players must play in Handjass?"
+      },
+      {
+        "answer": "“I'm listening”. Whoever is unsure says “i lose” or “eventuell” and decides on the second time round.",
+        "question": "What does “i lose” mean in Handjass?"
+      },
+      {
+        "answer": "21 points, in Schläger 26. Whoever stays below gets a zero: a Sack, in Schläger a Härdöpfel. They work it off with their next mark.",
+        "question": "How many points do you need in Handjass?"
+      }
+    ],
+    "id": "variants_strategic_handjass",
+    "metadata": {
+      "seoDescription": "Handjass, also Butzer, Sackjass or Schläger: everyone plays for themselves. To stay in you need 21 points, in Schläger 26. How it is played and scored.",
+      "seoTitle": "Handjass: rules, play and scoring | JassWiki",
+      "titel": "Handjass"
+    },
+    "text": "In Handjass, everyone decides for themselves whether to play. Whoever has no faith in their cards says “fort” (gone) and watches. Whoever stays in and takes too little gets a Sack (sack).\n\nHandjass is also called Butzer or Sackjass. As Schläger it has its own scoring. It is played with four, everyone for themselves. There are separate versions for three and for two players, listed below.\n\nAt a glance:\n• Players: 4, each for themselves, also with three or two\n• Cards: 36 Jass cards, 9 per player\n• Aim: be the first to reach 7 marks\n• Special feature: whoever wants to drop out says so before the round\n\n## How a round goes\n\n• The dealer gives everyone nine cards, three times three\n• The bottom card of the \"stack\" (siehe Begriff \"expressions_stapel\") sets trump (siehe Begriff \"bodentrumpf\"). It stays with the dealer, even against the six of trumps, which in other games may \"rob\" (siehe Begriff \"expressions_rauben\") it\n• The \"leading hand\" (siehe Begriff \"expressions_vorhand\") decides first whether to play, then the others in turn\n• Whoever drops out says \"fort\" (siehe Begriff \"expressions_fort\") or “I pass”\n• Whoever is still unsure says “eventuell” (maybe) or “i lose” (I'm listening) and decides for good on the second time round\n• At least two players must “come in” with their hand (siehe Begriff \"expressions_handkarten\"). If fewer than two come in, the next player deals again\n\n## Counting and scoring\n\nCard points and melds (siehe Begriff \"expressions_weis\") count.\n\n| | Handjass, Butzer, Sackjass | Schläger |\n|---|---|---|\n| Marks per round with four | 2, for the two players with the most points | 3 |\n| Minimum | 21 points | 26 points |\n| Whoever stays below | a Sack (siehe Begriff \"expressions_sack\") | a Härdöpfel (siehe Begriff \"expressions_haerdoepfel\") |\n\nA Sack and a Härdöpfel (potato) are zeros, Nuller (siehe Begriff \"expressions_nuller\") in Swiss German. Whoever carries one works it off with their next mark (siehe Begriff \"schreiben\"). Also common is the limit of 26 points for all versions. That is how [pagat.com](https://www.pagat.com/jass/handjass.html) describes it, with 21 as the original number.\n\n## End of the game\n\nThe game is played to seven marks. Whoever reaches them has won and drops out. The others play on.\n\n## For three and for two\n\n| Version | What makes it different |\n|---|---|\n| \"Handjass with the Blinder\" (siehe Begriff \"variants_strategic_handjass_blinder\") | Three players, nine cards lie ready as the Blinder, a blind hand, for swapping |\n| \"Handjass for three with Bessern\" (siehe Begriff \"variants_strategic_handjass_bessern_drei\") | Three players, everyone may swap three cards for three face-down ones |\n| \"Handjass for two\" (siehe Begriff \"variants_two_player_handjass_bessern\") | Two players, with or without Bessern |"
+  },
   "weis_rules_stock": {
     "faqs": [
       {
