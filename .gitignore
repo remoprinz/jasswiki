@@ -120,3 +120,6 @@ tsconfig.scripts.json
 
 # IndexNow Cache (lokaler Deploy-State)
 .indexnow-cache.json
+
+# Agenten-Gedaechtnis bleibt lokal
+.claude/agent-memory/
