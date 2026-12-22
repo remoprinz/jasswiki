@@ -8,6 +8,8 @@ import { JassContentRecord, JassContentItem } from '@/types/jass-lexikon';
 import { etikettenVon } from '@/lib/gliederung';
 import { ALL_CARDS } from './jasskarten';
 import { vorschauText } from './vorschau';
+import { sprachPfad } from '@/lib/sprachen';
+import { useRahmen } from '@/lib/rahmen';
 
 interface SearchResult {
   id: string;
@@ -48,6 +50,9 @@ export const SearchBar: React.FC<{
   variante: 'kopf' | 'telefon';
   eingabeRef?: React.RefObject<HTMLInputElement | null>;
 }> = ({ variante, eingabeRef }) => {
+  /* Auf einer Sprachseite: die Wörter der Suche in dieser Sprache, und ein Artikel mit Fassung in dieser Sprache steht
+     mit deren Titel da und führt zur Sprachseite (KELLE 22.12.2026). Deutsche Artikel bleiben als Treffer erhalten. */
+  const { sprache, t, g, titel } = useRahmen();
   const [query, setQuery] = useState('');
   const [results, setResults] = useState<SearchResult[]>([]);
   const [isOpen, setIsOpen] = useState(false);
@@ -122,7 +127,8 @@ export const SearchBar: React.FC<{
     
     const searchResults: SearchResult[] = items
       .map((item) => {
-        const title = item.metadata.category.topic.toLowerCase();
+        const uebersetzt = sprache ? titel[item.id] : undefined;
+        const title = (uebersetzt ?? item.metadata.category.topic).toLowerCase();
         const category = item.metadata.category.main.toLowerCase();
         const keywords = item.metadata.keywords.join(' ').toLowerCase();
         const text = item.text.toLowerCase();
@@ -137,14 +143,17 @@ export const SearchBar: React.FC<{
         if (item.id === 'jassapps_jassguru' && (category.includes(searchQuery) || keywords.includes(searchQuery))) score += 15;
 
         if (score === 0) return null;
-        
-        const url = artikelAdresse(item);
-        const textSnippet = vorschauText(item.text);
-        
+        /* Die Fassung in der Sprache der Seite steht vor dem deutschen Artikel. Ihre Vorschau bleibt leer: Der Text
+           der Fassung liegt allein auf ihrer eigenen Seite. */
+        if (uebersetzt) score += 30;
+
+        const url = uebersetzt && sprache ? sprachPfad(artikelAdresse(item), sprache) : artikelAdresse(item);
+        const textSnippet = uebersetzt ? '' : vorschauText(item.text);
+
         return {
           id: item.id,
-          title: item.metadata.category.topic,
-          category: etikettenVon(item.id, item.metadata.category.main).rubrik,
+          title: uebersetzt ?? item.metadata.category.topic,
+          category: g(etikettenVon(item.id, item.metadata.category.main).rubrik),
           url,
           snippet: textSnippet,
           score
@@ -182,7 +191,8 @@ export const SearchBar: React.FC<{
     // Artikel zuerst (das sind echte Seiten), dann einzelne Karten-Anker.
     setResults([...metaResults, ...searchResults, ...cardResults]);
     setIsOpen(true);
-  }, [query]);
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [query, sprache, titel]);
 
   const handleClear = () => {
     setQuery('');
@@ -236,12 +246,12 @@ export const SearchBar: React.FC<{
           onChange={(e) => setQuery(e.target.value)}
           onFocus={() => setIsFocused(true)}
           onBlur={() => setIsFocused(false)}
-          placeholder={variante === 'kopf' ? 'Suchen …' : 'Suche nach Begriffen, Regeln …'}
-          aria-label="Suchen"
+          placeholder={variante === 'kopf' ? t('suche.platz_kurz') : t('suche.platz_lang')}
+          aria-label={t('kopf.suchen')}
           className="jw-suche-eingabe"
         />
         {query ? (
-          <button type="button" onClick={handleClear} className="jw-suche-leeren" aria-label="Suche leeren">
+          <button type="button" onClick={handleClear} className="jw-suche-leeren" aria-label={t('suche.leeren')}>
             <X className="w-4 h-4" />
           </button>
         ) : (
@@ -253,7 +263,7 @@ export const SearchBar: React.FC<{
       {variante === 'kopf' && showDesktopOverlay && (
           <div className="hidden lg:block absolute right-0 top-[48px] w-[550px] h-[528px] bg-white border border-[#f0eee7] rounded-[12px] z-[50] overflow-hidden">
             <div className="absolute left-[16px] top-[13px] w-[506px] text-[14px] leading-[1.55] font-inter font-normal text-[#88816d]">
-              {results.length} {results.length === 1 ? 'Ergebnis' : 'Ergebnisse'}
+              {results.length} {results.length === 1 ? t('suche.ergebnis') : t('suche.ergebnisse')}
             </div>
             <div className="absolute left-[16px] top-[48px] w-[519px] border-t border-[#f0eee7]" />
 
@@ -290,10 +300,10 @@ export const SearchBar: React.FC<{
             {results.length === 0 && (
               <div className="absolute left-[16px] top-[78px] w-[506px]">
                 <div className="text-[12px] leading-[1.3333] tracking-[0.3px] uppercase font-inter font-normal text-black">
-                  Keine Treffer
+                  {t('suche.keine_treffer')}
                 </div>
                 <p className="mt-[8px] text-[14px] leading-[1.55] font-inter text-black">
-                  Versuche es mit anderen Begriffen oder durchsuche die Kategorien.
+                  {t('suche.rat')}
                 </p>
               </div>
             )}
@@ -305,7 +315,7 @@ export const SearchBar: React.FC<{
         <div className="absolute z-50 w-full mt-2 bg-white border border-wiki-sand/50 rounded-xl shadow-2xl max-h-96 overflow-y-auto">
           <div className="p-2">
             <div className="text-[12px] text-wiki-muted px-3 py-2 font-inter font-medium tracking-wide uppercase">
-              {results.length} {results.length === 1 ? 'Ergebnis' : 'Ergebnisse'}
+              {results.length} {results.length === 1 ? t('suche.ergebnis') : t('suche.ergebnisse')}
             </div>
             {results.map((result) => (
               <Link
@@ -335,9 +345,9 @@ export const SearchBar: React.FC<{
       {variante === 'telefon' && !isDesktop && isOpen && query.length >= 2 && results.length === 0 && (
         <div className="absolute z-50 w-full mt-2 bg-white border border-wiki-sand/50 rounded-xl shadow-2xl p-6 text-center">
           <Search className="w-10 h-10 text-wiki-sand mx-auto mb-3" />
-          <p className="text-black font-capita font-bold mb-1">Keine Ergebnisse</p>
+          <p className="text-black font-capita font-bold mb-1">{t('suche.keine_ergebnisse')}</p>
           <p className="text-[13px] text-wiki-muted font-inter">
-            Versuche es mit anderen Begriffen oder durchsuche die Kategorien
+            {t('suche.rat')}
           </p>
         </div>
       )}

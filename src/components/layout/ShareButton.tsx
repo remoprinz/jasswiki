@@ -1,5 +1,6 @@
 import React, { useState } from 'react';
 import { Share2, Check } from 'lucide-react';
+import { useRahmen } from '@/lib/rahmen';
 
 /**
  * Universeller „Teilen"-Button für Artikelseiten.
@@ -8,6 +9,7 @@ import { Share2, Check } from 'lucide-react';
  * Sitzt zentral in LexikonLayout (Breadcrumb-Zeile) → gilt für alle Artikel.
  */
 export const ShareButton: React.FC = () => {
+  const { t } = useRahmen();
   const [copied, setCopied] = useState(false);
 
   const copyFallback = async (url: string) => {
@@ -40,12 +42,12 @@ export const ShareButton: React.FC = () => {
   return (
     <button
       onClick={handleShare}
-      aria-label="Artikel teilen"
-      title={copied ? 'Link kopiert' : 'Artikel teilen'}
+      aria-label={t('teilen.titel')}
+      title={copied ? t('teilen.link_kopiert') : t('teilen.titel')}
       className="flex items-center gap-1.5 shrink-0 text-wiki-green hover:text-wiki-green-light transition-colors font-inter text-sm font-medium"
     >
       {copied ? <Check className="w-4 h-4" /> : <Share2 className="w-4 h-4" />}
-      <span className="hidden sm:inline">{copied ? 'Kopiert' : 'Teilen'}</span>
+      <span className="hidden sm:inline">{copied ? t('teilen.kopiert') : t('teilen.knopf')}</span>
     </button>
   );
 };
