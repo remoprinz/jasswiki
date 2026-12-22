@@ -10,6 +10,11 @@
     "it": {
       "uebersetzt": "2026-12-22",
       "lektorat": "offen"
+    },
+    "en": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "freigegeben",
+      "freigabe": "FEILE-Siegel 2026-12-22, ohne Lektor von aussen"
     }
   },
   "expressions_doppeln_kontern": {
@@ -22,6 +27,11 @@
     "it": {
       "uebersetzt": "2026-12-22",
       "lektorat": "offen"
+    },
+    "en": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "freigegeben",
+      "freigabe": "FEILE-Siegel 2026-12-22, ohne Lektor von aussen"
     }
   },
   "expressions_fort": {
@@ -34,6 +44,11 @@
     "it": {
       "uebersetzt": "2026-12-22",
       "lektorat": "offen"
+    },
+    "en": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "freigegeben",
+      "freigabe": "FEILE-Siegel 2026-12-22, ohne Lektor von aussen"
     }
   },
   "expressions_leih_halten": {
@@ -46,6 +61,11 @@
     "it": {
       "uebersetzt": "2026-12-22",
       "lektorat": "offen"
+    },
+    "en": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "freigegeben",
+      "freigabe": "FEILE-Siegel 2026-12-22, ohne Lektor von aussen"
     }
   },
   "expressions_trio": {
@@ -58,6 +78,11 @@
     "it": {
       "uebersetzt": "2026-12-22",
       "lektorat": "offen"
+    },
+    "en": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "freigegeben",
+      "freigabe": "FEILE-Siegel 2026-12-22, ohne Lektor von aussen"
     }
   },
   "expressions_weis": {
@@ -70,6 +95,11 @@
     "it": {
       "uebersetzt": "2026-12-22",
       "lektorat": "offen"
+    },
+    "en": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "freigegeben",
+      "freigabe": "FEILE-Siegel 2026-12-22, ohne Lektor von aussen"
     }
   },
   "general_card_values": {
@@ -82,6 +112,11 @@
     "it": {
       "uebersetzt": "2026-12-22",
       "lektorat": "offen"
+    },
+    "en": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "freigegeben",
+      "freigabe": "FEILE-Siegel 2026-12-22, ohne Lektor von aussen"
     }
   },
   "general_most_important_rules": {
@@ -94,11 +129,16 @@
     "it": {
       "uebersetzt": "2026-12-22",
       "lektorat": "offen"
+    },
+    "en": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "freigegeben",
+      "freigabe": "FEILE-Siegel 2026-12-22, ohne Lektor von aussen"
     }
   },
   "general_schieber": {
     "deHash": "00c5d52331c6dcfbe61f49c8a518b10cdc8de5d0da6ceaa3c1b0735cc51ef69c",
-    "deStand": "e3ace65",
+    "deStand": "fa07757",
     "fr": {
       "uebersetzt": "2026-12-22",
       "lektorat": "offen"
@@ -106,6 +146,12 @@
     "it": {
       "uebersetzt": "2026-12-22",
       "lektorat": "offen"
+    },
+    "en": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "freigegeben",
+      "freigabe": "FEILE-Siegel 2026-12-22, ohne Lektor von aussen",
+      "deHash": "00c5d52331c6dcfbe61f49c8a518b10cdc8de5d0da6ceaa3c1b0735cc51ef69c"
     }
   },
   "jassapps_jass_fuer_windows": {
@@ -118,11 +164,16 @@
     "it": {
       "uebersetzt": "2026-12-22",
       "lektorat": "offen"
+    },
+    "en": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "freigegeben",
+      "freigabe": "FEILE-Siegel 2026-12-22, ohne Lektor von aussen"
     }
   },
   "jassapps_jassguru": {
     "deHash": "4530daf0c82ca6e5c6173b547cda951b87dad8e03da8dedf16c3603871584cdc",
-    "deStand": "e3ace65",
+    "deStand": "fa07757",
     "fr": {
       "uebersetzt": "2026-12-22",
       "lektorat": "offen"
@@ -130,6 +181,12 @@
     "it": {
       "uebersetzt": "2026-12-22",
       "lektorat": "offen"
+    },
+    "en": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "freigegeben",
+      "freigabe": "FEILE-Siegel 2026-12-22, ohne Lektor von aussen",
+      "deHash": "4530daf0c82ca6e5c6173b547cda951b87dad8e03da8dedf16c3603871584cdc"
     }
   },
   "jassapps_jassstube": {
@@ -142,6 +199,11 @@
     "it": {
       "uebersetzt": "2026-12-22",
       "lektorat": "offen"
+    },
+    "en": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "freigegeben",
+      "freigabe": "FEILE-Siegel 2026-12-22, ohne Lektor von aussen"
     }
   },
   "jassapps_jasstafel": {
@@ -154,6 +216,11 @@
     "it": {
       "uebersetzt": "2026-12-22",
       "lektorat": "offen"
+    },
+    "en": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "freigegeben",
+      "freigabe": "FEILE-Siegel 2026-12-22, ohne Lektor von aussen"
     }
   },
   "matsch": {
@@ -166,6 +233,11 @@
     "it": {
       "uebersetzt": "2026-12-22",
       "lektorat": "offen"
+    },
+    "en": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "freigegeben",
+      "freigabe": "FEILE-Siegel 2026-12-22, ohne Lektor von aussen"
     }
   },
   "spielverrat": {
@@ -178,6 +250,11 @@
     "it": {
       "uebersetzt": "2026-12-22",
       "lektorat": "offen"
+    },
+    "en": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "freigegeben",
+      "freigabe": "FEILE-Siegel 2026-12-22, ohne Lektor von aussen"
     }
   },
   "untertrumpfen": {
@@ -190,6 +267,11 @@
     "it": {
       "uebersetzt": "2026-12-22",
       "lektorat": "offen"
+    },
+    "en": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "freigegeben",
+      "freigabe": "FEILE-Siegel 2026-12-22, ohne Lektor von aussen"
     }
   },
   "variants_chratze": {
@@ -202,6 +284,11 @@
     "it": {
       "uebersetzt": "2026-12-22",
       "lektorat": "offen"
+    },
+    "en": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "freigegeben",
+      "freigabe": "FEILE-Siegel 2026-12-22, ohne Lektor von aussen"
     }
   },
   "variants_family_coiffeur_schieber": {
@@ -214,6 +301,11 @@
     "it": {
       "uebersetzt": "2026-12-22",
       "lektorat": "offen"
+    },
+    "en": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "freigegeben",
+      "freigabe": "FEILE-Siegel 2026-12-22, ohne Lektor von aussen"
     }
   },
   "variants_family_einzel_coiffeur": {
@@ -226,6 +318,11 @@
     "it": {
       "uebersetzt": "2026-12-22",
       "lektorat": "offen"
+    },
+    "en": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "freigegeben",
+      "freigabe": "FEILE-Siegel 2026-12-22, ohne Lektor von aussen"
     }
   },
   "variants_family_gluecksjass": {
@@ -238,6 +335,11 @@
     "it": {
       "uebersetzt": "2026-12-20",
       "lektorat": "offen"
+    },
+    "en": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "freigegeben",
+      "freigabe": "FEILE-Siegel 2026-12-22, ohne Lektor von aussen"
     }
   },
   "variants_family_guggitaler": {
@@ -250,6 +352,11 @@
     "it": {
       "uebersetzt": "2026-12-20",
       "lektorat": "offen"
+    },
+    "en": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "freigegeben",
+      "freigabe": "FEILE-Siegel 2026-12-22, ohne Lektor von aussen"
     }
   },
   "variants_family_hose_abe": {
@@ -262,6 +369,11 @@
     "it": {
       "uebersetzt": "2026-12-22",
       "lektorat": "offen"
+    },
+    "en": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "freigegeben",
+      "freigabe": "FEILE-Siegel 2026-12-22, ohne Lektor von aussen"
     }
   },
   "variants_learning_bodentrumpf_vier": {
@@ -274,6 +386,11 @@
     "it": {
       "uebersetzt": "2026-12-20",
       "lektorat": "offen"
+    },
+    "en": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "freigegeben",
+      "freigabe": "FEILE-Siegel 2026-12-22, ohne Lektor von aussen"
     }
   },
   "variants_learning_tschau_sepp": {
@@ -286,6 +403,11 @@
     "it": {
       "uebersetzt": "2026-12-22",
       "lektorat": "offen"
+    },
+    "en": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "freigegeben",
+      "freigabe": "FEILE-Siegel 2026-12-22, ohne Lektor von aussen"
     }
   },
   "variants_molotow": {
@@ -298,6 +420,11 @@
     "it": {
       "uebersetzt": "2026-12-22",
       "lektorat": "offen"
+    },
+    "en": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "freigegeben",
+      "freigabe": "FEILE-Siegel 2026-12-22, ohne Lektor von aussen"
     }
   },
   "variants_multi_player_arschloechle": {
@@ -310,6 +437,11 @@
     "it": {
       "uebersetzt": "2026-12-20",
       "lektorat": "offen"
+    },
+    "en": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "freigegeben",
+      "freigabe": "FEILE-Siegel 2026-12-22, ohne Lektor von aussen"
     }
   },
   "variants_multi_player_ramset": {
@@ -322,6 +454,11 @@
     "it": {
       "uebersetzt": "2026-12-20",
       "lektorat": "offen"
+    },
+    "en": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "freigegeben",
+      "freigabe": "FEILE-Siegel 2026-12-22, ohne Lektor von aussen"
     }
   },
   "variants_multi_player_rumba": {
@@ -334,6 +471,11 @@
     "it": {
       "uebersetzt": "2026-12-20",
       "lektorat": "offen"
+    },
+    "en": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "freigegeben",
+      "freigabe": "FEILE-Siegel 2026-12-22, ohne Lektor von aussen"
     }
   },
   "variants_multi_player_zwick_jass": {
@@ -346,6 +488,11 @@
     "it": {
       "uebersetzt": "2026-12-20",
       "lektorat": "offen"
+    },
+    "en": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "freigegeben",
+      "freigabe": "FEILE-Siegel 2026-12-22, ohne Lektor von aussen"
     }
   },
   "variants_specialty_hindersi_drei": {
@@ -358,6 +505,11 @@
     "it": {
       "uebersetzt": "2026-12-20",
       "lektorat": "offen"
+    },
+    "en": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "freigegeben",
+      "freigabe": "FEILE-Siegel 2026-12-22, ohne Lektor von aussen"
     }
   },
   "variants_specialty_hindersi_vier": {
@@ -370,6 +522,11 @@
     "it": {
       "uebersetzt": "2026-12-22",
       "lektorat": "offen"
+    },
+    "en": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "freigegeben",
+      "freigabe": "FEILE-Siegel 2026-12-22, ohne Lektor von aussen"
     }
   },
   "variants_specialty_schaufel_dame": {
@@ -382,6 +539,11 @@
     "it": {
       "uebersetzt": "2026-12-20",
       "lektorat": "offen"
+    },
+    "en": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "freigegeben",
+      "freigabe": "FEILE-Siegel 2026-12-22, ohne Lektor von aussen"
     }
   },
   "variants_specialty_stich_differenzler": {
@@ -394,6 +556,11 @@
     "it": {
       "uebersetzt": "2026-12-20",
       "lektorat": "offen"
+    },
+    "en": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "freigegeben",
+      "freigabe": "FEILE-Siegel 2026-12-22, ohne Lektor von aussen"
     }
   },
   "variants_specialty_zuger_drei": {
@@ -406,6 +573,11 @@
     "it": {
       "uebersetzt": "2026-12-20",
       "lektorat": "offen"
+    },
+    "en": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "freigegeben",
+      "freigabe": "FEILE-Siegel 2026-12-22, ohne Lektor von aussen"
     }
   },
   "variants_strategic_aucho_drei": {
@@ -418,6 +590,11 @@
     "it": {
       "uebersetzt": "2026-12-22",
       "lektorat": "offen"
+    },
+    "en": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "freigegeben",
+      "freigabe": "FEILE-Siegel 2026-12-22, ohne Lektor von aussen"
     }
   },
   "variants_strategic_aucho_vier": {
@@ -430,6 +607,11 @@
     "it": {
       "uebersetzt": "2026-12-22",
       "lektorat": "offen"
+    },
+    "en": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "freigegeben",
+      "freigabe": "FEILE-Siegel 2026-12-22, ohne Lektor von aussen"
     }
   },
   "variants_strategic_aucho_zwei": {
@@ -442,6 +624,11 @@
     "it": {
       "uebersetzt": "2026-12-22",
       "lektorat": "offen"
+    },
+    "en": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "freigegeben",
+      "freigabe": "FEILE-Siegel 2026-12-22, ohne Lektor von aussen"
     }
   },
   "variants_strategic_bieder": {
@@ -454,6 +641,11 @@
     "it": {
       "uebersetzt": "2026-12-22",
       "lektorat": "offen"
+    },
+    "en": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "freigegeben",
+      "freigabe": "FEILE-Siegel 2026-12-22, ohne Lektor von aussen"
     }
   },
   "variants_strategic_bolschewik": {
@@ -466,6 +658,11 @@
     "it": {
       "uebersetzt": "2026-12-22",
       "lektorat": "offen"
+    },
+    "en": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "freigegeben",
+      "freigabe": "FEILE-Siegel 2026-12-22, ohne Lektor von aussen"
     }
   },
   "variants_strategic_differenzler_drei": {
@@ -478,6 +675,11 @@
     "it": {
       "uebersetzt": "2026-12-22",
       "lektorat": "offen"
+    },
+    "en": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "freigegeben",
+      "freigabe": "FEILE-Siegel 2026-12-22, ohne Lektor von aussen"
     }
   },
   "variants_strategic_differenzler_offen": {
@@ -490,6 +692,11 @@
     "it": {
       "uebersetzt": "2026-12-22",
       "lektorat": "offen"
+    },
+    "en": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "freigegeben",
+      "freigabe": "FEILE-Siegel 2026-12-22, ohne Lektor von aussen"
     }
   },
   "variants_strategic_differenzler_verdeckt": {
@@ -502,6 +709,11 @@
     "it": {
       "uebersetzt": "2026-12-22",
       "lektorat": "offen"
+    },
+    "en": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "freigegeben",
+      "freigabe": "FEILE-Siegel 2026-12-22, ohne Lektor von aussen"
     }
   },
   "variants_strategic_handjass": {
@@ -514,6 +726,11 @@
     "it": {
       "uebersetzt": "2026-12-20",
       "lektorat": "offen"
+    },
+    "en": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "freigegeben",
+      "freigabe": "FEILE-Siegel 2026-12-22, ohne Lektor von aussen"
     }
   },
   "variants_strategic_handjass_bessern_drei": {
@@ -526,6 +743,11 @@
     "it": {
       "uebersetzt": "2026-12-20",
       "lektorat": "offen"
+    },
+    "en": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "freigegeben",
+      "freigabe": "FEILE-Siegel 2026-12-22, ohne Lektor von aussen"
     }
   },
   "variants_strategic_handjass_blinder": {
@@ -538,6 +760,11 @@
     "it": {
       "uebersetzt": "2026-12-22",
       "lektorat": "offen"
+    },
+    "en": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "freigegeben",
+      "freigabe": "FEILE-Siegel 2026-12-22, ohne Lektor von aussen"
     }
   },
   "variants_strategic_palette_jass": {
@@ -550,6 +777,11 @@
     "it": {
       "uebersetzt": "2026-12-20",
       "lektorat": "offen"
+    },
+    "en": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "freigegeben",
+      "freigabe": "FEILE-Siegel 2026-12-22, ohne Lektor von aussen"
     }
   },
   "variants_strategic_pandur": {
@@ -562,6 +794,11 @@
     "it": {
       "uebersetzt": "2026-12-22",
       "lektorat": "offen"
+    },
+    "en": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "freigegeben",
+      "freigabe": "FEILE-Siegel 2026-12-22, ohne Lektor von aussen"
     }
   },
   "variants_strategic_schafhauser": {
@@ -574,6 +811,11 @@
     "it": {
       "uebersetzt": "2026-12-20",
       "lektorat": "offen"
+    },
+    "en": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "freigegeben",
+      "freigabe": "FEILE-Siegel 2026-12-22, ohne Lektor von aussen"
     }
   },
   "variants_strategic_schellenjass": {
@@ -586,6 +828,11 @@
     "it": {
       "uebersetzt": "2026-12-20",
       "lektorat": "offen"
+    },
+    "en": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "freigegeben",
+      "freigabe": "FEILE-Siegel 2026-12-22, ohne Lektor von aussen"
     }
   },
   "variants_strategic_sidi_barrani": {
@@ -598,6 +845,11 @@
     "it": {
       "uebersetzt": "2026-12-22",
       "lektorat": "offen"
+    },
+    "en": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "freigegeben",
+      "freigabe": "FEILE-Siegel 2026-12-22, ohne Lektor von aussen"
     }
   },
   "variants_three_player_mittlere": {
@@ -610,6 +862,11 @@
     "it": {
       "uebersetzt": "2026-12-20",
       "lektorat": "offen"
+    },
+    "en": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "freigegeben",
+      "freigabe": "FEILE-Siegel 2026-12-22, ohne Lektor von aussen"
     }
   },
   "variants_traditional_kaiserjass": {
@@ -622,6 +879,11 @@
     "it": {
       "uebersetzt": "2026-12-20",
       "lektorat": "offen"
+    },
+    "en": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "freigegeben",
+      "freigabe": "FEILE-Siegel 2026-12-22, ohne Lektor von aussen"
     }
   },
   "variants_two_player_cinq_cents": {
@@ -634,6 +896,11 @@
     "it": {
       "uebersetzt": "2026-12-20",
       "lektorat": "offen"
+    },
+    "en": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "freigegeben",
+      "freigabe": "FEILE-Siegel 2026-12-22, ohne Lektor von aussen"
     }
   },
   "variants_two_player_handjass_bessern": {
@@ -646,6 +913,11 @@
     "it": {
       "uebersetzt": "2026-12-20",
       "lektorat": "offen"
+    },
+    "en": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "freigegeben",
+      "freigabe": "FEILE-Siegel 2026-12-22, ohne Lektor von aussen"
     }
   },
   "variants_two_player_schaggi_haas": {
@@ -658,6 +930,11 @@
     "it": {
       "uebersetzt": "2026-12-20",
       "lektorat": "offen"
+    },
+    "en": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "freigegeben",
+      "freigabe": "FEILE-Siegel 2026-12-22, ohne Lektor von aussen"
     }
   },
   "variants_two_player_schmaus": {
@@ -670,6 +947,11 @@
     "it": {
       "uebersetzt": "2026-12-20",
       "lektorat": "offen"
+    },
+    "en": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "freigegeben",
+      "freigabe": "FEILE-Siegel 2026-12-22, ohne Lektor von aussen"
     }
   },
   "variants_two_player_schnueffler": {
@@ -682,6 +964,11 @@
     "it": {
       "uebersetzt": "2026-12-20",
       "lektorat": "offen"
+    },
+    "en": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "freigegeben",
+      "freigabe": "FEILE-Siegel 2026-12-22, ohne Lektor von aussen"
     }
   },
   "weis_rules_stock": {
@@ -694,6 +981,11 @@
     "it": {
       "uebersetzt": "2026-12-22",
       "lektorat": "offen"
+    },
+    "en": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "freigegeben",
+      "freigabe": "FEILE-Siegel 2026-12-22, ohne Lektor von aussen"
     }
   },
   "ausmachregel": {
@@ -706,6 +998,11 @@
     "it": {
       "uebersetzt": "2026-12-22",
       "lektorat": "offen"
+    },
+    "en": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "freigegeben",
+      "freigabe": "FEILE-Siegel 2026-12-22, ohne Lektor von aussen"
     }
   },
   "bergpreis": {
@@ -718,6 +1015,11 @@
     "it": {
       "uebersetzt": "2026-12-22",
       "lektorat": "offen"
+    },
+    "en": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "freigegeben",
+      "freigabe": "FEILE-Siegel 2026-12-22, ohne Lektor von aussen"
     }
   },
   "falscher_spieler": {
@@ -730,6 +1032,11 @@
     "it": {
       "uebersetzt": "2026-12-22",
       "lektorat": "offen"
+    },
+    "en": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "freigegeben",
+      "freigabe": "FEILE-Siegel 2026-12-22, ohne Lektor von aussen"
     }
   },
   "fehlende_karte": {
@@ -742,6 +1049,11 @@
     "it": {
       "uebersetzt": "2026-12-22",
       "lektorat": "offen"
+    },
+    "en": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "freigegeben",
+      "freigabe": "FEILE-Siegel 2026-12-22, ohne Lektor von aussen"
     }
   },
   "general_playing_errors": {
@@ -754,6 +1066,11 @@
     "it": {
       "uebersetzt": "2026-12-22",
       "lektorat": "offen"
+    },
+    "en": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "freigegeben",
+      "freigabe": "FEILE-Siegel 2026-12-22, ohne Lektor von aussen"
     }
   },
   "karte_faellt_runter": {
@@ -766,6 +1083,11 @@
     "it": {
       "uebersetzt": "2026-12-22",
       "lektorat": "offen"
+    },
+    "en": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "freigegeben",
+      "freigabe": "FEILE-Siegel 2026-12-22, ohne Lektor von aussen"
     }
   },
   "karte_zu_frueh": {
@@ -778,6 +1100,11 @@
     "it": {
       "uebersetzt": "2026-12-22",
       "lektorat": "offen"
+    },
+    "en": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "freigegeben",
+      "freigabe": "FEILE-Siegel 2026-12-22, ohne Lektor von aussen"
     }
   },
   "nichtfarben": {
@@ -790,6 +1117,11 @@
     "it": {
       "uebersetzt": "2026-12-22",
       "lektorat": "offen"
+    },
+    "en": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "freigegeben",
+      "freigabe": "FEILE-Siegel 2026-12-22, ohne Lektor von aussen"
     }
   },
   "regeln_verschlagen": {
@@ -802,6 +1134,11 @@
     "it": {
       "uebersetzt": "2026-12-22",
       "lektorat": "offen"
+    },
+    "en": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "freigegeben",
+      "freigabe": "FEILE-Siegel 2026-12-22, ohne Lektor von aussen"
     }
   },
   "stechwert_verlieren": {
@@ -814,6 +1151,11 @@
     "it": {
       "uebersetzt": "2026-12-22",
       "lektorat": "offen"
+    },
+    "en": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "freigegeben",
+      "freigabe": "FEILE-Siegel 2026-12-22, ohne Lektor von aussen"
     }
   },
   "zwei_karten_spielen": {
@@ -826,6 +1168,11 @@
     "it": {
       "uebersetzt": "2026-12-22",
       "lektorat": "offen"
+    },
+    "en": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "freigegeben",
+      "freigabe": "FEILE-Siegel 2026-12-22, ohne Lektor von aussen"
     }
   },
   "abheben": {
@@ -838,6 +1185,11 @@
     "it": {
       "uebersetzt": "2026-12-22",
       "lektorat": "offen"
+    },
+    "en": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "freigegeben",
+      "freigabe": "FEILE-Siegel 2026-12-22, ohne Lektor von aussen"
     }
   },
   "general_dealing_methods": {
@@ -850,6 +1202,11 @@
     "it": {
       "uebersetzt": "2026-12-22",
       "lektorat": "offen"
+    },
+    "en": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "freigegeben",
+      "freigabe": "FEILE-Siegel 2026-12-22, ohne Lektor von aussen"
     }
   },
   "general_dealing_special": {
@@ -862,6 +1219,11 @@
     "it": {
       "uebersetzt": "2026-12-22",
       "lektorat": "offen"
+    },
+    "en": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "freigegeben",
+      "freigabe": "FEILE-Siegel 2026-12-22, ohne Lektor von aussen"
     }
   },
   "general_geography_regions": {
@@ -874,6 +1236,11 @@
     "it": {
       "uebersetzt": "2026-12-22",
       "lektorat": "offen"
+    },
+    "en": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "freigegeben",
+      "freigabe": "FEILE-Siegel 2026-12-22, ohne Lektor von aussen"
     }
   },
   "mischen": {
@@ -886,6 +1253,11 @@
     "it": {
       "uebersetzt": "2026-12-22",
       "lektorat": "offen"
+    },
+    "en": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "freigegeben",
+      "freigabe": "FEILE-Siegel 2026-12-22, ohne Lektor von aussen"
     }
   },
   "spiel_geben": {
@@ -898,6 +1270,11 @@
     "it": {
       "uebersetzt": "2026-12-22",
       "lektorat": "offen"
+    },
+    "en": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "freigegeben",
+      "freigabe": "FEILE-Siegel 2026-12-22, ohne Lektor von aussen"
     }
   },
   "spiel_vergeben": {
@@ -910,6 +1287,11 @@
     "it": {
       "uebersetzt": "2026-12-22",
       "lektorat": "offen"
+    },
+    "en": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "freigegeben",
+      "freigabe": "FEILE-Siegel 2026-12-22, ohne Lektor von aussen"
     }
   },
   "regeln_offizielle_jassregeln": {
@@ -922,6 +1304,11 @@
     "it": {
       "uebersetzt": "2026-12-22",
       "lektorat": "offen"
+    },
+    "en": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "freigegeben",
+      "freigabe": "FEILE-Siegel 2026-12-22, ohne Lektor von aussen"
     }
   },
   "fragen_waehrend_spiel": {
@@ -934,6 +1321,11 @@
     "it": {
       "uebersetzt": "2026-12-22",
       "lektorat": "offen"
+    },
+    "en": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "freigegeben",
+      "freigabe": "FEILE-Siegel 2026-12-22, ohne Lektor von aussen"
     }
   },
   "liegengelassene_stiche": {
@@ -946,6 +1338,11 @@
     "it": {
       "uebersetzt": "2026-12-22",
       "lektorat": "offen"
+    },
+    "en": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "freigegeben",
+      "freigabe": "FEILE-Siegel 2026-12-22, ohne Lektor von aussen"
     }
   },
   "nachschauen_gekehrter_stiche": {
@@ -958,6 +1355,11 @@
     "it": {
       "uebersetzt": "2026-12-22",
       "lektorat": "offen"
+    },
+    "en": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "freigegeben",
+      "freigabe": "FEILE-Siegel 2026-12-22, ohne Lektor von aussen"
     }
   },
   "ausspiel": {
@@ -970,6 +1372,11 @@
     "it": {
       "uebersetzt": "2026-12-22",
       "lektorat": "offen"
+    },
+    "en": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "freigegeben",
+      "freigabe": "FEILE-Siegel 2026-12-22, ohne Lektor von aussen"
     }
   },
   "bodentrumpf": {
@@ -982,6 +1389,11 @@
     "it": {
       "uebersetzt": "2026-12-22",
       "lektorat": "offen"
+    },
+    "en": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "freigegeben",
+      "freigabe": "FEILE-Siegel 2026-12-22, ohne Lektor von aussen"
     }
   },
   "trumpfansage": {
@@ -994,6 +1406,11 @@
     "it": {
       "uebersetzt": "2026-12-22",
       "lektorat": "offen"
+    },
+    "en": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "freigegeben",
+      "freigabe": "FEILE-Siegel 2026-12-22, ohne Lektor von aussen"
     }
   },
   "vorspielen": {
@@ -1006,6 +1423,11 @@
     "it": {
       "uebersetzt": "2026-12-22",
       "lektorat": "offen"
+    },
+    "en": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "freigegeben",
+      "freigabe": "FEILE-Siegel 2026-12-22, ohne Lektor von aussen"
     }
   },
   "general_game_end": {
@@ -1018,6 +1440,11 @@
     "it": {
       "uebersetzt": "2026-12-22",
       "lektorat": "offen"
+    },
+    "en": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "freigegeben",
+      "freigabe": "FEILE-Siegel 2026-12-22, ohne Lektor von aussen"
     }
   },
   "rest_machen": {
@@ -1030,6 +1457,11 @@
     "it": {
       "uebersetzt": "2026-12-22",
       "lektorat": "offen"
+    },
+    "en": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "freigegeben",
+      "freigabe": "FEILE-Siegel 2026-12-22, ohne Lektor von aussen"
     }
   },
   "spiel_annullieren": {
@@ -1042,6 +1474,11 @@
     "it": {
       "uebersetzt": "2026-12-22",
       "lektorat": "offen"
+    },
+    "en": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "freigegeben",
+      "freigabe": "FEILE-Siegel 2026-12-22, ohne Lektor von aussen"
     }
   },
   "spielverlust": {
@@ -1054,6 +1491,11 @@
     "it": {
       "uebersetzt": "2026-12-22",
       "lektorat": "offen"
+    },
+    "en": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "freigegeben",
+      "freigabe": "FEILE-Siegel 2026-12-22, ohne Lektor von aussen"
     }
   },
   "zusammenwerfen": {
@@ -1066,6 +1508,11 @@
     "it": {
       "uebersetzt": "2026-12-22",
       "lektorat": "offen"
+    },
+    "en": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "freigegeben",
+      "freigabe": "FEILE-Siegel 2026-12-22, ohne Lektor von aussen"
     }
   },
   "regeln_tischregel": {
@@ -1078,6 +1525,11 @@
     "it": {
       "uebersetzt": "2026-12-22",
       "lektorat": "offen"
+    },
+    "en": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "freigegeben",
+      "freigabe": "FEILE-Siegel 2026-12-22, ohne Lektor von aussen"
     }
   },
   "general_scoring_rules": {
@@ -1090,6 +1542,11 @@
     "it": {
       "uebersetzt": "2026-12-22",
       "lektorat": "offen"
+    },
+    "en": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "freigegeben",
+      "freigabe": "FEILE-Siegel 2026-12-22, ohne Lektor von aussen"
     }
   },
   "hingelegter_matsch": {
@@ -1102,6 +1559,11 @@
     "it": {
       "uebersetzt": "2026-12-22",
       "lektorat": "offen"
+    },
+    "en": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "freigegeben",
+      "freigabe": "FEILE-Siegel 2026-12-22, ohne Lektor von aussen"
     }
   },
   "kartenpunkte_nicht_gezaehlt": {
@@ -1114,6 +1576,11 @@
     "it": {
       "uebersetzt": "2026-12-22",
       "lektorat": "offen"
+    },
+    "en": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "freigegeben",
+      "freigabe": "FEILE-Siegel 2026-12-22, ohne Lektor von aussen"
     }
   },
   "kontermatsch": {
@@ -1126,6 +1593,11 @@
     "it": {
       "uebersetzt": "2026-12-22",
       "lektorat": "offen"
+    },
+    "en": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "freigegeben",
+      "freigabe": "FEILE-Siegel 2026-12-22, ohne Lektor von aussen"
     }
   },
   "schneider": {
@@ -1138,6 +1610,11 @@
     "it": {
       "uebersetzt": "2026-12-22",
       "lektorat": "offen"
+    },
+    "en": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "freigegeben",
+      "freigabe": "FEILE-Siegel 2026-12-22, ohne Lektor von aussen"
     }
   },
   "schreiben": {
@@ -1150,6 +1627,11 @@
     "it": {
       "uebersetzt": "2026-12-22",
       "lektorat": "offen"
+    },
+    "en": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "freigegeben",
+      "freigabe": "FEILE-Siegel 2026-12-22, ohne Lektor von aussen"
     }
   },
   "zaehlweise_striche": {
@@ -1162,6 +1644,11 @@
     "it": {
       "uebersetzt": "2026-12-22",
       "lektorat": "offen"
+    },
+    "en": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "freigegeben",
+      "freigabe": "FEILE-Siegel 2026-12-22, ohne Lektor von aussen"
     }
   },
   "weis_rules_notation_basics": {
@@ -1174,6 +1661,11 @@
     "it": {
       "uebersetzt": "2026-12-22",
       "lektorat": "offen"
+    },
+    "en": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "freigegeben",
+      "freigabe": "FEILE-Siegel 2026-12-22, ohne Lektor von aussen"
     }
   },
   "weis_rules_notation_correction": {
@@ -1186,6 +1678,11 @@
     "it": {
       "uebersetzt": "2026-12-22",
       "lektorat": "offen"
+    },
+    "en": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "freigegeben",
+      "freigabe": "FEILE-Siegel 2026-12-22, ohne Lektor von aussen"
     }
   },
   "weis_rules_notation_numbers": {
@@ -1198,6 +1695,11 @@
     "it": {
       "uebersetzt": "2026-12-22",
       "lektorat": "offen"
+    },
+    "en": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "freigegeben",
+      "freigabe": "FEILE-Siegel 2026-12-22, ohne Lektor von aussen"
     }
   },
   "weis_rules_kreuzweis": {
@@ -1210,6 +1712,11 @@
     "it": {
       "uebersetzt": "2026-12-22",
       "lektorat": "offen"
+    },
+    "en": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "freigegeben",
+      "freigabe": "FEILE-Siegel 2026-12-22, ohne Lektor von aussen"
     }
   },
   "expressions_haerdoepfel": {
@@ -1222,6 +1729,11 @@
     "it": {
       "uebersetzt": "2026-12-22",
       "lektorat": "offen"
+    },
+    "en": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "freigegeben",
+      "freigabe": "FEILE-Siegel 2026-12-22, ohne Lektor von aussen"
     }
   },
   "expressions_matsch": {
@@ -1234,6 +1746,11 @@
     "it": {
       "uebersetzt": "2026-12-22",
       "lektorat": "offen"
+    },
+    "en": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "freigegeben",
+      "freigabe": "FEILE-Siegel 2026-12-22, ohne Lektor von aussen"
     }
   },
   "expressions_minuspunkte": {
@@ -1246,6 +1763,11 @@
     "it": {
       "uebersetzt": "2026-12-22",
       "lektorat": "offen"
+    },
+    "en": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "freigegeben",
+      "freigabe": "FEILE-Siegel 2026-12-22, ohne Lektor von aussen"
     }
   },
   "expressions_nuller": {
@@ -1258,6 +1780,11 @@
     "it": {
       "uebersetzt": "2026-12-22",
       "lektorat": "offen"
+    },
+    "en": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "freigegeben",
+      "freigabe": "FEILE-Siegel 2026-12-22, ohne Lektor von aussen"
     }
   },
   "expressions_offene_ansage": {
@@ -1270,6 +1797,11 @@
     "it": {
       "uebersetzt": "2026-12-22",
       "lektorat": "offen"
+    },
+    "en": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "freigegeben",
+      "freigabe": "FEILE-Siegel 2026-12-22, ohne Lektor von aussen"
     }
   },
   "expressions_rampo": {
@@ -1282,6 +1814,11 @@
     "it": {
       "uebersetzt": "2026-12-22",
       "lektorat": "offen"
+    },
+    "en": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "freigegeben",
+      "freigabe": "FEILE-Siegel 2026-12-22, ohne Lektor von aussen"
     }
   },
   "expressions_sack": {
@@ -1294,6 +1831,11 @@
     "it": {
       "uebersetzt": "2026-12-22",
       "lektorat": "offen"
+    },
+    "en": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "freigegeben",
+      "freigabe": "FEILE-Siegel 2026-12-22, ohne Lektor von aussen"
     }
   },
   "expressions_striche": {
@@ -1306,6 +1848,11 @@
     "it": {
       "uebersetzt": "2026-12-22",
       "lektorat": "offen"
+    },
+    "en": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "freigegeben",
+      "freigabe": "FEILE-Siegel 2026-12-22, ohne Lektor von aussen"
     }
   },
   "expressions_verdeckte_ansage": {
@@ -1318,6 +1865,11 @@
     "it": {
       "uebersetzt": "2026-12-22",
       "lektorat": "offen"
+    },
+    "en": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "freigegeben",
+      "freigabe": "FEILE-Siegel 2026-12-22, ohne Lektor von aussen"
     }
   },
   "expressions_vogel": {
@@ -1330,6 +1882,11 @@
     "it": {
       "uebersetzt": "2026-12-22",
       "lektorat": "offen"
+    },
+    "en": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "freigegeben",
+      "freigabe": "FEILE-Siegel 2026-12-22, ohne Lektor von aussen"
     }
   },
   "expressions_guschti": {
@@ -1342,6 +1899,11 @@
     "it": {
       "uebersetzt": "2026-12-22",
       "lektorat": "offen"
+    },
+    "en": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "freigegeben",
+      "freigabe": "FEILE-Siegel 2026-12-22, ohne Lektor von aussen"
     }
   },
   "expressions_mitte": {
@@ -1354,6 +1916,11 @@
     "it": {
       "uebersetzt": "2026-12-22",
       "lektorat": "offen"
+    },
+    "en": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "freigegeben",
+      "freigabe": "FEILE-Siegel 2026-12-22, ohne Lektor von aussen"
     }
   },
   "expressions_obenabe": {
@@ -1366,6 +1933,11 @@
     "it": {
       "uebersetzt": "2026-12-22",
       "lektorat": "offen"
+    },
+    "en": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "freigegeben",
+      "freigabe": "FEILE-Siegel 2026-12-22, ohne Lektor von aussen"
     }
   },
   "expressions_slalom": {
@@ -1378,6 +1950,11 @@
     "it": {
       "uebersetzt": "2026-12-22",
       "lektorat": "offen"
+    },
+    "en": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "freigegeben",
+      "freigabe": "FEILE-Siegel 2026-12-22, ohne Lektor von aussen"
     }
   },
   "expressions_undenufe": {
@@ -1390,6 +1967,11 @@
     "it": {
       "uebersetzt": "2026-12-22",
       "lektorat": "offen"
+    },
+    "en": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "freigegeben",
+      "freigabe": "FEILE-Siegel 2026-12-22, ohne Lektor von aussen"
     }
   },
   "expressions_trumpffarbe": {
@@ -1402,6 +1984,11 @@
     "it": {
       "uebersetzt": "2026-12-22",
       "lektorat": "offen"
+    },
+    "en": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "freigegeben",
+      "freigabe": "FEILE-Siegel 2026-12-22, ohne Lektor von aussen"
     }
   },
   "expressions_tutti": {
@@ -1414,6 +2001,11 @@
     "it": {
       "uebersetzt": "2026-12-22",
       "lektorat": "offen"
+    },
+    "en": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "freigegeben",
+      "freigabe": "FEILE-Siegel 2026-12-22, ohne Lektor von aussen"
     }
   },
   "expressions_misere": {
@@ -1426,6 +2018,11 @@
     "it": {
       "uebersetzt": "2026-12-22",
       "lektorat": "offen"
+    },
+    "en": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "freigegeben",
+      "freigabe": "FEILE-Siegel 2026-12-22, ohne Lektor von aussen"
     }
   },
   "history_origin": {
@@ -1486,11 +2083,16 @@
     "it": {
       "uebersetzt": "2026-12-22",
       "lektorat": "offen"
+    },
+    "en": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "freigegeben",
+      "freigabe": "FEILE-Siegel 2026-12-22, ohne Lektor von aussen"
     }
   },
   "jassen_lernen": {
     "deHash": "333d14a17f536bf9e19bbb8805f83aade329142083ef68f36f2d15128a495def",
-    "deStand": "e3ace65",
+    "deStand": "fa07757",
     "fr": {
       "uebersetzt": "2026-12-22",
       "lektorat": "offen"
@@ -1498,11 +2100,17 @@
     "it": {
       "uebersetzt": "2026-12-22",
       "lektorat": "offen"
+    },
+    "en": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "freigegeben",
+      "freigabe": "FEILE-Siegel 2026-12-22, ohne Lektor von aussen",
+      "deHash": "333d14a17f536bf9e19bbb8805f83aade329142083ef68f36f2d15128a495def"
     }
   },
   "jass_ki": {
     "deHash": "307b89171580fd846a1a5fd1bd466d1a287a165a2e3887a5dabdddbbad75c544",
-    "deStand": "e3ace65",
+    "deStand": "fa07757",
     "fr": {
       "uebersetzt": "2026-12-22",
       "lektorat": "offen"
@@ -1510,6 +2118,12 @@
     "it": {
       "uebersetzt": "2026-12-22",
       "lektorat": "offen"
+    },
+    "en": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "freigegeben",
+      "freigabe": "FEILE-Siegel 2026-12-22, ohne Lektor von aussen",
+      "deHash": "307b89171580fd846a1a5fd1bd466d1a287a165a2e3887a5dabdddbbad75c544"
     }
   },
   "history_etymology": {
@@ -1634,7 +2248,7 @@
   },
   "samschtig_jass": {
     "deHash": "618dc25dc65d0bf2a3592e1f39a9c9d790b3258e4c3b446c8ed68a2e17926c44",
-    "deStand": "e3ace65",
+    "deStand": "fa07757",
     "fr": {
       "uebersetzt": "2026-12-22",
       "lektorat": "offen"
@@ -1666,6 +2280,11 @@
     "it": {
       "uebersetzt": "2026-12-22",
       "lektorat": "offen"
+    },
+    "en": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "freigegeben",
+      "freigabe": "FEILE-Siegel 2026-12-22, ohne Lektor von aussen"
     }
   },
   "expressions_ablupf": {
@@ -1678,6 +2297,11 @@
     "it": {
       "uebersetzt": "2026-12-22",
       "lektorat": "offen"
+    },
+    "en": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "freigegeben",
+      "freigabe": "FEILE-Siegel 2026-12-22, ohne Lektor von aussen"
     }
   },
   "expressions_am_druecker": {
@@ -1690,6 +2314,11 @@
     "it": {
       "uebersetzt": "2026-12-22",
       "lektorat": "offen"
+    },
+    "en": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "freigegeben",
+      "freigabe": "FEILE-Siegel 2026-12-22, ohne Lektor von aussen"
     }
   },
   "expressions_banner": {
@@ -1702,6 +2331,11 @@
     "it": {
       "uebersetzt": "2026-12-22",
       "lektorat": "offen"
+    },
+    "en": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "freigegeben",
+      "freigabe": "FEILE-Siegel 2026-12-22, ohne Lektor von aussen"
     }
   },
   "expressions_bauernpartei": {
@@ -1714,6 +2348,11 @@
     "it": {
       "uebersetzt": "2026-12-22",
       "lektorat": "offen"
+    },
+    "en": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "freigegeben",
+      "freigabe": "FEILE-Siegel 2026-12-22, ohne Lektor von aussen"
     }
   },
   "expressions_belli": {
@@ -1726,6 +2365,11 @@
     "it": {
       "uebersetzt": "2026-12-22",
       "lektorat": "offen"
+    },
+    "en": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "freigegeben",
+      "freigabe": "FEILE-Siegel 2026-12-22, ohne Lektor von aussen"
     }
   },
   "expressions_bessern": {
@@ -1738,6 +2382,11 @@
     "it": {
       "uebersetzt": "2026-12-22",
       "lektorat": "offen"
+    },
+    "en": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "freigegeben",
+      "freigabe": "FEILE-Siegel 2026-12-22, ohne Lektor von aussen"
     }
   },
   "expressions_blatt": {
@@ -1750,6 +2399,11 @@
     "it": {
       "uebersetzt": "2026-12-22",
       "lektorat": "offen"
+    },
+    "en": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "freigegeben",
+      "freigabe": "FEILE-Siegel 2026-12-22, ohne Lektor von aussen"
     }
   },
   "expressions_blinder": {
@@ -1762,6 +2416,11 @@
     "it": {
       "uebersetzt": "2026-12-22",
       "lektorat": "offen"
+    },
+    "en": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "freigegeben",
+      "freigabe": "FEILE-Siegel 2026-12-22, ohne Lektor von aussen"
     }
   },
   "expressions_bock": {
@@ -1774,6 +2433,11 @@
     "it": {
       "uebersetzt": "2026-12-22",
       "lektorat": "offen"
+    },
+    "en": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "freigegeben",
+      "freigabe": "FEILE-Siegel 2026-12-22, ohne Lektor von aussen"
     }
   },
   "expressions_braettli": {
@@ -1786,6 +2450,11 @@
     "it": {
       "uebersetzt": "2026-12-22",
       "lektorat": "offen"
+    },
+    "en": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "freigegeben",
+      "freigabe": "FEILE-Siegel 2026-12-22, ohne Lektor von aussen"
     }
   },
   "expressions_erben": {
@@ -1798,6 +2467,11 @@
     "it": {
       "uebersetzt": "2026-12-22",
       "lektorat": "offen"
+    },
+    "en": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "freigegeben",
+      "freigabe": "FEILE-Siegel 2026-12-22, ohne Lektor von aussen"
     }
   },
   "expressions_handkarten": {
@@ -1810,6 +2484,11 @@
     "it": {
       "uebersetzt": "2026-12-22",
       "lektorat": "offen"
+    },
+    "en": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "freigegeben",
+      "freigabe": "FEILE-Siegel 2026-12-22, ohne Lektor von aussen"
     }
   },
   "expressions_hindersi": {
@@ -1822,6 +2501,11 @@
     "it": {
       "uebersetzt": "2026-12-22",
       "lektorat": "offen"
+    },
+    "en": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "freigegeben",
+      "freigabe": "FEILE-Siegel 2026-12-22, ohne Lektor von aussen"
     }
   },
   "expressions_joker": {
@@ -1834,6 +2518,11 @@
     "it": {
       "uebersetzt": "2026-12-22",
       "lektorat": "offen"
+    },
+    "en": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "freigegeben",
+      "freigabe": "FEILE-Siegel 2026-12-22, ohne Lektor von aussen"
     }
   },
   "expressions_kehr": {
@@ -1846,6 +2535,11 @@
     "it": {
       "uebersetzt": "2026-12-22",
       "lektorat": "offen"
+    },
+    "en": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "freigegeben",
+      "freigabe": "FEILE-Siegel 2026-12-22, ohne Lektor von aussen"
     }
   },
   "expressions_klemmen": {
@@ -1858,6 +2552,11 @@
     "it": {
       "uebersetzt": "2026-12-22",
       "lektorat": "offen"
+    },
+    "en": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "freigegeben",
+      "freigabe": "FEILE-Siegel 2026-12-22, ohne Lektor von aussen"
     }
   },
   "expressions_koenigspartei": {
@@ -1870,6 +2569,11 @@
     "it": {
       "uebersetzt": "2026-12-22",
       "lektorat": "offen"
+    },
+    "en": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "freigegeben",
+      "freigabe": "FEILE-Siegel 2026-12-22, ohne Lektor von aussen"
     }
   },
   "expressions_lukas": {
@@ -1882,6 +2586,11 @@
     "it": {
       "uebersetzt": "2026-12-22",
       "lektorat": "offen"
+    },
+    "en": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "freigegeben",
+      "freigabe": "FEILE-Siegel 2026-12-22, ohne Lektor von aussen"
     }
   },
   "expressions_nell": {
@@ -1894,6 +2603,11 @@
     "it": {
       "uebersetzt": "2026-12-22",
       "lektorat": "offen"
+    },
+    "en": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "freigegeben",
+      "freigabe": "FEILE-Siegel 2026-12-22, ohne Lektor von aussen"
     }
   },
   "expressions_partie": {
@@ -1906,6 +2620,11 @@
     "it": {
       "uebersetzt": "2026-12-22",
       "lektorat": "offen"
+    },
+    "en": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "freigegeben",
+      "freigabe": "FEILE-Siegel 2026-12-22, ohne Lektor von aussen"
     }
   },
   "expressions_passe": {
@@ -1918,6 +2637,11 @@
     "it": {
       "uebersetzt": "2026-12-22",
       "lektorat": "offen"
+    },
+    "en": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "freigegeben",
+      "freigabe": "FEILE-Siegel 2026-12-22, ohne Lektor von aussen"
     }
   },
   "expressions_rauben": {
@@ -1930,6 +2654,11 @@
     "it": {
       "uebersetzt": "2026-12-22",
       "lektorat": "offen"
+    },
+    "en": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "freigegeben",
+      "freigabe": "FEILE-Siegel 2026-12-22, ohne Lektor von aussen"
     }
   },
   "expressions_rest": {
@@ -1942,6 +2671,11 @@
     "it": {
       "uebersetzt": "2026-12-22",
       "lektorat": "offen"
+    },
+    "en": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "freigegeben",
+      "freigabe": "FEILE-Siegel 2026-12-22, ohne Lektor von aussen"
     }
   },
   "expressions_schieben": {
@@ -1954,6 +2688,11 @@
     "it": {
       "uebersetzt": "2026-12-22",
       "lektorat": "offen"
+    },
+    "en": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "freigegeben",
+      "freigabe": "FEILE-Siegel 2026-12-22, ohne Lektor von aussen"
     }
   },
   "expressions_schlecken": {
@@ -1966,6 +2705,11 @@
     "it": {
       "uebersetzt": "2026-12-22",
       "lektorat": "offen"
+    },
+    "en": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "freigegeben",
+      "freigabe": "FEILE-Siegel 2026-12-22, ohne Lektor von aussen"
     }
   },
   "expressions_schmieren": {
@@ -1978,6 +2722,11 @@
     "it": {
       "uebersetzt": "2026-12-22",
       "lektorat": "offen"
+    },
+    "en": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "freigegeben",
+      "freigabe": "FEILE-Siegel 2026-12-22, ohne Lektor von aussen"
     }
   },
   "expressions_schnorren": {
@@ -1990,6 +2739,11 @@
     "it": {
       "uebersetzt": "2026-12-22",
       "lektorat": "offen"
+    },
+    "en": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "freigegeben",
+      "freigabe": "FEILE-Siegel 2026-12-22, ohne Lektor von aussen"
     }
   },
   "expressions_solokarte": {
@@ -2002,6 +2756,11 @@
     "it": {
       "uebersetzt": "2026-12-22",
       "lektorat": "offen"
+    },
+    "en": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "freigegeben",
+      "freigabe": "FEILE-Siegel 2026-12-22, ohne Lektor von aussen"
     }
   },
   "expressions_stapel": {
@@ -2014,6 +2773,11 @@
     "it": {
       "uebersetzt": "2026-12-22",
       "lektorat": "offen"
+    },
+    "en": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "freigegeben",
+      "freigabe": "FEILE-Siegel 2026-12-22, ohne Lektor von aussen"
     }
   },
   "expressions_stechkarten": {
@@ -2026,6 +2790,11 @@
     "it": {
       "uebersetzt": "2026-12-22",
       "lektorat": "offen"
+    },
+    "en": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "freigegeben",
+      "freigabe": "FEILE-Siegel 2026-12-22, ohne Lektor von aussen"
     }
   },
   "expressions_stich": {
@@ -2038,6 +2807,11 @@
     "it": {
       "uebersetzt": "2026-12-22",
       "lektorat": "offen"
+    },
+    "en": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "freigegeben",
+      "freigabe": "FEILE-Siegel 2026-12-22, ohne Lektor von aussen"
     }
   },
   "expressions_streichpasse": {
@@ -2050,6 +2824,11 @@
     "it": {
       "uebersetzt": "2026-12-22",
       "lektorat": "offen"
+    },
+    "en": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "freigegeben",
+      "freigabe": "FEILE-Siegel 2026-12-22, ohne Lektor von aussen"
     }
   },
   "expressions_team": {
@@ -2062,6 +2841,11 @@
     "it": {
       "uebersetzt": "2026-12-22",
       "lektorat": "offen"
+    },
+    "en": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "freigegeben",
+      "freigabe": "FEILE-Siegel 2026-12-22, ohne Lektor von aussen"
     }
   },
   "expressions_trumpf_bauer": {
@@ -2074,6 +2858,11 @@
     "it": {
       "uebersetzt": "2026-12-22",
       "lektorat": "offen"
+    },
+    "en": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "freigegeben",
+      "freigabe": "FEILE-Siegel 2026-12-22, ohne Lektor von aussen"
     }
   },
   "expressions_trumpf_bauer_kombinationen": {
@@ -2086,6 +2875,11 @@
     "it": {
       "uebersetzt": "2026-12-22",
       "lektorat": "offen"
+    },
+    "en": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "freigegeben",
+      "freigabe": "FEILE-Siegel 2026-12-22, ohne Lektor von aussen"
     }
   },
   "expressions_unterzug": {
@@ -2098,6 +2892,11 @@
     "it": {
       "uebersetzt": "2026-12-22",
       "lektorat": "offen"
+    },
+    "en": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "freigegeben",
+      "freigabe": "FEILE-Siegel 2026-12-22, ohne Lektor von aussen"
     }
   },
   "expressions_vorhand": {
@@ -2110,6 +2909,11 @@
     "it": {
       "uebersetzt": "2026-12-22",
       "lektorat": "offen"
+    },
+    "en": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "freigegeben",
+      "freigabe": "FEILE-Siegel 2026-12-22, ohne Lektor von aussen"
     }
   },
   "expressions_wand": {
@@ -2122,6 +2926,11 @@
     "it": {
       "uebersetzt": "2026-12-22",
       "lektorat": "offen"
+    },
+    "en": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "freigegeben",
+      "freigabe": "FEILE-Siegel 2026-12-22, ohne Lektor von aussen"
     }
   },
   "color_eichel": {
@@ -2134,6 +2943,11 @@
     "it": {
       "uebersetzt": "2026-12-22",
       "lektorat": "offen"
+    },
+    "en": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "freigegeben",
+      "freigabe": "FEILE-Siegel 2026-12-22, ohne Lektor von aussen"
     }
   },
   "color_rosen": {
@@ -2146,6 +2960,11 @@
     "it": {
       "uebersetzt": "2026-12-22",
       "lektorat": "offen"
+    },
+    "en": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "freigegeben",
+      "freigabe": "FEILE-Siegel 2026-12-22, ohne Lektor von aussen"
     }
   },
   "color_schellen": {
@@ -2158,6 +2977,11 @@
     "it": {
       "uebersetzt": "2026-12-22",
       "lektorat": "offen"
+    },
+    "en": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "freigegeben",
+      "freigabe": "FEILE-Siegel 2026-12-22, ohne Lektor von aussen"
     }
   },
   "color_schilten": {
@@ -2170,6 +2994,11 @@
     "it": {
       "uebersetzt": "2026-12-22",
       "lektorat": "offen"
+    },
+    "en": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "freigegeben",
+      "freigabe": "FEILE-Siegel 2026-12-22, ohne Lektor von aussen"
     }
   },
   "color_kreuz": {
@@ -2182,6 +3011,11 @@
     "it": {
       "uebersetzt": "2026-12-22",
       "lektorat": "offen"
+    },
+    "en": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "freigegeben",
+      "freigabe": "FEILE-Siegel 2026-12-22, ohne Lektor von aussen"
     }
   },
   "color_herz": {
@@ -2194,6 +3028,11 @@
     "it": {
       "uebersetzt": "2026-12-22",
       "lektorat": "offen"
+    },
+    "en": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "freigegeben",
+      "freigabe": "FEILE-Siegel 2026-12-22, ohne Lektor von aussen"
     }
   },
   "color_ecke": {
@@ -2206,6 +3045,11 @@
     "it": {
       "uebersetzt": "2026-12-22",
       "lektorat": "offen"
+    },
+    "en": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "freigegeben",
+      "freigabe": "FEILE-Siegel 2026-12-22, ohne Lektor von aussen"
     }
   },
   "color_schaufel": {
@@ -2218,6 +3062,11 @@
     "it": {
       "uebersetzt": "2026-12-22",
       "lektorat": "offen"
+    },
+    "en": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "freigegeben",
+      "freigabe": "FEILE-Siegel 2026-12-22, ohne Lektor von aussen"
     }
   },
   "expressions_nachschmeissen": {
@@ -2230,6 +3079,11 @@
     "it": {
       "uebersetzt": "2026-12-22",
       "lektorat": "offen"
+    },
+    "en": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "freigegeben",
+      "freigabe": "FEILE-Siegel 2026-12-22, ohne Lektor von aussen"
     }
   },
   "schieber_taktiken_advanced": {
@@ -2242,6 +3096,11 @@
     "it": {
       "uebersetzt": "2026-12-22",
       "lektorat": "offen"
+    },
+    "en": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "freigegeben",
+      "freigabe": "FEILE-Siegel 2026-12-22, ohne Lektor von aussen"
     }
   },
   "schieber_taktiken_anziehen": {
@@ -2254,11 +3113,16 @@
     "it": {
       "uebersetzt": "2026-12-22",
       "lektorat": "offen"
+    },
+    "en": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "freigegeben",
+      "freigabe": "FEILE-Siegel 2026-12-22, ohne Lektor von aussen"
     }
   },
   "schieber_taktiken_hoch_tief": {
     "deHash": "e3c9d9237f1c00edf02e22ae2f3e96ca26cae12472a4e657263c23decfd7b461",
-    "deStand": "e3ace65",
+    "deStand": "fa07757",
     "fr": {
       "uebersetzt": "2026-12-22",
       "lektorat": "offen"
@@ -2266,6 +3130,12 @@
     "it": {
       "uebersetzt": "2026-12-22",
       "lektorat": "offen"
+    },
+    "en": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "freigegeben",
+      "freigabe": "FEILE-Siegel 2026-12-22, ohne Lektor von aussen",
+      "deHash": "e3c9d9237f1c00edf02e22ae2f3e96ca26cae12472a4e657263c23decfd7b461"
     }
   },
   "schieber_taktiken_querverwerfen": {
@@ -2278,6 +3148,11 @@
     "it": {
       "uebersetzt": "2026-12-22",
       "lektorat": "offen"
+    },
+    "en": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "freigegeben",
+      "freigabe": "FEILE-Siegel 2026-12-22, ohne Lektor von aussen"
     }
   },
   "schieber_taktiken_scoring": {
@@ -2290,6 +3165,11 @@
     "it": {
       "uebersetzt": "2026-12-22",
       "lektorat": "offen"
+    },
+    "en": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "freigegeben",
+      "freigabe": "FEILE-Siegel 2026-12-22, ohne Lektor von aussen"
     }
   },
   "schieber_taktiken_verwerfen": {
@@ -2302,6 +3182,11 @@
     "it": {
       "uebersetzt": "2026-12-22",
       "lektorat": "offen"
+    },
+    "en": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "freigegeben",
+      "freigabe": "FEILE-Siegel 2026-12-22, ohne Lektor von aussen"
     }
   },
   "schieber_taktiken_verwerfen_quer": {
@@ -2314,6 +3199,11 @@
     "it": {
       "uebersetzt": "2026-12-22",
       "lektorat": "offen"
+    },
+    "en": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "freigegeben",
+      "freigabe": "FEILE-Siegel 2026-12-22, ohne Lektor von aussen"
     }
   },
   "schieber_taktiken_verwerfen_slalom": {
@@ -2326,6 +3216,11 @@
     "it": {
       "uebersetzt": "2026-12-22",
       "lektorat": "offen"
+    },
+    "en": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "freigegeben",
+      "freigabe": "FEILE-Siegel 2026-12-22, ohne Lektor von aussen"
     }
   },
   "schieber_taktiken_nell_vor_puur": {
@@ -2338,6 +3233,11 @@
     "it": {
       "uebersetzt": "2026-12-22",
       "lektorat": "offen"
+    },
+    "en": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "freigegeben",
+      "freigabe": "FEILE-Siegel 2026-12-22, ohne Lektor von aussen"
     }
   },
   "schieber_taktiken_austrumpfen": {
@@ -2350,11 +3250,16 @@
     "it": {
       "uebersetzt": "2026-12-22",
       "lektorat": "offen"
+    },
+    "en": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "freigegeben",
+      "freigabe": "FEILE-Siegel 2026-12-22, ohne Lektor von aussen"
     }
   },
   "schieber_studie_schieben_ansagen_austrumpfen": {
     "deHash": "167dd440ed402833011a20ffa6e4ef59ace7c29ae47b2571e05152e6559671bb",
-    "deStand": "e3ace65",
+    "deStand": "fa07757",
     "fr": {
       "uebersetzt": "2026-12-22",
       "lektorat": "offen"
@@ -2362,6 +3267,12 @@
     "it": {
       "uebersetzt": "2026-12-22",
       "lektorat": "offen"
+    },
+    "en": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "freigegeben",
+      "freigabe": "FEILE-Siegel 2026-12-22, ohne Lektor von aussen",
+      "deHash": "167dd440ed402833011a20ffa6e4ef59ace7c29ae47b2571e05152e6559671bb"
     }
   },
   "differenzler_taktik": {
@@ -2374,6 +3285,11 @@
     "it": {
       "uebersetzt": "2026-12-22",
       "lektorat": "offen"
+    },
+    "en": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "freigegeben",
+      "freigabe": "FEILE-Siegel 2026-12-22, ohne Lektor von aussen"
     }
   },
   "variants_strategic_differenzler": {
@@ -2386,6 +3302,11 @@
     "it": {
       "uebersetzt": "2026-12-22",
       "lektorat": "offen"
+    },
+    "en": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "freigegeben",
+      "freigabe": "FEILE-Siegel 2026-12-22, ohne Lektor von aussen"
     }
   },
   "jassapps_jassch": {
@@ -2398,6 +3319,11 @@
     "it": {
       "uebersetzt": "2026-12-22",
       "lektorat": "offen"
+    },
+    "en": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "freigegeben",
+      "freigabe": "FEILE-Siegel 2026-12-22, ohne Lektor von aussen"
     }
   },
   "jassapps_jasspro": {
@@ -2410,6 +3336,11 @@
     "it": {
       "uebersetzt": "2026-12-22",
       "lektorat": "offen"
+    },
+    "en": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "freigegeben",
+      "freigabe": "FEILE-Siegel 2026-12-22, ohne Lektor von aussen"
     }
   },
   "jassapps_swissjass": {
@@ -2422,6 +3353,11 @@
     "it": {
       "uebersetzt": "2026-12-22",
       "lektorat": "offen"
+    },
+    "en": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "freigegeben",
+      "freigabe": "FEILE-Siegel 2026-12-22, ohne Lektor von aussen"
     }
   },
   "jassapps_chasch_jasse": {
@@ -2434,6 +3370,11 @@
     "it": {
       "uebersetzt": "2026-12-22",
       "lektorat": "offen"
+    },
+    "en": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "freigegeben",
+      "freigabe": "FEILE-Siegel 2026-12-22, ohne Lektor von aussen"
     }
   }
 }
