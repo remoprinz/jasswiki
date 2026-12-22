@@ -391,3 +391,11 @@ Gesiegelte Fassungen: `~/Mitte/Texte/jasswiki-rest-fr-it-begriffe-1-gesiegelt.md
 | hingelegter Matsch, Kontermatsch dabei | «match abattu» / «match dichiarato», Satz im Konditional («s'ils avaient pu faire un pli» / «se avessero potuto fare una presa») | ebenso | gesetzt | FEILE 22.12., kontermatsch |
 | Nell zeigt den Puur an | le nell signale le bour | il Nell segnala il Puur | gesetzt | nell_vor_puur, advanced |
 | Bauern gegen den König (seoTitle Bauernpartei) | paysans contre le roi | contadini contro il re | gesetzt | FEILE 22.12. |
+
+## AlphaJass als Name der KI (Remo 22.12.26, FEILE prüft)
+
+| DE | FR | IT | Status | Quelle, Begründung |
+|---|---|---|---|---|
+| AlphaJass (zurzeit Albis 001) | AlphaJass (actuellement Albis 001) | AlphaJass (attualmente Albis 001) | gesetzt | höchstens einmal je Text oder FAQ, davor «est» / «è» |
+| gleichnamiges Forschungsprojekt | projet de recherche du même nom | progetto di ricerca omonimo | Vorschlag | |
+| der Prototyp, der ältere Jassbot der App | le prototype, l'ancien bot de jass de l'appli | il prototipo, il vecchio bot di jass dell'app | gesetzt | wie die Studie |
