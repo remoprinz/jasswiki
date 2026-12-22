@@ -172,18 +172,18 @@ FEILE hat die 31 Jassarten am 20.12.26 gesiegelt (`~/Mitte/Texte/jasswiki-jassar
 
 | DE | FR | IT | Status | Quelle, Begründung |
 |---|---|---|---|---|
-| schmieren | charger, le «schmieren» | caricare, lo «schmieren» | Vorschlag | FR «charger» aus der Belote, IT «caricare» aus der Briscola (Karte mit Punkten auf den Stich legen). Tischwort bleibt beim Verweis |
-| Doppeln, Kontern | contrer, surcontrer (le contre, le surcontre) | contrare, surcontrare (il contro, il surcontro) | Vorschlag | Belote und Bridge. Rufe «je contre» / «contro». Kontermatsch bleibt match à rebours / «Kontermatsch» (App) |
-| Zielpunkte (Sidi-Barrani) | points d'objectif | punti obiettivo | Vorschlag | |
-| Schreibpunkte (Pandur) | points de marque | punti di lavagna | FR Vorschlag, IT offen | FR im Kartenspiel belegt, IT nach Tafel = lavagna |
+| schmieren | charger, le «schmieren» | caricare, lo «schmieren» | gesetzt | FR «charger» aus der Belote, IT «caricare» aus der Briscola (Karte mit Punkten auf den Stich legen). Tischwort bleibt beim Verweis |
+| Doppeln, Kontern | contrer, surcontrer (le contre, le surcontre) | contrare, surcontrare (il contro, il surcontro) | gesetzt | Belote und Bridge. Rufe «je contre» / «contro». Kontermatsch bleibt match à rebours / «Kontermatsch» (App) |
+| Zielpunkte (Sidi-Barrani) | points d'objectif | punti obiettivo | gesetzt | |
+| Schreibpunkte (Pandur) | points de marque | punti di lavagna | gesetzt | FR im Kartenspiel belegt, IT nach Tafel = lavagna |
 | Eröffnung, Hilfe, Ass-Ansage (Sidi-Barrani) | ouverture, aide, enchère d'as | apertura, aiuto, offerta d'asso | Vorschlag | «annonce» bleibt dem Weis vorbehalten |
-| Puur zu dritt, Nell zu viert, «zu zweit» | bour troisième, nell quatrième, second | Puur terzo, Nell quarto, secondo | Vorschlag | Bridge FR «roi troisième», IT «re terzo» |
+| Puur zu dritt, Nell zu viert, «zu zweit» | bour troisième, nell quatrième, second | Puur terzo, Nell quarto, secondo | gesetzt | Bridge FR «roi troisième», IT «re terzo» |
 | Zehner, Fünfer (Gebotszahl) | dizaine, nombre en cinq | decina, numero in cinque | Vorschlag | |
-| Bockmatsch (Bolschewik) | match en Bock | match in Bock | Vorschlag | folgt «donne en Bock» / «mano in Bock» |
-| Passe (EDJV-Turnier) | passe | serie («Passen») | FR Vorschlag, IT offen | |
+| Bockmatsch (Bolschewik) | match en Bock | match in Bock | gesetzt | folgt «donne en Bock» / «mano in Bock» |
+| Passe (EDJV-Turnier) | passe | serie («Passen») | gesetzt | |
 | Karten auflegen | abattre ses cartes | mettere giù le carte scoperte | Vorschlag | App «match abattu» |
 | Kartengeber setzt aus | le donneur ne joue pas | il mazziere sta fuori | Vorschlag | |
-| «geschoben» (Ruf beim Schieber) | « chibre » | «passo» | offen | Tischwort, Lektor |
+| «geschoben» (Ruf beim Schieber) | « chibre » | «passo» | gesetzt, IT offen für den Tessiner Lektor | SCHIRI 22.12. |
 | Jasstafel (App-Art) | ardoise de jass | lavagna del jass | Vorschlag | App Tafel = ardoise / lavagna. Produktnamen «Jasstafel» bleiben |
 | Computerspieler, Computergegnerin | joueur virtuel, adversaire virtuelle | giocatore virtuale, avversaria virtuale | Vorschlag | |
 | Bietrunde | tour d'enchères | giro di offerte | Vorschlag | |
@@ -194,3 +194,14 @@ FEILE hat die 31 Jassarten am 20.12.26 gesiegelt (`~/Mitte/Texte/jasswiki-jassar
 | Hose abe: klopfen, Einsatz abgeben, schwimmen | frapper, céder une mise, « nager » (« schwimmt ») | bussare, cedere una posta, «nuotare» («schwimmt») | Vorschlag | |
 | Ansagestil «Mutig», «Solide», «Vorsichtig» (jass-app.ch) | wie DE | wie DE | offen | Bezeichnungen des Anbieters, FR-Fassung der App unbekannt |
 | Stechwert | valeur de prise | valore di presa | Vorschlag | |
+
+Von SCHIRI am 22.12.26 bestätigt und von FEILE getragen (Siegel `~/Mitte/Texte/jasswiki-pakete-8-9-fr-it-gesiegelt.md`): die Zeilen oben mit Status «gesetzt». Dazu:
+
+| DE | FR | IT | Status | Quelle, Begründung |
+|---|---|---|---|---|
+| ansagen (Spielart, Trumpf) | choisir | scegliere | gesetzt | SCHIRI 22.12. «annoncer» / «dichiarare» bleibt beim Wys |
+| sich bedanken | wie oben (« sich bedanken ») | dichiarare («sich bedanken») | gesetzt, IT offen für den Tessiner Lektor | SCHIRI 22.12. |
+| Stöck melden | signaler (les Stöck) | si annuncia (la mazza) | gesetzt | SCHIRI 22.12. FR Weis/Stöck (Pilot-Fliesstext) trägt noch «annoncer», beim nächsten Lauf angleichen |
+| Austrumpfen | faire tomber les atouts | tirare briscola | gesetzt | SCHIRI 22.12., kein Wechsel |
+
+Offen für den Tessiner Lektor: «passo» für «ich schiebe», «ottengono un segno», «dichiarare» für «sich bedanken».
