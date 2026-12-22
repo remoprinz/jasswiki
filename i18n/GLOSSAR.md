@@ -249,7 +249,7 @@ Prüfliste für die Muttersprachler: `i18n/PRUEFLISTE-FR.md` und `i18n/PRUEFLIST
 | Kontermatsch (Artikeltitel) | Match à rebours | Kontermatsch | gesetzt | App |
 | «hingelegt!» | « hingelegt ! » (abattu) | «hingelegt!» (carte giù) | offen | Ruf am Tisch, Prüfliste |
 | Matschprämie, Matchbonus | prime de match, « Matchbonus » | premio del match, «Matchbonus» | Vorschlag | |
-| Multiplikator (Matsch-Artikel) | multiplicateur | moltiplicatore | Vorschlag | DE führt Faktor und Multiplikator, IT folgt dem deutschen Wort |
+| Multiplikator (Matsch-Artikel) | multiplicateur | fattore | gesetzt | FEILE 22.12.: IT «fattore» überall, auch wo DE «Multiplikator» sagt |
 | Nuller (Artikeltitel) | Zéro (Nuller) | Zero (Nuller) | Vorschlag | |
 | Minuspunkte | points négatifs | punti negativi | Vorschlag | |
 | offene / verdeckte Ansage (Artikeltitel) | Pronostic ouvert / caché | Pronostico aperto / coperto | gesetzt | wie Jassarten |
@@ -296,9 +296,20 @@ Prüfliste für die Muttersprachler: `i18n/PRUEFLISTE-FR.md` und `i18n/PRUEFLIST
 | Fachhochschule Nordwestschweiz | Haute école spécialisée du Nord-Ouest de la Suisse | Scuola universitaria professionale della Svizzera nordoccidentale | gesetzt | amtliche Namen |
 | Knöpfe Sofort jassen, Privater Tisch, Projekt AlphaJass | « Jasser tout de suite », « Table privée », « Projet AlphaJass » | «Gioca subito», «Tavolo privato», «Progetto AlphaJass» | gesetzt | App-Katalog |
 | Jass des Tages, Jasscoach, Albis 001, JassWars, JassMasters | bleiben | bleiben | gesetzt | Namen (App) |
-| Anziehen | l'appel, appeler | il richiamo, richiamare | offen | Prüfliste, Artikel folgt mit Taktik |
+| Anziehen, anziehen | appeler (l'appel) | chiamare (la chiamata) | gesetzt | SCHIRI 22.12., wie die App (Rubrik «Appeler» / «Chiamare») |
 | Ränge des Jass-Elo | deutsche App-Namen | deutsche App-Namen | offen | App hat keine FR/IT-Namen (shared/rating-tiers.ts) |
 | Tisch-Elo | Tisch-Elo | Tisch-Elo | Vorschlag | App |
 | Strichdifferenz | différence de traits | differenza di segni | Vorschlag | |
 | Formelwörter (Erwartete Diff., Striche) | Diff. attendue, Traits | Diff. attesa, Segni | Vorschlag | Variablen Deviation, TargetPoints, maxDiff bleiben |
 | Bauer im Wortspiel (jas, Puur, Bauer) | valet, « Bauer » le paysan | fante, «Bauer» il contadino | Vorschlag | Wortspiel jas = Bauer = Puur mit einer kurzen Erklärung übertragen |
+
+## Glossarentscheide SCHIRI (22.12.26, gelten für alle Artikel)
+
+| DE | FR | IT | Status | Quelle, Begründung |
+|---|---|---|---|---|
+| gewertete Partie | partie classée | partita valida per l'Elo | gesetzt | SCHIRI 22.12. |
+| Stammtisch | table des habitués | tavolo fisso | gesetzt | SCHIRI 22.12., IT wie die App |
+| Faktor | multiplicateur (Schieber), coefficient (Coiffeur-Tabelle) | fattore | gesetzt | SCHIRI und FEILE 22.12. |
+| «Nell vor Puur» (Konvention, Artikeltitel, Linktext) | « Nell vor Puur » | «Nell vor Puur» | gesetzt | SCHIRI 22.12., Name bleibt deutsch |
+
+Angleichung im gesiegelten Bestand: `~/Mitte/Texte/jasswiki-glossar-angleichung-fr-it.md` (sieben Stellen, wartet auf FEILE).
