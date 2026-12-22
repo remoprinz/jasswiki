@@ -690,7 +690,7 @@
   },
   "expressions_blinder": {
     "id": "expressions_blinder",
-    "text": "Der Blinde ist ein Blatt, das niemandem gehört. Es wird mit ausgeteilt und bleibt auf dem Tisch liegen. Wer mit seinen eigenen Karten unglücklich ist, darf sie dagegen tauschen.\n\nBeim Ramset (siehe Begriff \"variants_multi_player_ramset\") darf Vorhand (siehe Begriff \"expressions_vorhand\") als Erste tauschen. Beim «Handjass zu dritt» (siehe Begriff \"variants_strategic_handjass_blinder\") liegen neun Karten im Blinden. Will Vorhand nicht, kommt der Zweite an die Reihe, dann der Dritte. Wer ihn nimmt, muss mitspielen. Zurücktauschen geht nicht.",
+    "text": "Der Blinde ist ein Blatt, das niemandem gehört. Es wird mit ausgeteilt und bleibt auf dem Tisch liegen. Wer mit seinen eigenen Karten unglücklich ist, darf sie dagegen tauschen.\n\nBeim Ramset (siehe Begriff \"variants_multi_player_ramset\") darf Vorhand (siehe Begriff \"expressions_vorhand\") als Erste tauschen. Beim «Handjass mit Blindem» (siehe Begriff \"variants_strategic_handjass_blinder\") liegen neun Karten im Blinden. Will Vorhand nicht, kommt der Zweite an die Reihe, dann der Dritte. Wer ihn nimmt, muss mitspielen. Zurücktauschen geht nicht.",
     "metadata": {
       "id": "expressions_blinder_meta",
       "category": {
@@ -711,9 +711,9 @@
       "difficulty": 2,
       "taxonomy_tier": 3,
       "datePublished": "2025-11-22",
-      "dateModified": "2026-12-13",
+      "dateModified": "2026-12-22",
       "seoTitle": "Der Blinde beim Jassen: Ramset und Handjass | JassWiki",
-      "seoDescription": "Der Blinde ist ein Blatt, das niemandem gehört. Beim Ramset und beim Handjass zu dritt darf man das eigene dagegen tauschen."
+      "seoDescription": "Der Blinde ist ein Blatt, das niemandem gehört. Beim Ramset und beim Handjass mit Blindem darf man das eigene dagegen tauschen."
     },
     "faqs": [
       {
@@ -722,7 +722,7 @@
       },
       {
         "question": "In welchen Jassarten gibt es den Blinden?",
-        "answer": "Beim Ramset und beim Handjass zu dritt mit Blindem."
+        "answer": "Beim Ramset und beim Handjass mit Blindem."
       }
     ],
     "see_also": [
@@ -1559,7 +1559,7 @@
   },
   "expressions_nachschmeissen": {
     "id": "expressions_nachschmeissen",
-    "text": "Definition:\n• Nachschmeissen heisst: Vorhand (siehe Begriff \"expressions_vorhand\") sagt selbst an und spielt als erste Karte ein Ass aus. Ihr Partner gibt darauf den König derselben Farbe her, damit der Stich durchgeht. Oft ist es eine Karte, die später selbst einen Stich geholt hätte. Das Zeichen trägt, weil der Ansager hier zugleich am Drücker (siehe Begriff \"expressions_am_druecker\") ist und den ersten Stich selbst anführt.\n\nBedingung:\n• Nachgeschmissen wird allein, wenn Vorhand selbst ansagt. Das Zeichen gilt im ersten Stich und in der zuerst ausgespielten Farbe.\n• Schiebt Vorhand (siehe Begriff \"expressions_schieben\"), entfällt das Nachschmeissen: Der Schieber spielt die erste Karte aus und der Ansager spielt seine Karte wie in jedem anderen Stich.\n\nBeispiel:\n• Sagt Vorhand Obe (siehe Begriff \"expressions_obenabe\") an und spielt als erste Karte Schellen Ass aus, gilt das als Zeichen, dass sie von der zuerst ausgespielten Farbe (siehe Begriff \"expressions_kartenfarben\"), also Schellen, ein starkes Blatt hat. Hält ihr Partner den Schellen König, spielt er diesen, damit der Stich durchgeht.\n\nWichtig:\n• Wer Vorhand ansagt und einen König sucht, spielt zuerst die entsprechende Farbe. Bei Undenufe gilt dasselbe mit Sechser und Siebner: Auf den ausgespielten Sechser schmeisst der Partner den Siebner nach.",
+    "text": "Definition:\n• Nachschmeissen heisst: Vorhand (siehe Begriff \"expressions_vorhand\") sagt selbst an und spielt als erste Karte ein Ass aus. Ihr Partner gibt darauf den König derselben Farbe her, damit der Stich durchgeht. Oft ist es eine Karte, die später selbst einen Stich geholt hätte. Das Zeichen trägt, weil der Ansager hier zugleich am Drücker (siehe Begriff \"expressions_am_druecker\") ist und den ersten Stich selbst anführt.\n\nBedingung:\n• Nachgeschmissen wird allein, wenn Vorhand selbst ansagt. Das Zeichen gilt im ersten Stich und in der zuerst ausgespielten Farbe.\n• Schiebt Vorhand (siehe Begriff \"expressions_schieben\"), entfällt das Nachschmeissen: Der Schieber spielt die erste Karte aus und der Ansager spielt seine Karte wie in jedem anderen Stich.\n\nBeispiel:\n• Sagt Vorhand Obenabe (siehe Begriff \"expressions_obenabe\") an und spielt als erste Karte Schellen Ass aus, gilt das als Zeichen, dass sie von der zuerst ausgespielten Farbe (siehe Begriff \"expressions_kartenfarben\"), also Schellen, ein starkes Blatt hat. Hält ihr Partner den Schellen König, spielt er diesen, damit der Stich durchgeht.\n\nWichtig:\n• Wer als Vorhand ansagt und einen König sucht, spielt zuerst die entsprechende Farbe. Bei Undenufe gilt dasselbe mit Sechser und Siebner: Auf den ausgespielten Sechser schmeisst der Partner den Siebner nach.",
     "metadata": {
       "id": "expressions_nachschmeissen_meta",
       "category": {
@@ -1587,7 +1587,7 @@
       "difficulty": 2,
       "taxonomy_tier": 3,
       "datePublished": "2025-11-22",
-      "dateModified": "2026-11-09"
+      "dateModified": "2026-12-22"
     },
     "faqs": [
       {
@@ -1596,7 +1596,7 @@
       },
       {
         "question": "Wann wird nachgeschmissen?",
-        "answer": "Nachgeschmissen wird allein, wenn Vorhand selbst ansagt. Das Zeichen gilt im ersten Stich und in der zuerst ausgespielten Farbe. Wer Vorhand ansagt und einen König sucht, spielt zuerst die entsprechende Farbe."
+        "answer": "Nachgeschmissen wird allein, wenn Vorhand selbst ansagt. Das Zeichen gilt im ersten Stich und in der zuerst ausgespielten Farbe. Wer als Vorhand ansagt und einen König sucht, spielt zuerst die entsprechende Farbe."
       },
       {
         "question": "Gilt das Nachschmeissen auch nach dem Schieben?",
@@ -1604,7 +1604,7 @@
       },
       {
         "question": "Was ist ein Beispiel für Nachschmeissen?",
-        "answer": "Sagt Vorhand Obe an und spielt als erste Karte Schellen Ass aus, gibt ihr Partner den Schellen König her, damit der Stich durchgeht."
+        "answer": "Sagt Vorhand Obenabe an und spielt als erste Karte Schellen Ass aus, gibt ihr Partner den Schellen König her, damit der Stich durchgeht."
       }
     ],
     "see_also": [
@@ -3828,15 +3828,11 @@
       "source": "Michael Koller, zitiert von Wikipedia",
       "taxonomy_tier": 3,
       "datePublished": "2025-11-22",
-      "dateModified": "2026-08-18",
+      "dateModified": "2026-12-22",
       "seoTitle": "Matsch beim Jassen: Bedeutung und Herkunft des Worts | JassWiki",
       "seoDescription": "Woher der Matsch kommt: alle Stiche eines Spiels, meist 100 Punkte Prämie, und die Spur des Worts bis zum italienischen «marcio». Geschichte mit Belegen."
     },
     "faqs": [
-      {
-        "question": "Was ist Etymologie des Begriffs Matsch?",
-        "answer": "In Deutschschweizer Kartenspielen bedeutet en Matsch mache alle Stiche eines Spiels zu machen."
-      },
       {
         "question": "Was bedeutet «en Matsch mache» beim Jassen?",
         "answer": "In Deutschschweizer Kartenspielen bedeutet «en Matsch mache», alle Stiche eines Spiels zu machen. Beim Schieber gibt es dafür üblicherweise einen Bonus von 100 Punkten (ausser an Turnieren)."
@@ -10598,7 +10594,7 @@
       ],
       "taxonomy_tier": 1,
       "datePublished": "2026-11-22",
-      "dateModified": "2026-12-12"
+      "dateModified": "2026-12-22"
     },
     "faqs": [
       {
@@ -10611,7 +10607,7 @@
       },
       {
         "question": "Welche Jassart lernt man zuerst?",
-        "answer": "Den Schieber. Er ist die häufigste Jassart der Schweiz und wird in der ganzen Schweiz nach denselben Regeln gejasst."
+        "answer": "Den Schieber. Er ist die häufigste Jassart der Schweiz."
       },
       {
         "question": "Kann man das Jassen allein üben?",

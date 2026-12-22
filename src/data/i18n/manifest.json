@@ -62,7 +62,7 @@
   },
   "expressions_weis": {
     "deHash": "768231ce707c82d42ddfaefcb3ac3607d7885f586d0bb585eac257b78768103e",
-    "deStand": "399893f",
+    "deStand": "66dd1ae",
     "fr": {
       "uebersetzt": "2026-12-22",
       "lektorat": "offen"
@@ -122,7 +122,7 @@
   },
   "jassapps_jassguru": {
     "deHash": "070667aa342f0f0c3ac648b900decf1a60e7223d62e8f8ea109bb9c8f6fb04a8",
-    "deStand": "399893f",
+    "deStand": "66dd1ae",
     "fr": {
       "uebersetzt": "2026-12-22",
       "lektorat": "offen"
@@ -686,7 +686,7 @@
   },
   "weis_rules_stock": {
     "deHash": "eb74519a20439daa676d78310149fb4b64962f147126b2d7c965314052ec86ab",
-    "deStand": "399893f",
+    "deStand": "66dd1ae",
     "fr": {
       "uebersetzt": "2026-12-22",
       "lektorat": "offen"
@@ -722,7 +722,7 @@
   },
   "falscher_spieler": {
     "deHash": "fd8e33a6bb9d72ce69b5077844c648142b82bdc06ea8cc5cac25057df73e5cc3",
-    "deStand": "399893f",
+    "deStand": "66dd1ae",
     "fr": {
       "uebersetzt": "2026-12-22",
       "lektorat": "offen"
@@ -770,7 +770,7 @@
   },
   "karte_zu_frueh": {
     "deHash": "1c34f99194eb3fbd5479397cb29401288ef5675d81d4f612833c7a8d248b4d44",
-    "deStand": "399893f",
+    "deStand": "66dd1ae",
     "fr": {
       "uebersetzt": "2026-12-22",
       "lektorat": "offen"
@@ -782,7 +782,7 @@
   },
   "nichtfarben": {
     "deHash": "0af7942d002dfd41172627db9b93216e157305e1753988184f77fb600907ab52",
-    "deStand": "399893f",
+    "deStand": "66dd1ae",
     "fr": {
       "uebersetzt": "2026-12-22",
       "lektorat": "offen"
@@ -998,7 +998,7 @@
   },
   "vorspielen": {
     "deHash": "32d98b44f4ab0d87801a73852f640f5794aab6285855e7d8bb1400c6797169dc",
-    "deStand": "399893f",
+    "deStand": "66dd1ae",
     "fr": {
       "uebersetzt": "2026-12-22",
       "lektorat": "offen"
@@ -1034,7 +1034,7 @@
   },
   "spiel_annullieren": {
     "deHash": "b9a50d577d2b2f741b42eba44e9d00c37e6e553ec09e2cd6008f008ccbd978b0",
-    "deStand": "399893f",
+    "deStand": "66dd1ae",
     "fr": {
       "uebersetzt": "2026-12-22",
       "lektorat": "offen"
@@ -1046,7 +1046,7 @@
   },
   "spielverlust": {
     "deHash": "130e600843718781dd05ba8a09e5357dde11f74a9ed25ae223ba9dee8f2ddad3",
-    "deStand": "399893f",
+    "deStand": "66dd1ae",
     "fr": {
       "uebersetzt": "2026-12-22",
       "lektorat": "offen"
@@ -1202,7 +1202,7 @@
   },
   "weis_rules_kreuzweis": {
     "deHash": "c26a57f83b24bc50d782a187f569f1d88778bdb11605cd3f90fd9d6caaa117e3",
-    "deStand": "399893f",
+    "deStand": "66dd1ae",
     "fr": {
       "uebersetzt": "2026-12-22",
       "lektorat": "offen"
@@ -1250,7 +1250,7 @@
   },
   "expressions_nuller": {
     "deHash": "cdc4cdae291aedeafffb86f00ba4e6649657f4ded653a0c148aba0e5dfe23177",
-    "deStand": "399893f",
+    "deStand": "66dd1ae",
     "fr": {
       "uebersetzt": "2026-12-22",
       "lektorat": "offen"
@@ -1382,7 +1382,7 @@
   },
   "expressions_undenufe": {
     "deHash": "83170d2a8347ce00f3a0e2646957c6f2a71061815f1507c37476a90e4e5a1464",
-    "deStand": "399893f",
+    "deStand": "66dd1ae",
     "fr": {
       "uebersetzt": "2026-12-22",
       "lektorat": "offen"
@@ -1478,7 +1478,7 @@
   },
   "expressions_kartenfarben": {
     "deHash": "e9e45ee4911d5d80e344915c189d248a4557cf68b769e81211b9180c9a3cd678",
-    "deStand": "399893f",
+    "deStand": "66dd1ae",
     "fr": {
       "uebersetzt": "2026-12-22",
       "lektorat": "offen"
@@ -2078,7 +2078,7 @@
   },
   "expressions_trumpf_bauer_kombinationen": {
     "deHash": "c5f99871a5b1dc29159c8b6e1b84b3ccbf7e1890125b6b6775b5af5fc1c56071",
-    "deStand": "399893f",
+    "deStand": "66dd1ae",
     "fr": {
       "uebersetzt": "2026-12-22",
       "lektorat": "offen"
@@ -2402,7 +2402,7 @@
   },
   "jassapps_jasspro": {
     "deHash": "c6c9d4e8fa1f57d52dee42eb46d1248413eb167dd746098ead4bed50a98ecfe8",
-    "deStand": "399893f",
+    "deStand": "66dd1ae",
     "fr": {
       "uebersetzt": "2026-12-22",
       "lektorat": "offen"
@@ -2414,7 +2414,7 @@
   },
   "jassapps_swissjass": {
     "deHash": "a44cfc18ba697195b27ca1836a5363cf067583b76fa3ec7b019a64bbb1ade0b9",
-    "deStand": "399893f",
+    "deStand": "66dd1ae",
     "fr": {
       "uebersetzt": "2026-12-22",
       "lektorat": "offen"
