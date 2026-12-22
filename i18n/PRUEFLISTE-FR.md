@@ -10,7 +10,7 @@ Chaque ligne donne le mot allemand, notre choix en français, une phrase tirée 
 
 | Allemand | Notre choix | Phrase d'exemple | Article (adresse sur jasswiki.ch) | Pourquoi la question | Autre forme | Oui / je dis … |
 |---|---|---|---|---|---|---|
-| Weis, Wys | annonce | Oui, avec les Stöck ou, au premier pli, avec une annonce. | /regeln/punktezaehlung/schneider/ (schneider) | mot de l'appli, peut-être autre chose à la table en Romandie | « wys » | |
+| Weis, Wys | annonce | « Bour troisième », est-ce une annonce ? | /begriffe/kartenbezeichnungen/trumpf-bauer-kombinationen/ (expressions_trumpf_bauer_kombinationen) | mot de l'appli, peut-être autre chose à la table en Romandie | « wys » | |
 | Dreiblatt, Vierblatt … Neunblatt | suite de trois, suite de quatre … suite de neuf | Combien de points rapporte une suite de quatre ? | /weis-regeln/weispunkte/ (expressions_weis) | forme créée par nous, descriptive. La belote dit « tierce », « cinquante », « cent » | tierce, cinquante, cent | |
 | Vier Gleiche | carré | Dans le jeu court, les carrés sont fréquents. | /varianten/pandur/ (variants_strategic_pandur) | plusieurs formes courantes | quatre pareilles, quatre cartes égales | |
 | Stöck | les Stöck, au pluriel | Les annonces et les Stöck sont supprimés | /varianten/coiffeur/ (variants_family_coiffeur_schieber) | mot allemand conservé, au pluriel | le stöck, « stock » | |
@@ -25,10 +25,10 @@ Chaque ligne donne le mot allemand, notre choix en français, une phrase tirée 
 | Allemand | Notre choix | Phrase d'exemple | Article (adresse sur jasswiki.ch) | Pourquoi la question | Autre forme | Oui / je dis … |
 |---|---|---|---|---|---|---|
 | Under, Ober, Banner | Under, Ober, Banner | Huitième donne : le plus d'Ober possible | /varianten/guggitaler/ (variants_family_guggitaler) | noms allemands des cartes conservés. Jeu français : valet, dame, dix | valet, dame, dix | |
-| Puur (Trumpf-Under) | bour | Seul le bour peut être retenu à l'atout. | /grundlagen-kultur/jass-ki/ (jass_ki) | orthographe, minuscule | bourg, Puur | |
-| Nell (Trumpf-Neun) | nell | Le nell est le neuf de la couleur d'atout. | /schieber/ (general_schieber) | orthographe | nel, näll | |
-| blutter Puur, blutte Karte | bour sec, carte sèche | Cela se produit quand le partenaire pourrait faire tous les plis restants et que l'on tient soi-même un «Bock» sec qui lui barre la route. | /regeln/fehler-verstoesse/verschlagen/ (regeln_verschlagen) | « sec » vient de la langue générale des cartes |  | |
-| Bock (höchste verbliebene Karte einer Farbe) | « Bock » | Son propre nell devient ainsi le « Bock ». | /grundlagen-kultur/jass-ki/ (jass_ki) | mot allemand conservé | carte maîtresse | |
+| Puur (Trumpf-Under) | bour | Le bour compte-t-il dans « troisième » ? | /begriffe/kartenbezeichnungen/trumpf-bauer-kombinationen/ (expressions_trumpf_bauer_kombinationen) | orthographe, minuscule | bourg, Puur | |
+| Nell (Trumpf-Neun) | nell | Le nell est le neuf de la couleur d'atout. | /begriffe/kartenbezeichnungen/nell/ (expressions_nell) | orthographe | nel, näll | |
+| blutter Puur, blutte Karte | bour sec, carte sèche | Un six sec, mieux vaut s'en débarrasser tôt. | /begriffe/kartenbezeichnungen/solokarte/ (expressions_solokarte) | « sec » vient de la langue générale des cartes |  | |
+| Bock (höchste verbliebene Karte einer Farbe) | « Bock » | Qui sait lesquelles sont jouées connaît le « Bock ». | /begriffe/kartenbezeichnungen/bock/ (expressions_bock) | mot allemand conservé | carte maîtresse | |
 | Schilten im französischen Blatt der App | Schilten (wiki), « Pique » (appli) | Qui entame Schilten en fait l'atout de ce pli. | /ansagen/tutti/ (expressions_tutti) | diffère de l'appli |  | |
 
 ### Déroulement du jeu
@@ -36,11 +36,11 @@ Chaque ligne donne le mot allemand, notre choix en français, une phrase tirée 
 | Allemand | Notre choix | Phrase d'exemple | Article (adresse sur jasswiki.ch) | Pourquoi la question | Autre forme | Oui / je dis … |
 |---|---|---|---|---|---|---|
 | Spiel (eine Verteilung) | donne | Sorte de jass · Ce qui change à la donne | /regeln/kartenverteilung/sonderregeln-beim-verteilen/ (general_dealing_special) | mot de l'appli | tour, main | |
-| Vorhand | le joueur en main | Le joueur en main « entame le premier pli » | /varianten/hindersi-4-spieler/ (variants_specialty_hindersi_vier) | plusieurs formes courantes | la main, celui qui a la main | |
+| Vorhand | le joueur en main | Qu'est-ce que le joueur en main au jass ? | /begriffe/grundbegriffe/vorhand/ (expressions_vorhand) | plusieurs formes courantes | la main, celui qui a la main | |
 | ansagen (Trumpf, Spielart) | choisir, le choix | Coiffeur · Celui qui a choisi la variante | /regeln/spielablauf/ausspiel/ (ausspiel) | choisi par nous pour réserver « annoncer » aux annonces | faire atout, appeler | |
 | Ansager (wer die Spielart wählt) | le preneur | Qui a enchéri en dernier est le preneur. | /varianten/sidi-barrani/ (variants_strategic_sidi_barrani) | mot de l'appli |  | |
-| schieben, «geschoben» | chibrer, « chibre » | Dès que le joueur en main a choisi ou chibré. | /regeln/spielablauf/trumpfansage/ (trumpfansage) | mot de l'appli, mot dit à la table | « je chibre », « passe » | |
-| ausspielen | entamer | Celui qui a choisi «entame le premier pli» | /varianten/einzel/ (variants_family_einzel_coiffeur) | plusieurs formes courantes | jouer la première carte, attaquer | |
+| schieben, «geschoben» | chibrer, « chibre » | On dit alors « chibre » et rien d'autre. | /begriffe/spielaktionen/schieben/ (expressions_schieben) | mot de l'appli, mot dit à la table | « je chibre », « passe » | |
+| ausspielen | entamer | Celui qui fait le pli entame le suivant. | /jassen-lernen/ (jassen_lernen) | plusieurs formes courantes | jouer la première carte, attaquer | |
 | Stich kehren | retourner le pli | avant que le pli soit retourné · Le pli revient aux adversaires. | /regeln/fehler-verstoesse/nichtfarben/ (nichtfarben) | forme créée par nous | ramasser le pli | |
 | abheben, Ablupf | couper, la coupe, « Ablupf » | On peut couper même si l'on a la couleur. | /begriffe/spielaktionen/leih-halten/ (expressions_leih_halten) | « couper » veut aussi dire jouer atout |  | |
 | Stechwert | valeur de prise | Sans valeur de prise, l'obstacle disparaît. | /regeln/fehler-verstoesse/verschlagen/ (regeln_verschlagen) | forme créée par nous | force, pouvoir de prendre | |
@@ -66,7 +66,7 @@ Chaque ligne donne le mot allemand, notre choix en français, une phrase tirée 
 | Berg | « Berg » | Que se passe-t-il si l'on déclare le « Berg » trop tôt ? | /regeln/bergpreis/ (bergpreis) | mot allemand conservé | la montagne | |
 | Bergpreis | Bergpreis | Le Bergpreis revient à la première équipe qui atteint la moitié du but. | /regeln/bergpreis/ (bergpreis) | mot allemand conservé | prix de la montagne | |
 | Faktor (Schieber) | multiplicateur, au Coiffeur coefficient | Le multiplicateur s'applique aussi à la prime. | /begriffe/punktebegriffe/matsch/ (expressions_matsch) | deux mots différents dans les articles, lequel dit-on à la table ? | coefficient partout | |
-| sich bedanken | déclarer avoir atteint le but (« sich bedanken ») | On déclare avoir atteint le « Berg », en allemand «sich bedanken», et on marque un trait. | /regeln/bergpreis/ (bergpreis) | aucun mot de table attesté | « merci », remercier | |
+| sich bedanken | déclarer avoir atteint le but (« sich bedanken ») | Que signifie « sich bedanken » au jass ? | /begriffe/spielaktionen/bedanken/ (bedanken) | aucun mot de table attesté | « merci », remercier | |
 | Ausmachregel | règle de fin de partie | La règle de fin de partie dit si cela suffit. | /regeln/punktezaehlung/schneider/ (schneider) | forme créée par nous |  | |
 | Schreibpunkte (Pandur) | points de marque | But : être le premier à 17 points de marque | /varianten/pandur/ (variants_strategic_pandur) | forme créée par nous |  | |
 | Zielpunkte (Sidi-Barrani) | points d'objectif | Le contre double seulement les points d'objectif | /varianten/sidi-barrani/ (variants_strategic_sidi_barrani) | forme créée par nous |  | |
@@ -78,9 +78,9 @@ Chaque ligne donne le mot allemand, notre choix en français, une phrase tirée 
 |---|---|---|---|---|---|---|
 | Nachschmeissen | « Nachschmeissen », faire suivre | En font partie le « Nell vor Puur », faire tomber les atouts par le haut ou par le bas, la défausse et le « Nachschmeissen ». | /grundlagen-kultur/jass-ki/ (jass_ki) | mot de l'appli, verbe créé par nous. Une carte de l'appli dit « Débloquer » | débloquer | |
 | schmieren | charger | B charge son Banner : c'est le « schmieren » | /varianten/sidi-barrani/ (variants_strategic_sidi_barrani) | repris de la belote |  | |
-| am Drücker | « am Drücker » |  | pas encore dans un article | mot allemand conservé | avoir la main | |
-| Wand (Kartenreihe) | « Wand » |  | pas encore dans un article | mot allemand conservé |  | |
-| Brättli (Sechser bis Neuner) | « Brättli » |  | pas encore dans un article | mot allemand conservé | petites cartes | |
+| am Drücker | « am Drücker » | Que signifie « am Drücker » au jass ? | /begriffe/grundbegriffe/am-druecker/ (expressions_am_druecker) | mot allemand conservé | avoir la main | |
+| Wand (Kartenreihe) | « Wand » | Une « Wand », littéralement un mur, ce sont beaucoup de cartes de la même couleur dans une main. | /begriffe/grundbegriffe/wand/ (expressions_wand) | mot allemand conservé |  | |
+| Brättli (Sechser bis Neuner) | « Brättli » | Les « Brättli » sont les quatre cartes basses d'une couleur : le six, le sept, le huit et le neuf. | /begriffe/kartenbezeichnungen/braettli/ (expressions_braettli) | mot allemand conservé | petites cartes | |
 | Hoch-Tief, Tief-höher | « Hoch-Tief », « Tief-höher » |  | pas encore dans un article | mot allemand conservé, l'appli dit « Haut-bas » | haut-bas | |
 | Untertrumpfen | sous-couper | Sorte de jass · Quand on peut sous-couper | /regeln/spielablauf/untertrumpfen/ (untertrumpfen) | repris de la belote |  | |
 
@@ -97,12 +97,12 @@ Chaque ligne donne le mot allemand, notre choix en français, une phrase tirée 
 | Differenz | écart | Au tournoi de l'EDJV, seul l'écart compte. | /varianten/differenzler-verdeckt/ (variants_strategic_differenzler_verdeckt) | mot de l'appli (Coiffeur) | différence | |
 | Gutschrift | bonification | Le donneur reçoit 3 points de bonification | /varianten/differenzler-zu-dritt/ (variants_strategic_differenzler_drei) | choisi par nous |  | |
 | Ansage beim Chratze | déclaration | Que signifie « Chratze » comme déclaration ? | /varianten/chratze/ (variants_chratze) | choisi par nous |  | |
-| Bieter und Schafhauser: König, Bauern, Bauernpartei | « König », « Bauern », « Bauernpartei » | But de la « Bauernpartei » · 1000 · 1000 · 1000 | /varianten/bieter/ (variants_strategic_bieder) | noms allemands des rôles conservés | le roi, les paysans | |
+| Bieter und Schafhauser: König, Bauern, Bauernpartei | « König », « Bauern », « Bauernpartei » | Ensemble, ils forment la « Bauernpartei ». | /begriffe/grundbegriffe/bauernpartei/ (expressions_bauernpartei) | noms allemands des rôles conservés | le roi, les paysans | |
 | Ränge beim Arschlöchle | « König », « Vize-König », « Bürger », « Vize-Arschloch », « Arschloch » | Le « Vize-Arschloch » et le « Vize-König » échangent une carte chacun. | /varianten/arschloechle/ (variants_multi_player_arschloechle) | noms allemands des rôles conservés | président, trou du cul (Jeu du président) | |
 | Coiffeur-Schieber | « Coiffeur-Chibre » | Le choix se fait comme au Coiffeur-Chibre. | /varianten/einzel/ (variants_family_einzel_coiffeur) | forme créée par nous | Coiffeur | |
 | fällt herunter (Zuger) | chute | Qui fait moins de 21 points des cartes chute et marque 10 points négatifs | /varianten/zuger/ (variants_specialty_zuger_drei) | choisi par nous |  | |
 | Mehrling, Paar, Drilling | groupe, paire, brelan | On entame avec une seule carte ou avec un groupe, c'est-à-dire une paire, un brelan ou plus de cartes de même rang | /varianten/arschloechle/ (variants_multi_player_arschloechle) | repris du poker |  | |
-| Ablupf, schlecken, rauben, Blinder, Kehr | en allemand, entre guillemets | Que signifie « schlecken » au jass Zwick ? | /varianten/zwick/ (variants_multi_player_zwick_jass) | mots allemands conservés |  | |
+| Ablupf, schlecken, rauben, Blinder, Kehr | en allemand, entre guillemets | Qu'est-ce que le « schlecken » au jass ? | /begriffe/spielaktionen/schlecken/ (expressions_schlecken) | mots allemands conservés |  | |
 | Sack, Härdöpfel, Vogel, Papagei, Rampo, Belli | en allemand, Papagei avec « perroquet » | Il reste spectateur, on l'appelle « Papagei » (perroquet) et il marque 10 points à chaque donne, quelle qu'en soit l'issue. | /varianten/zuger/ (variants_specialty_zuger_drei) | mots allemands conservés |  | |
 | bessern | améliorer (« bessern ») | Elles servent à améliorer le jeu, c'est le «bessern» | /varianten/handjass-taktiken-2-spieler/ (variants_two_player_handjass_bessern) | traduit par nous | changer | |
 | Umgang (jeder hat einmal gegeben) | tour | Un tour, soit 4 donnes, forme une partie. | /varianten/hindersi-4-spieler/ (variants_specialty_hindersi_vier) | choisi par nous |  | |
@@ -128,7 +128,7 @@ Chaque ligne donne le mot allemand, notre choix en français, une phrase tirée 
 | Quer, Guschti, Mary, Mitte, Slalom (Namen der Ansagen) | noms allemands conservés | Au Guschti et à la Mary, le nom dit déjà les deux. | /ansagen/quer/ (expressions_guschti) | mots allemands conservés |  | |
 | Zwischendurch, Gusti, Tännli, Mezzo, Zickzack | « Zwischendurch », « Gusti », « Tännli », « Mezzo », « Zickzack » | La Mitte s'appelle aussi « Tännli » ou « Mezzo ». | /ansagen/mitte/ (expressions_mitte) | mots allemands conservés |  | |
 | oben übergeben, unten übergeben (Slalom) | « passer la main en haut », « passer la main en bas » | D'où une convention de défausse répandue : une carte au-dessus du Banner veut dire « passer la main en haut », une carte en dessous « passer la main en bas ». | /ansagen/slalom-zickzack/ (expressions_slalom) | forme créée par nous, se dit-elle à la table ? |  | |
-| Verwerfen | défausse, se défausser | Qui se défausse n'a plus la couleur jouée. | /grundlagen-kultur/jass-ki/ (jass_ki) | mot de l'appli |  | |
+| Verwerfen | défausse, se défausser | Un joueur qui se défausse n'a plus la couleur jouée. | /grundlagen-kultur/jass-ki/ (jass_ki) | mot de l'appli |  | |
 | Eine Ansage ohne Trumpf | un choix sans atout | Un choix sans atout, avec l'ordre inversé. | /ansagen/undenufe/ (expressions_undenufe) | choisi par nous pour réserver « annonce » aux annonces |  | |
 
 ### Menus du site
@@ -143,7 +143,7 @@ Chaque ligne donne le mot allemand, notre choix en français, une phrase tirée 
 | Allemand | Notre choix | Phrase d'exemple | Article (adresse sur jasswiki.ch) | Pourquoi la question | Autre forme | Oui / je dis … |
 |---|---|---|---|---|---|---|
 | Eichel, Schelle, Schild (Bild der Farbzeichen) | gland, grelot, écu | Un gland, une rose jaune au cœur rouge, un grelot, c'est-à-dire une petite clochette, et un écu. | /grundlagen-kultur/jasskarten/ (expressions_kartenfarben) | traduit par nous | bouclier, clochette | |
-| Deutschschweizer Blatt, «deutsche Jasskarten» | jeu suisse alémanique, « cartes de jass allemandes » | L'as du jeu suisse alémanique porte deux signes au lieu d'un. | /grundlagen-kultur/jasskarten/ (expressions_kartenfarben) | plusieurs formes courantes | cartes allemandes | |
+| Deutschschweizer Blatt, «deutsche Jasskarten» | jeu suisse alémanique, « cartes de jass allemandes » | Le Banner est le dix du jeu suisse alémanique. | /begriffe/kartenbezeichnungen/banner/ (expressions_banner) | plusieurs formes courantes | cartes allemandes | |
 | kaisern, Kaiserspiel | jouer au Kaiser, le jeu du Kaiser | En Suisse centrale, on jouait au Kaiser, où l'Under bat aujourd'hui encore le roi. | /geschichte/woher-kommen-spielkarten/ (history_origin) | traduit par nous |  | |
 | Zurzach-Jasser, «aus dem Fundament verstehen» | « Zurzach-Jasser », comprendre « à fond » | Schweizerisches Idiotikon, volume III, colonnes 69 et 70, « Jass » et « Zurzach-Jasser », colonne 514, « chaisere ». | /geschichte/vom-luxusgut-zur-massenware/ (history_industrialization) | mot allemand conservé, tournure traduite par nous |  | |
 
@@ -151,10 +151,10 @@ Chaque ligne donne le mot allemand, notre choix en français, une phrase tirée 
 
 | Allemand | Notre choix | Phrase d'exemple | Article (adresse sur jasswiki.ch) | Pourquoi la question | Autre forme | Oui / je dis … |
 |---|---|---|---|---|---|---|
-| Anziehen (Partnerzeichen) | l'appel, appeler | On l'appelle aussi « Sack » ou « Härdöpfel ». | /begriffe/punktebegriffe/nuller/ (expressions_nuller) | forme créée par nous | appeler une couleur | |
-| Jass-KI | l'IA de jass | À quel point l'IA de jass est-elle forte ? | /grundlagen-kultur/jass-ki/ (jass_ki) | mot de l'appli |  | |
+| Anziehen (Partnerzeichen) | appeler, l'appel | Avec les cartes, en appelant et en se défaussant. | /begriffe/grundbegriffe/team/ (expressions_team) | choix de la Fédération, comme l'appli (« Appeler ») | attirer | |
+| Jass-KI | l'IA de jass | Contre l'IA de jass ou contre des personnes. | /jassapps/online-jass/jassguru/ (jassapps_jassguru) | mot de l'appli |  | |
 | Ränge des Jass-Elo (Göpf Egg, Jassgott … Just Egg) | noms allemands de l'appli conservés | ≥ 100 · ≥ 100 · Jassstudent (départ) 👨‍🎓 | /grundlagen-kultur/jass-elo/ (jass_elo_meta) | l'appli n'a pas encore de noms français pour les niveaux |  | |
-| Tisch-Elo | Tisch-Elo | Tisch-Elo · Elo en ligne (Arena) · Niveau | /grundlagen-kultur/jass-elo/ (jass_elo_meta) | mot allemand de l'appli conservé | Elo de table | |
+| Tisch-Elo | Tisch-Elo | Là, le chiffre tiré des parties jouées à une vraie table s'appelle l'Elo de table (« Tisch-Elo »). | /grundlagen-kultur/jass-elo/ (jass_elo_meta) | mot allemand de l'appli conservé | Elo de table | |
 | Strichdifferenz | différence de traits | À partir de l'écart entre la différence de traits réelle et la différence attendue, pondéré par le facteur K. | /grundlagen-kultur/jass-elo/ (jass_elo_meta) | forme créée par nous |  | |
 
 ### Remarques de la relecture
@@ -163,6 +163,21 @@ Chaque ligne donne le mot allemand, notre choix en français, une phrase tirée 
 |---|---|---|---|---|---|---|
 | obenabe, undenufe im Satz | « en obenabe », en minuscule | Jassclub Tödi, pour le Tutti en obenabe. | /ansagen/tutti/ (expressions_tutti) | majuscule ou minuscule ? Les articles écrivent les deux | en Obenabe | |
 | zählt fünffach (Coiffeur) | compte cinq fois | Exemple, Obenabe cinq fois : l'équipe A marque 12, l'équipe B 9. | /varianten/coiffeur/ (variants_family_coiffeur_schieber) | traduit par nous | vaut le quintuple | |
-| vier gleiche Karten | quatre cartes égales | Une combinaison de cartes qui rapporte des points avant que le premier pli soit joué : trois cartes ou plus qui se suivent dans la même couleur, ou quatre cartes égales. | /weis-regeln/weispunkte/ (expressions_weis) | traduit par nous | quatre cartes de même valeur, carré | |
+| vier gleiche Karten | quatre cartes égales | L'annonce connaît deux sortes : trois à neuf cartes de la même couleur qui se suivent, et quatre cartes égales. | /begriffe/kartenbezeichnungen/trumpf-bauer-kombinationen/ (expressions_trumpf_bauer_kombinationen) | traduit par nous | quatre cartes de même valeur, carré | |
 | Ausweg (Taktik) | échappatoire |  | pas encore dans un article | mot choisi à la relecture |  | |
 | Zettel (Differenzler, verdeckte Ansage) | billet (glossaire), papier (relecture) | Il écrit ce chiffre sur son bout de papier | /varianten/differenzler-verdeckt/ (variants_strategic_differenzler_verdeckt) | deux mots différents | bout de papier | |
+
+### Mots du jass, suite
+
+| Allemand | Notre choix | Phrase d'exemple | Article (adresse sur jasswiki.ch) | Pourquoi la question | Autre forme | Oui / je dis … |
+|---|---|---|---|---|---|---|
+| Bedanken am Tisch («Wir bedanken uns», «Mir sind dusse») | en allemand, avec la traduction entre parenthèses | « Wir bedanken uns » (nous remercions), « Wir haben genug » (nous en avons assez), « Mir sind dusse » (nous sommes dehors) : toute phrase que tous comprennent comme la déclaration du but atteint est valable. | /begriffe/spielaktionen/bedanken/ (bedanken) | phrases de table alémaniques, il nous manque celles de la Romandie | « on sort », « c'est fini » | |
+| Stechkarte | carte de prise | Une carte de prise, en allemand « Stechkarte », est une carte avec laquelle on peut faire un pli. | /begriffe/kartenbezeichnungen/stechkarten/ (expressions_stechkarten) | forme créée par nous | carte maîtresse | |
+| Streichpasse | passe biffée | La passe biffée, en allemand « Streichpasse », est l'invention la plus aimable du jass en tournoi. | /begriffe/grundbegriffe/streichpasse/ (expressions_streichpasse) | forme créée par nous | passe retranchée, passe annulée | |
+| Passe (Turnier) | passe | Le nombre de donnes ou de minutes que dure une passe figure dans le règlement du tournoi. | /begriffe/grundbegriffe/passe/ (expressions_passe) | mot allemand repris tel quel | manche, tour | |
+| Stapel, Stock | paquet, talon | À quoi sert le talon à l'Aucho à trois ? | /varianten/aucho-3-spieler/ (variants_strategic_aucho_drei) | choix de la langue générale des cartes | pioche | |
+| Unterzug | « Unterzug » | Lors de l'« Unterzug », on cède un pli alors qu'on pourrait le faire. | /begriffe/spielaktionen/unterzug/ (expressions_unterzug) | mot allemand conservé | jouer sous | |
+| schnorren | « schnorren » | Le « schnorren » est un «Spielverrat» : les adversaires peuvent exiger que la donne soit annulée, avec les points déjà marqués. | /begriffe/grundbegriffe/schnorren/ (expressions_schnorren) | mot allemand conservé |  | |
+| erben (Aucho) | hériter | Celui qui enchérit le plus prend la donne. | /regeln/spielablauf/bietrunde/ (bietrunde) | traduit par nous |  | |
+| Knecht (fünfter Spieler) | « Knecht » | Au Chibre à cinq, c'est le nom du cinquième joueur, aussi appelé « Knecht ». | /begriffe/grundbegriffe/joker-knecht/ (expressions_joker) | mot allemand conservé |  | |
+| «am Schweizer Jasstisch» (Ecke, Schaufel) | à la table de jass alémanique | En Allemagne, on dit Karo, en français carreau, à la table de jass alémanique Ecke. | /begriffe/kartenbezeichnungen/ecke/ (color_ecke) | précision ajoutée par nous, car en Romandie on dit carreau et pique |  | |

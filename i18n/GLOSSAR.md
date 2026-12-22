@@ -313,3 +313,31 @@ Prüfliste für die Muttersprachler: `i18n/PRUEFLISTE-FR.md` und `i18n/PRUEFLIST
 | «Nell vor Puur» (Konvention, Artikeltitel, Linktext) | « Nell vor Puur » | «Nell vor Puur» | gesetzt | SCHIRI 22.12., Name bleibt deutsch |
 
 Angleichung im gesiegelten Bestand: `~/Mitte/Texte/jasswiki-glossar-angleichung-fr-it.md` (sieben Stellen, wartet auf FEILE).
+
+## Begriffe (22.12.26, 47 Artikel)
+
+| DE | FR | IT | Status | Quelle, Begründung |
+|---|---|---|---|---|
+| Bedanken (Artikeltitel) | Déclarer le but atteint (sich bedanken) | Dichiarare l'obiettivo raggiunto (sich bedanken) | Vorschlag | folgt «sich bedanken» im Bestand. Tischsätze «Wir bedanken uns», «Mir sind dusse» deutsch mit Übersetzung, Prüfliste |
+| Schieben (Artikeltitel) | Chibrer (Schieben) | Passare (Schieben) | gesetzt | wie «geschoben» = « chibre » / «passo» |
+| Vorhand (Artikeltitel) | Joueur en main (Vorhand) | Chi è di mano (Vorhand) | gesetzt | App |
+| Schmieren (Artikeltitel) | Charger (Schmieren) | Caricare (Schmieren) | gesetzt | wie Pakete 8 und 9 |
+| Bessern, Erben (Artikeltitel) | Améliorer (Bessern), Hériter (Erben) | Migliorare (Bessern), Ereditare (Erben) | Vorschlag | |
+| Handkarten | cartes en main | carte in mano | gesetzt | |
+| Solokarte, blutt | carte sèche (« Solokarte », « blutt ») | carta singola («Solokarte», «blutt») | Vorschlag | wie bour sec / Puur singolo |
+| Stapel, Stock | paquet, talon | mazzo, tallone | gesetzt | |
+| Stechkarte | carte de prise | carta di presa | offen | Prüfliste |
+| Stich (Artikeltitel), Runde am Tisch | Pli, tour de table | Presa, giro al tavolo | gesetzt | |
+| Partie (Artikeltitel) | Partie | Partita | gesetzt | |
+| Passe, Streichpasse | passe, passe biffée | serie («Passe»), serie stralciata | offen | Prüfliste |
+| Team (Artikeltitel) | Équipe | Squadra | gesetzt | |
+| Trumpf-Bauer (Artikeltitel) | Bour (Trumpf-Bauer) | Puur (Trumpf-Bauer) | gesetzt | |
+| Trumpf-Bauer Kombinationen (Artikeltitel) | Bour troisième, nell quatrième | Puur terzo, Nell quarto | gesetzt | wie Pakete 8 und 9 |
+| Rest (Artikeltitel) | Reste | Resto | Vorschlag | Ruf « Reste » / «Il resto» |
+| Ablupf, Am Drücker, Banner, Bauernpartei, Belli, Blatt, Blinder, Bock, Brättli, Hindersi, Joker/Knecht, Kehr, Klemmen, Königspartei, Lukas, Nell, Rauben, Schlecken, Schnorren, Unterzug, Wand | Titel deutsch, im Text in Guillemets | ebenso | gesetzt bis Lektor | Wörter vom Tisch |
+| Joker (Coiffeur), Joker (Karte) | Joker, joker | Joker, jolly | Vorschlag | |
+| Kreuz, Herz, Ecke, Schaufel (Artikeltitel) | Trèfle (Kreuz), Cœur (Herz), Carreau (Ecke), Pique (Schaufel) | Fiori (Kreuz), Cuori (Herz), Quadri (Ecke), Picche (Schaufel) | Vorschlag | Name der Zielsprache, das Schweizer Wort in Klammern wie «Annonce (Wys)» |
+| X-Bube, X-Neun (französisches Blatt) | valet de X, neuf de X | fante di X, nove di X | gesetzt | |
+| zählt einfach, zweifach, dreifach, vierfach (Coiffeur) | compte une fois, deux fois, trois fois, quatre fois | conta una volta, due volte, tre volte, quattro volte | gesetzt | wie «compte cinq fois» |
+| am Schweizer Jasstisch (Ecke, Schaufel) | à la table de jass alémanique | al tavolo da jass svizzero-tedesco | Vorschlag | DE meint die Deutschschweiz, in der Romandie heisst es carreau, pique. Meldung an SCHIRI |
+| Narr (Schellen-Under) | bouffon | giullare | Vorschlag | |
