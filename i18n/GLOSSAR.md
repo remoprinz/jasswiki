@@ -167,3 +167,30 @@ Grundlage: Glossar der App (`abnahme/glossar-i18n.md` in jasstafel). Spiel (eine
 | Faktor (Tabellenkopf Coiffeur) | Coefficient | Fattore | gesetzt | FEILE 20.12., im Fliesstext coefficient / fattore. Ersetzt «multiplicateur / moltiplicatore» in den Jassarten |
 
 FEILE hat die 31 Jassarten am 20.12.26 gesiegelt (`~/Mitte/Texte/jasswiki-jassarten-fr-it-gesiegelt.md`). Dabei bestätigt: Blinder, rauben, schlecken, Ablupf, Kehr bleiben deutsch in Guillemets («veuve» entfällt). Nuller = zéro / zero, abverdienen = effacer / cancellare. Spielübernehmer = preneur / chi prende il gioco. Bieten = enchère, enchérir, le plus offrant, contrer / offerta, offrire, il miglior offerente, contrare. Ränge im Arschlöchle deutsch. «Coiffeur-Chibre» bleibt. SCHIRI bestätigt «Sans « Kehr »» und «mazza» für Stöck.
+
+## Pakete 8 und 9 (angelegt 22.12.26 mit 24 neuen Artikeln und 10 Nachträgen)
+
+| DE | FR | IT | Status | Quelle, Begründung |
+|---|---|---|---|---|
+| schmieren | charger, le «schmieren» | caricare, lo «schmieren» | Vorschlag | FR «charger» aus der Belote, IT «caricare» aus der Briscola (Karte mit Punkten auf den Stich legen). Tischwort bleibt beim Verweis |
+| Doppeln, Kontern | contrer, surcontrer (le contre, le surcontre) | contrare, surcontrare (il contro, il surcontro) | Vorschlag | Belote und Bridge. Rufe «je contre» / «contro». Kontermatsch bleibt match à rebours / «Kontermatsch» (App) |
+| Zielpunkte (Sidi-Barrani) | points d'objectif | punti obiettivo | Vorschlag | |
+| Schreibpunkte (Pandur) | points de marque | punti di lavagna | FR Vorschlag, IT offen | FR im Kartenspiel belegt, IT nach Tafel = lavagna |
+| Eröffnung, Hilfe, Ass-Ansage (Sidi-Barrani) | ouverture, aide, enchère d'as | apertura, aiuto, offerta d'asso | Vorschlag | «annonce» bleibt dem Weis vorbehalten |
+| Puur zu dritt, Nell zu viert, «zu zweit» | bour troisième, nell quatrième, second | Puur terzo, Nell quarto, secondo | Vorschlag | Bridge FR «roi troisième», IT «re terzo» |
+| Zehner, Fünfer (Gebotszahl) | dizaine, nombre en cinq | decina, numero in cinque | Vorschlag | |
+| Bockmatsch (Bolschewik) | match en Bock | match in Bock | Vorschlag | folgt «donne en Bock» / «mano in Bock» |
+| Passe (EDJV-Turnier) | passe | serie («Passen») | FR Vorschlag, IT offen | |
+| Karten auflegen | abattre ses cartes | mettere giù le carte scoperte | Vorschlag | App «match abattu» |
+| Kartengeber setzt aus | le donneur ne joue pas | il mazziere sta fuori | Vorschlag | |
+| «geschoben» (Ruf beim Schieber) | « chibre » | «passo» | offen | Tischwort, Lektor |
+| Jasstafel (App-Art) | ardoise de jass | lavagna del jass | Vorschlag | App Tafel = ardoise / lavagna. Produktnamen «Jasstafel» bleiben |
+| Computerspieler, Computergegnerin | joueur virtuel, adversaire virtuelle | giocatore virtuale, avversaria virtuale | Vorschlag | |
+| Bietrunde | tour d'enchères | giro di offerte | Vorschlag | |
+| Grundregeln | règles de base | regole di base | Vorschlag | |
+| Kartenwerte je Ansage | valeurs des cartes selon le choix | valori delle carte secondo la scelta | Vorschlag | App Ansage (Trumpfwahl) = choix / scelta |
+| Untertrumpfen (Artikeltitel) | Sous-couper | Untertrumpfen | gesetzt | wie FEILE 20.12. |
+| Spielverrat (Erklärung im Artikel) | « Spielverrat », la trahison du jeu | «Spielverrat», il tradimento del gioco | Vorschlag | |
+| Hose abe: klopfen, Einsatz abgeben, schwimmen | frapper, céder une mise, « nager » (« schwimmt ») | bussare, cedere una posta, «nuotare» («schwimmt») | Vorschlag | |
+| Ansagestil «Mutig», «Solide», «Vorsichtig» (jass-app.ch) | wie DE | wie DE | offen | Bezeichnungen des Anbieters, FR-Fassung der App unbekannt |
+| Stechwert | valeur de prise | valore di presa | Vorschlag | |
