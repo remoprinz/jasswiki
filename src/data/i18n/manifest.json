@@ -1428,18 +1428,6 @@
       "lektorat": "offen"
     }
   },
-  "expressions_kartenfarben": {
-    "deHash": "fb4efa8a92c6cfa6ffde2b48d0d82ee7845698f87f290255d887d756b619dd03",
-    "deStand": "b82d926",
-    "fr": {
-      "uebersetzt": "2026-12-22",
-      "lektorat": "offen"
-    },
-    "it": {
-      "uebersetzt": "2026-12-22",
-      "lektorat": "offen"
-    }
-  },
   "history_origin": {
     "deHash": "cb5554757f2d20aec984f64fd2033fb466feaa82d18e668db06b81694cb4c4cd",
     "deStand": "b82d926",
@@ -1488,6 +1476,18 @@
       "lektorat": "offen"
     }
   },
+  "expressions_kartenfarben": {
+    "deHash": "fb4efa8a92c6cfa6ffde2b48d0d82ee7845698f87f290255d887d756b619dd03",
+    "deStand": "b82d926",
+    "fr": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "offen"
+    },
+    "it": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "offen"
+    }
+  },
   "jassen_lernen": {
     "deHash": "1965f264a47a0d5da54ffa49beae8b1864fa4f52f6942aa4ac3b2eca54657ebf",
     "deStand": "b82d926",
@@ -1512,8 +1512,8 @@
       "lektorat": "offen"
     }
   },
-  "history_first_mention": {
-    "deHash": "5e6ce4a587932bd361c0ed6f39f3383dee4e010039a50864aa21e0b3c7cb99dc",
+  "history_etymology": {
+    "deHash": "0620b420c8c277bc275eb7c2574e9f3562ca673590af2835fcf623e59f3a3c45",
     "deStand": "b82d926",
     "fr": {
       "uebersetzt": "2026-12-22",
@@ -1524,8 +1524,8 @@
       "lektorat": "offen"
     }
   },
-  "history_etymology": {
-    "deHash": "0620b420c8c277bc275eb7c2574e9f3562ca673590af2835fcf623e59f3a3c45",
+  "history_first_mention": {
+    "deHash": "5e6ce4a587932bd361c0ed6f39f3383dee4e010039a50864aa21e0b3c7cb99dc",
     "deStand": "b82d926",
     "fr": {
       "uebersetzt": "2026-12-22",
