@@ -347,3 +347,53 @@ Neu als Grundsatz: «in» vor Ansagen und Jassarten, «earns» für Striche. Elf
 | Einspruch erheben, reklamieren | object | |
 | Was gilt, wenn … | What happens if … | FEILE: als Frage und im Suchtext. Als Tabellenkopf bleibt «What applies» |
 | wer die Farbe hat, wer gewinnt | a player who …, the first to …, if you … | FEILE: «Whoever» höchstens einmal je Abschnitt |
+
+## Nachtrag 3: Begriffe, Wys und Punkte, Taktik und Apps (100 Artikel, DOLMETSCHER, von FEILE gesiegelt 22.12.2026)
+
+| Deutsch | Englisch | Entscheid und Grund |
+|---|---|---|
+| anziehen | call (Calling) | FEILE: beim ersten Mal «(Swiss German: anziehen), leading a suit you are strong in» |
+| verwerfen, querverwerfen | discard, cross-discard | «throwing off your weakest suit»; Querverwerfen beim ersten Mal erklären |
+| schmieren | smear | «putting a high-scoring card on your partner's trick» |
+| austrumpfen | draw trumps | bestätigt; ausspielen: lead trumps, immer Mehrzahl |
+| hoch-tief, tief-höher | high-low, low-higher | wie die App, Schweizer Name einmal in Klammern |
+| die Konvention ruht | the convention is suspended | |
+| gilt nicht (Nachschmeissen nach dem Schieben) | does not apply | FEILE |
+| obenabe, undenufe als Etikett | (tops-down), (bottoms-up) | FEILE: wie die App. «from the top down» allein im Artikel über das Wort selbst |
+| oben, unten übergeben (Slalom) | hand over at the top, at the bottom | dahinter einmal «(in an Obenabe trick)», «(in an Undenufe trick)» |
+| Bock, Mehrzahl Böcke | Bock, Böcke | «the highest card left in its suit», beim Trumpf «the highest trump still in play» |
+| Puur zu zweit, zu dritt | Puur second, Puur third | je Artikel einmal erklärt («the Puur and one other trump») |
+| blutt | bare; als Karte: singleton (Solokarte) | Bridge-Englisch |
+| frei in einer Farbe | void | einmal erklärt («has no cards of that suit») |
+| Farben ausser Trumpf | side suits | |
+| gewöhnliche Farbe (Wert von Banner, Neuner) | outside the trump suit | FEILE |
+| einstechen | trump in | |
+| laufen lassen (das Nell, das Trumpf-Ass) | let it win, let them win | |
+| Unterzug | underleading, underlead | Name in Klammern |
+| klemmen, geklemmt | hold up, held back | FEILE: gilt auch hier, statt «trapped» |
+| tauchen (Differenzler) | duck | «lose tricks on purpose» |
+| leerer Stich | empty trick | «worth no card points» |
+| schlanker Stich | keep the trick lean | |
+| Stichpunkte, sichere Stiche | trick points, certain tricks | |
+| Trumpf-Bauer, Bauern (Jasskarte) | Puur; Bauern im Bieter: peasants | |
+| Bauernpartei, Königspartei | bleiben deutsch | the peasants' team, the king's team |
+| Ansager | the player who chose trump; ohne Trumpf: the player who chose the contract | in der Studie allein «declarer», dort festgelegt |
+| am Drücker | “am Drücker” (in the driving seat) | Name bleibt |
+| Berg, Schneider | first to reach half the target; losing with less than half the target | je Artikel einmal erklärt |
+| Kontermatsch | counter-match, a match by the team that did not choose trump | in beiden Strichtabellen gleich |
+| Ziel verfehlen (Nuller, Sack) | miss your target | statt «aim» |
+| einen Härdöpfel schreiben | score a Härdöpfel | |
+| wie viel zählen die Karten | how many points are the cards worth | statt «How do the cards count» |
+| Offensive, Defensive | attack, defence | |
+| Passe (Turnier) | Passe, one session of a tournament | |
+| Durchgang (mehrere Partien) | session | «round» bleibt dem Spiel aus neun Stichen |
+| Abstand zum Gegner | margin | |
+| gerechnete Verteilungen | simulated deals | |
+| oberstes, unterstes Fünftel | top fifth, bottom fifth | |
+| Online-Elo, Tisch-Elo | online Elo, table Elo | kleingeschrieben |
+| Klassiker (Schieber mit Faktoren) | Classic (Klassiker) | bestätigt |
+| Computerfigur | computer character | |
+| Jassarten | Jass variants | |
+| Stand: (Apps) | Information as of … | |
+| Titel mit englischem Kartenwort | English word (Schweizer Wort) | zum Beispiel Undertrumping (Untertrumpfen), Laid-down match (hingelegter Matsch), Open prediction (offene Ansage), Scoring (Schreiben) |
+| Anführungszeichen | “ ”, innen ‘ ’ | auch bei deutschen Buchtiteln; gerade Zeichen allein als Linktext vor der Marke |
