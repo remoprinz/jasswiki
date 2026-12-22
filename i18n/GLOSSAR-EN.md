@@ -216,3 +216,22 @@ Der Auftrag nennt Wys, Stöck und Matsch als deutsche Eigennamen. Die App übers
 - Kreuzweis, Spielverrat, Bodentrumpf, Blinder, Nuller: deutsch mit Erklärung, kein englischer Beleg.
 - end-of-game rule für die Ausmachregel: ohne Beleg.
 - chalkboard gegen scoreboard für die Kreidetafel: Die Schule sagt chalkboard, das Glossar der App scoreboard.
+
+## Nachtrag aus Paket 1 (Kernartikel, 22.12.2026)
+
+| Deutsch | Englisch | App sagt | pagat sagt | Entscheid und Grund | Beispielsatz |
+|---|---|---|---|---|---|
+| Stechwert (einer Karte) | trick-winning power | «trick-winning cards» (Schule, Lektion 12) | | App | Whoever breaks one of these rules loses the trick-winning power of their card or the round. |
+| Puur zu dritt, Nell zu viert | the Puur third, the Nell fourth (mit Erklärung) | | | Bridge-Englisch «king third», wie FR «bour troisième» | The Puur third (the Puur with two more trumps) makes a strong trump. |
+| Spielart, in jeder Spielart | contract, in every contract | game mode | | Im Regeltext meint «Spielart» die Ansage | Which cards form a sequence is the same in every suit and every contract. |
+| Forschungs-Kürzel | an abbreviation for research | abbreviation (Kürzel) | | App | |
+| Fachhochschule Nordwestschweiz, Hochschule für Informatik, Institut für Data Science | University of Applied Sciences and Arts Northwestern Switzerland (FHNW), School of Computer Science, Institute for Data Science (I4DS) | | | amtliche englische Namen | |
+| Hasler Stiftung | Hasler Foundation (in Quellenangaben: Hasler Stiftung) | | | englischer Name der Stiftung | |
+| Prozent | per cent | | | britisch | 71 per cent |
+| Kartenbild | card design | | | | |
+| Matchbonus (Wort am Tisch) | the Matchbonus | | | Tischwort bleibt | |
+| vierfacher Matsch | a fourfold match | | | | |
+| Glühbirne (Knopf) | the light bulb | | | Symbol | |
+| gewertete Partie (Arena) | rated game | «unrated» | | App | |
+
+Sätze am Tisch: “Fifty”, “Fifty too”, “To the ace”, “Good”, “Hundred”, wie FR und IT übersetzt. Der Ruf “Stöck” und “geschoben” bleiben deutsch.

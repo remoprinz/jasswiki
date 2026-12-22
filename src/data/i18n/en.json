@@ -1,1 +1,549 @@
-{}
+{
+  "expressions_kartenfarben": {
+    "faqs": [
+      {
+        "answer": "36 cards: four suits of nine cards each. This applies to both decks, the Swiss German and the French.",
+        "question": "How many cards does a Jass deck have?"
+      },
+      {
+        "answer": "Outside the trump suit, from highest to lowest: ace, king, Ober, Under, Banner, nine, eight, seven, six. In the French deck the Ober and Under are the queen and jack, and the Banner is the ten. In trumps, the Under (Puur) and the nine (Nell) move to the top.",
+        "question": "What are the nine cards of a suit called?"
+      },
+      {
+        "answer": "Four per deck: in the Swiss German deck they are called Eichel, Rosen, Schellen and Schilten, in the French deck diamonds, hearts, clubs and spades (in Swiss German Ecke, Herz, Kreuz and Schaufel).",
+        "question": "Which suits are there in Jass?"
+      },
+      {
+        "answer": "An acorn (Eichel), a yellow rose with a red centre (Rosen), a small bell (Schelle) and a shield (Schild).",
+        "question": "What do the symbols on the Swiss German Jass cards show?"
+      },
+      {
+        "answer": "Clubs (Kreuz, Trèfle, ♣), hearts (Herz, Cœur, ♥), diamonds (Ecke, Carreau, ♦, in Germany Karo) and spades (Schaufel, Pique, ♠, in Germany Pik).",
+        "question": "What do the symbols on the French Jass cards show?"
+      },
+      {
+        "answer": "Yes. The same rules apply. Only the pictures on the cards differ.",
+        "question": "Are the two decks equivalent?"
+      },
+      {
+        "answer": "In the trump suit, the Under is called the Puur and counts 20 points, the nine is called the Nell and counts 14 points.",
+        "question": "Which card is called the Puur and which the Nell?"
+      },
+      {
+        "answer": "In the trump suit: Under (Puur) 20, nine (Nell) 14, ace 11, Banner 10, king 4, Ober 3, and eight, seven, six zero each. In the other suits: ace 11, Banner 10, king 4, Ober 3, Under 2, and nine down to six zero.",
+        "question": "How many points does each Jass card count?"
+      },
+      {
+        "answer": "157: 152 from the cards and 5 for the last trick. The total stays the same for every contract, whether trump, Obenabe or Undenufe.",
+        "question": "How many points are there in a round of Jass?"
+      },
+      {
+        "answer": "The border runs along the Brünig-Napf-Reuss line, right through German-speaking Switzerland. To the west of it, in French-speaking Switzerland, in Bern, Solothurn, both Basels, Valais and western Aargau, French cards are on the table. To the east of it, in Central Switzerland, Zurich and Eastern Switzerland, Swiss German cards are. Aargau is divided along the Reuss. French cards are also on the table in Ticino, in parts of Graubünden and, according to Walter Haas, in Thurgau too.",
+        "question": "Where are Swiss German and where are French Jass cards played?"
+      },
+      {
+        "answer": "The Under of the trump suit, the Puur, followed by the nine, the Nell. Then come the ace, king, Ober, Banner, eight, seven, six.",
+        "question": "Which card is highest in trumps?"
+      },
+      {
+        "answer": "Eichel is diamonds, Rosen hearts, Schellen clubs and Schilten spades. In Swiss German they are Ecke, Herz, Kreuz and Schaufel, in French Carreau, Cœur, Trèfle and Pique, in Germany Karo, Herz, Kreuz and Pik.",
+        "question": "What are Eichel, Rosen, Schellen and Schilten in the French deck?"
+      }
+    ],
+    "id": "expressions_kartenfarben",
+    "metadata": {
+      "seoDescription": "How many cards does a Jass deck have, what do the suit symbols show, what is each card worth? All 36 cards of both Swiss decks in pictures, with points.",
+      "seoTitle": "Jass cards: all 36 cards, suits and point values | JassWiki",
+      "titel": "Jass cards"
+    },
+    "text": "Swiss Jass uses two decks, the Swiss German and the French. Both have four suits of nine cards each, 36 cards in all. The same rules apply to both. Only the pictures on the cards differ. Anyone who says “German Jass cards” means the Swiss German deck.\n\nThe Swiss German deck has Eichel, Rosen, Schellen and Schilten, the French deck diamonds, hearts, clubs and spades (Ecke, Herz, Kreuz and Schaufel in Swiss German, Carreau, Cœur, Trèfle and Pique in French). The Jassverband Schweiz treats Eichel and diamonds, Rosen and hearts, Schellen and clubs, Schilten and spades as the same suit.\n\n## Both decks, all cards\n\nFirst the Swiss German deck, below it the French deck, one column per suit. The order shown is the ranking outside the trump suit, with the highest card at the top and the lowest at the bottom.\n\nThe card design shown comes from [schweizerjass.ch](https://schweizerjass.ch): the Swiss graphic designer Jens Riedweg redrew the classic Swiss German deck and the French deck as vector graphics. According to the supplier, the cards are printed in Switzerland. On jassverband.ch, schweizerjass.ch is listed as a source for Jass cards.\n\n## The nine cards of a suit\n\nOutside the trump suit, the nine cards of a suit rank in this order, from highest to lowest: ace, king, Ober, Under, Banner, nine, eight, seven, six. In the French deck, the Ober, Under and Banner are the queen, jack and ten. The other cards have the same names. In Swiss German dialect, people also say Neuner, Achter, Siebner and Sechser.\n\nTwo of these cards change their name as soon as their suit becomes trump: the Under is then called the Puur (siehe Begriff \"expressions_trumpf_bauer\") and counts 20 points, the nine is called the Nell (siehe Begriff \"expressions_nell\") and counts 14. In trumps, these two are the highest cards: Puur, Nell, ace, king, Ober, Banner, eight, seven, six (siehe Begriff \"expressions_trumpffarbe\"). What each card counts is shown further down.\n\nTwo cards explain themselves through their picture: the Banner is the ten and shows a banner, a flag with the suit sign, hence the name. The ace of the Swiss German deck shows two signs instead of one. It was originally the two, the “Daus”, which towards the end of the 15th century was placed above the king and became the ace.\n\n## What the four symbols show\n\nThe Swiss German deck shows an acorn for Eichel (siehe Begriff \"color_eichel\"), a yellow rose with a red centre for Rosen (siehe Begriff \"color_rosen\"), a small bell for Schellen (siehe Begriff \"color_schellen\") and a shield for Schilten (siehe Begriff \"color_schilten\").\n\nThe French deck shows the four signs that are also used internationally:\n\n| Swiss German symbol | French symbol | International |\n|---|---|---|\n| Eichel | Ecke, in French Carreau | ♦ diamonds, in Germany Karo |\n| Rosen | Herz, in French Cœur | ♥ hearts |\n| Schellen | Kreuz, in French Trèfle | ♣ clubs |\n| Schilten | Schaufel, in French Pique | ♠ spades, in Germany Pik |\n\n## What each card counts\n\nTwo cards change their value with trump. All the others count the same in every suit:\n\n| Card | In the trump suit | In the other suits |\n|---|---|---|\n| Under, the Puur (siehe Begriff \"expressions_trumpf_bauer\") | 20 | 2 |\n| Nell (siehe Begriff \"expressions_nell\"), the nine | 14 | 0 |\n| Ace | 11 | 11 |\n| Banner (siehe Begriff \"expressions_banner\"), the ten | 10 | 10 |\n| King | 4 | 4 |\n| Ober | 3 | 3 |\n| Eight, seven, six | 0 | 0 |\n\nEvery round counts 157 points, 152 from the cards and 5 for the \"last trick\" (siehe Begriff \"general_scoring_rules\"). At Obenabe (siehe Begriff \"expressions_obenabe\") and Undenufe (siehe Begriff \"expressions_undenufe\"), there is no Puur and no Nell. There the eight counts 8 points, and at Undenufe the six counts 11 and the ace nothing. The total stays the same for every contract, whether trump, Obenabe or Undenufe. Everything about it is under \"card values\" (siehe Begriff \"general_card_values\").\n\nThese values apply to Jass. Card games that merely use the same deck count differently: in \"Hose abe\" (siehe Begriff \"variants_family_hose_abe\"), for example, the king, Ober and Under count ten each.\n\n## Which deck where?\n\nWhich deck comes to the table depends on the region. The border runs right through German-speaking Switzerland, along the Brünig-Napf-Reuss line. To the west of it, in French-speaking Switzerland (the Romandie), in Bern, Solothurn, both Basels, Valais and western Aargau, French cards are on the table. To the east of it, in Central Switzerland, Zurich and Eastern Switzerland, Swiss German cards are. Aargau is divided along the Reuss. French cards are also on the table in Ticino, in parts of Graubünden and, according to Walter Haas, in Thurgau too. The language border between German and French, the so-called Röstigraben, lies 50 to 100 kilometres further west. More on this under \"The card border of Switzerland\" (siehe Begriff \"general_geography_regions\").\n\n## How the Swiss card design developed\n\nToday's Swiss German card design dates from the 19th century. The figures with their faces and robes go back to Jakob Peyer and the card maker A. Bühlmann in Hasle. The double-headed design used today was printed by J. Müller in Schaffhausen from the 1920s. Today's French card design probably came to Switzerland around 1860 and established itself as Jass cards around and after 1900. The card border is young too: it formed in the 19th century and became fixed around and after 1900. On the French design and the card border: Walter Haas, «Die ‹französischen Jasskarten›. Über den Wandel von Objekten der Alltagskultur», Schweizerisches Archiv für Volkskunde 109 (2013), pp. 133 to 148.\n\nMore on the origins of Jass is under \"Where does Jass come from?\" (siehe Begriff \"history_origin\"), more on how the cards are made under \"Swiss card makers\" (siehe Begriff \"history_swiss_production\").\n"
+  },
+  "expressions_matsch": {
+    "faqs": [
+      {
+        "answer": "One team takes all nine tricks of a round.",
+        "question": "What is a match (Matsch) in Jass?"
+      },
+      {
+        "answer": "257 points. That is 157 from the cards and the last trick, plus a match bonus of 100.",
+        "question": "How many points does a match give?"
+      },
+      {
+        "answer": "A match gives 1 mark, a counter-match 2.",
+        "question": "How many marks does a match give?"
+      },
+      {
+        "answer": "In a counter-match, the team that did not choose trump takes all the tricks.",
+        "question": "What is the difference between a match and a counter-match?"
+      },
+      {
+        "answer": "Four times 257 points, that is 1028. The multiplier applies to the bonus too.",
+        "question": "How many points does a fourfold match give?"
+      }
+    ],
+    "id": "expressions_matsch",
+    "metadata": {
+      "seoDescription": "A match (Matsch) means all nine tricks. It counts 157 points plus a bonus of 100, so 257. What the counter-match brings and how marks are counted.",
+      "seoTitle": "Match (Matsch) in Jass: nine tricks, 257 points | JassWiki",
+      "titel": "Match (Matsch)"
+    },
+    "text": "A match, Matsch in Swiss German, means: one team (siehe Begriff \"expressions_team\") takes all nine tricks. The opponents are left with nothing, not even an excuse.\n\n## What it counts\n\n| | Points |\n|---|---|\n| Cards and last trick | 157 |\n| Match bonus | 100 |\n| Total | 257 |\n\nAt the table the bonus is also called the Matchbonus. A table can agree on a different amount before the game. Other Jass variants have bonuses of their own.\n\nIf you play with multipliers, the multiplier applies to the bonus too. A fourfold match therefore brings four times 257 points, that is 1028.\n\n## In marks\n\nA match gives 1 mark. If the team that did not choose trump makes it, it is called a counter-match (siehe Begriff \"kontermatsch\") and gives 2 marks."
+  },
+  "expressions_obenabe": {
+    "faqs": [
+      {
+        "answer": "A contract without trump. The highest card of the suit led wins the trick: ace, king, Ober, Under, Banner and so on.",
+        "question": "What is Obenabe in Jass?"
+      },
+      {
+        "answer": "Ace 11, Banner 10, eight 8, king 4, Ober 3, Under 2. Nine, seven and six count 0.",
+        "question": "How do the cards count at Obenabe?"
+      },
+      {
+        "answer": "Because the Puur and Nell drop out. Four eights bring back the 32 points that would otherwise be missing. So the total stays at 157 points.",
+        "question": "Why does the eight count 8 points at Obenabe?"
+      }
+    ],
+    "id": "expressions_obenabe",
+    "metadata": {
+      "seoDescription": "At Obenabe (tops-down) there is no trump. The ace ranks highest and the eight counts 8 points. Order, points and when the contract pays off.",
+      "seoTitle": "Obenabe in Jass: ranking, points and choosing | JassWiki",
+      "titel": "Obenabe"
+    },
+    "text": "At Obenabe, Swiss German for “from the top down”, there is no trump. The ace is the highest card, and behind it the order goes down by size to the six. Even the Puur is an ordinary Under again for one round.\n\n## What wins the trick\n\nThe highest card of the suit led wins the trick.\n\n[[karten: rosen-6, rosen-7, rosen-8, rosen-9, rosen-banner, rosen-under, rosen-ober, rosen-koenig, rosen-ass! | The order at Obenabe, with the highest card on the right | Obenabe]]\n\nWhoever does not have the suit cannot win the trick, even with an ace. They then give away eleven points, hopefully to their partner.\n\n## What counts\n\n| Card | Points |\n|---|---|\n| Ace | 11 |\n| Banner (siehe Begriff \"expressions_banner\") | 10 |\n| Eight | 8 |\n| King | 4 |\n| Ober | 3 |\n| Under | 2 |\n| Nine, seven, six | 0 |\n\nThe eight stands in for the Puur (siehe Begriff \"expressions_trumpf_bauer\") and Nell (siehe Begriff \"expressions_nell\"). In trumps, those two together bring 32 points more than an ordinary Under and an ordinary nine. Four eights at 8 points are also 32. So with the last trick the sum comes back to 157. There is no marriage (siehe Begriff \"weis_rules_stock\"), because it needs a trump.\n\n## When to choose it\n\nObenabe lives from leading. A hand with the ace, king and Ober of one suit and another ace on the side takes tricks as long as you are on lead yourself. In Coiffeur (siehe Begriff \"variants_family_coiffeur_schieber\") the contract counts fivefold."
+  },
+  "expressions_trumpffarbe": {
+    "faqs": [
+      {
+        "answer": "The chosen suit. Each of its cards beats every card of another suit.",
+        "question": "What is trump in Jass?"
+      },
+      {
+        "answer": "Puur (Under), Nell (nine), ace, king, Ober, Banner, eight, seven, six.",
+        "question": "In what order do the trump cards rank?"
+      },
+      {
+        "answer": "The Puur counts 20 points, the Nell 14. This applies only in the trump suit. Otherwise the Under counts 2 and the nine 0.",
+        "question": "How many points do the Puur and Nell count?"
+      },
+      {
+        "answer": "All four: Eichel, Rosen, Schellen or Schilten. In the French deck they are diamonds, hearts, clubs and spades.",
+        "question": "Which suits can you choose as trump?"
+      }
+    ],
+    "id": "expressions_trumpffarbe",
+    "metadata": {
+      "seoDescription": "One suit becomes trump: every trump card beats every other suit. Order Puur, Nell, ace, king, Ober, Banner, the points and the rules for choosing.",
+      "seoTitle": "Trump in Jass: choosing, trump order, points | JassWiki",
+      "titel": "Trump"
+    },
+    "text": "Trump is the suit that beats all the others. The six of trumps beats the ace of any other suit. That is unfair and half the fun of Jass.\n\n## The order in trumps\n\nTwo otherwise modest cards move to the top. The Under becomes the Puur (siehe Begriff \"expressions_trumpf_bauer\"), the nine the Nell (siehe Begriff \"expressions_nell\"). Only then comes the ace, followed by the king, Ober, Banner, eight, seven and six.\n\n[[karten: rosen-6, rosen-7, rosen-8, rosen-9!, rosen-banner, rosen-under!, rosen-ober, rosen-koenig, rosen-ass | Rosen is trump: the Under and the nine are now the two highest cards | Rosen trump]]\n\n| Card | In trumps | In the other suits |\n|---|---|---|\n| Under | 20 (Puur) | 2 |\n| Nine | 14 (Nell) | 0 |\n| Ace | 11 | 11 |\n| Banner | 10 | 10 |\n| King | 4 | 4 |\n| Ober | 3 | 3 |\n| Eight, seven, six | 0 | 0 |\n\n## Which suit to choose\n\nAll four are available: Eichel, Rosen, Schellen and Schilten, in the French deck diamonds, hearts, clubs and spades (siehe Begriff \"expressions_kartenfarben\"). As a rule of thumb: the Puur third (the Puur with two more trumps) or the Nell fourth (the Nell with three more) makes a strong trump. Whoever has neither may leave the choice to their partner in the Schieber (siehe Begriff \"general_schieber\"). That too is called trust.\n\n## What trump allows\n\nYou may trump at any time, even if you still have the suit led. If a higher trump is already in the trick, the rule on \"undertrumping\" (siehe Begriff \"untertrumpfen\") applies. If trump is led, you must play trump. Only the Puur may be kept back.\n\n## Other ways to trump\n\nObenabe (siehe Begriff \"expressions_obenabe\") and Undenufe (siehe Begriff \"expressions_undenufe\") do without trump altogether. At Tutti (siehe Begriff \"expressions_tutti\") trump changes with every trick. In some Jass variants the bottom card after the cut decides, which is called Bodentrumpf (siehe Begriff \"bodentrumpf\")."
+  },
+  "expressions_undenufe": {
+    "faqs": [
+      {
+        "answer": "A contract without trump and with the order reversed. The six is the strongest card, the ace the weakest.",
+        "question": "What is Undenufe in Jass?"
+      },
+      {
+        "answer": "Six 11, Banner 10, eight 8, king 4, Ober 3, Under 2. Seven, nine and ace count 0.",
+        "question": "How do the cards count at Undenufe?"
+      }
+    ],
+    "id": "expressions_undenufe",
+    "metadata": {
+      "seoDescription": "Undenufe (bottoms-up): the six ranks highest and counts 11 points, the ace counts 0, the eight 8. The card order and the points at a glance.",
+      "seoTitle": "Undenufe in Jass: rules, card order, points | JassWiki",
+      "titel": "Undenufe"
+    },
+    "text": "Undenufe, Swiss German for “from the bottom up”, is the six's big day. With trump you throw it away without looking. Here it is the strongest card and the ace the weakest.\n\n## What wins the trick\n\nThere is no trump. The lowest card of the suit led wins the trick.\n\n[[karten: schilten-6!, schilten-7, schilten-8, schilten-9, schilten-banner, schilten-under, schilten-ober, schilten-koenig, schilten-ass | The order at Undenufe, on the left the card that beats all the others | Undenufe]]\n\nIn its suit, the king now beats exactly one card: the ace.\n\n## What counts\n\n| Card | Points |\n|---|---|\n| Six | 11 |\n| Banner (siehe Begriff \"expressions_banner\") | 10 |\n| Eight | 8 |\n| King | 4 |\n| Ober | 3 |\n| Under | 2 |\n| Seven, nine, ace | 0 |\n\nSo the six and the ace swap their points too. Everything else counts as at Obenabe (siehe Begriff \"expressions_obenabe\"). With the last trick that makes 157 points.\n\n## When melding\n\nThe reversed order also applies to melds (siehe Begriff \"expressions_weis\"). Three in a row from the six is therefore better than three in a row up to the ace. In Coiffeur (siehe Begriff \"variants_family_coiffeur_schieber\") Undenufe counts sixfold."
+  },
+  "expressions_weis": {
+    "faqs": [
+      {
+        "answer": "A combination of cards that scores points before the first trick is played: three or more consecutive cards of the same suit, or four of a kind. It is declared with the first card you play.",
+        "question": "What is a meld (Wys) in Jass?"
+      },
+      {
+        "answer": "Sequences of three to nine cards of the same suit (three in a row to nine in a row), four of a kind (four of a kind, four Nells, four Puurs) and the marriage, that is, the king and Ober of the trump suit.",
+        "question": "Which card combinations count as melds in Jass?"
+      },
+      {
+        "answer": "20 points.",
+        "question": "How many points is three in a row worth?"
+      },
+      {
+        "answer": "50 points.",
+        "question": "How many points is four in a row worth?"
+      },
+      {
+        "answer": "100 points. After that it rises by 50 per card: six in a row 150, seven in a row 200, eight in a row 250, nine in a row 300.",
+        "question": "How many points is five in a row worth?"
+      },
+      {
+        "answer": "100 points for four sixes, sevens, eights, Banners, Obers, kings or aces. Four Nells count 150, four Puurs 200.",
+        "question": "How many points is four of a kind worth?"
+      },
+      {
+        "answer": "Yes, 100 points each, like four aces. Older rules did not accept them. Whoever plays that way agrees on it before the game.",
+        "question": "Do four sixes, sevens or eights count as a meld?"
+      },
+      {
+        "answer": "Which cards form a sequence is the same in every suit and contract: six, seven, eight, nine, Banner, Under, Ober, king, ace. The Puur and Nell keep their place for melds. At trump and Obenabe the ace is the top end, at Undenufe the six.",
+        "question": "In what order do the cards of a sequence count?"
+      },
+      {
+        "answer": "With different kinds, the meld with more cards wins: five in a row beats four kings. With the same kind, the higher card wins: three in a row to the ace beats three in a row to the king. If the round starts from the bottom, the lower card wins: at Undenufe, and at Slalom or Quer when they start with Undenufe. If the melds are otherwise equal, the meld in the trump suit wins. If both lie outside trumps, the earlier one wins: the team of the player whose turn to declare came first scores.",
+        "question": "Which meld is higher if both count the same?"
+      },
+      {
+        "answer": "The team with the highest single meld scores all its melds, the other team none. Two lots of three in a row (40) lose to four in a row (50). Its team always scores the marriage.",
+        "question": "Who scores the melds?"
+      },
+      {
+        "answer": "With the first card you play. At first only the score is named. How high the meld goes is named only when two teams declare the same score. After the first trick, each player of the team with the highest meld names their melds with suit and highest card, for example “four in a row to the Rosen ace”. They have until they play to the second trick. They lay their cards face up as soon as another player asks.",
+        "question": "When do you declare a meld?"
+      },
+      {
+        "answer": "Only the team that scores. The losing team keeps its meld to itself.",
+        "question": "Who shows their meld?"
+      },
+      {
+        "answer": "Yes. Each player chooses which of their melds to declare. They always declare the marriage.",
+        "question": "May you keep a meld to yourself?"
+      },
+      {
+        "answer": "Yes. With otherwise equal melds, the meld in the trump suit wins. If both lie outside trumps or there is no trump, the earlier one wins, that is, the team of the player whose turn to declare came first.",
+        "question": "Does the meld in the trump suit win when melds are equal?"
+      },
+      {
+        "answer": "Yes. At Undenufe the six is the top end of the sequence: three in a row eight, seven, six beats three in a row nine, eight, seven. Four Nells count 150 and four Puurs 200 even without trump. The marriage requires a trump, so it drops out there.",
+        "question": "Do melds count at Obenabe and Undenufe?"
+      },
+      {
+        "answer": "Yes. Whoever melds and then takes no trick still scores their meld.",
+        "question": "Does a meld count if you take no trick?"
+      },
+      {
+        "answer": "The meld is struck off. Then the opponents choose: either they play on and declare their own melds afterwards, or they have the round cancelled. Any further penalty is agreed by the table before the game.",
+        "question": "What happens with a false meld?"
+      },
+      {
+        "answer": "Yes. Whoever stayed silent because of a false meld declares their meld afterwards, as soon as the mistake is known. The team with the highest valid meld scores. Instead, the team that stayed silent may demand that the round be cancelled.",
+        "question": "May I declare my meld afterwards if the opponent's higher meld was false?"
+      },
+      {
+        "answer": "The king and Ober of the trump suit, 20 points. It is declared with the second of the two cards. It counts even when the opponents hold the higher meld.",
+        "question": "What is the marriage (Stöck)?"
+      },
+      {
+        "answer": "Both are common and mean the same thing. The Jassverband Schweiz writes Wys, plural Wyse. The verb is weisen: whoever declares a meld “weist” it. In English it is called a meld.",
+        "question": "Is it Wys or Weis?"
+      }
+    ],
+    "id": "expressions_weis",
+    "metadata": {
+      "seoDescription": "Melds (Wys) in Jass: 3 cards in a row score 20 points, 4 cards 50, 5 cards 100, 6 cards 150, 7 cards 200, four Puurs 200. The rules for melding.",
+      "seoTitle": "Melds (Wys) in Jass: points, ranking and rules | JassWiki",
+      "titel": "Melds (Wys)"
+    },
+    "text": "A **meld**, in Swiss German **Wys** (also spelled Weis), is a combination of cards that scores points before the first trick is played. The Swiss German verb is **weisen**: whoever holds a meld declares it with their first card. The team with the highest meld at the table may score. There are two kinds: **cards in sequence in the same suit** and **four of a kind**. Then there is the marriage (siehe Begriff \"weis_rules_stock\"), Stöck in Swiss German, which follows its own rules. This article describes the rules of the [Jassverband Schweiz](https://jassverband.ch). Whatever a table agrees otherwise before play is a \"table rule\" (siehe Begriff \"regeln_tischregel\") for that table.\n\n## Three to nine in a row: the sequences\n\nA sequence consists of three or more consecutive cards of the same suit. By its length it is called three in a row, four in a row, five in a row and so on up to nine in a row (in Swiss German Dreiblatt, Vierblatt, Fünfblatt up to Neunblatt). **Which cards form a sequence is the same in every suit and every contract:** six, seven, eight, nine, Banner, Under, Ober, king, ace. The Puur and Nell keep their place for melds. In winning tricks, they count as the highest trumps. Which end of the sequence counts as the higher one depends on the contract: at trump and Obenabe the ace, at Undenufe the six (see below). Read every sequence in this article like this: the lowest card on the left, the highest on the right.\n\nEach extra card raises the meld one step, from four in a row onwards by 50 points per card.\n\n[[karten: schellen-ober, schellen-koenig, schellen-ass | Three in a row, 20 points: three consecutive cards of the same suit, here Ober, king, ace | Three in a row]]\n\n[[karten: schellen-under, schellen-ober, schellen-koenig, schellen-ass | Four in a row, 50 points: the same sequence with one card more, here from the Under to the ace | Four in a row]]\n\n[[karten: rosen-banner, rosen-under, rosen-ober, rosen-koenig, rosen-ass | Five in a row, 100 points: from the Banner to the ace | Five in a row]]\n\n[[karten: eichel-8, eichel-9, eichel-banner, eichel-under, eichel-ober, eichel-koenig | Six in a row, 150 points: the sequence can sit anywhere in the suit, here from the eight to the king | Six in a row]]\n\n[[karten: schilten-8, schilten-9, schilten-banner, schilten-under, schilten-ober, schilten-koenig, schilten-ass | Seven in a row, 200 points: from the eight to the ace | Seven in a row]]\n\n[[karten: rosen-6, rosen-7, rosen-8, rosen-9, rosen-banner, rosen-under, rosen-ober, rosen-koenig | Eight in a row, 250 points: from the six to the king | Eight in a row]]\n\n[[karten: eichel-6, eichel-7, eichel-8, eichel-9, eichel-banner, eichel-under, eichel-ober, eichel-koenig, eichel-ass | Nine in a row, 300 points: the whole suit in one hand | Nine in a row]]\n\n## Four of a kind\n\nFour cards of the same rank, one from each suit. They have nothing to do with sequences and carry values of their own:\n\n[[karten: eichel-ass, rosen-ass, schellen-ass, schilten-ass | Four of a kind, 100 points: here the four aces. The same applies to four Banners, four Obers, four kings | Four of a kind]]\n\n[[karten: eichel-9, rosen-9, schellen-9, schilten-9 | Four Nells, 150 points: the four nines | Four Nells]]\n\n[[karten: eichel-under, rosen-under, schellen-under, schilten-under | Four Puurs, 200 points: the four Unders, the highest meld among the four of a kind | Four Puurs]]\n\n[[karten: eichel-6, rosen-6, schellen-6, schilten-6 | Four sixes, 100 points, like four sevens and four eights. Older rules did not accept them. Whoever plays that way agrees on it before the game | Four sixes]]\n\n## The marriage (Stöck)\n\n[[karten: rosen-ober, rosen-koenig | The marriage, here in Rosen: king and Ober of the same suit. That suit must be trump. 20 points | Marriage]]\n\nThe marriage is the meld with its own rules: it is declared with the second of the two cards, whenever that card is played. It counts for its team even when the opponents hold the higher meld. Everything about it is in the article Stöck (siehe Begriff \"weis_rules_stock\").\n\n## All melds and their points\n\n| Meld | Cards | Points |\n|---|---|---|\n| Three in a row | 3 in sequence, one suit | 20 |\n| Four in a row | 4 in sequence | 50 |\n| Five in a row | 5 in sequence | 100 |\n| Six in a row | 6 in sequence | 150 |\n| Seven in a row | 7 in sequence | 200 |\n| Eight in a row | 8 in sequence | 250 |\n| Nine in a row | 9 in sequence, the whole suit | 300 |\n| Four of a kind | six, seven, eight, Banner, Ober, king or ace | 100 |\n| Four Nells | the four nines | 150 |\n| Four Puurs | the four Unders | 200 |\n| Marriage (Stöck) | king and Ober in trumps | 20 |\n\nWhere the Schieber (siehe Begriff \"general_schieber\") is played with multipliers, a meld counts with the multiplier of the contract, like the card points: three in a row counts 40 when the contract counts double.\n\n## Who scores\n\n**What counts is the highest single meld at the table.** The team that holds it scores all its melds, including the small ones. Two lots of three in a row on one side make 40 together and lose to a single four in a row worth 50 on the other: the team with four in a row scores 50, the other nothing.\n\nThe marriage is the exception: its team always scores it.\n\n## Which meld is higher?\n\nTwo melds are compared in this order. As soon as one step decides, the comparison ends:\n\n| Step | What decides | Example |\n|---|---|---|\n| 1 | The higher score | Four in a row 50 beats three in a row 20 |\n| 2 | Same score, different kind: more cards | Five in a row 100 beats four kings 100 |\n| 3 | Same kind: the higher card. If the round starts from the bottom, the lower one | Three in a row to the ace beats three in a row to the king |\n| 4 | If that is equal too: the meld in the trump suit | Three in a row to the king in trumps beats three in a row to the king in another suit |\n| 5 | If that is equal too: the earlier meld | The leading hand declares first, then the others in turn |\n\nStep 2 also means: **a sequence beats four of a kind of the same value**, because it always has more cards. Between two sets of four of a kind, the points decide first, four Puurs with 200 over four Nells with 150. With equal points, the higher card decides, four aces over four kings.\n\nStep 4 applies when two teams hold the same sequence in different suits. Then the meld in the trump suit wins. If Rosen is trump and one team holds three in a row to the king in Rosen, the other one in Eichel, the team with Rosen scores. At Trio (siehe Begriff \"expressions_trio\"), its trump suit counts for this.\n\nStep 5 applies when both melds lie outside the trump suit. Without trump, that is at Obenabe, Undenufe, Slalom and Quer, it always applies. Then the earlier meld wins: the team of the player whose turn to declare came first scores. If the leading hand declares three in a row to the king in Eichel and the next player three in a row to the king in Schellen, the leading hand's team scores.\n\n[[karten: rosen-banner, rosen-under, rosen-ober, rosen-koenig, rosen-ass | Five in a row, 100 points, five cards | Five in a row]]\n\n[[karten: eichel-koenig, rosen-koenig, schellen-koenig, schilten-koenig | Four kings, also 100 points, but four cards: five in a row wins | Four kings]]\n\n[[karten: eichel-ober, eichel-koenig, eichel-ass | Three in a row to the ace, 20 points: the highest card is the ace | Three to the ace]]\n\n[[karten: schilten-under, schilten-ober, schilten-koenig | Three in a row to the king, also 20: the highest card is the king, so three in a row to the ace wins. If both go to the ace, the one in the trump suit wins, then the earlier one | Three to the king]]\n\n## Declaring at the table\n\nEach player decides with their **first card** whether to meld. If they hold several melds, they choose which ones to declare. They always declare the marriage (siehe Begriff \"weis_rules_stock\"). At first only the score is named. Once the next player has played their card, it is too late for this. The last player in the trick has until the trick is turned over. The cards stay in the hand.\n\n| Who | Says | What it means |\n|---|---|---|\n| Leading hand, with the first card | “Fifty” | I hold a meld of 50 |\n| Opponent, with their card | “Fifty too” | I hold just as much, now we compare |\n| Leading hand | “To the ace” | My sequence goes up to the ace |\n| Opponent | “Good” | Yours is higher |\n\nHow high the meld goes is named only when two teams declare the same score. Then both name what the comparison needs: the kind of meld and the highest card. If these are equal too, the meld in the trump suit wins, then the earlier one: the leading hand first, then the others in turn.\n\nOnce it is clear which team holds the higher meld, **each player of that team names their melds with suit and highest card after the first trick**, for example “four in a row to the Rosen ace”. Whoever holds several melds names the most valuable first. The deadline for this is their play to the second trick. After that the meld has lapsed. This is what the Official Swiss Jass Rules (*Offizielles Schweizer Jassreglement*) say.\n\n**Only the team that scores shows its melds.** It lays its meld face up as soon as another player wants to see it after the first trick. The losing team keeps its meld to itself.\n\n## Kreuzweis\n\nOne card may belong to a sequence and to four of a kind at the same time: this is called Kreuzweis. Both melds are valid, and both scores count together.\n\n[[karten: rosen-ober, rosen-koenig!, rosen-ass | Three in a row in Rosen. The Rosen king also counts with the three other kings as four of a kind, 120 points together | Kreuzweis]]\n\nHow to declare it and which tables exclude it: everything is in the article Kreuzweis (siehe Begriff \"weis_rules_kreuzweis\").\n\n## Melds at Obenabe and Undenufe\n\nSequences and four of a kind are valid in every contract. **At Undenufe (siehe Begriff \"expressions_undenufe\") the six is the top end of the sequence**, because it is the strongest card there: three in a row eight, seven, six beats three in a row nine, eight, seven. The same order applies at Undenufe to four of a kind of the same value: the lower card wins. At Obenabe (siehe Begriff \"expressions_obenabe\") the usual order from the ace applies. Four Nells count 150 and four Puurs 200 even where there is no trump. The marriage requires a trump, so it drops out in both contracts.\n\nSlalom (siehe Begriff \"expressions_slalom\") and Quer (siehe Begriff \"expressions_guschti\") follow the direction the round starts with: if it starts with Undenufe, the lower card wins the comparison. If it starts with Obenabe, the higher one wins. At Trio (siehe Begriff \"expressions_trio\") the higher one always wins.\n\n[[karten: schellen-6, schellen-7, schellen-8 | At Undenufe the better three in a row, 20 points: the six is the highest card there | Three in a row at Undenufe]]\n\n[[karten: schellen-7, schellen-8, schellen-9 | At Undenufe the weaker three in a row, 20 points: it only goes as far as the seven. At Obenabe this one would win, because the nine ranks above the eight there | Three in a row at Undenufe]]\n\n## A meld counts even without a trick\n\nWhoever melds and then takes no trick still scores their meld.\n\n## False meld\n\nA false meld is struck off. Then the opponents decide how play continues. They have two options:\n\n- **Play on:** Whoever stayed silent because of the false meld declares their meld afterwards. The comparison is as usual: the team with the highest valid meld at the table scores.\n- **Deal again:** The round is \"cancelled\" (siehe Begriff \"spiel_annullieren\"). The same dealer deals again.\n\nAn example: A declares “Hundred”, his opponent B holds four in a row and stays silent. After the first trick it turns out that A's declaration was false. It is struck off. Now B and his partner choose: either B declares his four in a row afterwards and his team scores 50, if it is the highest valid meld at the table. Or they have the round cancelled.\n\nThe choice is made as soon as the mistake is known. Any further penalty is agreed by the table before the game.\n\n"
+  },
+  "general_card_values": {
+    "faqs": [
+      {
+        "answer": "Ace 11, Banner 10, king 4, Ober 3, Under 2. In trumps, the Under counts 20 as the Puur and the nine 14 as the Nell.",
+        "question": "What do the cards count in Jass?"
+      },
+      {
+        "answer": "Without trump there is no Puur and no Nell, so 32 points are missing. The four eights bring them back.",
+        "question": "Why does the eight count 8 points without trump?"
+      },
+      {
+        "answer": "It counts 11 points and is the strongest card. The ace counts 0.",
+        "question": "What does the six count at Undenufe?"
+      }
+    ],
+    "id": "general_card_values",
+    "metadata": {
+      "seoDescription": "What each Jass card counts: ace 11, Banner 10, king 4, Ober 3, Under 2. In trumps the Puur counts 20 and the Nell 14, without trump the eight 8.",
+      "seoTitle": "Jass card values: trump, Obenabe, Undenufe | JassWiki",
+      "titel": "Card values"
+    },
+    "text": "At Obenabe, the Banner loses to the Under, Ober and king. Yet it counts more than all three together. In Jass, strength and points are two different things.\n\n| Card | Trump suit | Other suits | Obenabe | Undenufe |\n|---|---|---|---|---|\n| Ace | 11 | 11 | 11 | 0 |\n| King | 4 | 4 | 4 | 4 |\n| Ober | 3 | 3 | 3 | 3 |\n| Under | 20 (Puur) | 2 | 2 | 2 |\n| Banner | 10 | 10 | 10 | 10 |\n| Nine | 14 (Nell) | 0 | 0 | 0 |\n| Eight | 0 | 0 | 8 | 8 |\n| Seven | 0 | 0 | 0 | 0 |\n| Six | 0 | 0 | 0 | 11 |\n\nIn the \"French deck\" (siehe Begriff \"expressions_kartenfarben\"), the Ober, Under and Banner are the queen, jack and ten. The values are the same.\n\n## In trumps\n\nTwo cards rise through the ranks: the Under becomes the Puur (siehe Begriff \"expressions_trumpf_bauer\") and counts 20 points instead of 2. The nine becomes the Nell (siehe Begriff \"expressions_nell\") and counts 14 instead of nothing.\n\n## Without trump\n\nAt Obenabe (siehe Begriff \"expressions_obenabe\") and Undenufe (siehe Begriff \"expressions_undenufe\") there is neither Puur nor Nell. That leaves 32 points missing. The four eights at 8 points each bring them back. At Undenufe, the six, as the strongest card, also takes over the ace's 11 points.\n\nSo the cards always add up to 152 points. With 5 for the last trick, that makes 157."
+  },
+  "general_most_important_rules": {
+    "faqs": [
+      {
+        "answer": "Three rules apply almost everywhere: you follow the suit led or trump. A player who trumps plays higher than a trump already in the trick. Whoever wins the trick leads.",
+        "question": "What are the basic rules of Jass?"
+      },
+      {
+        "answer": "Yes. Whoever has the suit led must play it. Trumping is allowed at any time.",
+        "question": "Do you have to follow suit in Jass?"
+      },
+      {
+        "answer": "In games where you try to make as many points as possible, a player who holds only trumps may undertrump. In the Hindersi games, a player who does not have the suit led may also undertrump.",
+        "question": "Are you allowed to undertrump in Jass?"
+      },
+      {
+        "answer": "Anticlockwise, that is, to the right. The leading hand, the player to the dealer's right, leads.",
+        "question": "Which direction is Jass played in?"
+      },
+      {
+        "answer": "Nine. After nine tricks the round is over.",
+        "question": "How many tricks are in a round of Jass?"
+      }
+    ],
+    "id": "general_most_important_rules",
+    "metadata": {
+      "seoDescription": "The basic rules of Jass, the Swiss card game: who leads, when you must follow suit, when undertrumping is allowed and who wins the trick.",
+      "seoTitle": "Basic Jass rules: follow suit, undertrump, tricks | JassWiki",
+      "titel": "Basic rules"
+    },
+    "text": "These rules apply in almost all Jass variants. Most variants build on them and change the number of cards, the number of tricks or the scoring.\n\n## How a round goes\n\n- **Order:** Play goes anticlockwise, that is, to the right. The \"leading hand\" (siehe Begriff \"expressions_vorhand\"), Vorhand in Swiss German, is the player to the dealer's right and leads.\n- **Trick:** Everyone plays one card. Four cards make a trick. The highest trump wins the trick. Otherwise the strongest card of the suit led wins, at Undenufe the lowest.\n- **Next trick:** Whoever wins the trick leads the next card.\n- **End of the round:** After nine tricks the round is over. Card points, melds (Wys), the marriage (Stöck), the match (Matsch) and the \"last trick\" (siehe Begriff \"general_scoring_rules\") are counted.\n\n## Core rules\n\n- **Following suit (farben):** Whoever has the suit led must play it. With a trump (siehe Begriff \"expressions_trumpffarbe\") you may trump even if you have the suit. Whoever does not have the suit may play any card (siehe Begriff \"nichtfarben\"). You may keep back the \"Puur\" (siehe Begriff \"expressions_trumpf_bauer\"), the Under of trumps, even when trump is led.\n- **Undertrumping:** If another suit is led and a trump is already in the trick, a further trump must be higher. Trumping is optional. A player who holds only trumps may trump lower. The Hindersi games have a \"rule of their own\" (siehe Begriff \"untertrumpfen\").\n\n## Variations\n\nSmall variations apply depending on the Jass variant. Whatever the table agrees before play is a \"table rule\" (siehe Begriff \"regeln_tischregel\").\n\n## When someone breaks a rule\n\nWhoever breaks one of these rules loses, depending on the case, the trick-winning power of their card or the round."
+  },
+  "general_schieber": {
+    "faqs": [
+      {
+        "answer": "Schieber is played by 4 players in 2 teams. Partners sit opposite each other. Each player receives 9 cards. The leading hand chooses trump, Obenabe or Undenufe, or passes the choice to their partner. Whoever has the suit led follows suit or trumps. Every round brings 157 points, plus melds, marriage and match. The team that first reaches the target and goes out wins.",
+        "question": "How do you play Schieber?"
+      },
+      {
+        "answer": "The Schieber is the most popular Jass variant in Switzerland. 2 teams of 2 players play against each other. Partners add their tricks together and win together.",
+        "question": "What is the Schieber?"
+      },
+      {
+        "answer": "The leading hand may push the trump choice over to their partner (schieben, to push). To do so, they say “geschoben”. Then the partner must choose. The leading hand still plays the first card.",
+        "question": "Why is the Schieber called 'Schieber'?"
+      },
+      {
+        "answer": "4 players. 2 partners form a team and sit opposite each other at the table.",
+        "question": "How many players do you need for the Schieber?"
+      },
+      {
+        "answer": "A good player reckons with their own 9 cards and their partner's 9, 18 in total. They think about what the partner holds. Then they play to them.",
+        "question": "What does “playing with 18 cards” mean?"
+      },
+      {
+        "answer": "In the Schieber, 2 teams play against each other. Partners take their points together. In the Differenzler, everyone plays for themselves and estimates before the round how many points they will make. What is scored is the deviation.",
+        "question": "How does the Schieber differ from the Differenzler?"
+      },
+      {
+        "answer": "The Schieber needs 4 players, because it lives from the team. For 3 players there are Jass variants of their own, such as the Differenzler for three or the Handjass.",
+        "question": "Can the Schieber be played with three?"
+      }
+    ],
+    "id": "general_schieber",
+    "metadata": {
+      "seoDescription": "Schieber rules: seats, choosing trump or passing, following suit, counting points, melds, marriage and match, scoring until a team goes out.",
+      "seoTitle": "Schieber Jass: how to play the Swiss card game | JassWiki",
+      "titel": "Schieber"
+    },
+    "text": "In the Schieber, the leading hand (Vorhand) may hand on the most important decision of the round: with weak cards, they pass the trump choice to their partner. That is where the most popular Jass variant in Switzerland gets its name, from schieben, to push. The leading hand still plays the first card themselves.\n\nAt a glance:\n• Players: 4, in 2 teams of 2. Partners sit opposite each other\n• Cards: 36 Jass cards, 9 per player\n• Aim: be the first team to reach the agreed score and go out (in Swiss German “sich bedanken”, to say thank you)\n• Points: 157 in every round, plus melds (Wys), the marriage (Stöck) and the match (Matsch)\n• Special feature: the trump choice can be passed to your partner\n\n## Before the first round\n\nPlayers form teams of 2 (siehe Begriff \"expressions_team\") and partners sit opposite each other. Play goes anticlockwise, that is, to the right. Before the first card, the table agrees on the target. Often it is 1000 or 2500 points. The table also decides which contracts are allowed and whether they count with multipliers. Whatever is agreed this way is a \"table rule\" (siehe Begriff \"regeln_tischregel\").\n\n## How a round goes\n\n• **Dealing:** The dealer shuffles (siehe Begriff \"mischen\"). The player to their left \"cuts\" (siehe Begriff \"abheben\"). Then everyone receives 9 cards, \"3 at a time\" (siehe Begriff \"spiel_geben\"), starting with the player to the dealer's right. After each round, the next player to the right deals\n• **Choosing:** The \"leading hand\" (siehe Begriff \"expressions_vorhand\") sits to the dealer's right. They choose one of the four suits as trump (siehe Begriff \"expressions_trumpffarbe\") or choose Obenabe (siehe Begriff \"expressions_obenabe\") or Undenufe (siehe Begriff \"expressions_undenufe\"). The \"first word counts\" (siehe Begriff \"trumpfansage\")\n• **Passing:** With weak cards, the leading hand says \"geschoben\" (siehe Begriff \"expressions_schieben\"), meaning “passed”. Then their partner must choose. Any further word about your own cards is Spielverrat (siehe Begriff \"spielverrat\"), giving the game away\n• **Leading:** The leading hand leads the first card, even if the partner chose trump. If they lead without a word, the suit of that card is trump. Whoever wins a trick leads to the next one\n• **Following suit:** Whoever has the suit led follows suit or trumps. A player without it plays any card (siehe Begriff \"nichtfarben\"). If trump is led, everyone who has a trump plays trump. Only the Puur (siehe Begriff \"expressions_trumpf_bauer\"), the Under of trumps, may be kept back\n• **Undertrumping:** If another suit is led and a trump is already in the trick, a further trump must be higher. Trumping is optional. A player who holds only trumps may \"trump lower\" (siehe Begriff \"untertrumpfen\")\n• **Winning the trick:** The highest trump wins the trick (siehe Begriff \"expressions_stich\"). Without a trump in the trick, the highest card of the suit led wins, at Undenufe the lowest\n• **Counting:** After 9 tricks, each team counts its points and writes them down\n\n[[karten: schellen-9!, schellen-under!, schellen-ass | The three highest cards with Schellen as trump. Trumps have their own order: the Under on top as the Puur, then the nine as the Nell, then the ace | Schellen trump]]\n\nMany tables add further contracts: Slalom (siehe Begriff \"expressions_slalom\"), Quer (siehe Begriff \"expressions_guschti\") or Trio (siehe Begriff \"expressions_trio\"). That too is a table rule.\n\n## Counting points\n\nEvery round brings 157 points: 152 from the cards (siehe Begriff \"general_card_values\") and 5 for the \"last trick\" (siehe Begriff \"general_scoring_rules\"). Once you have counted your own points, you know the opponents' too. They have the rest up to 157.\n\n| Card | Trump suit | Other suits | Obenabe | Undenufe |\n|---|---|---|---|---|\n| Ace | 11 | 11 | 11 | 0 |\n| King | 4 | 4 | 4 | 4 |\n| Ober | 3 | 3 | 3 | 3 |\n| Under | 20 (Puur) | 2 | 2 | 2 |\n| Banner | 10 | 10 | 10 | 10 |\n| Nine | 14 (Nell) | 0 | 0 | 0 |\n| Eight | 0 | 0 | 8 | 8 |\n| Seven | 0 | 0 | 0 | 0 |\n| Six | 0 | 0 | 0 | 11 |\n\nThe Nell (siehe Begriff \"expressions_nell\") is the nine of the trump suit. At Obenabe and Undenufe, the eights count instead of the Puur and Nell, 8 points each. How the cards count at Slalom, Quer and Trio is explained under \"Counting points in the Schieber\" (siehe Begriff \"matsch\").\n\nIf a team takes all 9 tricks, that is a match (siehe Begriff \"expressions_matsch\"). It brings a bonus of 100 points, 257 in total. If the team that did not choose trump makes it, it is called a counter-match (siehe Begriff \"kontermatsch\").\n\nWith multipliers, a contract counts several times over. A common setting is the Classic: Eichel and Rosen count single, Schellen and Schilten double, Obenabe and Undenufe triple. The multiplier applies to card points, melds, the marriage and the match. With a suit that counts double, the marriage therefore brings 40.\n\n## Melds (Wys) and the marriage (Stöck)\n\nA meld (siehe Begriff \"expressions_weis\") is a sequence of at least 3 cards of the same suit, or four of a kind. It is declared with the first card the player puts into play. Only the team with the highest single meld at the table may score, and it then scores all its melds. A meld counts even for a team that then loses every trick.\n\nThree in a row counts 20 points, four in a row 50. Each further card in the sequence brings 50 more, up to nine in a row with 300. Four of a kind count 100, four Nells 150 and four Puurs 200.\n\nThe marriage (siehe Begriff \"weis_rules_stock\"), called Stöck in Swiss German, is the king and Ober of trumps in one hand. It is declared with the second of the two cards. It brings 20 points and always counts, even if the opponents hold the higher meld.\n\n[[karten: rosen-ober, rosen-koenig | The marriage with Rosen as trump: Ober and king of the trump suit, 20 points | Marriage]]\n\n## Scoring and the target of the game\n\nPoints are scored (siehe Begriff \"schreiben\") right after each round. On the chalkboard (siehe Begriff \"weis_rules_notation_basics\"), a mark at the top counts 100 points, one in the middle 50 and one at the bottom 20. The rest goes as a number on the \"right side of the board\" (siehe Begriff \"weis_rules_notation_numbers\"). So 157 points are one mark at the top, one in the middle and a 7 on the right.\n\nA game (siehe Begriff \"expressions_partie\") runs until a team has reached the target and \"goes out\" (siehe Begriff \"bedanken\"). It may do so at any time, even in the middle of a trick. If a single point is missing, the game is lost. If both teams reach the target in the same trick, the \"end-of-game rule\" (siehe Begriff \"ausmachregel\") decides: marriage before meld, meld before trick. A team with enough points may also stay silent and play for the match. If the opponents go out first, the game is gone.\n\nThe final account is kept in marks (siehe Begriff \"zaehlweise_striche\"). The Berg (siehe Begriff \"bergpreis\") goes to the team that first reaches half the target. A team is Schneider (siehe Begriff \"schneider\") if it is below half when the opponents go out.\n\n| For | Marks |\n|---|---|\n| Win | 2 |\n| Berg | 1 |\n| Match | 1 |\n| Schneider | 2 |\n| Counter-match | 2 |\n\nThe marks add up: a win with Schneider gives 4.\n\n## Thinking as a pair\n\nA good player reckons with 18 cards: their own 9 and their partner's 9. They think about what the partner holds, play to them and smear (siehe Begriff \"expressions_schmieren\") points into the tricks the partner is sure to win. Partners may communicate only through the cards, by calling (siehe Begriff \"schieber_taktiken_anziehen\") and discarding (siehe Begriff \"schieber_taktiken_verwerfen\").\n\n## Further reading on tactics\n\n• **Choosing trump:** the study \"Passing, choosing, drawing trumps\" (siehe Begriff \"schieber_studie_schieben_ansagen_austrumpfen\"), \"point tactics\" (siehe Begriff \"schieber_taktiken_scoring\") with an eye on the score\n• **Trump:** \"drawing trumps\" (siehe Begriff \"schieber_taktiken_austrumpfen\"), \"High-low when drawing trumps\" (siehe Begriff \"schieber_taktiken_hoch_tief\"), \"Nell before Puur\" (siehe Begriff \"schieber_taktiken_nell_vor_puur\")\n• **Partner signals:** the overview (siehe Begriff \"schieber_taktiken_advanced\"), \"cross-discarding\" (siehe Begriff \"schieber_taktiken_querverwerfen\"), \"Discarding in Slalom\" (siehe Begriff \"schieber_taktiken_verwerfen_slalom\"), \"Discarding in Quer\" (siehe Begriff \"schieber_taktiken_verwerfen_quer\")\n\n## Playing Schieber online\n\nIn the \"JassGuru Arena\" (siehe Begriff \"jassapps_jassguru\") you play Schieber online: with your own Jass friends or with the \"Jass AI\" (siehe Begriff \"jass_ki\") Albis 001 as partner and fellow player."
+  },
+  "jass_ki": {
+    "faqs": [
+      {
+        "answer": "Yes. The Jassverband Schweiz is developing the Jass AI with the University of Applied Sciences and Arts Northwestern Switzerland (FHNW) in the AlphaJass research project. Its latest model, Albis 001, plays Schieber in the JassGuru Arena.",
+        "question": "Is there an AI that can play Jass?"
+      },
+      {
+        "answer": "Yes, in the JassGuru Arena, in the browser on jassguru.ch or in the app. With “Play now” you play with Albis 001 as your partner against two AIs, even as a guest. As an opponent, Albis 001 currently plays in JassWars, as of 30 November 2026.",
+        "question": "Can you play against a Jass AI?"
+      },
+      {
+        "answer": "In the JassGuru Arena, Albis 001 is rated with Jass Elo, like every player. In 1000 rated games from 3 to 14 November 2026, its Jass Elo ranged between 122 and 214, with an average of 167. Whoever is new to JassGuru starts at 100. How strongly the AI plays against the best players is still open. In the measurement of 11 August 2026, even the Prototype took 56.7 points more per deal against a simple bot of the association.",
+        "question": "How good is the Jass AI?"
+      },
+      {
+        "answer": "The AI plays with the same view as a person at the table: its own hand, the trick and the cards played. It estimates the other players' cards from the course of play. Whoever discards no longer has the suit led. Only the Puur may be held back when trump is led. After every card, the AI updates its estimate.",
+        "question": "Does the AI cheat? Does it see my cards?"
+      },
+      {
+        "answer": "Albis 001 stays the same model during the game. Whoever plays with a profile can switch on “Project AlphaJass” there, which releases their games against the AI for research. The FHNW receives them under an abbreviation for research instead of the Jass name. The switch can be turned off again at any time.",
+        "question": "Does the AI learn from me?"
+      },
+      {
+        "answer": "AlphaJass is the research project of the Jassverband Schweiz with the University of Applied Sciences and Arts Northwestern Switzerland (FHNW). The goal is a Jass AI that plays strongly and can explain its moves. To get there, it learns from real players.",
+        "question": "What is AlphaJass?"
+      },
+      {
+        "answer": "Albis 001 is the latest model of the Jass AI, generation 001. The University of Applied Sciences and Arts Northwestern Switzerland (FHNW) trained it, first on games of real players from the Arena, then by playing against itself. It plays the four suits, Obenabe and Undenufe. At Slalom and Quer the Prototype plays, the generation before Albis 001.",
+        "question": "What is Albis 001?"
+      },
+      {
+        "answer": "The Jassverband Schweiz together with the FHNW, Institute for Data Science of the School of Computer Science in Windisch. The Hasler Foundation funds the research at the FHNW. The project runs from July 2026 to June 2027.",
+        "question": "Who builds the Jass AI?"
+      },
+      {
+        "answer": "Yes. In AlphaJass, convention ranks above any calculation. This includes Nell before Puur, high-low when drawing trumps, discarding and Nachschmeissen. When a person sits at the table as its partner, Albis 001 follows the conventions on the first lead and for partner signals. If a fellow player clearly breaks a convention, the AI drops that reading for them from then on.",
+        "question": "Does the AI know the Schieber conventions?"
+      },
+      {
+        "answer": "The Jass AI plays online in the JassGuru Arena. At the table, JassGuru keeps the points, marks, Berg and win. Whether the AI will later also help at a real table is still open.",
+        "question": "Does the AI also play at a real table?"
+      }
+    ],
+    "id": "jass_ki",
+    "metadata": {
+      "seoDescription": "What a Jass AI is, how the AlphaJass AI thinks and where you play Jass with Albis 001. Research project of the Jassverband Schweiz and the FHNW.",
+      "seoTitle": "Jass AI: how AlphaJass and Albis 001 play Jass | JassWiki",
+      "titel": "Jass AI"
+    },
+    "text": "A Jass AI is an artificial intelligence that plays Schieber, the most popular form of the Swiss card game Jass. It chooses trump, passes, wins tricks and discards like a player at the table. The Jass AI of the Jassverband Schweiz is called Albis 001. It comes from the AlphaJass research project with the University of Applied Sciences and Arts Northwestern Switzerland (FHNW) and plays in the [JassGuru](/jassapps/online-jass/jassguru/) Arena as the partner of every player, guests included.\n\n## What can Albis 001 do?\n\nAlbis 001 plays Schieber with all four suits as [trump](/ansagen/trumpffarbe/), plus [Obenabe](/ansagen/obenabe/) and [Undenufe](/ansagen/undenufe/). Albis 001 is the first generation of the Jass AI. Each generation bears the name of a mountain: Albis is followed by Uetliberg, Rigi and Pilatus.\n\nIf you tap the light bulb at the table, the app explains Albis 001's move. It sounds something like this: “I keep trumping with the Schilten Ober and draw their trumps.”\n\nAt [Slalom](/ansagen/slalom-zickzack/) and [Quer](/ansagen/quer/) the Prototype still plays, the generation before Albis 001.\n\n## How did Albis 001 learn to play Jass?\n\nThe FHNW trained Albis 001 in two stages. First the model learned from games of real players in the JassGuru Arena. Then it played around eight million deals against itself.\n\nThe FHNW's animation shows the first stage. Each circle stands for a kind of move in a particular situation, such as leading the Bock or smearing. The ring shows how often players choose this move, the disc how often the AI does. At the start, the AI picks the same card as the player in 35 per cent of situations. After 10'000 training steps it is 71 per cent. A program with fixed rules reaches around 52 per cent. The comparison is with games of strong players who released them for research.\n\nOn 26 October 2026 the FHNW delivered Albis 001 to the association. Since then, the same model has always played at the table. Any further learning happens only in training at the FHNW.\n\n## How well does the Jass AI play?\n\nIn the Arena, Albis 001 is rated with [Jass Elo](/grundlagen-kultur/jass-elo/), like every player. From 3 to 14 November 2026 it played 1000 rated games with and against players. Its Jass Elo ranged between 122 and 214, with an average of 167. Whoever is new to JassGuru starts at 100.\n\nEvery Schieber game with a target of 600 or more is rated, provided at least one player plays their own cards. How strongly the AI plays against the best players is still open, for the association as for the research.\n\nEven the Prototype beat a simple bot of the association. In the measurement of 11 August 2026 it took 56.7 points more per deal. 1000 deals were played, each twice with the sides swapped, so that the luck of the cards evens out.\n\n## Where can you play against the Jass AI?\n\nYou play against the Jass AI in the JassGuru Arena, in the browser on [jassguru.ch](https://jassguru.ch/online-jassen/) or in the app for iPhone and Android.\n\n- **Play now:** You play with Albis 001 as your partner against two AIs, even as a guest.\n- **AlphaJass:** In the Lobby, Albis 001 plays at a table of its own. With a profile you can join it.\n- **Private table:** Your own Jass friends sit at the table with you, and the AI takes any free seats.\n- **[Jass des Tages](/jass-des-tages/):** Everyone gets the same nine cards, with one goal and one attempt per day. The AI takes the other seats.\n\nAs an opponent, Albis 001 currently plays in JassWars, as of 30 November 2026.\n\n## Why is Jass hard for an AI?\n\nIn chess, everyone sees the whole board. In Jass you see your own nine cards, while the other 27 lie hidden in three hands. The AI sees exactly as much as a person at the table: its own hand, the trick and the cards played. So it has to estimate who holds which card. It adjusts this estimate after every card played.\n\nThen there is the partner. In the [Schieber](/schieber/) the team wins. Partners may communicate only through the cards. Words and looks count as [Spielverrat](/regeln/sonderregeln/spielverrat/), giving the game away. Whoever opens the first trick with the Nell also holds the Puur: that is [Nell before Puur](/taktiken-und-strategien/kommunikation-signale/nell-vor-puur/). Such fixed signals are called conventions. A good Jass AI reads them from its partner and keeps them itself.\n\nAnd every table plays by its own school. In [cross-discarding](/taktiken-und-strategien/kommunikation-signale/querverwerfen/) the discarded suit points to another suit. So the same card means something different depending on the table.\n\n## How does AlphaJass think?\n\nThe association wrote a blueprint for AlphaJass: [Wie AlphaJass denkt](https://jassverband.ch/de/research/wie-alphajass-denkt) (How AlphaJass thinks). The Prototype plays according to this blueprint. It keeps four pictures of the game up to date: the situation at the table, the other players' cards, the strength of the four suits and the school of each fellow player. It checks every move in four steps: Is the card allowed? What do I want to achieve? Which card fits? Does it pass the final check?\n\nAlbis 001 learned its game by itself. From the blueprint it takes the conventions and the intentions with which the app explains its moves: such as trumping, [smearing](/begriffe/spielaktionen/schmieren/), [calling](/taktiken-und-strategien/kommunikation-signale/anziehen/) or [discarding](/taktiken-und-strategien/kommunikation-signale/verwerfen/). An example from the blueprint: the partner has led the Puur. This makes your own [Nell](/begriffe/kartenbezeichnungen/nell/) the [Bock](/begriffe/kartenbezeichnungen/bock/), the highest trump still in play. So the AI keeps the Nell and plays another trump.\n\n## Does the AI keep to the agreement and the conventions?\n\nThe table sets the agreement, as at any Jass: contracts, multipliers and target. The AI plays by it.\n\nFor conventions, AlphaJass follows one rule: convention beats calculation. This means fixed signals such as Nell before Puur, [high-low when drawing trumps](/taktiken-und-strategien/kommunikation-signale/austrumpfen-hoch-oder-tief/), discarding and [Nachschmeissen](/taktiken-und-strategien/kommunikation-signale/nachschmeissen/). When a person sits at the table as its partner, Albis 001 follows these conventions on the first lead and for partner signals. The rest of its game it learned by itself. If a fellow player clearly breaks a convention, the AI drops that reading for that player from then on.\n\n## Who builds the Jass AI?\n\nAlphaJass is a research project of the [FHNW](https://www.fhnw.ch/) and the [Jassverband Schweiz](https://jassverband.ch). The FHNW lists AlphaJass in its [research directory](https://irf.fhnw.ch/handle/11645/58405). The partner is the Jassverband Schweiz. At the FHNW, the research is done by the Institute for Data Science (I4DS) of the School of Computer Science in Windisch. The Hasler Foundation funds this research. AlphaJass runs from July 2026 to June 2027. The Jassverband Schweiz also publishes this wiki. The Federal Office of Culture supports the association in its project “Zeitgemässe Vermittlung der Jasskultur 2026”.\n\nThe AI learns from real players. Whoever plays with a profile can switch on “Project AlphaJass” in the profile, which releases their games against the AI for research. The FHNW receives them under an abbreviation for research instead of the Jass name. The switch can be turned off again at any time. Everything else is in the [study information sheet](https://jassguru.ch/forschung/alphajass/).\n\n## See also\n\n- [JassGuru](/jassapps/online-jass/jassguru/): the association's Jass app with the Arena\n- [Jass Elo](/grundlagen-kultur/jass-elo/): how the Arena calculates playing strength\n- [Communication & signals](/taktiken-und-strategien/kommunikation-signale/): the conventions between partners\n- [Jass des Tages](/jass-des-tages/): a deal for everyone, every day\n\n## Sources\n\n- Jassverband Schweiz: Albis 001, die erste Generation der Jass-KI. News item of 18 November 2026, with the FHNW's animation of the first training stage.\n- Jassverband Schweiz: Wie AlphaJass denkt. Vier Bilder, vier Siebe, ein Satz. Blueprint as of 19 July 2026, measurement as of 11 August 2026.\n- Jassverband Schweiz: Studien-Infoblatt “Projekt AlphaJass”, version alphajass-v4, 11 October 2026.\n- Jassverband Schweiz: Messbuch AlphaJass, run 016 of 11 August 2026. Prototype against the simple bot, 1000 paired deals, seed 42, zero fallbacks.\n- FHNW, Institute for Data Science: model description “AlphaJass self-play v1”, delivered on 26 October 2026. Pre-training on Arena games, then 2000 training steps of self-play at around 153'000 decisions each. At a good 35 decisions per deal, that comes to around eight million deals.\n- FHNW: [AlphaJass](https://irf.fhnw.ch/handle/11645/58405). Project entry in the Institutional Repository FHNW, Institute for Data Science of the School of Computer Science. Partner Jassverband Schweiz (JVS), funding Hasler Stiftung, duration July 2026 to June 2027. Retrieved on 30 November 2026.\n- Neue Zürcher Zeitung: [Noch dominiert der Mensch am Jasstisch. Eine neue KI aus der Schweiz dürfte das bald ändern](https://www.nzz.ch/panorama/noch-dominiert-der-mensch-am-jasstisch-eine-neue-ki-aus-der-schweiz-duerfte-das-bald-aendern-ld.10061962). Article by Marcel Urech, 30 November 2026.\n- Niklaus, Alberti, Ingold, Stolze, Koller (2020): Challenging Human Supremacy: Evaluating Monte Carlo Tree Search and Deep Learning for the Trick Taking Card Game Jass. doi:10.1007/978-3-030-61534-5_45."
+  },
+  "jassapps_jassguru": {
+    "faqs": [
+      {
+        "answer": "JassGuru is the official Jass app of the Jassverband Schweiz. In the Arena you play Schieber online, and at the table the app keeps score. There are also rankings, profiles and tournaments for your Jass group.",
+        "question": "What is JassGuru?"
+      },
+      {
+        "answer": "Against the Jass AI or against people. If you want to play straight away, you play with one AI against two AIs. At a private table you sit with your own Jass friends, in the Lobby with players who are online right now.",
+        "question": "Who do you play against on JassGuru?"
+      },
+      {
+        "answer": "For your first Jass, one tap on “Play Jass online now” on jassguru.ch is enough. You are at the table straight away as a guest. With a profile, every Arena game counts for the League and the Records.",
+        "question": "Do you need a profile for JassGuru?"
+      },
+      {
+        "answer": "Albis 001 is the latest model of JassGuru's Jass AI, developed in the AlphaJass research project with the FHNW. Guests have Albis 001 as partner and as opponents. With a profile, Albis 001 plays as your partner, and on request also as your opponents.",
+        "question": "What is Albis 001?"
+      },
+      {
+        "answer": "AlphaJass is the research project of the Jassverband Schweiz with the FHNW. The goal is a Jass AI that plays strongly and can explain its moves. To get there, it learns from real players. Whoever wants to take part releases their games against the AI.",
+        "question": "What is AlphaJass?"
+      },
+      {
+        "answer": "A task that is the same for everyone on the same day: the same nine cards, the same goal, one attempt. At 19:00 the solution appears, and the next day brings a new deal.",
+        "question": "What is the Jass des Tages?"
+      },
+      {
+        "answer": "The Arena League runs week by week. What counts is the balance of marks from Arena games. On Monday the best move up and the last move down. With a profile and one game in the Arena, you are in from the following Monday.",
+        "question": "What is the JassGuru League?"
+      },
+      {
+        "answer": "The Jassverband Schweiz. It runs JassGuru, publishes the JassWiki and develops the Jass AI together with the University of Applied Sciences and Arts Northwestern Switzerland (FHNW).",
+        "question": "Who is behind JassGuru?"
+      },
+      {
+        "answer": "Yes. A tap on “Score” opens the calculator, and the scoreboard works out the other team's result itself. The button next to “Score” shows the points still needed for the Berg and the win.",
+        "question": "Does the JassGuru scoreboard calculate automatically?"
+      },
+      {
+        "answer": "Yes. Tournament mode keeps live rankings, broken down to each single Passe.",
+        "question": "Can you run tournaments with JassGuru?"
+      }
+    ],
+    "id": "jassapps_jassguru",
+    "metadata": {
+      "seoDescription": "JassGuru is the Jass app of the Jassverband Schweiz. At the table it keeps score, online you play the Swiss card game with friends and against Albis 001.",
+      "seoTitle": "JassGuru: Jass app, online Jass and Albis 001 | JassWiki",
+      "titel": "JassGuru"
+    },
+    "text": "JassGuru is the official Jass app of the Jassverband Schweiz, the Swiss Jass association. In the Arena you play [Schieber](/schieber/) online, and at the table the app keeps score. There are also rankings, profiles and tournaments for your Jass group. The Arena runs in the browser on phone, tablet and computer. The app is available on the App Store and Google Play.\n\n## Three ways to the table\n\nOne tap is enough: you are at the table, as a guest or with a profile.\n\n- **Play now:** You play with one AI against two AIs, even as a guest.\n- **Private table:** Your Jass friends tap the invitation or enter the code and join you at the table. The private table exists for two and for four. The AI takes any free seats.\n- **Play:** In the Lobby you see where people are playing right now. You sit down at an open table, knock to ask for a seat or watch.\n\nAll the ways in are on the [Play Jass online](https://jassguru.ch/online-jassen/) page on jassguru.ch.\n\n## The Jass AI: Albis 001 and AlphaJass\n\nIn the Arena you play with and against the association's Jass AI. The research project behind it is called AlphaJass. In it, the Jassverband Schweiz develops the Jass AI together with the University of Applied Sciences and Arts Northwestern Switzerland (FHNW). The goal is a Jass AI that plays strongly and can explain its moves. To get there, it learns from real players: whoever wants to take part releases their games against the AI.\n\nAlbis 001 is the latest model. Guests have Albis 001 as partner and as opponents. With a profile, Albis 001 plays as your partner and its predecessor, the Prototype, as your opponents. In the Settings you can also choose Albis 001 as your opponents.\n\nThe AI plays by the conventions of the Swiss Jass table and, on request, explains every move: why this card, why pass now, why draw trumps. The state of the research is shown on the association's [AlphaJass](https://jassverband.ch/de/research) page.\n\n## Jass des Tages (Jass of the day)\n\nEvery day there is a deal on the table: the same nine cards for everyone, one goal, one attempt per day. At 19:00 the solution appears as a video, and the next day brings a new deal. Today's deal is under [Jass des Tages](https://jassguru.ch/jass-des-tages/), all deals since 14 August 2026 in the [archive](https://jassguru.ch/jass-des-tages/archiv/).\n\n## League, records and Jass friends\n\nIn the League you move up or down every week. There are six levels, and each league has ten players. What counts is the balance of [marks](/begriffe/punktebegriffe/strich/) from the week's Arena games. On Monday the best move up and the last move down. With a profile and one game in the Arena, you are in from the following Monday.\n\nThe Records show the best values of the week and of all time. With a profile, every Arena game counts.\n\nAnyone you want at the table again after a game, you ask to be your Jass friend. You call Jass friends to your own table with one tap. Whoever is called gets a notification on their phone.\n\n## Schieber with your own agreement\n\nThe game is Schieber, with Swiss German or French cards drawn by Jens Riedweg. The contracts are the four suits as [trump](/ansagen/trumpffarbe/), plus [Obenabe](/ansagen/obenabe/) and [Undenufe](/ansagen/undenufe/). [Slalom](/ansagen/slalom-zickzack/) and [Quer](/ansagen/quer/) can be added. You choose trump or pass.\n\nThe players set the agreement, as at a real table. Four presets are ready: Simple, Schilten double, Classic and Slalom. With “Custom” you set the multipliers and the target freely.\n\nFor [melds](/weis-regeln/) and the [marriage](/weis-regeln/stoeck/), the app asks. After the declaration the points are on the scoreboard.\n\n## The scoreboard for the real table\n\nAt the kitchen table, JassGuru keeps the points, marks, [Berg](/regeln/bergpreis/) and win. A tap on “Score” opens the calculator. The scoreboard works out the other team's result itself. Melds can also be written on the Z line. The button next to “Score” shows the points still needed for the Berg and the win. Every game stays saved, and every round can be looked up on its own.\n\nFrom this come statistics and rankings for the Jass group: records with partners and against opponents, win rates, match records and the [table Elo](/grundlagen-kultur/jass-elo/). Tournament mode keeps live rankings, broken down to each single Passe (tournament round).\n\n## Publisher\n\nBehind JassGuru stands the [Jassverband Schweiz](https://jassverband.ch). It runs the app, publishes the JassWiki and develops the Jass AI together with the FHNW. Its outreach project “Zeitgemässe Vermittlung der Jasskultur 2026” (passing on Jass culture today) is supported by the Federal Office of Culture."
+  },
+  "jassen_lernen": {
+    "faqs": [
+      {
+        "answer": "Quickest with the Schieber: know the cards, follow suit, win tricks, understand trump, count points and then play with four. You can practise at the table, with the Jass des Tages and online with the Jass AI.",
+        "question": "How do I learn to play Jass?"
+      },
+      {
+        "answer": "The rules of the Schieber take ten minutes to explain. Playing together with your partner takes a lifetime to learn.",
+        "question": "How long does it take to learn Jass?"
+      },
+      {
+        "answer": "The Schieber. It is the most common Jass variant in Switzerland.",
+        "question": "Which Jass variant should you learn first?"
+      },
+      {
+        "answer": "Yes. The Jass des Tages sets a task with nine cards every day. In the JassGuru Arena you can play straight away as a guest with the Jass AI Albis 001.",
+        "question": "Can you practise Jass on your own?"
+      },
+      {
+        "answer": "36 cards in four suits, nine cards per suit.",
+        "question": "How many cards do you need for Jass?"
+      },
+      {
+        "answer": "In the trump suit it is the Under, which is then called the Puur. Next come the Nell (the nine of the trump suit) and the ace. In the other suits the ace is the highest card, followed by the king, Ober, Under and Banner.",
+        "question": "Which is the highest card in Jass?"
+      }
+    ],
+    "id": "jassen_lernen",
+    "metadata": {
+      "seoDescription": "How to play Jass, the Swiss card game: cards, following suit, tricks, trump, points and the Schieber. With a film on counting. Practise with the Jass AI.",
+      "seoTitle": "How to play Jass: six steps to your first round | JassWiki",
+      "titel": "Learn to play Jass"
+    },
+    "text": "Jass, the Swiss card game, is quickest to learn with the Schieber, the most common Jass variant in Switzerland. The rules take ten minutes to explain. This path leads in six steps from the cards to your first round.\n\n## 1. Know the cards\n\nJass is played with 36 cards in four suits. The Swiss German cards show Eichel, Rosen, Schellen and Schilten (acorns, roses, bells and shields), the French cards diamonds, hearts, clubs and spades. Each suit has nine cards, from the six to the ace. The ten is called the Banner. In the French deck, the Ober is the queen and the Under is the jack. Both designs are shown in the article \"Jass cards\" (siehe Begriff \"expressions_kartenfarben\").\n\n## 2. Follow suit\n\nFour people each play one card in turn. These four cards are a trick. Play goes anticlockwise: each person is followed by the person to their right. The first card sets the suit of the trick. Whoever has the suit led must play it. This is called following suit and is the first of the \"basic rules\" (siehe Begriff \"general_most_important_rules\"). Whoever does not have the suit may play any card.\n\n## 3. Win the trick\n\nThe highest card of the suit led wins the trick. The order, from the highest card to the lowest:\n\n**Ace, king, Ober, Under, Banner, nine, eight, seven, six**\n\nWhoever wins the trick leads the next card. After nine tricks the round is over.\n\n## 4. Understand trump\n\nBefore the first trick, one suit becomes trump. Every trump card beats every card of another suit. The trump suit has its own order: the Under is the highest card and is called the Puur. The nine is the second highest and is called the Nell (siehe Begriff \"expressions_nell\").\n\n**Puur, Nell, ace, king, Ober, Banner, eight, seven, six**\n\nTwo rules go with it:\n\n- **Trumping:** If a suit other than trump is led, you may trump, even if you still have that suit. If a trump is already in the trick, yours must be higher. Trumping lower is called \"undertrumping\" (siehe Begriff \"untertrumpfen\") and is allowed when you have nothing but trumps left in your hand.\n- **Keeping the Puur:** If trump is led, you must follow with trump. Only the Puur (siehe Begriff \"expressions_trumpf_bauer\") may stay in your hand.\n\n## 5. Count points\n\nEach card has a point value: ace 11, Banner 10, king 4, Ober 3, Under 2. The cards from the six to the nine count 0. In the trump suit, the Puur counts 20 and the Nell 14. The last trick adds 5 points. So a round counts 157 points. All values are in the article \"Card values\" (siehe Begriff \"general_card_values\").\n\n## 6. Playing with four: the Schieber\n\nIn the Schieber (siehe Begriff \"general_schieber\"), two teams play against each other, with partners sitting opposite each other. Each person receives nine cards. This is how a round goes:\n\n1. **Choosing:** The person to the dealer's right is called the \"leading hand\" (siehe Begriff \"expressions_vorhand\"), Vorhand in Swiss German. They choose what is played: a trump suit, Obenabe (siehe Begriff \"expressions_obenabe\") or Undenufe (siehe Begriff \"expressions_undenufe\"). Obenabe and Undenufe are played without trump, and at Undenufe the lowest card wins. The point values for both are in the article \"Card values\" (siehe Begriff \"general_card_values\").\n2. **Passing:** If their hand suits no contract, the leading hand passes the choice to their partner. Then the partner chooses.\n3. **Leading:** The leading hand leads the first card, even if they passed.\n4. **Counting:** After nine tricks, each team counts its points. If a team takes all nine tricks, that is a match (siehe Begriff \"expressions_matsch\"), Matsch in Swiss German. It adds 100 points.\n\nA game consists of several rounds. It ends as soon as a team has reached the agreed score and \"goes out\" (siehe Begriff \"bedanken\"), in Swiss German “sich bedanken”.\n\n## Practise\n\n- **Jass des Tages (Jass of the day):** Every day jassguru.ch has a deal of nine cards with a goal. At 19:00 a Jasscoach solves the deal in a video. More on the [Jass des Tages](/jass-des-tages/) page.\n- **Playing online:** In the \"JassGuru Arena\" (siehe Begriff \"jassapps_jassguru\") you play Schieber with the \"Jass AI\" (siehe Begriff \"jass_ki\") Albis 001 as your partner, even as a guest. All the ways in are on the [Play Jass online](https://jassguru.ch/online-jassen/) page on jassguru.ch.\n\n## What comes next\n\nOnce you know the rules, you learn to play together with your partner: discarding (siehe Begriff \"schieber_taktiken_verwerfen\"), calling (siehe Begriff \"schieber_taktiken_anziehen\") and \"drawing trumps\" (siehe Begriff \"schieber_taktiken_austrumpfen\"). Every rule in detail is under [Jass rules](/regeln/)."
+  },
+  "weis_rules_stock": {
+    "faqs": [
+      {
+        "answer": "The king and Ober of the trump suit in one hand. It counts 20 points and is a meld with its own rules: it is declared with the second of the two cards. It counts for its team even when the opponents hold the higher meld.",
+        "question": "What is the marriage (Stöck) in Jass?"
+      },
+      {
+        "answer": "20 points. In the Schieber with multipliers, the multiplier of the trump suit applies, so 40 when trump counts double.",
+        "question": "How many points does the marriage count?"
+      },
+      {
+        "answer": "With the second of the two cards, in whichever trick it is played. Whoever plays the king while still holding the Ober says nothing yet. Only with the second card do they say “Stöck”. The 20 go straight onto the chalkboard.",
+        "question": "When do you declare the marriage?"
+      },
+      {
+        "answer": "The marriage is always declared. For their other melds, a player chooses which ones to declare.",
+        "question": "May you keep the marriage to yourself?"
+      },
+      {
+        "answer": "Once the next player has covered the second card or the round is over, the marriage has lapsed, during the round as after it. It may be declared earlier in two cases: if it is part of another meld, it is declared with that meld. If it is enough to finish the game, it may be declared in advance at any time, but at the latest with the second card.",
+        "question": "Can you declare the marriage afterwards?"
+      },
+      {
+        "answer": "They stay silent. Only the player holding the marriage can declare it. If the partner says it for them, the marriage has lapsed.",
+        "question": "May your partner point out the marriage?"
+      },
+      {
+        "answer": "Yes. The marriage counts for its team even when the opponents have the higher meld, without a trick of its own and even when the opponents make the match. If, at the end of the game, it reaches the target only together with a meld, the ordinary comparison applies to that meld.",
+        "question": "Does the marriage count even if the opponents have the higher meld?"
+      },
+      {
+        "answer": "The end-of-game rule: if both teams reach the target in the first trick of the last round, first whoever reaches it with the marriage wins, then whoever reaches it with a meld, last whoever reaches it with the trick, no matter who went out first.",
+        "question": "What does “Stöck, Wys, Stich” mean?"
+      },
+      {
+        "answer": "No, only in the first trick. After that, whoever first goes out with enough points wins.",
+        "question": "Does “Stöck, Wys, Stich” also apply in the second trick?"
+      },
+      {
+        "answer": "Yes, at any time, even before either of the two cards has been played, but at the latest with the second. The same applies to the Berg.",
+        "question": "May you declare the marriage in advance if it is enough to finish the game?"
+      },
+      {
+        "answer": "No. The marriage requires a trump suit. The king and Ober are ordinary cards there.",
+        "question": "Is there a marriage at Obenabe and Undenufe?"
+      },
+      {
+        "answer": "In Hindersi only the card points count. Melds and the marriage stay out of the game.",
+        "question": "Does the marriage count in Hindersi?"
+      },
+      {
+        "answer": "The Bauernpartei, the König's opponents, adds its marriage to the 257 points. The König scores his marriage only if he plays.",
+        "question": "What applies in Bieter if the König gives up?"
+      },
+      {
+        "answer": "At the table it is always “die Stöck”, whether one or more is meant.",
+        "question": "Is it Stöck or Stöcke?"
+      }
+    ],
+    "id": "weis_rules_stock",
+    "metadata": {
+      "seoDescription": "The king and Ober of trumps count 20 points. When you must declare the marriage (Stöck), why it always counts and what “Stöck, Wys, Stich” means.",
+      "seoTitle": "Stöck in Jass: the marriage of king and Ober | JassWiki",
+      "titel": "Stöck: the marriage"
+    },
+    "text": "The marriage, in Swiss German Stöck, is the king and Ober of the trump suit in one hand. It counts 20 points and is the meld with its own rules: it is declared with the second of the two cards. It counts for its team even when the opponents hold the higher meld or leave it no trick. This article describes the rules of the [Jassverband Schweiz](https://jassverband.ch). Whatever a table agrees otherwise before play is a \"table rule\" (siehe Begriff \"regeln_tischregel\") for that table.\n\n## What the marriage is\n\n[[karten: rosen-ober, rosen-koenig | The marriage with Rosen as trump: king and Ober of the trump suit, 20 points | Marriage]]\n\nThe king and Ober become the marriage only because their suit is trump (siehe Begriff \"expressions_trumpffarbe\"). If trump changes with the next round, they are two ordinary cards again. That is why there is no marriage at Obenabe (siehe Begriff \"expressions_obenabe\") and Undenufe (siehe Begriff \"expressions_undenufe\").\n\nAt the table it is always **die Stöck**, whether one or more is meant.\n\n## When and how the marriage is declared\n\nFor their other melds, a player chooses which ones to declare. They always declare the marriage.\n\nAn ordinary meld is declared when the player plays their first card of the round, whichever it is. The marriage is declared only with the second of its two cards. Whoever plays the king while still holding the Ober says nothing yet. Only with the second card do they say “Stöck”, in whichever trick that happens.\n\n| When | What applies |\n|---|---|\n| The first of the two cards has been played | Say nothing yet. The declaration comes with the second |\n| The second of the two cards has been played | “Stöck”. The 20 go straight onto the chalkboard |\n| The next player has covered the second card | Too late, the marriage has lapsed |\n| The partner notices that the declaration is missing | They stay silent. Only the player holding the marriage can declare it. If the partner says it for them, the marriage has lapsed |\n| The second card is the last of the trick | The declaration is valid until the trick is turned over. This is how the Jassverband reads it, because the same applies to an ordinary meld |\n\nOnce the second card is covered or the round is over, the marriage has lapsed, during the round as after it. This is what the Official Swiss Jass Rules (*Offizielles Schweizer Jassreglement*) say.\n\nTwo exceptions allow an earlier declaration:\n\n• **The marriage is part of another meld.** Whoever holds a sequence in trumps that contains the king and Ober, such as three in a row to the trump ace, may declare both with their first card, the sequence and the marriage. They always score the marriage, and the sequence if their team holds the highest meld at the table\n• **The marriage is enough to finish the game.** If a team needs 20 points or fewer to reach the target, it may declare the marriage in advance at any time, even before either of the two cards has been played, but at the latest with the second. For the Berg (siehe Begriff \"bergpreis\") the order marriage before meld before trick (see below) applies as well, so the marriage may be declared in advance there too\n\n[[karten: rosen-ober, rosen-koenig, rosen-ass | Three in a row to the trump ace, 20 points, with the marriage inside it, another 20. Both are declared with the first card the player plays in the round. 40 together if their team holds the highest meld at the table | Three in a row with marriage]]\n\nThe marriage counts extra alongside any other meld, so the king and Ober may be part of both. For a sequence and four of a kind, Kreuzweis (siehe Begriff \"weis_rules_kreuzweis\") covers this.\n\n## The marriage stands outside the comparison of melds\n\nFor all other melds, only the team with the highest single meld (siehe Begriff \"expressions_weis\") scores. The marriage stands outside this comparison:\n\n| Situation | Ordinary meld | Marriage |\n|---|---|---|\n| The opponents hold the higher meld | lapses | counts |\n| Your own team takes no trick, the opponents make the match (siehe Begriff \"expressions_matsch\") | counts today, lapsed under the old rules | counts, then as now |\n| Trump counts double | with the multiplier | with the multiplier, so 40 |\n\nUnder the old Jass rules, which applied until the end of the 20th century, a team could score its meld only if it took at least one trick. The marriage could always be scored, the meld only once the trick was in. That is why some tables still know the order “Stöck, Stich, Wys” (marriage, trick, meld): the trick was certain, the meld not yet.\n\nIn the Schieber (siehe Begriff \"general_schieber\") with multipliers, the multiplier of the trump suit applies equally to card points, melds and the marriage: with a trump suit that counts double, the marriage scores 40.\n\n## Stöck, Wys, Stich (marriage, meld, trick)\n\nThe saying names the \"end-of-game rule\" (siehe Begriff \"ausmachregel\"): if both teams reach the target in the first trick of the last round, the order marriage before meld before trick decides, no matter who \"went out\" (siehe Begriff \"bedanken\") first.\n\n| Score before the last round, target 1000 | Team A | Team B |\n|---|---|---|\n| Before the round | 981 | 971 |\n| The first trick, 30 points, goes to B | 981 | 1001 |\n| A declares the marriage | 1001 | 1001 |\n| Who wins | **A, because the marriage comes before the trick** | |\n\nIf the marriage alone reaches the target, its team wins. If it reaches the target only together with a meld, the ordinary comparison applies to that meld: the opponents' four in a row beats the marriage and three in a row together.\n\nThis order applies only in the first trick. As soon as the lead to the second trick has been made, whoever first goes out with enough points wins, and whoever declares their marriage only after the opponents have gone out is too late. That is why it pays to declare the marriage in advance as soon as it reaches the target. Other orders, such as Stöck, Stich, Wys, are agreed by the table before the game.\n\n## The marriage in individual Jass variants\n\n• **Schieber:** as above, with the multiplier of the trump suit\n• **Bieter** (siehe Begriff \"variants_strategic_bieder\"): if the “König” (king), the single player, gives up a round, the two opponents, the “Bauernpartei” (peasants' team), add their marriage to the 257 points. The König scores his marriage only if he plays\n• **Hindersi** (siehe Begriff \"variants_specialty_hindersi_vier\"): only the card points count there. Melds and the marriage stay out of the game"
+  }
+}
