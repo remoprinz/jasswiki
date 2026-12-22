@@ -1511,5 +1511,53 @@
       "uebersetzt": "2026-12-22",
       "lektorat": "offen"
     }
+  },
+  "history_first_mention": {
+    "deHash": "5e6ce4a587932bd361c0ed6f39f3383dee4e010039a50864aa21e0b3c7cb99dc",
+    "deStand": "b82d926",
+    "fr": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "offen"
+    },
+    "it": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "offen"
+    }
+  },
+  "history_etymology": {
+    "deHash": "0620b420c8c277bc275eb7c2574e9f3562ca673590af2835fcf623e59f3a3c45",
+    "deStand": "b82d926",
+    "fr": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "offen"
+    },
+    "it": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "offen"
+    }
+  },
+  "history_linguistics": {
+    "deHash": "ea54ce282e5103bd39fba0c0133a695c828a13c4178aa41ff759879a526d7ed7",
+    "deStand": "b82d926",
+    "fr": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "offen"
+    },
+    "it": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "offen"
+    }
+  },
+  "history_ramstein_reglement": {
+    "deHash": "996c1df1660a7b0e870294c64d0471272da1d12d7694a9ca8b97e30445039813",
+    "deStand": "b82d926",
+    "fr": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "offen"
+    },
+    "it": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "offen"
+    }
   }
 }
