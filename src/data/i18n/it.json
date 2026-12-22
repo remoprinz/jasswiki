@@ -312,6 +312,57 @@
     },
     "text": "jass-app.ch è un'app di jass per Windows 11. Si gioca a Schieber e Coiffeur con una giocatrice virtuale come partner, contro due avversari virtuali. Le carte svizzero-tedesche sono dipinte a mano. L'app si rivolge a giocatrici e giocatori che conoscono già le regole. Stato: dicembre 2026.\n\n## Varianti\n\nLo Schieber offre le quattro briscole, Obenabe e Undenufe, a scelta anche Guschti (siehe Begriff \"expressions_guschti\"), Slalom (siehe Begriff \"expressions_slalom\") e Misère (siehe Begriff \"expressions_misere\"). Saggi (siehe Begriff \"expressions_weis\") e mazza (siehe Begriff \"weis_rules_stock\") si giocano a scelta, con o senza Kreuzweis (siehe Begriff \"weis_rules_kreuzweis\"). L'obiettivo è tra 500 e 3000 punti. Si aggiunge il Coiffeur (siehe Begriff \"variants_family_coiffeur_schieber\").\n\n## Funzioni\n\n- Lo stile di scelta della briscola si imposta separatamente per la partner e per gli avversari: «Mutig», «Solide» o «Vorsichtig». Vale nello Schieber come nel Coiffeur\n- Per lo scarto si sceglie tra lo scarto classico e il «Querverwerfen» (siehe Begriff \"schieber_taktiken_querverwerfen\")\n- Una mossa dubbia si segnala direttamente allo sviluppatore\n- L'app esiste anche in francese e in inglese\n\n## Il Tischjass nel browser\n\nIl sito jass-app.ch propone anche il [Tischjass nel browser](https://jass-app.ch/tischjass/?lang=de), su computer e su telefono. L'offerta è gratuita, senza iscrizione. Il Tischjass è una variante per due. Si gioca contro l'avversaria virtuale Olga. Il miglior offerente sceglie la briscola e cerca di raggiungere il punteggio offerto.\n\n## In breve\n\n| Caratteristica | Dettaglio |\n|---|---|\n| Piattaforme | Windows 11, Microsoft Store |\n| Varianti | Schieber, Coiffeur |\n| Giocatori | Una giocatrice virtuale come partner, due avversari virtuali |\n| Carte | Carte svizzero-tedesche dipinte a mano |\n| Indirizzo | [jass-app.ch](https://jass-app.ch/) |\n\nTutte le offerte di jass online sono nella panoramica [Jass online](/jassapps/online-jass/)."
   },
+  "jassapps_jassguru": {
+    "faqs": [
+      {
+        "answer": "JassGuru è l'app di jass ufficiale della Federazione Svizzera di Jass. Nell'Arena si gioca a Schieber online, al tavolo l'app segna i punti. Si aggiungono classifica, profilo e tornei per il gruppo di jass.",
+        "question": "Che cos'è JassGuru?"
+      },
+      {
+        "answer": "Contro l'IA del jass o contro persone. Chi vuole giocare subito gioca con un'IA contro due IA. Al tavolo privato siedono i propri amici di Jass, nella Lobby giocatori che sono online in quel momento.",
+        "question": "Contro chi si gioca su JassGuru?"
+      },
+      {
+        "answer": "Per il primo jass su jassguru.ch basta un tocco su «Gioca a jass online ora». Si siede subito al tavolo come ospite. Con un profilo ogni partita conta per la Lega e il tabellone dei record.",
+        "question": "Serve un profilo per JassGuru?"
+      },
+      {
+        "answer": "Albis 001 è il modello più recente dell'IA del jass di JassGuru, sviluppato nel progetto di ricerca AlphaJass con la FHNW. Gli ospiti hanno Albis 001 come partner e come avversario. Con un profilo Albis 001 gioca come partner, su richiesta anche come avversario.",
+        "question": "Che cos'è Albis 001?"
+      },
+      {
+        "answer": "AlphaJass è il progetto di ricerca della Federazione Svizzera di Jass con la FHNW. L'obiettivo è un'IA del jass che giochi forte e sappia spiegare le sue mosse. Per questo impara da veri giocatori. Chi vuole partecipare mette a disposizione le sue partite contro l'IA.",
+        "question": "Che cos'è AlphaJass?"
+      },
+      {
+        "answer": "Un esercizio che lo stesso giorno è uguale per tutti: le stesse nove carte, lo stesso obiettivo, un tentativo. Alle 19 esce la soluzione, il giorno dopo c'è una nuova mano.",
+        "question": "Che cos'è il Jass des Tages?"
+      },
+      {
+        "answer": "La Lega dell'Arena va avanti settimana dopo settimana. Conta il bilancio dei segni delle partite dell'Arena. Il lunedì i migliori salgono e gli ultimi scendono. Con un profilo e una partita nell'Arena si partecipa dal lunedì successivo.",
+        "question": "Che cos'è la Lega di JassGuru?"
+      },
+      {
+        "answer": "La Federazione Svizzera di Jass. Gestisce JassGuru, pubblica il JassWiki e sviluppa l'IA del jass insieme alla Scuola universitaria professionale della Svizzera nordoccidentale (FHNW).",
+        "question": "Chi c'è dietro JassGuru?"
+      },
+      {
+        "answer": "Sì. Un tocco su «Scrivi» apre la calcolatrice, il risultato degli avversari la lavagna lo calcola da sé. Il pulsante accanto a «Scrivi» mostra i punti che mancano al «Berg» e alla vittoria.",
+        "question": "La lavagna di JassGuru calcola automaticamente?"
+      },
+      {
+        "answer": "Sì. La modalità torneo tiene classifiche in diretta, suddivise fino alla singola serie.",
+        "question": "Si possono organizzare tornei con JassGuru?"
+      }
+    ],
+    "id": "jassapps_jassguru",
+    "metadata": {
+      "seoDescription": "JassGuru è l'app di jass della Federazione Svizzera di Jass. Al tavolo segna i punti, online si gioca con gli amici e contro Albis 001.",
+      "seoTitle": "JassGuru: lavagna, jass online e Albis 001 | Jass-Wiki",
+      "titel": "JassGuru"
+    },
+    "text": "JassGuru è l'app di jass ufficiale della Federazione Svizzera di Jass. Nell'Arena si gioca a [Schieber](/schieber/) online, al tavolo l'app segna i punti. Si aggiungono classifica, profilo e tornei per il gruppo di jass. L'Arena funziona nel browser su telefono, tablet e computer. L'app si trova nell'App Store e su Google Play.\n\n## Tre strade per il tavolo\n\nBasta un tocco: si siede al tavolo, come ospite o con un profilo.\n\n- **«Gioca subito»:** si gioca con un'IA contro due IA, anche come ospite.\n- **«Tavolo privato»:** gli amici di Jass toccano l'invito o inseriscono il codice e si siedono al tavolo. Il tavolo privato esiste in due e in quattro, l'IA occupa i posti liberi.\n- **«Gioca»:** nella Lobby si vede dove si sta giocando. Ci si siede a un tavolo aperto, si bussa o si guarda.\n\nTutte le strade si trovano sulla pagina [Giocare online](https://jassguru.ch/online-jassen/) di jassguru.ch.\n\n## L'IA del jass: Albis 001 e AlphaJass\n\nNell'Arena si gioca con e contro l'IA del jass della Federazione. Il progetto di ricerca che la sviluppa si chiama AlphaJass. In esso la Federazione Svizzera di Jass sviluppa l'IA del jass con la Scuola universitaria professionale della Svizzera nordoccidentale (FHNW). L'obiettivo è un'IA del jass che giochi forte e sappia spiegare le sue mosse. Per questo impara da veri giocatori: chi vuole partecipare mette a disposizione le sue partite contro l'IA.\n\nAlbis 001 è il modello più recente. Gli ospiti hanno Albis 001 come partner e come avversario. Con un profilo, Albis 001 gioca come partner e il suo predecessore, il prototipo, come avversario. Nelle impostazioni si sceglie Albis 001 anche come avversario.\n\nL'IA gioca secondo le convenzioni del tavolo da jass svizzero e spiega su richiesta ogni mossa: perché questa carta, perché passare ora, perché tirare briscola. Lo stato della ricerca è presentato sulla pagina [AlphaJass](https://jassverband.ch/de/research) della Federazione.\n\n## Jass des Tages\n\nOgni giorno c'è una mano: le stesse nove carte per tutti, un obiettivo, un tentativo al giorno. Alle 19 la soluzione esce come video, il giorno dopo c'è una nuova mano. La mano di oggi si trova sotto [Jass des Tages](https://jassguru.ch/jass-des-tages/), tutte le mani dal 14 agosto 2026 nell'[archivio](https://jassguru.ch/jass-des-tages/archiv/).\n\n## Lega, record e amici di Jass\n\nNella Lega si sale o si scende ogni settimana. Ci sono cinque livelli, ogni lega conta dieci giocatori. Si conta il bilancio dei [segni](/begriffe/punktebegriffe/strich/) delle partite dell'Arena della settimana. Il lunedì i migliori salgono e gli ultimi scendono. Con un profilo e una partita nell'Arena si partecipa dal lunedì successivo.\n\nIl tabellone dei record mostra i migliori valori della settimana e di sempre. Con un profilo conta ogni partita.\n\nChi si vuole ritrovare al tavolo dopo una partita, lo si invita come amico di Jass. Gli amici di Jass si chiamano con un tocco al proprio tavolo. Chi viene chiamato riceve il messaggio sul telefono.\n\n## Schieber con le proprie regole\n\nSi gioca a Schieber, con carte svizzero-tedesche o francesi, disegnate da Jens Riedweg. Si scelgono i quattro semi come [briscola](/ansagen/trumpffarbe/), più [Obenabe](/ansagen/obenabe/) e [Undenufe](/ansagen/undenufe/). [Slalom](/ansagen/slalom-zickzack/) e [Quer](/ansagen/quer/) si aggiungono su richiesta. La briscola si sceglie o si passa.\n\nLe regole le stabiliscono i giocatori come a un vero tavolo. Sono pronti quattro modelli: «Semplice», «Picche doppie», «Classico» e «Slalom». Con «Personalizzata» si impostano liberamente fattori e obiettivo di punti.\n\nNell'app il [saggio](/weis-regeln/) in tedesco si chiama Wys. Per i saggi e la [mazza](/weis-regeln/stoeck/) l'app chiede conferma. Dopo la dichiarazione i punti sono sulla lavagna.\n\n## La lavagna per il vero tavolo\n\nAl tavolo di cucina JassGuru segna punti, segni, [«Berg»](/regeln/bergpreis/) e vittoria. Un tocco su «Scrivi» apre la calcolatrice. Il risultato degli avversari la lavagna lo calcola da sé. I saggi si segnano anche sulla linea a Z. Il pulsante accanto a «Scrivi» mostra i punti che mancano al «Berg» e alla vittoria. Ogni partita resta salvata, ogni mano si può rileggere singolarmente.\n\nNe nascono statistiche e classifica per il gruppo di jass: bilanci con partner e avversari, percentuali di vittorie, bilanci dei match e l'[Elo del tavolo](/grundlagen-kultur/jass-elo/). La modalità torneo tiene classifiche in diretta, suddivise fino alla singola serie.\n\n## Editore\n\nDietro JassGuru c'è la [Federazione Svizzera di Jass](https://jassverband.ch). Gestisce l'app, pubblica il JassWiki e sviluppa l'IA del jass insieme alla FHNW. Il suo progetto di mediazione «Zeitgemässe Vermittlung der Jasskultur 2026» è sostenuto dall'Ufficio federale della cultura."
+  },
   "jassapps_jassstube": {
     "faqs": [
       {

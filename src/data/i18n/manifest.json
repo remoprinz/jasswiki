@@ -1,8 +1,8 @@
 {
   "_hash": "sha256 von jq -c '.[id] | {text, faqs}' auf src/data/jass-content-v2.json zum Zeitpunkt der Übersetzung. Weicht der heutige Hash ab, ist die Übersetzung veraltet.",
   "bietrunde": {
-    "deHash": "9f2ae2737e47d6ca38dc0c32839e6b0c4c526ca580b0d85d7078aace10695f1c",
-    "deStand": "6c8509e",
+    "deHash": "f4ce21a97a5ad5624e01aca70659eaafc52bf69c0fc3225998c9ac1635c68e72",
+    "deStand": "63acb4e",
     "fr": {
       "uebersetzt": "2026-12-22",
       "lektorat": "offen"
@@ -112,6 +112,18 @@
   "jassapps_jass_fuer_windows": {
     "deHash": "20def848f62533713a9bec93617e94510fc3548b483aa5e9d8cccec2319dab4d",
     "deStand": "6c8509e",
+    "fr": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "offen"
+    },
+    "it": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "offen"
+    }
+  },
+  "jassapps_jassguru": {
+    "deHash": "33c79f8c49fad271d0f20ad0caee25507cbb10e00a5eb596ba1274fbbff676ca",
+    "deStand": "63acb4e",
     "fr": {
       "uebersetzt": "2026-12-22",
       "lektorat": "offen"
@@ -446,8 +458,8 @@
     }
   },
   "variants_strategic_bolschewik": {
-    "deHash": "06d33d69dc473a0ba4bac6b91b1d310f508f9069bcc2cd3d568f2734ce0e699e",
-    "deStand": "6c8509e",
+    "deHash": "ddbb686ef1e29063f30e91f827c057feaa75fed4593b6ee30e1c075834410081",
+    "deStand": "63acb4e",
     "fr": {
       "uebersetzt": "2026-12-22",
       "lektorat": "offen"

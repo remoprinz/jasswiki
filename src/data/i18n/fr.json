@@ -317,6 +317,57 @@
     },
     "text": "jass-app.ch est une appli de jass pour Windows 11. On y joue le Chibre et le Coiffeur avec une joueuse virtuelle pour partenaire, contre deux adversaires virtuels. Le jeu de cartes suisse alémanique est peint à la main. L'appli s'adresse aux jasseuses et aux jasseurs qui connaissent déjà les règles. État : décembre 2026.\n\n## Variantes\n\nLe Chibre propose les quatre atouts, l'Obenabe et l'Undenufe, en option aussi le Guschti (siehe Begriff \"expressions_guschti\"), le Slalom (siehe Begriff \"expressions_slalom\") et la Misère (siehe Begriff \"expressions_misere\"). Les annonces (siehe Begriff \"expressions_weis\") et les Stöck (siehe Begriff \"weis_rules_stock\") se jouent au choix, avec ou sans Kreuzweis (siehe Begriff \"weis_rules_kreuzweis\"). L'objectif se situe entre 500 et 3000 points. S'y ajoute le Coiffeur (siehe Begriff \"variants_family_coiffeur_schieber\").\n\n## Fonctions\n\n- Le style de choix d'atout se règle séparément pour la partenaire et pour les adversaires : « Mutig », « Solide » ou « Vorsichtig ». Cela vaut au Chibre comme au Coiffeur\n- Pour la défausse, on choisit entre la défausse classique et le « Querverwerfen » (siehe Begriff \"schieber_taktiken_querverwerfen\")\n- On signale un coup douteux directement au développeur\n- L'appli existe aussi en français et en anglais\n\n## Le Tischjass dans le navigateur\n\nLe site jass-app.ch propose aussi le [Tischjass dans le navigateur](https://jass-app.ch/tischjass/?lang=de), sur ordinateur et sur téléphone. L'offre est gratuite, sans inscription. Le Tischjass est une variante pour deux. On joue contre l'adversaire virtuelle Olga. Le plus offrant choisit l'atout et tente d'atteindre le nombre de points enchéri.\n\n## En bref\n\n| Caractéristique | Détail |\n|---|---|\n| Plateformes | Windows 11, Microsoft Store |\n| Variantes | Chibre, Coiffeur |\n| Joueurs | Une joueuse virtuelle pour partenaire, deux adversaires virtuels |\n| Cartes | Jeu suisse alémanique peint à la main |\n| Adresse | [jass-app.ch](https://jass-app.ch/) |\n\nToutes les offres de jass en ligne figurent dans l'aperçu [Jass en ligne](/jassapps/online-jass/)."
   },
+  "jassapps_jassguru": {
+    "faqs": [
+      {
+        "answer": "JassGuru est l'appli de jass officielle de la Fédération Suisse de Jass. Dans l'Arena, on jasse le Chibre en ligne, à la table l'appli marque les points. S'y ajoutent classement, profil et tournois pour le groupe de jass.",
+        "question": "Qu'est-ce que JassGuru ?"
+      },
+      {
+        "answer": "Contre l'IA de jass ou contre des personnes. Qui veut jasser tout de suite jasse avec une IA contre deux IA. À la table privée sont assis ses propres amis de Jass, dans la Lobby des jasseurs qui sont en ligne en ce moment.",
+        "question": "Contre qui jasse-t-on sur JassGuru ?"
+      },
+      {
+        "answer": "Pour le premier jass, sur jassguru.ch, un geste sur « Jasser en ligne maintenant » suffit. On est aussitôt assis à la table en invité. Avec un profil, chaque partie compte pour la Ligue et le tableau des records.",
+        "question": "Faut-il un profil pour JassGuru ?"
+      },
+      {
+        "answer": "Albis 001 est le modèle le plus récent de l'IA de jass de JassGuru, développé dans le projet de recherche AlphaJass avec la FHNW. Les invités ont Albis 001 comme partenaire et comme adversaire. Avec un profil, Albis 001 joue comme partenaire, sur demande aussi comme adversaire.",
+        "question": "Qu'est-ce qu'Albis 001 ?"
+      },
+      {
+        "answer": "AlphaJass est le projet de recherche de la Fédération Suisse de Jass avec la FHNW. Le but est une IA de jass qui jasse fort et sait expliquer ses coups. Pour cela, elle apprend de vrais jasseurs. Qui veut participer met à disposition ses parties contre l'IA.",
+        "question": "Qu'est-ce qu'AlphaJass ?"
+      },
+      {
+        "answer": "Un exercice qui est le même pour tous le même jour : les mêmes neuf cartes, le même but, un essai. À 19 heures, la solution paraît, le lendemain un nouveau jeu est proposé.",
+        "question": "Qu'est-ce que le Jass des Tages ?"
+      },
+      {
+        "answer": "La Ligue de l'Arena se déroule semaine après semaine. On compte le bilan des traits des parties de l'Arena. Le lundi, les meilleurs montent et les derniers descendent. Avec un profil et une partie dans l'Arena, on en fait partie dès le lundi suivant.",
+        "question": "Qu'est-ce que la Ligue de JassGuru ?"
+      },
+      {
+        "answer": "La Fédération Suisse de Jass. Elle exploite JassGuru, publie le JassWiki et développe l'IA de jass avec la Haute école spécialisée du Nord-Ouest de la Suisse (FHNW).",
+        "question": "Qui se trouve derrière JassGuru ?"
+      },
+      {
+        "answer": "Oui. Un geste sur « Écrire » ouvre la calculatrice, le résultat de l'adversaire, l'ardoise le calcule elle-même. Le bouton à côté de « Écrire » montre les points qui manquent jusqu'au « Berg » et à la victoire.",
+        "question": "L'ardoise de JassGuru calcule-t-elle automatiquement ?"
+      },
+      {
+        "answer": "Oui. Le mode tournoi tient des classements en direct, détaillés jusqu'à la passe.",
+        "question": "Peut-on organiser des tournois avec JassGuru ?"
+      }
+    ],
+    "id": "jassapps_jassguru",
+    "metadata": {
+      "seoDescription": "JassGuru est l'appli de jass de la Fédération Suisse de Jass. À la table, elle marque les points, en ligne on jasse avec ses amis et contre Albis 001.",
+      "seoTitle": "JassGuru : ardoise, jass en ligne et Albis 001 | Jass-Wiki",
+      "titel": "JassGuru"
+    },
+    "text": "JassGuru est l'appli de jass officielle de la Fédération Suisse de Jass. Dans l'Arena, on jasse le [Chibre](/schieber/) en ligne, à la table l'appli marque les points. S'y ajoutent classement, profil et tournois pour le groupe de jass. L'Arena fonctionne dans le navigateur sur téléphone, tablette et ordinateur. L'appli existe dans l'App Store et sur Google Play.\n\n## Trois chemins vers la table\n\nUn geste suffit : on est assis à la table, en invité ou avec un profil.\n\n- **« Jasser tout de suite » :** on jasse avec une IA contre deux IA, même en invité.\n- **« Table privée » :** les amis de Jass touchent l'invitation ou saisissent le code et s'assoient à la table. La table privée existe à deux et à quatre, l'IA occupe les places libres.\n- **« Jouer » :** dans la Lobby, on voit où l'on jasse en ce moment. On s'assoit à une table ouverte, on frappe ou on regarde.\n\nTous les chemins figurent sur la page [Jasser en ligne](https://jassguru.ch/online-jassen/) de jassguru.ch.\n\n## L'IA de jass : Albis 001 et AlphaJass\n\nDans l'Arena, on jasse avec et contre l'IA de jass de la Fédération. Le projet de recherche qui s'y rattache s'appelle AlphaJass. La Fédération Suisse de Jass y développe l'IA de jass avec la Haute école spécialisée du Nord-Ouest de la Suisse (FHNW). Le but est une IA de jass qui jasse fort et sait expliquer ses coups. Pour cela, elle apprend de vrais jasseurs : qui veut participer met à disposition ses parties contre l'IA.\n\nAlbis 001 est le modèle le plus récent. Les invités ont Albis 001 comme partenaire et comme adversaire. Avec un profil, Albis 001 joue comme partenaire et son prédécesseur, le prototype, comme adversaire. Dans les réglages, on choisit Albis 001 aussi comme adversaire.\n\nL'IA jasse selon les conventions de la table de jass suisse et explique sur demande chaque coup : pourquoi cette carte, pourquoi chibrer maintenant, pourquoi faire tomber les atouts. L'état de la recherche est présenté sur la page [AlphaJass](https://jassverband.ch/de/research) de la Fédération.\n\n## Jass des Tages\n\nChaque jour, un jeu est proposé : les mêmes neuf cartes pour tous, un but, un essai par jour. À 19 heures, la solution paraît en vidéo, le lendemain un nouveau jeu est proposé. Le jeu du jour figure sous [Jass des Tages](https://jassguru.ch/jass-des-tages/), tous les jeux depuis le 14 août 2026 dans l'[archive](https://jassguru.ch/jass-des-tages/archiv/).\n\n## Ligue, records et amis de Jass\n\nDans la Ligue, on monte ou on descend chaque semaine. Il y a cinq niveaux, chaque ligue compte dix jasseurs. On compte le bilan des [traits](/begriffe/punktebegriffe/strich/) des parties de l'Arena de la semaine. Le lundi, les meilleurs montent et les derniers descendent. Avec un profil et une partie dans l'Arena, on en fait partie dès le lundi suivant.\n\nLe tableau des records montre les meilleures valeurs de la semaine et de tous les temps. Avec un profil, chaque partie compte.\n\nQui l'on veut retrouver à la table après une partie, on lui demande d'être un ami de Jass. Les amis de Jass, on les appelle d'un geste à sa propre table. Qui est appelé reçoit le message sur son téléphone.\n\n## Chibre avec sa propre convention\n\nOn jasse le Chibre, avec des cartes suisses alémaniques ou françaises, dessinées par Jens Riedweg. On choisit les quatre couleurs comme [atout](/ansagen/trumpffarbe/), plus l'[Obenabe](/ansagen/obenabe/) et l'[Undenufe](/ansagen/undenufe/). Le [Slalom](/ansagen/slalom-zickzack/) et le [Quer](/ansagen/quer/) s'ajoutent sur demande. L'atout, on le choisit ou on chibre.\n\nLa convention, les jasseurs la fixent comme à une vraie table. Quatre modèles sont prêts : « Simple », « Pique double », « Classique » et « Slalom ». Avec « Personnalisée », on règle librement les coefficients et le but en points.\n\nDans l'appli, l'[annonce](/weis-regeln/) porte en allemand le nom de Wys. Pour les annonces et les [Stöck](/weis-regeln/stoeck/), l'appli pose la question. Après l'annonce, les points sont sur l'ardoise.\n\n## L'ardoise pour la vraie table\n\nÀ la table de cuisine, JassGuru marque les points, les traits, le [« Berg »](/regeln/bergpreis/) et la victoire. Un geste sur « Écrire » ouvre la calculatrice. Le résultat de l'adversaire, l'ardoise le calcule elle-même. Les annonces se marquent aussi sur la ligne en Z. Le bouton à côté de « Écrire » montre les points qui manquent jusqu'au « Berg » et à la victoire. Chaque partie reste enregistrée, chaque donne peut être relue une à une.\n\nIl en naît statistiques et classement pour le groupe de jass : bilans avec partenaires et adversaires, taux de victoires, bilans de match et l'[Elo de table](/grundlagen-kultur/jass-elo/). Le mode tournoi tient des classements en direct, détaillés jusqu'à la passe.\n\n## Éditeur\n\nDerrière JassGuru se trouve la [Fédération Suisse de Jass](https://jassverband.ch). Elle exploite l'appli, publie le JassWiki et développe l'IA de jass avec la FHNW. Son projet de médiation « Zeitgemässe Vermittlung der Jasskultur 2026 » est soutenu par l'Office fédéral de la culture."
+  },
   "jassapps_jassstube": {
     "faqs": [
       {
