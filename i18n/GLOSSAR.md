@@ -40,7 +40,7 @@ Quelle «Haus» = bereits so auf jassverband.ch (News, Wörterbücher).
 | Schneider | « Schneider » | « Schneider » | offen | |
 | Berg | « Berg » | « Berg » | Haus | |
 | Bergpreis | Bergpreis | Bergpreis | offen | |
-| Faktor (Schieber) | multiplicateur | moltiplicatore | Vorschlag | |
+| Faktor (Schieber) | multiplicateur | fattore | gesetzt | FEILE 22.12.: IT «fattore» überall, FR im Schieber bleibt «multiplicateur» |
 | Schieber | chibre | schieber | Haus | |
 | Ausmachregel | règle de fin de partie | regola di chiusura | Vorschlag | |
 | ausmachen | terminer (la partie) | chiudere | Vorschlag | |
