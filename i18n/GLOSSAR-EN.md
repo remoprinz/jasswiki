@@ -347,3 +347,30 @@ Neu als Grundsatz: «in» vor Ansagen und Jassarten, «earns» für Striche. Elf
 | Kartengrenze | card border | |
 | Spielverlust | loss of the round | |
 | Einspruch erheben, reklamieren | object | |
+
+## Nachtrag aus Wys, Begriffen, Taktik und Apps (DOLMETSCHER, 22.12.2026, 100 Artikel, wartet auf FEILE)
+
+| Deutsch | Englisch | Entscheid und Grund |
+|---|---|---|
+| Hoch-tief, tief-höher | high-low, low-higher | wie die App, Schweizer Name einmal in Klammern |
+| Hoch-tief-Konvention ruht | the convention is suspended | |
+| blutt | bare | Bridge-Englisch, einmal erklärt («with no other trump») |
+| am Drücker | “am Drücker” (in the driving seat) | Name bleibt |
+| Wand, Brättli, Bock (Mehrzahl Böcke) | Wand, Brättli, Bock (Böcke) | Namen bleiben, je Artikel einmal erklärt |
+| Klemmen | holding up | Bridge-Englisch, geklemmt bleibt trapped |
+| Solokarte | singleton | Bridge-Englisch |
+| Unterzug | underlead | Bridge-Englisch, Name in Klammern |
+| Rauben, Erben | robbing, inheriting | |
+| anziehen, verwerfen, querverwerfen | call a suit, discard, cross-discard | |
+| oben, unten übergeben (Slalom) | hand over at the top, at the bottom | |
+| Offensive, Defensive | attack, defence | |
+| tauchen (Differenzler) | duck | Bridge-Englisch |
+| schlanker, dicker Stich | lean, fat trick | Bild bleibt |
+| Farbe (Nebenfarbe) | side suit | wo Trumpf der Gegensatz ist |
+| Ansager nach dem Schieben (Studie) | declarer | nur in der Studie, dort festgelegt |
+| Klassiker (Schieber mit Faktoren) | Classic (Klassiker) | Vorschlag |
+| Abstand (Punkte zum Gegner) | margin | |
+| oberstes, unterstes Fünftel | top fifth, bottom fifth | |
+| Jasstafel-App | Jasstafel app (Jass scoreboard) | Name der Apps |
+| Computerfigur | computer character | |
+| Durchgang (Mehrzahl Partien) | session | «round» bleibt dem Spiel aus neun Stichen |
