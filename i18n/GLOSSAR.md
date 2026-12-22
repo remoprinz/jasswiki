@@ -372,3 +372,13 @@ Angleichung im gesiegelten Bestand: `~/Mitte/Texte/jasswiki-glossar-angleichung-
 | öffentlicher Stammtisch (Chasch Jasse?) | table des habitués publique | tavolo fisso pubblico | gesetzt | SCHIRI 22.12. |
 | Computerfiguren | personnages virtuels | personaggi virtuali | Vorschlag | wie joueur virtuel |
 | Merkmal / Angabe (Tabelle) | Caractéristique / Détail | Caratteristica / Dettaglio | gesetzt | wie jassapps_jass_fuer_windows |
+
+## Nach FEILEs Siegel der Begriffe und Taktik (22.12.26)
+
+| DE | FR | IT | Status | Quelle, Begründung |
+|---|---|---|---|---|
+| Faustregel | règle empirique | regola empirica | gesetzt | FEILE 22.12., ersetzt «regola pratica» |
+| eine Farbe übergeben (Quer, Slalom) | passer la main dans cette couleur | cedere la mano in quel seme | gesetzt | FEILE liest «die Hand in dieser Farbe übergeben», SCHIRI bestätigt 22.12. |
+| seoTitle-Endung | « \| JassWiki » | «\| JassWiki» | gesetzt | wie DE seit 399893f |
+
+Gesiegelte Fassungen: `~/Mitte/Texte/jasswiki-rest-fr-it-begriffe-1-gesiegelt.md`, `-begriffe-2-gesiegelt.md`, `-taktik-gesiegelt.md`, `jasswiki-glossar-angleichung-fr-it-gesiegelt.md`.
