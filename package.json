@@ -26,7 +26,7 @@
     "sprache": "node sprachwaechter.mjs",
     "pruefe:farbwoerter": "tsx farbwoerter-pruefen.ts",
     "pruefe:seite": "node pruefe-seite.mjs",
-    "test:riegel": "node --test pruefe-seite.test.mjs siegel.test.mjs messwerk-seite.test.mjs pruefe-gliederung.test.mjs",
+    "test:riegel": "node --test pruefe-seite.test.mjs siegel.test.mjs messwerk-seite.test.mjs pruefe-gliederung.test.mjs rahmen.test.mjs",
     "siegel": "node siegel.mjs pruefen",
     "siegel:verfall": "node siegel.mjs verfall",
     "messwerk": "node messwerk-seite.mjs",
