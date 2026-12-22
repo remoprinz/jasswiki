@@ -10,6 +10,7 @@ import { verweiseZuLinks } from '@/components/wissen/verweise';
 import allContent from '@/data/jass-content-v2.json';
 import { JassContentRecord } from '@/types/jass-lexikon';
 import { deutscherPfad, fassungDa, kennungenDer, kennungZumPfad, linksInSprache, Sprache, SPRACH_TEXTE, sprachPfad } from '@/lib/sprachen';
+import { RahmenTitel } from '@/lib/rahmen';
 
 const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL || 'https://jasswiki.ch';
 
@@ -30,6 +31,8 @@ interface SeiteProps {
   faqs: { question: string; answer: string }[];
   siehAuch: { titel: string; href: string }[];
   pfad: string;
+  /** Die Titel aller Fassungen dieser Sprache, Kennung → Titel: für Seitenleiste und Suche (lib/rahmen). */
+  navTitel: Record<string, string>;
 }
 
 /** Der Titel: metadata.titel, sonst der Anfang des SEO-Titels. */
@@ -55,6 +58,12 @@ export function propsDer(sprache: Sprache, datei: Record<string, Uebersetzung>, 
   const siehAuch = (de.see_also ?? [])
     .filter((k) => fassungDa(k, sprache) && datei[k])
     .map((k) => ({ titel: titelVon(datei[k], k), href: sprachPfad(deutscherPfad(k), sprache) }));
+  const bestand = allContent as JassContentRecord;
+  const navTitel = Object.fromEntries(
+    kennungenDer(sprache)
+      .filter((k) => datei[k])
+      .map((k) => [k, titelVon(datei[k], bestand[k].metadata.category.topic)]),
+  );
   return {
     props: {
       sprache,
@@ -65,11 +74,12 @@ export function propsDer(sprache: Sprache, datei: Record<string, Uebersetzung>, 
       faqs: f.faqs ?? [],
       siehAuch,
       pfad,
+      navTitel,
     },
   };
 }
 
-export const UebersetzteSeite: React.FC<SeiteProps> = ({ sprache, titel, seoTitel, seoBeschreibung, text, faqs, siehAuch, pfad }) => {
+export const UebersetzteSeite: React.FC<SeiteProps> = ({ sprache, titel, seoTitel, seoBeschreibung, text, faqs, siehAuch, pfad, navTitel }) => {
   const worte = SPRACH_TEXTE[sprache];
   const hier = sprachPfad(pfad, sprache);
 
@@ -79,7 +89,7 @@ export const UebersetzteSeite: React.FC<SeiteProps> = ({ sprache, titel, seoTite
   }, []);
 
   return (
-    <>
+    <RahmenTitel.Provider value={navTitel}>
       <SeoHead title={seoTitel} description={seoBeschreibung} canonicalUrl={`${SITE_URL}${hier}`} />
       {faqs.length > 0 ? (
         <Head>
@@ -116,6 +126,6 @@ export const UebersetzteSeite: React.FC<SeiteProps> = ({ sprache, titel, seoTite
           ) : null}
         </div>
       </LexikonLayout>
-    </>
+    </RahmenTitel.Provider>
   );
 };

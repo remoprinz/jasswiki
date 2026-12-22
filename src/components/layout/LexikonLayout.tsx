@@ -7,6 +7,7 @@ import { useRouter } from 'next/router';
 import { JassWikiLogo } from './JassWikiLogo';
 import { KopfDesktop, KopfMenueOffen, KopfTelefon } from './JassWikiKopf';
 import { SprachWahl } from '@/components/wissen/SprachWahl';
+import { useRahmen } from '@/lib/rahmen';
 
 interface BreadcrumbItem {
   name: string;
@@ -38,6 +39,7 @@ const leisteAufAktiv = (leiste: HTMLElement, aktiv: HTMLElement) => {
 export const LexikonLayout: React.FC<LexikonLayoutProps> = ({ children, breadcrumbItems, kopf }) => {
   const [sidebarOpen, setSidebarOpen] = useState(false);
   const router = useRouter();
+  const { t } = useRahmen();
   const mainPanelRef = useRef<HTMLDivElement | null>(null);
   const desktopLeisteRef = useRef<HTMLDivElement | null>(null);
   const schubladeRef = useRef<HTMLDivElement | null>(null);
@@ -146,7 +148,7 @@ export const LexikonLayout: React.FC<LexikonLayoutProps> = ({ children, breadcru
         <div
           role="dialog"
           aria-modal="true"
-          aria-label="Themen"
+          aria-label={t('kopf.themen')}
           className="lg:hidden fixed inset-0 z-[60] flex flex-col bg-[#011304]"
         >
           <div className="flex-none bg-white pt-[env(safe-area-inset-top)]">
@@ -160,7 +162,7 @@ export const LexikonLayout: React.FC<LexikonLayoutProps> = ({ children, breadcru
               href="https://jassguru.ch/arena/"
               className="jw-jassen-zeile"
             >
-              Online jassen ↗
+              {t('kopf.online_jassen')} ↗
             </a>
           </div>
           <div ref={schubladeRef} className="jw-menue-telefon flex-1 min-h-0 overflow-y-auto overscroll-contain">
