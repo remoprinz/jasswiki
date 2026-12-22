@@ -1,4 +1,92 @@
 {
+  "abheben": {
+    "faqs": [
+      {
+        "answer": "Il giocatore a sinistra del mazziere.",
+        "question": "Chi alza nel jass?"
+      },
+      {
+        "answer": "Almeno tre. Sul tavolo deve restare almeno una carta.",
+        "question": "Quante carte bisogna alzare?"
+      },
+      {
+        "answer": "Sì, in ogni tipo di jass.",
+        "question": "Nel jass bisogna alzare?"
+      }
+    ],
+    "id": "abheben",
+    "metadata": {
+      "seoDescription": "Nel jass alzare è obbligatorio. Chi siede a sinistra del mazziere solleva almeno tre carte e ne lascia almeno una.",
+      "seoTitle": "Alzare nel jass: chi, quante carte, perché | Jass-Wiki",
+      "titel": "Alzare il mazzo"
+    },
+    "text": "Alzare è obbligatorio in ogni tipo di jass. È l'assicurazione più economica contro un mazziere che mescola troppo bene.\n\nEcco come:\n\n- Il mazziere mescola (siehe Begriff \"mischen\") e posa il mazzo coperto.\n- Chi siede alla sua sinistra ne solleva una parte. Devono essere almeno tre carte, e almeno una resta sul tavolo.\n- La parte di sotto va sopra quella di sopra. Poi si danno le carte.\n\nAl tavolo l'alzata si chiama anche «Ablupf» (siehe Begriff \"expressions_ablupf\")."
+  },
+  "ausmachregel": {
+    "faqs": [
+      {
+        "answer": "Decide chi vince quando entrambe le squadre raggiungono l'obiettivo nella stessa presa. La mazza viene prima del saggio, il saggio prima della presa.",
+        "question": "Che cos'è la regola di chiusura nel jass?"
+      },
+      {
+        "answer": "Alla prima presa. Dopo vince la squadra che dichiara per prima di aver raggiunto l'obiettivo e ha abbastanza punti.",
+        "question": "Quando vale Stöck, Wys, Stich?"
+      },
+      {
+        "answer": "Mazza prima del saggio, saggio prima della presa. Un altro ordine vale se sul posto è in uso.",
+        "question": "Che cosa vale se non si è stabilito nulla?"
+      }
+    ],
+    "id": "ausmachregel",
+    "metadata": {
+      "seoDescription": "Le due squadre raggiungono l'obiettivo nella stessa presa: chi vince? Mazza prima del saggio, saggio prima della presa. La regola con esempio e varianti.",
+      "seoTitle": "Regola di chiusura: Stöck, Wys, Stich nel jass | Jass-Wiki",
+      "titel": "Regola di chiusura"
+    },
+    "text": "Due squadre raggiungono l'obiettivo nella stessa presa. Entrambe sono convinte di aver vinto. Proprio per questo momento esiste la regola di chiusura. Se non è stato stabilito altro e sul posto non si usa altro, vale: mazza prima del saggio, saggio prima della presa.\n\n## L'ordine\n\n1. **Mazza:** vince la squadra che raggiunge l'obiettivo con la mazza (siehe Begriff \"weis_rules_stock\"). In questo caso la si può annunciare subito, anche alla prima presa.\n2. **Saggio:** se nessuno ha la mazza, vince la squadra che raggiunge l'obiettivo con il suo saggio (siehe Begriff \"expressions_weis\").\n3. **Presa:** i punti delle carte vengono per ultimi.\n\n## Un esempio\n\nSi gioca a 1000 punti. Il punteggio è 982 a 975. Alla prima presa la squadra con 975 punti ne guadagna 26 e arriva a 1001. L'altra squadra annuncia la mazza da 20 punti e arriva a 1002. Entrambe hanno raggiunto l'obiettivo. Vince la squadra con la mazza, perché la mazza viene prima della presa. Che abbia anche un punto in più non conta.\n\n## Quando si applica\n\nDecide alla prima presa, perché solo lì conta un saggio. Dalla seconda presa vince la squadra che dichiara per prima di aver raggiunto l'obiettivo, «sich bedanken» (siehe Begriff \"bedanken\"), e ha abbastanza punti.\n\nLo stesso ordine vale per il «Berg» (siehe Begriff \"bergpreis\") e per lo «Schneider» (siehe Begriff \"schneider\").\n\n## Altri ordini\n\nÈ diffuso anche Stöck, Stich, Wys. Nel Vorarlberg si dice spesso Stich, Stöck, Wys. Chi vuole giocare così lo dice prima della prima mano. Dopo, nessuno gli crede più."
+  },
+  "ausspiel": {
+    "faqs": [
+      {
+        "answer": "Chi è di mano, cioè il giocatore a destra del mazziere. Vale anche quando ha passato.",
+        "question": "Chi gioca la prima carta nello Schieber?"
+      },
+      {
+        "answer": "Chi ha scelto la variante.",
+        "question": "Chi esce nel Coiffeur?"
+      },
+      {
+        "answer": "Ogni carta della propria mano.",
+        "question": "Quale carta si può giocare in uscita?"
+      }
+    ],
+    "id": "ausspiel",
+    "metadata": {
+      "seoDescription": "Nello Schieber esce chi è di mano, anche se ha passato. Nel Coiffeur esce chi ha scelto. Che cosa si può giocare in uscita.",
+      "seoTitle": "Uscire nel jass: chi posa la prima carta? | Jass-Wiki",
+      "titel": "Uscita"
+    },
+    "text": "Prima della prima presa quasi sempre qualcuno chiede: «Chi esce?» La risposta dipende dal tipo di jass.\n\n| Tipo di jass | Chi gioca la prima carta? |\n|---|---|\n| Schieber (siehe Begriff \"general_schieber\") | Chi è di mano (siehe Begriff \"expressions_vorhand\"), anche se ha passato |\n| Coiffeur (siehe Begriff \"variants_family_coiffeur_schieber\") | Chi ha scelto la variante |\n| Sidi-Barrani (siehe Begriff \"variants_strategic_sidi_barrani\") | Chi ha preso il gioco |\n| Pandur (siehe Begriff \"variants_strategic_pandur\") | Chi ha preso il gioco |\n\nNello Schieber questo vale per ogni scelta, anche per Slalom, Guschti e Trio.\n\n## Che cosa si può giocare in uscita\n\nÈ permessa ogni carta della propria mano. Chi ha il seme giocato deve rispondere (siehe Begriff \"nichtfarben\") o tagliare. La presa successiva la apre chi ha fatto la precedente.\n\n## Quando la prima carta decide la briscola\n\nNel Pandur (siehe Begriff \"variants_strategic_pandur\") la prima carta può essere nello stesso tempo la scelta. Se qualcuno ha preso il gioco con un punteggio e posa la carta senza dire nulla, il suo seme è briscola. Se ne vuole un altro, deve dirlo all'uscita. Con le offerte «Pandur con briscola» e «Misère con briscola» vale sempre il seme della prima carta."
+  },
+  "bergpreis": {
+    "faqs": [
+      {
+        "answer": "Un segno per la squadra che raggiunge per prima la metà dell'obiettivo. In una partita a 2000 punti il «Berg» è a 1000.",
+        "question": "Che cos'è il Bergpreis nel jass?"
+      },
+      {
+        "answer": "Il «Berg» va agli avversari.",
+        "question": "Che cosa succede se si dichiara il «Berg» troppo presto?"
+      }
+    ],
+    "id": "bergpreis",
+    "metadata": {
+      "seoDescription": "Chi raggiunge per primo la metà dell'obiettivo e lo dichiara ottiene il «Berg» e segna un segno. Che cosa vale se ci si sbaglia.",
+      "seoTitle": "Bergpreis nel jass: un segno per la metà | Jass-Wiki",
+      "titel": "Bergpreis"
+    },
+    "text": "Chi ha il «Berg» non ha ancora vinto niente, tranne un segno e il buonumore. Il Bergpreis va alla squadra che raggiunge per prima la metà dell'obiettivo. Se si gioca a 2000 punti, il «Berg» è a 1000.\n\n## Come si ottiene\n\nSi dichiara di aver raggiunto il «Berg», «sich bedanken» (siehe Begriff \"bedanken\"), e si segna un segno. La partita continua e il segno conta alla fine.\n\n## Due casi controversi\n\n- **Entrambe nello stesso momento:** se entrambe le squadre raggiungono il «Berg» alla prima presa, decide la regola di chiusura (siehe Begriff \"ausmachregel\"), quindi mazza prima del saggio, saggio prima della presa. Per questo la mazza si può annunciare subito.\n- **Dichiarato troppo presto:** se mancano ancora punti, il «Berg» va agli avversari."
+  },
   "bietrunde": {
     "faqs": [
       {
@@ -29,6 +117,25 @@
       "titel": "Giro di offerte"
     },
     "text": "Nelle offerte i giocatori dicono a turno quanti punti si impegnano a fare. Chi offre di più prende il gioco. Così funziona in tutti i giochi di offerte. Ogni variante fissa i propri numeri.\n\n## Lo svolgimento\n\n1. Si danno le carte. Le offerte vengono dopo: ogni giocatore conosce quindi le sue carte\n2. [Chi è di mano](/begriffe/grundbegriffe/vorhand/) apre: fa un'offerta o dice [«fort»](/begriffe/spielaktionen/fort/). Se tutti i giocatori dicono «fort», si ridanno le carte\n3. A turno nel senso di gioco ognuno rilancia sull'offerta in corso o dice «fort» e si ritira da queste offerte. Il [Bieter](/varianten/bieter/) fa eccezione: lì un «fort» è definitivo solo se qualcuno ha già offerto\n4. Le offerte fanno il giro del tavolo finché, dopo un'offerta, gli altri tre giocatori hanno detto «fort». Nel [Sidi-Barrani](/varianten/sidi-barrani/) e nel [Bolschewik](/varianten/bolschewik-4-spieler/) chiude le offerte anche un contro, nel [Pandur](/varianten/pandur/) il «Pandur con»\n5. Il miglior offerente prende il gioco, nel Bieter lo si chiama «König». Sceglie la modalità di gioco quando la variante gliene lascia la scelta\n\nOgni offerta supera la precedente. Nel Sidi-Barrani, nel Bolschewik e nel Pandur il miglior offerente gioca anche la prima carta, nel Bieter lo fa il «König» alla prima mano.\n\n## Che cosa stabilisce ogni variante\n\n| Gioco di offerte | Offerta minima | Rilancio minimo |\n|---|---|---|\n| [Bieter in tre](/varianten/bieter/) | 600, nella Svizzera centrale 500 | 10, nella Svizzera centrale 5 |\n| [Bieter in quattro](/varianten/bieter/#bieter-zu-viert) | 350 | 10 |\n| [Bieter in cinque](/varianten/bieter/#bieter-zu-fuenft) | 600 | 10 |\n| [Bolschewik](/varianten/bolschewik-4-spieler/) | 90 | 5 |\n| [Palette](/varianten/palette/) | 110 | 1 |\n| [Pandur](/varianten/pandur/) | 100 | 10 |\n| [Sidi-Barrani](/varianten/sidi-barrani/) | 50 | 5 |\n\n## Che cosa dice un'offerta\n\nNel Sidi-Barrani e nel Bolschewik un'offerta dice due cose: il punteggio e il seme che diventerà briscola. Nel Bieter, nel Pandur e nel Palette dice solo il punteggio. Il miglior offerente sceglie poi la modalità di gioco.\n\n[[karten: eichel-under, rosen-under, schellen-under, schilten-under | Quattro semi a scelta, ognuno con il suo Puur come briscola più alta]]\n\nOltre ai quattro semi, diversi giochi di offerte ammettono modalità senza briscola, come l'[Obenabe](/ansagen/obenabe/) o l'[Undenufe](/ansagen/undenufe/). In molti posti l'offerta più alta è il [match](/begriffe/punktebegriffe/matsch/): nel Palette un «match con partner» si supera solo con un «match da solo», nel Sidi-Barrani il match, offerto a 157, cioè tutti i punti di una mano, è l'offerta più alta.\n\n## Chi gioca con chi\n\nNel Sidi-Barrani e nel Bolschewik le [squadre](/begriffe/grundbegriffe/team/) sono formate prima delle offerte. Nel Bieter in tre e in quattro il miglior offerente affronta da «König» gli altri giocatori, nel Pandur gioca da solo contro gli altri due. Nel Bieter in cinque nomina una carta, nel Palette può chiederne una: chi la tiene diventa il suo partner.\n\n## A che cosa impegna l'offerta\n\nNel Sidi-Barrani, nel Bolschewik e nel Pandur l'offerta vale per una mano: se chi ha preso il gioco raggiunge la cifra, i punti vanno alla sua parte, se la manca, alla parte avversaria, nel Pandur anche al mazziere che sta fuori. Nel Sidi-Barrani contano solo i punti delle carte, nel Pandur punti delle carte e saggi insieme. Nel Bieter l'offerta vale per tutta la partita: il «König» accumula i suoi punti su più mani e vince appena raggiunge la sua offerta prima che la «Bauernpartei» arrivi a 1000. Quanto va sulla lavagna lo regola ogni variante a modo suo. Diversi giochi di offerte aumentano questo valore con [contro e surcontro](/begriffe/spielaktionen/doppeln-und-kontern/).\n\nChi vuole ancora cambiare livello o seme lo fa durante le offerte, con una nuova offerta più alta. Appena gli altri hanno detto «fort», il gioco è deciso."
+  },
+  "bodentrumpf": {
+    "faqs": [
+      {
+        "answer": "La carta in fondo al mazzo dopo l'alzata. Il suo seme è briscola in questa mano.",
+        "question": "Che cos'è il Bodentrumpf?"
+      },
+      {
+        "answer": "Si ridanno le carte.",
+        "question": "Che cosa vale se la carta di briscola è coperta?"
+      }
+    ],
+    "id": "bodentrumpf",
+    "metadata": {
+      "seoDescription": "Nel Bodentrumpf la carta in fondo al mazzo decide la briscola. Quanto resta scoperta e che cosa vale se è coperta.",
+      "seoTitle": "Bodentrumpf nel jass: decide la carta in fondo | Jass-Wiki",
+      "titel": "Bodentrumpf"
+    },
+    "text": "Nel Bodentrumpf nessuno sceglie. Dopo l'alzata (siehe Begriff \"abheben\") la carta in fondo al mazzo decide la briscola. Tutti devono adattarsi e nessuno ha colpa.\n\nNel dare le carte viene posata scoperta sul tavolo. Lì resta finché chi è di mano (siehe Begriff \"expressions_vorhand\") gioca la prima carta. Dopo bisogna ricordarsi la briscola.\n\nSe è coperta, si ridanno le carte. In alcuni tipi di jass la si può «rauben» (siehe Begriff \"expressions_rauben\")."
   },
   "expressions_doppeln_kontern": {
     "faqs": [
@@ -201,6 +308,59 @@
     },
     "text": "Un saggio (in tedesco **Weis**, al tavolo in svizzero tedesco **Wys**) è una combinazione di carte che porta punti prima che si giochi la prima presa. Chi ne ha uno lo dichiara con la sua prima carta. Segna la squadra che ha il saggio più alto al tavolo. Ce ne sono due tipi: **carte consecutive dello stesso seme** e **quattro carte uguali**. A questi si aggiunge la mazza (siehe Begriff \"weis_rules_stock\"), che segue regole proprie. Questo articolo descrive le regole della [Federazione Svizzera di Jass](https://jassverband.ch). Ciò che un tavolo stabilisce diversamente prima dell'inizio del gioco vale per esso come regola del tavolo (siehe Begriff \"regeln_tischregel\").\n\n## Dalla sequenza di tre alla sequenza di nove: le sequenze\n\nUna sequenza è formata da tre o più carte consecutive dello stesso seme. Secondo la lunghezza si chiama sequenza di tre, di quattro, di cinque e così via fino alla sequenza di nove. **Le carte che formano una sequenza sono le stesse in ogni seme e in ogni modalità di gioco:** sei, sette, otto, nove, Banner, Under, Ober, re, asso. Per il saggio il Puur e il Nell restano al loro posto. Per fare la presa contano come le briscole più alte. Quale estremità della sequenza conta come la più alta dipende dalla modalità di gioco: con la briscola e in Obenabe l'asso, in Undenufe il sei (vedi sotto). Tutte le sequenze di questo articolo si leggono così: la carta più bassa a sinistra, la più alta a destra.\n\nOgni carta in più alza il saggio di un gradino, dalla sequenza di quattro in poi di 50 punti per carta.\n\n[[karten: schellen-ober, schellen-koenig, schellen-ass | Sequenza di tre, 20 punti: tre carte consecutive dello stesso seme, qui Ober, re, asso | Sequenza di tre]]\n\n[[karten: schellen-under, schellen-ober, schellen-koenig, schellen-ass | Sequenza di quattro, 50 punti: la stessa sequenza con una carta in più, qui dall'Under all'asso | Sequenza di quattro]]\n\n[[karten: rosen-banner, rosen-under, rosen-ober, rosen-koenig, rosen-ass | Sequenza di cinque, 100 punti: dal Banner all'asso | Sequenza di cinque]]\n\n[[karten: eichel-8, eichel-9, eichel-banner, eichel-under, eichel-ober, eichel-koenig | Sequenza di sei, 150 punti: la sequenza può trovarsi in qualsiasi punto del seme, qui dall'otto al re | Sequenza di sei]]\n\n[[karten: schilten-8, schilten-9, schilten-banner, schilten-under, schilten-ober, schilten-koenig, schilten-ass | Sequenza di sette, 200 punti: dall'otto all'asso | Sequenza di sette]]\n\n[[karten: rosen-6, rosen-7, rosen-8, rosen-9, rosen-banner, rosen-under, rosen-ober, rosen-koenig | Sequenza di otto, 250 punti: dal sei al re | Sequenza di otto]]\n\n[[karten: eichel-6, eichel-7, eichel-8, eichel-9, eichel-banner, eichel-under, eichel-ober, eichel-koenig, eichel-ass | Sequenza di nove, 300 punti: tutto il seme in una mano | Sequenza di nove]]\n\n## Quattro uguali\n\nQuattro carte dello stesso valore, una per ogni seme. Non hanno nulla a che fare con le sequenze e hanno valori propri:\n\n[[karten: eichel-ass, rosen-ass, schellen-ass, schilten-ass | Quattro uguali, 100 punti: qui i quattro assi. Lo stesso vale per quattro Banner, quattro Ober, quattro re | Quattro uguali]]\n\n[[karten: eichel-9, rosen-9, schellen-9, schilten-9 | Quattro Nell, 150 punti: i quattro nove | Quattro Nell]]\n\n[[karten: eichel-under, rosen-under, schellen-under, schilten-under | Quattro Puur, 200 punti: i quattro Under, il saggio più alto tra i quattro uguali | Quattro Puur]]\n\n[[karten: eichel-6, rosen-6, schellen-6, schilten-6 | Quattro sei, 100 punti, come quattro sette e quattro otto. Regole più vecchie non li ammettevano. Chi gioca così lo stabilisce prima della partita | Quattro sei]]\n\n## La mazza\n\n[[karten: rosen-ober, rosen-koenig | La mazza, qui in Rosen: re e Ober dello stesso seme, e questo seme dev'essere briscola. 20 punti | Mazza]]\n\nLa mazza è il saggio con regole proprie: si annuncia con la seconda delle due carte, in qualunque momento cada, e conta per la sua squadra anche quando gli avversari hanno il saggio più alto. Tutto al riguardo si trova nella voce Mazza (siehe Begriff \"weis_rules_stock\").\n\n## Tutti i saggi con i loro punti\n\n| Saggio | Carte | Punti |\n|---|---|---|\n| Sequenza di tre | 3 di fila, un seme | 20 |\n| Sequenza di quattro | 4 di fila | 50 |\n| Sequenza di cinque | 5 di fila | 100 |\n| Sequenza di sei | 6 di fila | 150 |\n| Sequenza di sette | 7 di fila | 200 |\n| Sequenza di otto | 8 di fila | 250 |\n| Sequenza di nove | 9 di fila, tutto il seme | 300 |\n| Quattro uguali | sei, sette, otto, Banner, Ober, re o asso | 100 |\n| Quattro Nell | i quattro nove | 150 |\n| Quattro Puur | i quattro Under | 200 |\n| Mazza | re e Ober di briscola | 20 |\n\nDove lo Schieber (siehe Begriff \"general_schieber\") si gioca con i fattori, il saggio conta come i punti delle carte, con il fattore del tipo di briscola: una sequenza di tre conta 40 quando il tipo di briscola conta doppio.\n\n## Chi segna\n\n**Conta il saggio singolo più alto al tavolo.** La squadra che lo ha segna tutti i suoi saggi, anche quelli piccoli. Due sequenze di tre da una parte fanno insieme 40 e perdono contro una sola sequenza di quattro da 50 dall'altra: la squadra con la sequenza di quattro segna 50, l'altra niente.\n\nFa eccezione la mazza: la sua squadra la segna in ogni caso.\n\n## Quale saggio è più alto?\n\nDue saggi si confrontano in quest'ordine. Appena un passo decide, il confronto finisce:\n\n| Passo | Che cosa decide | Esempio |\n|---|---|---|\n| 1 | Il punteggio più alto | Sequenza di quattro 50 batte sequenza di tre 20 |\n| 2 | A parità di punti e con tipi diversi: più carte | Sequenza di cinque 100 batte quattro re 100 |\n| 3 | A parità di tipo: la carta più alta. Se la mano comincia dal basso, la più bassa | Sequenza di tre all'asso batte sequenza di tre al re |\n| 4 | Se anche questo è uguale: il saggio nel seme di briscola | Sequenza di tre al re in briscola batte sequenza di tre al re in un altro seme |\n| 5 | Se anche questo è uguale: il saggio dichiarato prima | Chi è di mano dichiara per primo, poi gli altri a turno |\n\nIl passo 2 significa anche: **una sequenza batte quattro uguali dello stesso valore**, perché ha sempre più carte. Tra i quattro uguali decidono prima i punti, quattro Puur da 200 su quattro Nell da 150. A parità di punti decide la carta più alta, quattro assi su quattro re.\n\nIl passo 4 si applica quando due squadre hanno la stessa sequenza in semi diversi. Vince allora il saggio nel seme di briscola. Se Rosen è briscola e una squadra ha una sequenza di tre al re in Rosen, l'altra una in Eichel, segna la squadra con Rosen. Nel Trio (siehe Begriff \"expressions_trio\") conta per questo il suo seme di briscola.\n\nIl passo 5 si applica quando entrambi i saggi sono fuori dal seme di briscola. Senza briscola, quindi in Obenabe, Undenufe, Slalom e Quer, si applica sempre. Vince allora il saggio dichiarato prima: segna la squadra del giocatore a cui toccava per primo dichiarare. Se chi è di mano dichiara una sequenza di tre al re in Eichel e il giocatore successivo una sequenza di tre al re in Schellen, segna la squadra di chi è di mano.\n\n[[karten: rosen-banner, rosen-under, rosen-ober, rosen-koenig, rosen-ass | Una sequenza di cinque, 100 punti, cinque carte | Sequenza di cinque]]\n\n[[karten: eichel-koenig, rosen-koenig, schellen-koenig, schilten-koenig | Quattro re, anch'essi 100 punti, ma quattro carte: vince la sequenza di cinque | Quattro re]]\n\n[[karten: eichel-ober, eichel-koenig, eichel-ass | Sequenza di tre all'asso, 20 punti: la carta più alta è l'asso | Sequenza di tre all'asso]]\n\n[[karten: schilten-under, schilten-ober, schilten-koenig | Sequenza di tre al re, anch'essa 20: la carta più alta è il re, vince la sequenza di tre all'asso. Se entrambe arrivano all'asso, vince quella nel seme di briscola, poi quella dichiarata prima | Sequenza di tre al re]]\n\n## Dichiarare al tavolo\n\nOgni giocatore decide con la sua **prima carta** se dichiara un saggio. Se ne ha più d'uno, sceglie lui quali dichiarare. La mazza (siehe Begriff \"weis_rules_stock\") la annuncia sempre. All'inizio si dice solo il punteggio. Quando il giocatore successivo ha posato la sua carta, è troppo tardi. L'ultimo della presa ha tempo finché la presa è girata. Le carte restano in mano.\n\n| Chi | Dice | Che cosa significa |\n|---|---|---|\n| Chi è di mano, con la prima carta | «Cinquanta» | Ho un saggio da 50 |\n| Un avversario, con la sua carta | «Anch'io cinquanta» | Ne ho altrettanti, ora si confronta |\n| Chi è di mano | «All'asso» | La mia sequenza arriva fino all'asso |\n| L'avversario | «Buono» | Il tuo è più alto |\n\nL'altezza si dice solo quando due squadre dichiarano lo stesso punteggio. Allora entrambe dicono ciò che serve al confronto: il tipo di saggio e la carta più alta. Se anche questi sono uguali, vince il saggio nel seme di briscola, poi quello dichiarato prima: chi è di mano per primo, poi gli altri a turno.\n\nUna volta stabilito quale squadra ha il saggio più alto, **ogni giocatore di questa squadra nomina dopo la prima presa i suoi saggi con il seme e la carta più alta**, per esempio «sequenza di quattro all'asso di Rosen». Chi ha più saggi nomina per primo il più prezioso. Il termine è la sua uscita alla seconda presa, dopo il saggio decade. Così prevede il regolamento ufficiale svizzero del jass (*Offizielles Schweizer Jassreglement*).\n\n**Mostra le carte soltanto la squadra che segna.** Mostra il suo saggio appena un giocatore vuole vederlo dopo la prima presa. La squadra battuta tiene il suo saggio per sé.\n\n## Kreuzweis\n\nUna carta può appartenere nello stesso tempo a una sequenza e a quattro uguali: è il Kreuzweis. Valgono entrambi i saggi, insieme contano i due punteggi.\n\n[[karten: rosen-ober, rosen-koenig!, rosen-ass | La sequenza di tre in Rosen. Il re di Rosen conta nello stesso tempo, con gli altri tre re, come quattro uguali, insieme 120 punti | Kreuzweis]]\n\nLa dichiarazione, l'ordine di precedenza e le mani che lo escludono: tutto al riguardo si trova nella voce Kreuzweis (siehe Begriff \"weis_rules_kreuzweis\").\n\n## Saggi in Obenabe e Undenufe\n\nSequenze e quattro uguali valgono in ogni modalità di gioco. **In Undenufe (siehe Begriff \"expressions_undenufe\") il sei è l'estremità alta della sequenza**, perché lì è la carta più forte: una sequenza di tre otto, sette, sei batte una sequenza di tre nove, otto, sette. Lo stesso ordine vale in Undenufe per quattro uguali dello stesso valore: vince la carta più bassa. In Obenabe (siehe Begriff \"expressions_obenabe\") vale l'ordine abituale a partire dall'asso. Quattro Nell contano 150 e quattro Puur 200 anche dove non c'è briscola. La mazza presuppone una briscola e non c'è in nessuna delle due modalità.\n\nLo Slalom (siehe Begriff \"expressions_slalom\") e il Quer (siehe Begriff \"expressions_guschti\") seguono la direzione con cui comincia la mano: se comincia in Undenufe, nel confronto vince la carta più bassa. Se comincia in Obenabe, vince la più alta. Nel Trio (siehe Begriff \"expressions_trio\") vince sempre la più alta.\n\n[[karten: schellen-6, schellen-7, schellen-8 | In Undenufe la sequenza di tre migliore, 20 punti: lì il sei è la carta più alta | Sequenza di tre in Undenufe]]\n\n[[karten: schellen-7, schellen-8, schellen-9 | In Undenufe la sequenza di tre più debole, 20 punti: arriva solo fino al sette. In Obenabe questa sequenza di tre vincerebbe, perché lì il nove sta sopra l'otto | Sequenza di tre in Undenufe]]\n\n## Un saggio conta anche senza presa\n\nChi dichiara un saggio e poi non fa nessuna presa segna comunque il suo saggio.\n\n## Saggio sbagliato\n\nIl saggio sbagliato viene cancellato. Poi decidono gli avversari come si prosegue. Hanno due possibilità:\n\n- **Continuare a giocare:** chi ha taciuto a causa del saggio sbagliato dichiara il suo saggio in ritardo. Si confronta come sempre: segna la squadra con il saggio valido più alto al tavolo.\n- **Ridare le carte:** la mano viene annullata (siehe Begriff \"spiel_annullieren\"). Lo stesso mazziere dà di nuovo.\n\nUn esempio: A dichiara «Cento», il suo avversario B ha una sequenza di quattro e tace. Dopo la prima presa si scopre che la dichiarazione di A era sbagliata. Viene cancellata. Ora scelgono B e il suo partner: o B dichiara in ritardo la sua sequenza di quattro e la sua squadra segna 50, se è il saggio valido più alto al tavolo. Oppure fanno annullare la mano.\n\nSi sceglie appena l'errore è noto. Una penalità più ampia la stabilisce il tavolo prima della partita.\n\n"
   },
+  "falscher_spieler": {
+    "faqs": [
+      {
+        "answer": "La carta torna in mano e perde il valore di presa. Poi esce chi era di turno. I punti della presa vanno agli avversari del giocatore in fallo.",
+        "question": "Che cosa succede se esce il giocatore sbagliato?"
+      },
+      {
+        "answer": "Lì la carta mantiene il valore di presa, perché perderlo sarebbe un vantaggio. Gli avversari decidono se alla presa successiva esce il giocatore in fallo o il giocatore alla sua destra.",
+        "question": "Che cosa vale nel Differenzler se esce il giocatore sbagliato?"
+      }
+    ],
+    "id": "falscher_spieler",
+    "metadata": {
+      "seoDescription": "Nel jass è uscito il giocatore sbagliato: la carta torna in mano e perde il valore di presa. Chi continua e che cosa cambia nel Differenzler.",
+      "seoTitle": "Esce il giocatore sbagliato: che cosa vale? | Jass-Wiki",
+      "titel": "Uscita del giocatore sbagliato"
+    },
+    "text": "Se è uscito il giocatore sbagliato, riprende la carta in mano. Poi esce chi era di turno. Succede, di solito dopo una bella battuta.\n\n## Quanto costa\n\n- La carta ripresa perde il valore di presa (siehe Begriff \"stechwert_verlieren\") e mantiene i suoi punti.\n- I punti di questa presa vanno agli avversari del giocatore in fallo.\n- Alla presa successiva esce il giocatore seduto a destra del giocatore in fallo.\n\nC'è un caso particolare: un giocatore dell'altra squadra ha già giocato nella presa e il giocatore alla sua destra è uscito per errore. Allora il giocatore dell'altra squadra resta nella presa.\n\n## Dove è diverso\n\nIn alcuni tipi di jass una carta senza valore di presa sarebbe un vantaggio. Lì lo mantiene: nel Differenzler, nello Schellenjass e nei jass della famiglia Hindersi (siehe Begriff \"expressions_hindersi\") come il Molotow. In compenso decidono gli avversari se alla presa successiva deve uscire il giocatore in fallo o il giocatore alla sua destra."
+  },
+  "fehlende_karte": {
+    "faqs": [
+      {
+        "answer": "Prima della prima presa il mazzo viene sostituito e lo stesso mazziere dà di nuovo. A mano in corso gli avversari del giocatore interessato decidono se si ridanno le carte o si gioca fino in fondo.",
+        "question": "Che cosa vale se nel jass manca una carta?"
+      }
+    ],
+    "id": "fehlende_karte",
+    "metadata": {
+      "seoDescription": "Manca una carta. Che cosa vale dipende da quando ce ne si accorge: prima della prima presa ridà lo stesso, dopo decidono gli avversari.",
+      "seoTitle": "Nel jass manca una carta: che cosa vale? | Jass-Wiki",
+      "titel": "Carta mancante"
+    },
+    "text": "Prima si guarda sotto il tavolo. Se la carta resta introvabile, conta il momento: prima della prima presa si ridanno le carte, dopo la scelta spetta agli avversari.\n\n## Prima della prima presa\n\nIl mazzo viene sostituito e lo stesso mazziere dà di nuovo. Lo stesso vale se una carta è rovinata.\n\n## A mano in corso\n\nGli avversari del giocatore a cui manca la carta scelgono:\n\n- La mano viene annullata (siehe Begriff \"spiel_annullieren\") e si ridanno le carte.\n- La mano viene giocata fino in fondo. La carta mancante allora non ha più valore di presa."
+  },
+  "fragen_waehrend_spiel": {
+    "faqs": [
+      {
+        "answer": "Tutto ciò che non rivela nulla delle carte, per esempio a chi tocca o come si sta sulla lavagna.",
+        "question": "Che cosa si può chiedere durante la mano?"
+      },
+      {
+        "answer": "No. La domanda è «Spielverrat», e anche la risposta.",
+        "question": "Si può chiedere se una carta è già stata giocata?"
+      }
+    ],
+    "id": "fragen_waehrend_spiel",
+    "metadata": {
+      "seoDescription": "«A chi tocca?» nel jass è permesso, «L'asso è già uscito?» è vietato. Dove passa il limite.",
+      "seoTitle": "Che cosa si può chiedere nel jass? | Jass-Wiki",
+      "titel": "Domande durante il gioco"
+    },
+    "text": "Si può chiedere finché la risposta non rivela nulla delle carte.\n\n| Permesso | Vietato |\n|---|---|\n| «A chi tocca?» | «L'asso è già uscito?» |\n| «Come siamo sulla lavagna?» | «Schellen è già stato giocato?» |\n\nChe cosa c'era nelle prese, ognuno deve averlo in testa. Chi lo chiede commette «Spielverrat» (siehe Begriff \"spielverrat\"). Chi risponde, anche."
+  },
   "general_card_values": {
     "faqs": [
       {
@@ -223,6 +383,86 @@
       "titel": "Valori delle carte"
     },
     "text": "Nell'Obenabe il Banner perde contro Under, Ober e re. Eppure vale più di tutti e tre insieme. Nel jass forza e punti sono due cose diverse.\n\n| Carta | Seme di briscola | Altri semi | Obenabe | Undenufe |\n|---|---|---|---|---|\n| Asso | 11 | 11 | 11 | 0 |\n| Re | 4 | 4 | 4 | 4 |\n| Ober | 3 | 3 | 3 | 3 |\n| Under | 20 (Puur) | 2 | 2 | 2 |\n| Banner | 10 | 10 | 10 | 10 |\n| Nove | 14 (Nell) | 0 | 0 | 0 |\n| Otto | 0 | 0 | 8 | 8 |\n| Sette | 0 | 0 | 0 | 0 |\n| Sei | 0 | 0 | 0 | 11 |\n\nNelle carte francesi (siehe Begriff \"expressions_kartenfarben\") Ober, Under e Banner si chiamano donna, fante e dieci. I valori sono gli stessi.\n\n## Con la briscola\n\nDue carte fanno carriera: l'Under diventa il Puur (siehe Begriff \"expressions_trumpf_bauer\") e vale 20 punti invece di 2. Il nove diventa il Nell (siehe Begriff \"expressions_nell\") e vale 14 invece di niente.\n\n## Senza briscola\n\nNell'Obenabe (siehe Begriff \"expressions_obenabe\") e nell'Undenufe (siehe Begriff \"expressions_undenufe\") non ci sono né Puur né Nell. Mancano così 32 punti. I quattro otto, da 8 punti ciascuno, li compensano. Nell'Undenufe il sei, carta più forte, prende in più gli 11 punti dell'asso.\n\nCosì le carte danno sempre 152 punti. Con i 5 dell'ultima presa si arriva a 157."
+  },
+  "general_dealing_methods": {
+    "faqs": [
+      {
+        "answer": "In senso antiorario. Il mazziere comincia dal giocatore alla sua destra.",
+        "question": "In che senso si danno le carte nel jass?"
+      },
+      {
+        "answer": "Tre. Dopo tre giri ognuno ne ha nove.",
+        "question": "Quante carte alla volta si danno nello Schieber?"
+      }
+    ],
+    "id": "general_dealing_methods",
+    "metadata": {
+      "seoDescription": "Nel jass si dà in senso antiorario, prima al giocatore a destra, nello Schieber tre volte tre carte. Il senso si ricorda con uno schiaffo.",
+      "seoTitle": "Dare le carte nel jass: senso e numero | Jass-Wiki",
+      "titel": "Carte da jass: modi di distribuire"
+    },
+    "text": "Altrove le carte si danno per lo più in senso orario. In Svizzera si danno in senso antiorario e si gioca anche così. Chi non riesce a ricordarlo si aiuta con il detto: «Sempre nel verso dello schiaffo.» Vale per i destrimani.\n\n## Come si fa nello Schieber\n\n1. Il mazziere comincia alla sua destra, da chi è di mano (siehe Begriff \"expressions_vorhand\").\n2. Ognuno riceve tre carte.\n3. Il mazziere lo fa tre volte. Alla fine ognuno ha nove carte e tutte le 36 sono distribuite.\n\n## Dove è diverso\n\n| Tipo di jass | Come si danno le carte |\n|---|---|\n| «Bieter in tre» (siehe Begriff \"variants_strategic_bieder\"), prima mano | due volte cinque, sei carte restano sul tavolo |\n| Bieter in tre, dalla seconda mano | tre volte quattro |\n| Schnüffler (siehe Begriff \"variants_two_player_schnueffler\") | tre volte quattro, dodici carte restano nel tallone |\n\nTutto il resto, dal mescolare al reclamo, si trova sotto «Dare le carte» (siehe Begriff \"spiel_geben\")."
+  },
+  "general_dealing_special": {
+    "faqs": [
+      {
+        "answer": "Sì, secondo il tipo di jass. Nell'Aucho in quattro il mazziere non si dà nessuna carta, nel Ramset sul tavolo c'è un «Blinder».",
+        "question": "Nel jass ci sono regole speciali per dare le carte?"
+      },
+      {
+        "answer": "Sì. Prima si mescola, poi si alza.",
+        "question": "Bisogna alzare in ogni tipo di jass?"
+      }
+    ],
+    "id": "general_dealing_special",
+    "metadata": {
+      "seoDescription": "Nello Zwick si «schleckt», nell'Aucho il mazziere resta senza carte e nel Ramset una mano resta per nessuno. Regole speciali nel dare le carte.",
+      "seoTitle": "Regole del dare: Schlecken, Lukas, Blinder | Jass-Wiki",
+      "titel": "Regole speciali nella distribuzione"
+    },
+    "text": "Nell'Aucho in quattro il mazziere dà le carte a tutti, tranne che a sé stesso. Anche altri tipi di jass hanno regole proprie per la distribuzione.\n\n| Tipo di jass | Che cosa cambia nel dare le carte |\n|---|---|\n| Zwick-Jass (siehe Begriff \"variants_multi_player_zwick_jass\") | Chi alza può «schlecken» (siehe Begriff \"expressions_schlecken\"): guardare fino a cinque carte da sotto e tenere le buone |\n| «Aucho in quattro» (siehe Begriff \"variants_strategic_aucho_vier\") | Il mazziere dà nove carte a ciascuno degli altri tre e nessuna a sé stesso. Il resto si chiama «Lukas» (siehe Begriff \"expressions_lukas\") |\n| Ramset (siehe Begriff \"variants_multi_player_ramset\") | Ognuno riceve cinque carte. Fino a cinque giocatori, sul tavolo c'è in più un «Blinder» (siehe Begriff \"expressions_blinder\") |\n| «Handjass in tre» (siehe Begriff \"variants_strategic_handjass_bessern_drei\") | Ognuno riceve nove carte e in più tre coperte, per migliorare, «bessern» (siehe Begriff \"expressions_bessern\") |\n\nL'inizio è uguale ovunque: prima si mescola (siehe Begriff \"mischen\"), poi si alza (siehe Begriff \"abheben\")."
+  },
+  "general_game_end": {
+    "faqs": [
+      {
+        "answer": "Quando una squadra ha raggiunto l'obiettivo e lo dichiara.",
+        "question": "Quando finisce una partita di jass?"
+      },
+      {
+        "answer": "Tra due partite.",
+        "question": "Quando si può cambiare posto nel jass?"
+      }
+    ],
+    "id": "general_game_end",
+    "metadata": {
+      "seoDescription": "Una partita finisce quando una squadra dichiara di aver raggiunto l'obiettivo con abbastanza punti. Come una mano finisce prima e quando si cambia posto.",
+      "seoTitle": "Fine della partita nel jass: quando si chiude? | Jass-Wiki",
+      "titel": "Fine della partita: regole"
+    },
+    "text": "Una partita (siehe Begriff \"expressions_partie\") può finire in mezzo a una mano: appena una squadra ha raggiunto l'obiettivo e lo dichiara, «sich bedanken» (siehe Begriff \"bedanken\"). Altrimenti si giocano tutte e nove le prese. Poi si conta, si segna e si ridanno le carte.\n\n## Quando una mano finisce prima\n\n- **«Zusammenwerfen»** (siehe Begriff \"zusammenwerfen\"): le due squadre sono d'accordo di dimenticare questa mano. Si ridanno le carte.\n- **Annullare** (siehe Begriff \"spiel_annullieren\"): dopo una grave infrazione la mano viene cancellata.\n\n## Cambiare posto\n\nSi cambia posto tra due partite. Chi si alza prima per sfuggire al posto sfortunato deve risedersi."
+  },
+  "general_geography_regions": {
+    "faqs": [
+      {
+        "answer": "Nella Svizzera centrale con Lucerna e Zugo, a Zurigo, Glarona, Sciaffusa, San Gallo, nei due Appenzello e in Argovia a est della Reuss.",
+        "question": "In quali cantoni si gioca a jass con le carte svizzero-tedesche?"
+      },
+      {
+        "answer": "In Romandia, a Berna, Soletta, nei due Basilea, in Vallese, in Ticino, in Turgovia, in gran parte dei Grigioni e in Argovia a ovest della Reuss.",
+        "question": "In quali cantoni si gioca a jass con le carte francesi?"
+      },
+      {
+        "answer": "Lungo la linea Brünig-Napf-Reuss, al centro della Svizzera tedesca. Il Röstigraben si trova da 50 a 100 chilometri più a ovest.",
+        "question": "Dove passa il confine delle carte in Svizzera?"
+      }
+    ],
+    "id": "general_geography_regions",
+    "metadata": {
+      "seoDescription": "A Lucerna si gioca con Rosen e Schilten, a Berna con cuori e picche. Dove passa il confine delle carte e quale cantone gioca con quali carte.",
+      "seoTitle": "Confine delle carte: chi gioca con cosa? | Jass-Wiki",
+      "titel": "Il confine delle carte in Svizzera"
+    },
+    "text": "Chi va da Berna a Lucerna cambia mazzo per strada. A Berna sul tavolo ci sono cuori e picche, a Lucerna Rosen e Schilten. Qui come là si gioca a jass con le stesse regole.\n\n## Dove passa il confine\n\nIl confine delle carte attraversa il centro della Svizzera tedesca. Segue il confine orientale del Canton Berna, prosegue tra Lucerna e l'Argovia e poi lungo la Reuss e l'Aar. Gli etnologi lo chiamano linea Brünig-Napf-Reuss. Il Röstigraben si trova da 50 a 100 chilometri più a ovest.\n\n## Chi gioca con quali carte\n\n| Carte svizzero-tedesche | Carte francesi |\n|---|---|\n| Svizzera centrale con Lucerna e Zugo | Romandia |\n| Zurigo | Berna, Soletta e i due Basilea |\n| Glarona | Vallese e Ticino |\n| Sciaffusa | Turgovia |\n| San Gallo e i due Appenzello | gran parte dei Grigioni |\n| Argovia a est della Reuss | Argovia a ovest della Reuss |\n\nL'Argovia non è riuscita a decidersi. La Turgovia invece sa esattamente che cosa vuole: si trova all'estremo est, tra Rosen e Schilten, e gioca con cuori e picche.\n\n## Perché proprio lì\n\nL'Ufficio federale della cultura vi vede un antico confine: da una parte il territorio bernese riformato, dall'altra la Svizzera centrale cattolica. Il linguista Walter Haas arriva a una data più recente. Secondo lui l'odierna immagine francese delle carte arrivò in Svizzera probabilmente verso il 1860 e si impose come carta da jass solo verso il 1900. Come confine delle carte, l'antica linea sarebbe quindi più giovane della ferrovia svizzera.\n\nCome si passa da un mazzo all'altro si trova sotto le carte da jass (siehe Begriff \"expressions_kartenfarben\").\n\n## Fonti\n\n- [Jassen](https://www.lebendige-traditionen.ch/de/jassen), Tradizioni viventi della Svizzera, Ufficio federale della cultura, descrizione dettagliata del marzo 2024.\n- Walter Haas: «Die ‹französischen Jasskarten›. Über den Wandel von Objekten der Alltagskultur», Schweizerisches Archiv für Volkskunde 109 (2013), pp. 133 a 148."
   },
   "general_most_important_rules": {
     "faqs": [
@@ -254,6 +494,25 @@
       "titel": "Regole di base"
     },
     "text": "Queste regole valgono in quasi tutti i tipi di jass. La maggior parte si basa su di esse e cambia il numero di carte, di prese o il punteggio.\n\n## Svolgimento di una mano\n\n- **Ordine:** si gioca in senso antiorario, cioè verso destra. Chi è di mano (siehe Begriff \"expressions_vorhand\"), cioè il giocatore a destra del mazziere, esce.\n- **Presa:** ognuno posa una carta. Quattro carte formano una presa. La presa va alla briscola più alta. Altrimenti va alla carta più forte del seme giocato, nell'Undenufe alla più bassa.\n- **Successione delle prese:** chi fa la presa esce alla presa successiva.\n- **Fine della mano:** dopo nove prese la mano è finita. Si contano i punti delle carte, i saggi, la mazza, il match e l'ultima presa (siehe Begriff \"general_scoring_rules\").\n\n## Regole essenziali\n\n- **Rispondere al seme («farben»):** chi ha il seme giocato deve giocarlo. Con una briscola (siehe Begriff \"expressions_trumpffarbe\") si può tagliare anche se si ha il seme. Chi non ha il seme può giocare una carta qualsiasi (siehe Begriff \"nichtfarben\"). Il Puur si può tenere anche quando si esce di briscola (siehe Begriff \"expressions_trumpf_bauer\").\n- **«Untertrumpfen»:** se si è usciti con un altro seme e nella presa c'è già una briscola, un'altra briscola dev'essere più alta. Tagliare è facoltativo. Chi ha ormai solo briscole può giocare una briscola più bassa. Nei giochi di Hindersi vale una regola propria (siehe Begriff \"untertrumpfen\").\n\n## Varianti\n\nA seconda del tipo di jass valgono piccole varianti. Ciò che un tavolo stabilisce prima della mano è regola del tavolo (siehe Begriff \"regeln_tischregel\").\n\n## Quando qualcuno infrange una regola\n\nChi infrange una di queste regole perde, a seconda del caso, il valore di presa della sua carta o la mano."
+  },
+  "general_playing_errors": {
+    "faqs": [
+      {
+        "answer": "La presa va agli avversari. La carta sbagliata viene scambiata con quella giusta ed entrambe perdono il valore di presa. Se ce ne si accorge solo dopo aver girato la presa, questa presa e tutte le successive vanno agli avversari.",
+        "question": "Che cosa succede se nel jass si gioca il seme sbagliato?"
+      },
+      {
+        "answer": "No. Chi ha giocato troppo presto lascia la carta sul tavolo. Torna in mano se è uscito il giocatore sbagliato. Con il seme sbagliato viene scambiata.",
+        "question": "Si può riprendere una carta giocata?"
+      }
+    ],
+    "id": "general_playing_errors",
+    "metadata": {
+      "seoDescription": "Seme sbagliato, carta caduta, giocata troppo presto, sguardo nelle prese: che cosa vale nel jass. La panoramica per i casi controversi.",
+      "seoTitle": "Errori nel jass: che cosa vale se va storto | Jass-Wiki",
+      "titel": "Errori di gioco: panoramica"
+    },
+    "text": "Anche ai buoni giocatori capita che una carta cada di mano. Che cosa vale allora, conviene chiarirlo prima che qualcuno alzi la voce.\n\n## Giocando\n\n| Che cosa è successo | Che cosa vale |\n|---|---|\n| «Seme sbagliato» (siehe Begriff \"nichtfarben\"), notato prima di girare la presa | La presa va agli avversari, la carta viene scambiata, entrambe le carte perdono il valore di presa |\n| Seme sbagliato, notato solo dopo aver girato la presa | Questa presa e tutte le successive vanno agli avversari |\n| «Esce il giocatore sbagliato» (siehe Begriff \"falscher_spieler\") | La carta torna in mano e perde il valore di presa, esce il giocatore giusto, i punti della presa vanno agli avversari |\n| «Giocata troppo presto» (siehe Begriff \"vorspielen\") | La carta resta sul tavolo |\n| «Due carte alla volta» (siehe Begriff \"zwei_karten_spielen\") | Entrambe perdono il valore di presa, gli avversari dicono quale vale |\n| «Carta caduta di mano» (siehe Begriff \"karte_faellt_runter\") | Gli avversari decidono come si prosegue |\n| «Manca una carta a mano in corso» (siehe Begriff \"fehlende_karte\") | Gli avversari decidono: ridare o giocare fino in fondo |\n\n## Con le prese\n\n| Che cosa è successo | Che cosa vale |\n|---|---|\n| «Sguardo nelle prese girate» (siehe Begriff \"nachschauen_gekehrter_stiche\") | I punti di queste carte vanno agli avversari |\n| «Presa lasciata scoperta» (siehe Begriff \"liegengelassene_stiche\") | Appena la presa successiva è finita, la vecchia appartiene agli avversari |\n| «Nessuno ha contato» (siehe Begriff \"kartenpunkte_nicht_gezaehlt\") | Le due squadre stimano e si mettono d'accordo |\n\n## Parlando\n\n| Che cosa è successo | Che cosa vale |\n|---|---|\n| «Carte tradite» (siehe Begriff \"spielverrat\") | Gli avversari possono far annullare la mano |\n\nUna carta che perde il valore di presa (siehe Begriff \"stechwert_verlieren\") non può più fare una presa. I suoi punti continuano a contare. E sopra tutto sta la regola del tavolo (siehe Begriff \"regeln_tischregel\"): vale ciò che il tavolo ha stabilito prima della prima mano."
   },
   "general_schieber": {
     "faqs": [
@@ -418,6 +677,49 @@
     },
     "text": "Un'app lavagna del jass segna (siehe Begriff \"schreiben\") i punti al tavolo, fa i totali e mostra il punteggio. Negli App Store più app di fornitori diversi portano il nome «Jasstafel». Stato: novembre 2026.\n\n## Panoramica delle app lavagna del jass\n\n| App | Fornitore | Piattaforme | Varianti |\n|---|---|---|---|\n| JassGuru | Jassverband Schweiz | Browser, iPhone, Android | Schieber |\n| Schweizer Jasstafel, su Android «Jasstafel» | Simon Steinmann | iPhone, Android | Schieber, Coiffeur, Molotow |\n| Jasstafel by NiceApps | NiceApps GmbH | iPhone, Android | Schieber |\n| Jasstafel | Sandro Meier | iPhone | Schieber, Coiffeur, Differenzler |\n| Jasstafel Pro | Yannick Mueller | iPhone | Schieber, Coiffeur, Molotow, Differenzler |\n| Jasstafel Pro by NiceApps | NiceApps GmbH | iPhone | Schieber |\n| Molotow | Lukas Egli | iPhone, Android | Molotow |\n| [Jasstafel di wyys.ch](https://wyys.ch/werkzeuge/jasstafel) | wyys.ch | Browser | Schieber, Coiffeur |\n\nLe indicazioni provengono dai fornitori e dagli App Store.\n\n## La lavagna della Federazione\n\nLa lavagna di JassGuru (siehe Begriff \"jassapps_jassguru\") è quella della Federazione Svizzera di Jass. Segna punti, segni, «Berg» e vittoria. Ogni partita viene salvata: ne nascono statistiche e classifica per il gruppo di jass.\n\n## Che cosa offrono in più alcune app\n\n- La Schweizer Jasstafel di Simon Steinmann è open source e gestisce più profili per lavagna\n- Jasstafel Pro di Yannick Mueller offre anche lavagne per Canasta e Tichu ed esporta le statistiche di gioco\n- Molotow di Lukas Egli verifica che le prese facciano in tutto 157 punti"
   },
+  "karte_faellt_runter": {
+    "faqs": [
+      {
+        "answer": "Decidono gli avversari: continuare, annullare la mano o pretendere la presa in corso. La carta perde in ogni caso il valore di presa.",
+        "question": "Che cosa succede se nel jass una carta cade di mano?"
+      }
+    ],
+    "id": "karte_faellt_runter",
+    "metadata": {
+      "seoDescription": "Se nel jass una carta cade scoperta sul tavolo, decidono gli avversari: continuare, annullare o pretendere la presa.",
+      "seoTitle": "Carta caduta di mano: che cosa vale nel jass? | Jass-Wiki",
+      "titel": "Carta caduta"
+    },
+    "text": "Se durante la mano una carta cade di mano in modo che gli altri la vedano, decidono gli avversari. Hanno tre possibilità:\n\n- **Continuare a giocare:** la mano prosegue normalmente.\n- **Ridare le carte:** la mano viene annullata (siehe Begriff \"spiel_annullieren\"). Lo stesso mazziere dà di nuovo.\n- **Pretendere la presa:** la presa in corso va a loro. Poi esce il giocatore seduto a destra dello sfortunato, come per il «Nichtfarben» (siehe Begriff \"nichtfarben\").\n\nIn ogni caso la carta caduta di mano perde il valore di presa (siehe Begriff \"stechwert_verlieren\"). Se era il Puur, fa particolarmente male."
+  },
+  "karte_zu_frueh": {
+    "faqs": [
+      {
+        "answer": "Durante una presa in corso sì, purché non sia un segnale. Prima che la nuova presa sia cominciata è vietato.",
+        "question": "Si può prendere in mano la carta già prima?"
+      }
+    ],
+    "id": "karte_zu_frueh",
+    "metadata": {
+      "seoDescription": "Nel jass tenere pronta la carta successiva prima che cominci la presa è vietato. Durante la presa è permesso, purché non sia un segnale.",
+      "titel": "Prendere in mano la carta troppo presto"
+    },
+    "text": "La carta successiva resta tra le carte in mano finché la nuova presa non è cominciata. Prenderla in mano prima è vietato. Chi lo fa mostra a tutti che non ha più bisogno di riflettere.\n\nSe la presa è già in corso, si può tenere pronta la propria carta, purché non diventi un segnale. Altrimenti è «Spielverrat» (siehe Begriff \"spielverrat\")."
+  },
+  "liegengelassene_stiche": {
+    "faqs": [
+      {
+        "answer": "Se la presa successiva è finita e la vecchia è ancora scoperta, le sue carte vanno agli avversari.",
+        "question": "Che cosa succede se si lascia una presa sul tavolo?"
+      }
+    ],
+    "id": "liegengelassene_stiche",
+    "metadata": {
+      "seoDescription": "Chi fa una presa la gira subito. Se resta scoperta finché la successiva è finita, nel jass appartiene agli avversari.",
+      "titel": "Prese lasciate sul tavolo"
+    },
+    "text": "Chi fa una presa la prende a sé e la gira subito. Se è ancora scoperta quando la presa successiva è finita, le carte appartengono agli avversari.\n\nSembra severo. Ma una presa scoperta è un bigino per tutto il tavolo."
+  },
   "matsch": {
     "faqs": [
       {
@@ -449,6 +751,215 @@
     },
     "text": "Nello Schieber (siehe Begriff \"general_schieber\") il valore delle carte dipende dalla scelta. Con briscola, in Obenabe e in Undenufe le carte valgono in tutto 152 punti ogni volta, 157 con l'ultima presa.\n\n| Carta | Seme di briscola | Altri semi con briscola | Obenabe | Undenufe |\n|---|---|---|---|---|\n| Asso | 11 | 11 | 11 | 0 |\n| Re | 4 | 4 | 4 | 4 |\n| Ober | 3 | 3 | 3 | 3 |\n| Under | 20 (Puur) | 2 | 2 | 2 |\n| Banner | 10 | 10 | 10 | 10 |\n| Nove | 14 (Nell) | 0 | 0 | 0 |\n| Otto | 0 | 0 | 8 | 8 |\n| Sette | 0 | 0 | 0 | 0 |\n| Sei | 0 | 0 | 0 | 11 |\n\nScelta per scelta:\n\n**Obenabe:**\n• Nell'Obenabe gli assi valgono 11 punti ciascuno e gli otto 8 punti\n\n**Undenufe:**\n• Nell'Undenufe i sei valgono 11 punti ciascuno e gli otto 8 punti\n\n**Slalom:**\n• Nello Slalom valgono 11 punti ciascuno o gli assi O i sei, a seconda che si cominci con Obenabe o con Undenufe\n• Gli otto valgono 8 punti\n\n**Quer/Guschti:**\n• Come nello Slalom, nel Quer valgono 11 punti ciascuno o gli assi O i sei, a seconda che si cominci con Obenabe o con Undenufe\n• Gli otto valgono 8 punti\n\n**3x3/Trio:**\n• Nel Trio il Puur vale 20 punti e il Nell 14 punti\n• Gli assi valgono 11 punti, che si cominci con Obenabe o con Undenufe\n• È diffuso anche che i sei valgano 11 punti al posto degli assi. Il tavolo lo stabilisce come regola del tavolo"
   },
+  "mischen": {
+    "faqs": [
+      {
+        "answer": "Il mazziere, prima di ogni mano.",
+        "question": "Chi mescola nel jass?"
+      },
+      {
+        "answer": "Sì, ognuno al tavolo può farlo, anche il partner del mazziere. Dopo l'alzata è troppo tardi.",
+        "question": "Si può chiedere che le carte vengano mescolate di nuovo?"
+      }
+    ],
+    "id": "mischen",
+    "metadata": {
+      "seoDescription": "Prima di ogni mano il mazziere mescola. Chi può fargli mescolare di nuovo e da quando è troppo tardi per reclamare.",
+      "titel": "Mescolare"
+    },
+    "text": "Prima di ogni mano il mazziere mescola bene le carte. Ognuno al tavolo può chiedere che mescoli di nuovo, anche il suo partner.\n\nSi deve reclamare prima dell'alzata (siehe Begriff \"abheben\"). Dopo, la mescolata si considera accettata, per quanto cattive siano le proprie carte."
+  },
+  "nachschauen_gekehrter_stiche": {
+    "faqs": [
+      {
+        "answer": "No. Chi lo fa perde i punti di quelle carte a favore degli avversari. Nel Differenzler si possono guardare le proprie prese.",
+        "question": "Si possono guardare le prese girate?"
+      },
+      {
+        "answer": "A molti tavoli sì. È una regola del tavolo che si stabilisce prima della mano.",
+        "question": "Si può riguardare la prima presa?"
+      }
+    ],
+    "id": "nachschauen_gekehrter_stiche",
+    "metadata": {
+      "seoDescription": "Le prese girate nel jass restano chiuse. Quanto costa guardarle e dove è permesso: nel Differenzler e spesso per la prima presa.",
+      "seoTitle": "Si possono guardare le prese nel jass? | Jass-Wiki",
+      "titel": "Guardare le prese girate"
+    },
+    "text": "Girata è girata. Chi durante la mano guarda in una presa girata perde i punti di quelle carte a favore degli avversari. Non ne nasce un match.\n\nCi sono due eccezioni:\n\n- **Differenzler:** lì ognuno può guardare le proprie prese. Deve sapere quanti punti gli mancano ancora per il suo pronostico.\n- **La prima presa:** a molti tavoli la si può guardare in qualsiasi momento. È una regola del tavolo (siehe Begriff \"regeln_tischregel\") e si stabilisce prima della mano."
+  },
+  "nichtfarben": {
+    "faqs": [
+      {
+        "answer": "Sì, chi ha il seme giocato deve rispondere o tagliare con una briscola.",
+        "question": "Nel jass bisogna rispondere al seme?"
+      },
+      {
+        "answer": "Se ce ne si accorge prima di girare la presa, la presa va agli avversari e la carta viene scambiata. Se ce ne si accorge solo dopo, questa presa e tutte le successive vanno agli avversari.",
+        "question": "Che cosa succede con il «Nichtfarben»?"
+      },
+      {
+        "answer": "No, può restare in mano.",
+        "question": "Bisogna dare il Puur quando si esce di briscola?"
+      }
+    ],
+    "id": "nichtfarben",
+    "metadata": {
+      "seoDescription": "Chi ha il seme giocato deve rispondere o tagliare. Che cosa vale se qualcuno non ha risposto e ce ne si accorge subito o più tardi.",
+      "seoTitle": "Non rispondere al seme: regola e penalità | Jass-Wiki",
+      "titel": "Rispondere al seme"
+    },
+    "text": "Chi ha il seme giocato deve rispondere al seme o tagliare. Chi posa altro non risponde al seme: è il «Nichtfarben». Costa almeno la presa. Di solito la colpa è di una carta nascosta dietro un'altra.\n\nRispondere al seme al tavolo si dice «farben», «Farbe angeben» o «Leih halten» (siehe Begriff \"expressions_leih_halten\").\n\n## Che cosa è permesso\n\n- **Tagliare:** nella maggior parte dei tipi di jass si può giocare una briscola anche se si ha il seme. Il limite lo fissa la regola dell'«Untertrumpfen» (siehe Begriff \"untertrumpfen\").\n- **Tenere il Puur:** se si esce di briscola, il Puur (siehe Begriff \"expressions_trumpf_bauer\") può restare in mano.\n- **Giocare liberamente:** chi non ha il seme posa ciò che vuole. Il limite dell'«Untertrumpfen» vale anche qui.\n\n## Quanto costa\n\n| Notato | Che cosa vale |\n|---|---|\n| prima che la presa sia girata | La presa va agli avversari. La carta sbagliata viene scambiata con quella giusta. Entrambe perdono il valore di presa (siehe Begriff \"stechwert_verlieren\") e mantengono i loro punti |\n| dopo che la presa è stata girata | Questa presa e tutte le successive vanno agli avversari, anche se ne risulta un match (siehe Begriff \"expressions_matsch\") o un «Kontermatsch» (siehe Begriff \"kontermatsch\") |\n\nSe il giocatore ha più carte del seme giusto, nello scambio deve dare la più alta. Fa eccezione il Puur.\n\nAlla presa successiva esce il giocatore seduto a destra del giocatore in fallo. Se il giocatore alla sua sinistra ha già giocato nella presa, continua lui.\n\n## Dove la penalità non si applica\n\nIn modalità di gioco come la Misère (siehe Begriff \"expressions_misere\") non si vuole fare nessuna presa. Una carta senza valore di presa sarebbe un regalo. Perciò questa regola non si applica.\n\n## Quanto si è severi\n\nMolti tavoli sono più indulgenti: le due carte perdono il valore di presa, ma le prese successive restano a chi le ha vinte."
+  },
+  "regeln_offizielle_jassregeln": {
+    "faqs": [
+      {
+        "answer": "Sì. La Federazione Svizzera di Jass basa le sue regole soprattutto su «STÖCK WYS STICH» di Dani Müller (2015) e le sviluppa in alcuni punti. Si trovano complete nel JassWiki.",
+        "question": "Esiste un regolamento ufficiale del jass?"
+      },
+      {
+        "answer": "«PUUR NÄLL ASS, Offizielles Schweizer Jassreglement» di Göpf Egg e Albert Hagenbucher e «STÖCK WYS STICH, Der neue Schweizer Jassführer» di Dani Müller (2015).",
+        "question": "Quali libri formano la base delle regole ufficiali del jass?"
+      },
+      {
+        "answer": "Sì. Ciò che il tavolo stabilisce prima della prima mano vale al suo tavolo.",
+        "question": "Le regole del tavolo hanno la precedenza sulle regole ufficiali del jass?"
+      },
+      {
+        "answer": "Con 2 segni, perché entrambi riescono così di rado.",
+        "question": "Come vengono valutati ora lo «Schneider» e il «Kontermatsch»?"
+      }
+    ],
+    "id": "regeln_offizielle_jassregeln",
+    "metadata": {
+      "seoDescription": "Le regole di jass della Federazione Svizzera di Jass e la loro base: «Puur Näll Ass» di Egg e Hagenbucher e «Stöck Wys Stich» di Dani Müller.",
+      "seoTitle": "Regole ufficiali del jass: base e fonti | Jass-Wiki",
+      "titel": "Regole ufficiali del jass"
+    },
+    "text": "Qui si trovano le regole di jass della Federazione Svizzera di Jass, complete e aperte a tutti. Poggiano sulle spalle di due libri.\n\nDue libri come base:\nLa prima pietra l'hanno posata Göpf Egg e Albert Hagenbucher con [«PUUR NÄLL ASS, Offizielles Schweizer Jassreglement»](/referenzen/). A questo regolamento si richiamano i giocatori da decenni.\n\nDani Müller l'ha sviluppato nel 2015 con [«STÖCK WYS STICH, Der neue Schweizer Jassführer»](/referenzen/). Formula le regole in modo più preciso e semplifica alcune regole speciali complicate.\n\nPerciò la [Federazione Svizzera di Jass](https://jassverband.ch) segue Dani Müller nella maggior parte delle questioni. In alcuni punti va un passo oltre: lo «Schneider» e il «Kontermatsch» contano 2 segni, perché riescono così di rado.\n\nAl proprio tavolo vale ciò che il tavolo stabilisce. La regola del tavolo viene prima di ogni regola di qui."
+  },
+  "regeln_tischregel": {
+    "faqs": [
+      {
+        "answer": "Un accordo che il tavolo prende prima della prima mano.",
+        "question": "Che cos'è una regola del tavolo nel jass?"
+      },
+      {
+        "answer": "Sì. Ciò che il tavolo ha stabilito vale al suo tavolo.",
+        "question": "La regola del tavolo viene prima delle regole ufficiali?"
+      }
+    ],
+    "id": "regeln_tischregel",
+    "metadata": {
+      "seoDescription": "Nel jass una regola del tavolo viene prima di ogni altra regola. Quando la si stabilisce e quali domande conviene fare prima della prima mano.",
+      "seoTitle": "Regola del tavolo: vale ciò che si è stabilito | Jass-Wiki",
+      "titel": "Regola del tavolo"
+    },
+    "text": "Una regola del tavolo è ciò che il tavolo stabilisce prima della prima mano. Viene prima di ogni altra regola, anche di quella della Federazione Svizzera di Jass. A un tavolo sconosciuto conviene perciò la domanda: «Come giocate?»\n\nTre cose sono diverse a molti tavoli:\n\n- se si può riguardare la prima presa (siehe Begriff \"nachschauen_gekehrter_stiche\")\n- quale regola di chiusura (siehe Begriff \"ausmachregel\") vale quando entrambe le squadre raggiungono l'obiettivo nella stessa presa\n- quali scelte sono permesse oltre a briscola, Obenabe e Undenufe\n\nChi chiede solo alla nona presa riceve la risposta che fa comodo agli altri."
+  },
+  "regeln_verschlagen": {
+    "faqs": [
+      {
+        "answer": "Giocare di proposito il seme sbagliato perché la propria carta forte perda il valore di presa e il partner possa fare le prese restanti.",
+        "question": "Che cosa significa «Verschlagen» nel jass?"
+      },
+      {
+        "answer": "Lo decide la regola del tavolo.",
+        "question": "Il «Verschlagen» è permesso?"
+      }
+    ],
+    "id": "regeln_verschlagen",
+    "metadata": {
+      "seoDescription": "«Verschlagen» significa giocare di proposito il seme sbagliato, perché una carta forte non intralci il partner. Se è permesso.",
+      "titel": "Verschlagen"
+    },
+    "text": "Il «Verschlagen» è un «Nichtfarben» (siehe Begriff \"nichtfarben\") volontario: si gioca il seme sbagliato perché la carta perda il valore di presa. Se è permesso, lo decide la regola del tavolo (siehe Begriff \"regeln_tischregel\").\n\nCi si arriva quando il partner potrebbe fare tutte le prese restanti e il proprio «Bock» (siehe Begriff \"expressions_bock\") singolo (siehe Begriff \"expressions_solokarte\") gli sbarra la strada. Senza valore di presa l'ostacolo sparisce. Così una penalità diventa un vantaggio."
+  },
+  "rest_machen": {
+    "faqs": [
+      {
+        "answer": "Quando tutte le prese restanti sono sicure, da soli o insieme al partner.",
+        "question": "Quando si può fare il resto?"
+      },
+      {
+        "answer": "Tutte le prese restanti vanno agli avversari, anche se una presa per loro era improbabile.",
+        "question": "Che cosa succede se il resto non è vero?"
+      }
+    ],
+    "id": "rest_machen",
+    "metadata": {
+      "seoDescription": "Chi è sicuro di tutte le prese restanti dice «il resto» e mette giù le carte. Che cosa succede se poi non è vero.",
+      "seoTitle": "Fare il resto nel jass: abbreviare con rischio | Jass-Wiki",
+      "titel": "Fare il resto"
+    },
+    "text": "Se tutte le prese restanti sono sicure, si può abbreviare la mano. Si dice «il resto» e si mettono giù le carte scoperte. Vale anche se ci si riesce solo insieme al partner.\n\nSe non è vero, tutte le prese restanti vanno agli avversari. Basta che uno di loro possa in teoria fare ancora una presa, per esempio con una carta «geklemmt» (siehe Begriff \"expressions_klemmen\").\n\nSe chi ha scelto è sicuro di tutte e nove le prese già prima della prima presa, è un «match dichiarato» (siehe Begriff \"hingelegter_matsch\"). Lì la penalità è ancora più alta."
+  },
+  "spiel_annullieren": {
+    "faqs": [
+      {
+        "answer": "Non conta nulla, anche i punti dei saggi già segnati vengono cancellati. Lo stesso mazziere dà di nuovo.",
+        "question": "Che cosa succede quando una mano viene annullata?"
+      }
+    ],
+    "id": "spiel_annullieren",
+    "metadata": {
+      "seoDescription": "Se una mano viene annullata non conta nulla, nemmeno i punti dei saggi. Lo stesso mazziere dà di nuovo. Quando succede.",
+      "titel": "Annullare la mano"
+    },
+    "text": "Una mano annullata non è mai esistita. I suoi punti non vengono segnati e i punti dei saggi già sulla lavagna vengono cancellati. Lo stesso mazziere dà di nuovo.\n\nSuccede per esempio dopo uno «Spielverrat» (siehe Begriff \"spielverrat\"), se gli avversari lo chiedono. Se le due squadre si accordano per ridare le carte, si chiama «Zusammenwerfen» (siehe Begriff \"zusammenwerfen\")."
+  },
+  "spiel_geben": {
+    "faqs": [
+      {
+        "answer": "Dopo ogni mano il giocatore successivo a destra. Dopo una partita finita, i perdenti stabiliscono chi dà.",
+        "question": "Chi dà le carte nel jass?"
+      },
+      {
+        "answer": "Con 9 carte per giocatore tre volte 3, con 12 tre volte 4 o quattro volte 3.",
+        "question": "Quante carte si danno alla volta?"
+      },
+      {
+        "answer": "Ognuno può reclamare finché non gioca la sua prima carta. Una volta girata la prima presa, resta così.",
+        "question": "Che cosa vale se ha dato il giocatore sbagliato?"
+      }
+    ],
+    "id": "spiel_geben",
+    "metadata": {
+      "seoDescription": "Mescolare, alzare, dare in senso antiorario: chi dà le carte nel jass, quante alla volta e fino a quando si può reclamare.",
+      "seoTitle": "Dare le carte nel jass: chi dà e come | Jass-Wiki",
+      "titel": "Dare le carte"
+    },
+    "text": "Per dare le carte nessuno deve offrirsi volontario. Dopo ogni mano tocca al successivo a destra.\n\n## Lo svolgimento\n\n1. Il mazziere mescola (siehe Begriff \"mischen\").\n2. Il giocatore alla sua sinistra alza (siehe Begriff \"abheben\").\n3. Il mazziere dà le carte dall'alto, in senso antiorario, prima al giocatore alla sua destra. È chi è di mano (siehe Begriff \"expressions_vorhand\").\n4. Le carte restano coperte.\n\n## Quante alla volta\n\n| Carte per giocatore | Si danno |\n|---|---|\n| 12 | tre volte 4 o quattro volte 3 |\n| 10 | due volte 5 |\n| 9 | tre volte 3 |\n| 8 | due volte 4 |\n| 7 | una volta 4, una volta 3 |\n\n## Chi comincia\n\nChi dà la primissima mano lo regola ogni tipo di jass da sé. Dopo una partita (siehe Begriff \"expressions_partie\") finita, i perdenti stabiliscono chi dà dopo. Una piccola consolazione.\n\n## Se dà il giocatore sbagliato\n\nSe le carte vengono date nell'ordine sbagliato, ognuno può reclamare finché non gioca la sua prima carta. Allora ridà chi sarebbe stato di turno. Una volta girata la prima presa, resta così.\n\n## Se avanzano carte\n\nSe le carte rimanenti formano un tallone (siehe Begriff \"expressions_stapel\"), il mazziere conta se ci sono tutte. Se ci si accorge solo più tardi che una carta manca o è di troppo, restano valide le mani in cui la prima presa era già girata. Di più sotto «Carta mancante» (siehe Begriff \"fehlende_karte\")."
+  },
+  "spiel_vergeben": {
+    "faqs": [
+      {
+        "answer": "Quando qualcuno ha troppe o troppo poche carte, quando nel dare si è vista la faccia di una carta o quando manca una carta.",
+        "question": "Quando si devono ridare le carte nel jass?"
+      }
+    ],
+    "id": "spiel_vergeben",
+    "metadata": {
+      "seoDescription": "Numero di carte diverso, una figura era visibile o manca una carta: allora la distribuzione è sbagliata e si ridanno le carte.",
+      "seoTitle": "Errore nel dare: quando si ridà nel jass? | Jass-Wiki",
+      "titel": "Errore nella distribuzione"
+    },
+    "text": "La distribuzione è sbagliata quando nel dare le carte qualcosa è andato storto. Allora si ridanno le carte. Se anche al mazziere si perdona, lo decide il tavolo.\n\nContano tre errori:\n\n- I giocatori hanno ricevuto un numero di carte diverso.\n- Nel dare le carte si è vista la faccia di una carta.\n- Dopo la distribuzione manca una carta.\n\nChi ridà, lo stesso o il successivo, è indicato per ogni tipo di jass. Se una carta manca (siehe Begriff \"fehlende_karte\") del tutto, prima si sostituisce il mazzo e lo stesso mazziere dà di nuovo."
+  },
+  "spielverlust": {
+    "faqs": [
+      {
+        "answer": "Per esempio quando si buttano le carte. La squadra non riceve punti e gli avversari possono segnare un match.",
+        "question": "Quando nel jass si perde tutta la mano?"
+      }
+    ],
+    "id": "spielverlust",
+    "metadata": {
+      "seoDescription": "Chi nel jass butta le carte perde tutta la mano. Che cosa possono segnare allora gli avversari e che cosa vale con un saggio sbagliato.",
+      "titel": "Perdita della mano"
+    },
+    "text": "Molti errori costano una presa. Chi butta le carte perde tutta la mano.\n\nNon viene rigiocata. La squadra in fallo non riceve punti, gli avversari possono segnare un match (siehe Begriff \"expressions_matsch\"). Chi butta le carte per la rabbia di una mano cattiva ne fa quindi la peggiore della serata.\n\nCon un saggio sbagliato (siehe Begriff \"expressions_weis\") il saggio viene cancellato. Poi gli avversari scelgono se si continua o si ridanno le carte. Una penalità più alta la stabilisce il tavolo prima della partita."
+  },
   "spielverrat": {
     "faqs": [
       {
@@ -471,6 +982,52 @@
       "titel": "Spielverrat"
     },
     "text": "Nel jass si parla con le carte. Tutto il resto che ne rivela qualcosa è «Spielverrat», il tradimento del gioco.\n\n## Che cosa ne fa parte\n\n- I commenti (siehe Begriff \"expressions_schnorren\") su carte già giocate\n- Gli accenni a carte forti, anche un «Bock» (siehe Begriff \"expressions_bock\") detto sottovoce\n- Le indicazioni su semi che qualcuno ha attirato o scartato\n- I consigli di tattica\n- I commenti sui punti che l'avversario sta facendo in questa mano\n- Bussare sul tavolo\n- Sguardi, gesti e mimica\n- Le domande che rivelano qualcosa, per esempio «Di chi è questa presa?»\n\nAnche la risposta a una domanda del genere è vietata. «Quante briscole sono uscite?» mette quindi in difficoltà due giocatori in un colpo solo.\n\n## Che cosa costa\n\nGli avversari possono chiedere che la mano sia annullata (siehe Begriff \"spiel_annullieren\"), insieme ai punti già segnati.\n\n## Che cosa è permesso\n\nTutto ciò che non rivela niente sulle carte e sui punti di questa mano. Questo vale anche per le domande (siehe Begriff \"fragen_waehrend_spiel\"). Nell'Aucho (siehe Begriff \"variants_strategic_aucho_vier\") sono permesse tre domande: se fare la presa o caricare, se uscire alto o basso, se giocare una carta bassa o alta."
+  },
+  "stechwert_verlieren": {
+    "faqs": [
+      {
+        "answer": "Non può più fare una presa. Mantiene i suoi punti.",
+        "question": "Che cosa significa che una carta perde il valore di presa?"
+      },
+      {
+        "answer": "Solo all'ultima presa. Il seme lo fissa allora il giocatore di destra con la sua carta.",
+        "question": "Si può uscire con una carta senza valore di presa?"
+      },
+      {
+        "answer": "Sì. Mantiene i suoi 20 punti.",
+        "question": "Anche il Puur può perdere il valore di presa?"
+      }
+    ],
+    "id": "stechwert_verlieren",
+    "metadata": {
+      "seoDescription": "Dopo certi errori una carta perde il valore di presa. Mantiene i suoi punti. Che cosa si può ancora fare con lei e che cosa vale per il Puur.",
+      "seoTitle": "Carta senza valore di presa: che cosa vale? | Jass-Wiki",
+      "titel": "Perdere il valore di presa"
+    },
+    "text": "Può toccare perfino il Puur: dopo certi errori una carta non prende più. Mantiene i suoi punti.\n\n## Quando succede\n\nPer esempio con questi errori:\n\n- «Esce il giocatore sbagliato» (siehe Begriff \"falscher_spieler\")\n- «Seme sbagliato» (siehe Begriff \"nichtfarben\")\n- «Due carte alla volta» (siehe Begriff \"zwei_karten_spielen\")\n- «Carta caduta di mano» (siehe Begriff \"karte_faellt_runter\")\n\n## Che cosa si può ancora fare con lei\n\n- **Caricare** (siehe Begriff \"expressions_schmieren\"): se non si ha più il seme giocato, si può posare la carta nella presa del partner.\n- **Aprire l'ultima presa:** la si può giocare in uscita solo all'ultima presa. Allora il giocatore di destra fissa il seme con la sua carta. Il partner può comunque prendere la presa, con una briscola o con una carta più alta di quel seme.\n\n## Il Puur senza valore di presa\n\nAnche il Puur (siehe Begriff \"expressions_trumpf_bauer\") perde il valore di presa, per esempio così:\n\n- Lo si gioca in uscita per sbaglio.\n- Lo si gioca insieme a una seconda carta.\n- Lo si deve scambiare dopo un «Nichtfarben».\n- Lo si mostra in un saggio inutile (siehe Begriff \"expressions_weis\").\n\nI suoi 20 punti gli restano. Lo si può caricare come qualsiasi altra carta senza valore di presa."
+  },
+  "trumpfansage": {
+    "faqs": [
+      {
+        "answer": "Vale ciò che si è detto per primo. Un lapsus corretto nello stesso respiro, avversari corretti lo accettano.",
+        "question": "Si può correggere la scelta nel jass?"
+      },
+      {
+        "answer": "Il seme della prima carta giocata è briscola, anche con un asso o un sei.",
+        "question": "Che cosa vale se nello Schieber ci si dimentica di scegliere?"
+      },
+      {
+        "answer": "Appena chi è di mano ha scelto o passato.",
+        "question": "Quando il partner può prendere le sue carte?"
+      }
+    ],
+    "id": "trumpfansage",
+    "metadata": {
+      "seoDescription": "Nella scelta vale la prima parola. Chi nello Schieber non dice nulla decide comunque la briscola con la prima carta.",
+      "seoTitle": "Scegliere la briscola: lapsus e dimenticanze | Jass-Wiki",
+      "titel": "Scelta della briscola"
+    },
+    "text": "Nella scelta vale la prima parola. Chi dice «Eichel» e intendeva «Schilten» gioca Eichel. Se si corregge nello stesso respiro, avversari corretti lo accettano.\n\n## Se nessuno dice nulla\n\nAnche questa è una scelta. Se nello Schieber (siehe Begriff \"general_schieber\") chi è di mano (siehe Begriff \"expressions_vorhand\") esce senza dire nulla, il seme della sua prima carta è briscola. Vale perfino per un asso o un sei. Chi vuole giocare Obenabe (siehe Begriff \"expressions_obenabe\"), Undenufe (siehe Begriff \"expressions_undenufe\") o Slalom (siehe Begriff \"expressions_slalom\") deve quindi dirlo. Pensarlo non basta.\n\n## Il partner aspetta\n\nFinché chi è di mano non ha né scelto né passato, il suo partner lascia le sue carte sul tavolo. Chi non conosce ancora le sue carte non può nemmeno rivelare nulla (siehe Begriff \"spielverrat\")."
   },
   "untertrumpfen": {
     "faqs": [
@@ -1614,6 +2171,25 @@
     },
     "text": "Nello Schnüffler («annusatore») ogni presa porta due cose: punti e una nuova carta. Chi fa le prese annusa così il tallone (siehe Begriff \"expressions_stapel\") carta dopo carta.\n\nIn breve:\n• Giocatori: 2\n• Carte: 36 carte da jass, 12 per persona, 12 nel tallone\n• Obiettivo: di solito 500 o 1000 punti\n• Particolarità: chi fa la presa prende la carta scoperta del tallone\n\n## Distribuzione e briscola\n\n• Ognuno riceve 12 carte, in 3 giri da 4\n• Le 12 carte rimanenti formano il tallone, coperto sul tavolo. Da lì arrivano le nuove carte.\n• La carta in cima al tallone viene scoperta e indica il seme di briscola (siehe Begriff \"bodentrumpf\")\n• Chi ha il sei di briscola può scambiarlo con la carta di briscola scoperta, è il «rauben» (siehe Begriff \"expressions_rauben\"), finché nel tallone restano carte\n\n## Come si gioca una mano\n\n• Chi è di mano (siehe Begriff \"expressions_vorhand\"), cioè l'avversario del mazziere, apre la prima presa\n• Chi fa una presa prende la carta scoperta del tallone. L'altro prende quella sotto, coperta. Poi si scopre la successiva\n• A tallone esaurito si gioca fino alla fine con le carte in mano (siehe Begriff \"expressions_handkarten\")\n\n## Che cosa conta\n\n• La carta scoperta del tallone mostra che cosa porterà la prossima presa\n• Ogni nuova carta cambia il gioco. Che cosa tenere e che cosa lasciare si decide quindi presa dopo presa\n\n## Fine della partita\n\nSi gioca di solito a 500 o 1000 punti."
   },
+  "vorspielen": {
+    "faqs": [
+      {
+        "answer": "Posare una carta prima che tocchi a sé. Resta sul tavolo.",
+        "question": "Che cosa significa giocare prima del proprio turno nel jass?"
+      },
+      {
+        "answer": "Sì. Ognuno ha ormai una sola carta, quindi non ha conseguenze.",
+        "question": "All'ultima presa si può giocare prima del proprio turno?"
+      }
+    ],
+    "id": "vorspielen",
+    "metadata": {
+      "seoDescription": "Chi nel jass posa una carta prima del suo turno la lascia sul tavolo. Che cosa vale se in più era il seme sbagliato.",
+      "seoTitle": "Giocare prima del turno nel jass: che cosa vale? | Jass-Wiki",
+      "titel": "Giocare prima del proprio turno"
+    },
+    "text": "Chi posa la sua carta prima che tocchi a lui gioca prima del proprio turno. La carta resta sul tavolo, non la si può riprendere. Chi gioca ancora prima di lui la conosce già. È penalità sufficiente.\n\nIn dialetto si dice anche «vorgeben».\n\n## Se in più era il seme sbagliato\n\nAllora valgono le regole del «Nichtfarben» (siehe Begriff \"nichtfarben\"): la presa va agli avversari, la carta viene scambiata con quella giusta. Entrambe le carte perdono il valore di presa e mantengono i loro punti. Alla presa successiva esce il giocatore seduto a destra del giocatore in fallo.\n\n## All'ultima presa\n\nQui giocare prima del turno è permesso. Ognuno ha ormai una sola carta, l'ordine non cambia più nulla."
+  },
   "weis_rules_stock": {
     "faqs": [
       {
@@ -1680,5 +2256,38 @@
       "titel": "Mazza (Stöck)"
     },
     "text": "La mazza (in tedesco **Stöck**) è formata dal re e dall'Ober del seme di briscola nella stessa mano. Vale 20 punti ed è il saggio con regole proprie: si annuncia con la seconda delle due carte e conta per la sua squadra anche quando gli avversari hanno il saggio più alto o non le lasciano nessuna presa. Questo articolo descrive le regole della [Federazione Svizzera di Jass](https://jassverband.ch). Ciò che un tavolo stabilisce diversamente prima dell'inizio del gioco vale per esso come regola del tavolo (siehe Begriff \"regeln_tischregel\").\n\n## Che cos'è la mazza\n\n[[karten: rosen-ober, rosen-koenig | La mazza con briscola Rosen: re e Ober del seme di briscola, 20 punti | Mazza]]\n\nIl re e l'Ober diventano la mazza soltanto perché il loro seme è briscola (siehe Begriff \"expressions_trumpffarbe\"). Se la briscola cambia con la mano successiva, tornano a essere due carte qualsiasi. In Obenabe (siehe Begriff \"expressions_obenabe\") e in Undenufe (siehe Begriff \"expressions_undenufe\") quindi la mazza non c'è.\n\nIn tedesco, al tavolo, si dice **die Stöck**, al singolare come al plurale.\n\n## Quando e come si annuncia la mazza\n\nPer gli altri saggi il giocatore sceglie lui quali dichiarare. La mazza la annuncia sempre.\n\nUn saggio ordinario si dichiara quando il giocatore gioca la sua prima carta della mano, qualunque essa sia. La mazza si annuncia solo con la seconda delle sue due carte. Chi gioca il re e ha ancora l'Ober non dice ancora niente. Solo con la seconda carta dice «Stöck», in qualunque presa ciò avvenga.\n\n| Quando | Che cosa vale |\n|---|---|\n| La prima delle due carte è giocata | Non dire ancora niente. Si annuncia con la seconda |\n| La seconda delle due carte è giocata | «Stöck», e i 20 vanno subito sulla lavagna |\n| Il giocatore successivo ha coperto la seconda carta | Troppo tardi, la mazza decade |\n| Il partner si accorge che l'annuncio manca | Tace. Può annunciare solo chi ha la mazza. Se lo dice il partner al suo posto, la mazza decade |\n| La seconda carta è l'ultima della presa | L'annuncio vale finché la presa è girata. Così lo legge la Federazione, perché per il saggio ordinario vale lo stesso |\n\nSe la seconda carta è coperta o la mano è finita, la mazza decade, durante la mano come dopo. Così prevede il regolamento ufficiale svizzero del jass (*Offizielles Schweizer Jassreglement*).\n\nDue eccezioni permettono di annunciarla prima:\n\n• **La mazza è contenuta in un altro saggio.** Chi ha una sequenza di briscola che contiene il re e l'Ober, per esempio una sequenza di tre all'asso di briscola, con la sua prima carta può dichiarare la sequenza e annunciare la mazza. La mazza la segna in ogni caso, la sequenza se la sua squadra ha il saggio più alto al tavolo\n• **La mazza basta per chiudere.** Se a una squadra mancano 20 punti o meno per l'obiettivo, può mostrare in anticipo la mazza in qualsiasi momento, anche prima che una delle due carte sia giocata, ma al più tardi con la seconda. Anche per il Bergpreis (siehe Begriff \"bergpreis\") vale mazza prima di saggio prima di presa (vedi sotto), perciò anche lì la mazza si può mostrare in anticipo\n\n[[karten: rosen-ober, rosen-koenig, rosen-ass | Sequenza di tre all'asso di briscola, 20 punti, con dentro la mazza, altri 20. La sequenza si dichiara e la mazza si annuncia con la prima carta che il giocatore posa nella mano. Insieme 40, se la sua squadra ha il saggio più alto al tavolo | Sequenza di tre con mazza]]\n\nLa mazza conta in più rispetto a qualsiasi altro saggio, perciò il re e l'Ober possono stare in entrambi. Per la sequenza e i quattro uguali lo regola il Kreuzweis (siehe Begriff \"weis_rules_kreuzweis\").\n\n## La mazza resta fuori dal confronto dei saggi\n\nPer tutti gli altri saggi segna solo la squadra con il saggio singolo più alto (siehe Begriff \"expressions_weis\"). La mazza resta fuori da questo confronto:\n\n| Situazione | Saggio ordinario | Mazza |\n|---|---|---|\n| Gli avversari hanno il saggio più alto | decade | conta |\n| La propria squadra non fa nessuna presa, gli avversari fanno il match (siehe Begriff \"expressions_matsch\") | oggi conta, secondo le vecchie regole decadeva | conta, allora come oggi |\n| La briscola conta doppio | con il fattore | con il fattore, quindi 40 |\n\nSecondo le vecchie regole del jass, in vigore fino alla fine del XX secolo, una squadra poteva segnare il suo saggio solo se faceva almeno una presa. La mazza si poteva segnare sempre, il saggio solo quando la presa era fatta. Perciò alcuni tavoli conoscono ancora oggi l'ordine «Stöck, Stich, Wys» (mazza, presa, saggio): la presa era certa, il saggio non ancora.\n\nNello Schieber (siehe Begriff \"general_schieber\") con i fattori il fattore del seme di briscola vale allo stesso modo per i punti delle carte, il saggio e la mazza: con un seme di briscola che conta doppio, la mazza vale 40.\n\n## Stöck, Wys, Stich\n\nIl detto indica la regola di chiusura (siehe Begriff \"ausmachregel\"): se entrambe le squadre raggiungono l'obiettivo alla prima presa dell'ultima mano, decide l'ordine mazza prima di saggio prima di presa, indipendentemente da chi ha dichiarato per primo di aver raggiunto l'obiettivo, «sich bedanken» (siehe Begriff \"bedanken\").\n\n| Situazione prima dell'ultima mano, obiettivo 1000 | Squadra A | Squadra B |\n|---|---|---|\n| Prima della mano | 981 | 971 |\n| La prima presa, 30 punti, va a B | 981 | 1001 |\n| A mostra la mazza | 1001 | 1001 |\n| Chi vince | **A, perché la mazza viene prima della presa** | |\n\nSe la mazza da sola basta per l'obiettivo, vince la sua squadra. Se basta solo insieme a un saggio, per questo saggio vale il confronto ordinario: una sequenza di quattro degli avversari batte mazza e sequenza di tre insieme.\n\nQuest'ordine vale soltanto alla prima presa. Appena si è usciti alla seconda presa, vince chi dichiara per primo di aver raggiunto l'obiettivo con abbastanza punti, e chi annuncia la sua mazza solo dopo la dichiarazione degli avversari arriva troppo tardi. Perciò conviene mostrare in anticipo la mazza appena basta per l'obiettivo. Altri ordini, per esempio Stöck, Stich, Wys, il tavolo li stabilisce prima della partita.\n\n## La mazza in singoli tipi di jass\n\n• **Schieber:** come sopra, con il fattore del seme di briscola\n• **Bieter** (siehe Begriff \"variants_strategic_bieder\"): se il «König», il giocatore singolo, rinuncia a una mano, i due avversari, la «Bauernpartei», aggiungono la loro mazza ai 257 punti. Il «König» segna la sua mazza solo se gioca\n• **Hindersi** (siehe Begriff \"variants_specialty_hindersi_vier\"): lì contano soltanto i punti delle carte. Saggi e mazza restano fuori dal gioco"
+  },
+  "zusammenwerfen": {
+    "faqs": [
+      {
+        "answer": "Le due squadre si accordano per interrompere la mano. Non ci sono punti e si ridanno le carte.",
+        "question": "Che cosa significa «Zusammenwerfen» nel jass?"
+      },
+      {
+        "answer": "No, entrambe devono essere d'accordo. Chi butta le carte da solo ha perso la mano.",
+        "question": "Una squadra può fare «Zusammenwerfen» da sola?"
+      }
+    ],
+    "id": "zusammenwerfen",
+    "metadata": {
+      "seoDescription": "«Zusammenwerfen» significa: le due squadre interrompono la mano e ridanno le carte. Quando lo si fa e perché tutti devono essere d'accordo.",
+      "titel": "Zusammenwerfen"
+    },
+    "text": "«Zusammenwerfen» significa: le due squadre sono d'accordo che è meglio dimenticare questa mano. Forse nel dare le carte qualcosa è andato storto, forse le carte sono distribuite così male che nessuno ci prova gusto. Non ci sono punti, si rimescola e si ridanno le carte.\n\nCi vuole il sì di entrambe le squadre. Chi butta le carte da solo ha perso la mano (siehe Begriff \"spielverlust\")."
+  },
+  "zwei_karten_spielen": {
+    "faqs": [
+      {
+        "answer": "Gli avversari dicono quale vale nella presa. Entrambe le carte perdono il valore di presa, i loro punti continuano a contare.",
+        "question": "Che cosa succede se si giocano due carte nello stesso momento?"
+      }
+    ],
+    "id": "zwei_karten_spielen",
+    "metadata": {
+      "seoDescription": "Chi nel jass posa due carte alla volta lascia la scelta agli avversari. Entrambe le carte perdono il valore di presa.",
+      "seoTitle": "Due carte giocate alla volta nel jass | Jass-Wiki",
+      "titel": "Giocare due carte"
+    },
+    "text": "A volte due carte restano attaccate. Se sono entrambe sul tavolo a faccia in su, gli avversari scelgono quale vale nella presa. L'altra torna in mano.\n\nEntrambe le carte perdono il valore di presa (siehe Begriff \"stechwert_verlieren\"), mantengono i loro punti."
   }
 }

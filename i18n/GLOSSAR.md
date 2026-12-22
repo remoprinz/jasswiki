@@ -68,7 +68,7 @@ Quelle «Haus» = bereits so auf jassverband.ch (News, Wörterbücher).
 
 Für alle Sites gilt `abnahme/glossar-i18n.md` in jasstafel (gesetzt vom JVS am 02.10.26). Für Italienisch heisst das: Trumpf = briscola, Weis = saggio, Stöck = mazza, Runde = mano, Strich = segno, Tafel = lavagna. Für Französisch: Schieber = Chibre, Schneider = rubicon, Kontermatsch = match à rebours, Runde = donne. Widerspricht eine Zeile oben, gilt diese Regel.
 
-Die IT-Pilotfassung vom 28.09.26 (expressions_weis, weis_rules_stock) trägt noch atout, annuncio und smazzata und wird in der ersten Tranche neu übersetzt.
+Die IT-Pilotfassung vom 28.09.26 (expressions_weis, weis_rules_stock) ist am 22.12.26 neu gefasst: saggio, dichiarare, mazza (si annuncia), briscola, mano. FR Stöck trägt seither «signaler».
 
 ## Taktik und Nachschmeissen (angelegt 10.11.26 mit expressions_nachschmeissen, schieber_taktiken_advanced)
 
@@ -214,3 +214,29 @@ Offen für den Tessiner Lektor: «passo» für «ich schiebe», «ottengono un s
 | Knopfnamen der App | wörtlich aus jasstafel src/texte/fr und it | ebenso | gesetzt | KELLE 1 22.12. |
 
 Für den Tessiner Lektor zusätzlich offen: «serie» für die Passe im Turnier. Die App nennt Schilten «Pique» / «Picche» (Vorlage «Pique double» / «Picche doppie»), das Wiki sagt «Schilten».
+
+## Rest, Paket a: Regeln und Spielablauf (22.12.26)
+
+Prüfliste für die Muttersprachler: `i18n/PRUEFLISTE-FR.md` und `i18n/PRUEFLISTE-IT.md`, gebaut aus `i18n/pruefliste/fr.tsv` und `it.tsv`. Jeder unsichere Begriff steht dort einmal, mit Beispielsatz und Artikel.
+
+| DE | FR | IT | Status | Quelle, Begründung |
+|---|---|---|---|---|
+| Nichtfarben | « Nichtfarben », ne pas fournir | «Nichtfarben», non rispondere al seme | Vorschlag | wie im Bestand der Jassarten. FR «renonce» (Belote) als Alternative auf der Prüfliste |
+| Farbe angeben (Artikeltitel) | Fournir la couleur | Rispondere al seme | Vorschlag | App |
+| Verschlagen | « Verschlagen » | «Verschlagen» | offen | Wort vom Tisch |
+| Zusammenwerfen | « Zusammenwerfen » | «Zusammenwerfen» | offen | Wort vom Tisch |
+| Rest machen, «Rest» | faire le reste, « le reste » | fare il resto, «il resto» | offen | Ruf am Tisch |
+| hingelegter Matsch | match abattu | match dichiarato | gesetzt | App |
+| vorspielen, vorgeben | jouer avant son tour, « vorgeben » | giocare prima del proprio turno, «vorgeben» | Vorschlag | |
+| Spiel vergeben | maldonne | errore nella distribuzione | Vorschlag | Wortspiel «vergeben» geht verloren |
+| Stich kehren, gekehrt | retourner le pli, retourné | girare la presa, girata | Vorschlag | |
+| fehlbarer Spieler | joueur fautif | giocatore in fallo | Vorschlag | |
+| ausspielen, Ausspiel | entamer, l'entame | uscire, l'uscita | Vorschlag | |
+| Stechwert verlieren | perdre sa valeur de prise | perdere il valore di presa | Vorschlag | |
+| geklemmt | « geklemmt » | «geklemmt» | offen | Artikel expressions_klemmen folgt in Paket c |
+| Kartengrenze | frontière des cartes | confine delle carte | Vorschlag | |
+| Brünig-Napf-Reuss-Linie, Röstigraben | ligne Brünig-Napf-Reuss, Röstigraben | linea Brünig-Napf-Reuss, Röstigraben | Vorschlag | |
+| «Immer der Ohrfeige nach» | « Toujours dans le sens de la gifle » | «Sempre nel verso dello schiaffo» | offen | Spruch |
+| Spielverlust | perte de la donne | perdita della mano | Vorschlag | |
+| Spiel annullieren | annuler la donne | annullare la mano | Vorschlag | |
+| mischen, abheben, Abheben | mélanger, couper, la coupe | mescolare, alzare, l'alzata | Vorschlag | |

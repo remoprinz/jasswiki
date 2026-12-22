@@ -1,0 +1,112 @@
+# Lista di controllo: le parole del jass in italiano
+
+Stato: 22.12.2026 · jasswiki.ch, Federazione Svizzera di Jass
+
+Il jasswiki.ch, la fonte della Federazione Svizzera di Jass per le regole, esce anche in italiano. Per le parole qui sotto vorremmo sapere come le dicono al tavolo le giocatrici e i giocatori di jass del Ticino.
+
+Ogni riga riporta la parola tedesca, la nostra scelta in italiano, una frase tratta da un articolo, l'indirizzo dell'articolo su jasswiki.ch e il motivo della domanda. Nell'ultima colonna scriva «sì» o la parola che usa. Ogni parola compare una volta sola, anche se torna in molti articoli.
+
+### Saggi e mazza
+
+| Tedesco | La nostra scelta | Frase d'esempio | Articolo (indirizzo su jasswiki.ch) | Perché la domanda | Altra forma | Sì / io dico … |
+|---|---|---|---|---|---|---|
+| Weis, Wys | saggio | dichiara un saggio sbagliato o superfluo | /varianten/pandur/ (variants_strategic_pandur) | parola dell'app (da Swisslos), forse al tavolo in Ticino si dice «Weis» | Weis, Wys, annuncio | |
+| weisen, melden | dichiarare (un saggio) | Chi ne ha uno lo dichiara con la sua prima carta. | /weis-regeln/weispunkte/ (expressions_weis) | parola dell'app | annunciare, accusare | |
+| Dreiblatt, Vierblatt … Neunblatt | sequenza di tre, sequenza di quattro … sequenza di nove | Quanti punti vale una sequenza di quattro? | /weis-regeln/weispunkte/ (expressions_weis) | forma creata da noi, descrittiva | terzetto, «Dreiblatt» | |
+| Vier Gleiche | quattro uguali | Per la sequenza e i quattro uguali lo regola il Kreuzweis. | /weis-regeln/stoeck/ (weis_rules_stock) | forma creata da noi, l'app dice «Quattro Assi» | poker, quattro carte uguali | |
+| Stöck | la mazza | I saggi e la mazza contano nell'Hindersi? | /varianten/hindersi-4-spieler/ (variants_specialty_hindersi_vier) | parola dell'app, forse al tavolo in Ticino si dice «Stöck» | Stöck | |
+| Stöck melden | annunciare (la mazza) | La mazza si annuncia solo con la seconda delle sue due carte. | /weis-regeln/stoeck/ (weis_rules_stock) | scelto da noi per riservare «dichiarare» ai saggi |  | |
+| Kreuzweis | Kreuzweis | Saggi e mazza si giocano a scelta, con o senza Kreuzweis. | /jassapps/online-jass/jass-app-ch/ (jassapps_jass_fuer_windows) | parola tedesca mantenuta |  | |
+| «Fünfzig», «Fünfzig auch», «Vom Ass», «Gut» (Rufe beim Weisen) | «Cinquanta», «Anch'io cinquanta», «All'asso», «Buono» | Un avversario, con la sua carta · «Anch'io cinquanta» · Ne ho altrettanti, ora si confronta | /weis-regeln/weispunkte/ (expressions_weis) | parole dette al tavolo, tradotte da noi | «Va bene» | |
+| vorweisen (Stöck vor dem Spielen zeigen) | mostrare in anticipo | Si può mostrare in anticipo la mazza quando basta per chiudere? | /weis-regeln/stoeck/ (weis_rules_stock) | forma creata da noi |  | |
+
+### Carte
+
+| Tedesco | La nostra scelta | Frase d'esempio | Articolo (indirizzo su jasswiki.ch) | Perché la domanda | Altra forma | Sì / io dico … |
+|---|---|---|---|---|---|---|
+| Trumpf | briscola | Quanto valgono le carte con la briscola? | /regeln/punktezaehlung/schieber-varianten/ (matsch) | parola dell'app, le notizie di jassverband.ch dicono «atout» | atout | |
+| Under, Ober, Banner | Under, Ober, Banner | Re e Ober del seme di briscola, 20 punti. | /weis-regeln/weispunkte/ (expressions_weis) | nomi tedeschi delle carte mantenuti. Carte francesi: fante, donna, dieci | fante, donna, dieci | |
+| Puur, Nell | Puur, Nell | Se era il Puur, fa particolarmente male. | /regeln/fehler-verstoesse/karte-faellt-runter/ (karte_faellt_runter) | parole tedesche come nell'app | buur, näll | |
+| blutter Puur, blutte Karte | Puur singolo, carta singola | Il «König» può allora saltare singole mani | /varianten/bieter/ (variants_strategic_bieder) | ripreso dal bridge | secco | |
+| Bock (höchste verbliebene Karte einer Farbe) | «Bock» | Chi offre nomina un seme come briscola oppure «Bock». | /varianten/bolschewik-4-spieler/ (variants_strategic_bolschewik) | parola tedesca mantenuta | carta franca | |
+| Schilten im französischen Blatt der App | Schilten (wiki), «Picche» (app) | Asso e re di Schilten portano almeno 15. | /varianten/sidi-barrani/ (variants_strategic_sidi_barrani) | diverso dall'app |  | |
+
+### Svolgimento del gioco
+
+| Tedesco | La nostra scelta | Frase d'esempio | Articolo (indirizzo su jasswiki.ch) | Perché la domanda | Altra forma | Sì / io dico … |
+|---|---|---|---|---|---|---|
+| Spiel (eine Verteilung) | mano | Ridare le carte: la mano viene annullata. | /weis-regeln/weispunkte/ (expressions_weis) | parola dell'app | smazzata | |
+| Vorhand | chi è di mano | Appena chi è di mano ha scelto o passato. | /regeln/spielablauf/trumpfansage/ (trumpfansage) | parola dell'app |  | |
+| ansagen (Trumpf, Spielart) | scegliere, la scelta | · Il «König» sceglie Schellen come briscola. | /varianten/bieter/ (variants_strategic_bieder) | scelto da noi per riservare «dichiarare» ai saggi. L'app chiama chi sceglie «Dichiaratore» | chiamare | |
+| schieben, «geschoben» | passare, «passo» | Appena un passo decide, il confronto finisce: | /weis-regeln/weispunkte/ (expressions_weis) | parola detta al tavolo, tradotta da noi | «schiebo», «geschoben» | |
+| ausspielen | uscire, l'uscita | Chi arriva per primo a 17 vince ed esce. | /varianten/pandur/ (variants_strategic_pandur) | più forme in uso | aprire, attaccare | |
+| Stich kehren | girare la presa | L'ultimo della presa ha tempo finché la presa è girata. | /weis-regeln/weispunkte/ (expressions_weis) | forma creata da noi | raccogliere la presa | |
+| abheben, Ablupf | alzare, l'alzata, «Ablupf» | La carta in fondo al mazzo dopo l'alzata. | /regeln/spielablauf/bodentrumpf/ (bodentrumpf) | più forme in uso | tagliare il mazzo | |
+| Geber | mazziere | Tre tengono le carte, il mazziere guarda | /varianten/aucho-4-spieler/ (variants_strategic_aucho_vier) | termine generale dei giochi di carte | chi dà le carte | |
+| Stechwert | valore di presa | Senza valore di presa l'ostacolo sparisce. | /regeln/fehler-verstoesse/verschlagen/ (regeln_verschlagen) | forma creata da noi |  | |
+| Nichtfarben | «Nichtfarben», non rispondere al seme | Lo si deve scambiare dopo un «Nichtfarben». | /regeln/fehler-verstoesse/stechwert-verlieren/ (stechwert_verlieren) | parola tedesca mantenuta | rifiuto, renonce | |
+| Verschlagen (absichtliches Nichtfarben) | «Verschlagen» | Che cosa significa «Verschlagen» nel jass? | /regeln/fehler-verstoesse/verschlagen/ (regeln_verschlagen) | parola tedesca mantenuta |  | |
+| Zusammenwerfen | «Zusammenwerfen» | Che cosa significa «Zusammenwerfen» nel jass? | /regeln/spielende/zusammenwerfen/ (zusammenwerfen) | parola tedesca mantenuta | buttare insieme le carte | |
+| Rest machen, «Rest» | fare il resto, «il resto» | Che cosa succede se il resto non è vero? | /regeln/spielende/rest-machen/ (rest_machen) | tradotto da noi, parola detta al tavolo | «tutto mio» | |
+| hingelegter Matsch | match dichiarato | Se chi ha scelto è sicuro di tutte e nove le prese già prima della prima presa, è un «match dichiarato». | /regeln/spielende/rest-machen/ (rest_machen) | parola dell'app | match a carte scoperte | |
+| vorspielen, vorgeben | giocare prima del proprio turno | All'ultima presa si può giocare prima del proprio turno? | /regeln/spielablauf/vorspielen/ (vorspielen) | forma creata da noi |  | |
+| Spiel vergeben | errore nella distribuzione | La distribuzione è sbagliata quando nel dare le carte qualcosa è andato storto. | /regeln/kartenverteilung/spiel-vergeben/ (spiel_vergeben) | forma creata da noi | smazzata nulla | |
+| «Immer der Ohrfeige nach» (Merkspruch Spielrichtung) | «Sempre nel verso dello schiaffo» | Chi non riesce a ricordarlo si aiuta con il detto: «Sempre nel verso dello schiaffo.» Vale per i destrimani. | /regeln/kartenverteilung/jasskarten-verteilmethoden/ (general_dealing_methods) | detto tradotto da noi |  | |
+| Kartengrenze | il confine delle carte | Dove passa il confine delle carte in Svizzera? | /regeln/kartenverteilung/jass-regionen/ (general_geography_regions) | forma creata da noi |  | |
+| klemmen, geklemmt | «geklemmt» | Basta che uno di loro possa in teoria fare ancora una presa, per esempio con una carta «geklemmt». | /regeln/spielende/rest-machen/ (rest_machen) | parola tedesca mantenuta |  | |
+
+### Punti e lavagna
+
+| Tedesco | La nostra scelta | Frase d'esempio | Articolo (indirizzo su jasswiki.ch) | Perché la domanda | Altra forma | Sì / io dico … |
+|---|---|---|---|---|---|---|
+| Tafel | lavagna | Esiste un'app lavagna del jass per Android? | /jassapps/tisch-jass/jasstafel/ (jassapps_jasstafel) | parola dell'app |  | |
+| Strich | segno | I segni ereditati valgono fino al sesto. | /varianten/aucho-4-spieler/ (variants_strategic_aucho_vier) | parola dell'app | linea | |
+| «ottengono un segno» | ottengono un segno | Gli altri due ottengono un segno ciascuno | /varianten/aucho-3-spieler/ (variants_strategic_aucho_drei) | espressione creata da noi |  | |
+| Schneider | «Schneider» | I segni si sommano: una vittoria con «Schneider» vale 4. | /schieber/ (general_schieber) | parola tedesca mantenuta |  | |
+| Kontermatsch | «Kontermatsch» | Come vengono valutati ora lo «Schneider» e il «Kontermatsch»? | /regeln/offizielle-jassregeln/ (regeln_offizielle_jassregeln) | parola tedesca mantenuta | contromatch | |
+| Berg, Bergpreis | «Berg», Bergpreis | Se si gioca a 2000 punti, il «Berg» è a 1000. | /regeln/bergpreis/ (bergpreis) | parole tedesche mantenute |  | |
+| Faktor (Schieber) | fattore, a volte moltiplicatore | Con i fattori una scelta conta più volte. | /schieber/ (general_schieber) | due parole diverse negli articoli | moltiplicatore ovunque | |
+| sich bedanken | dichiarare di aver raggiunto l'obiettivo («sich bedanken») | Si dichiara di aver raggiunto il «Berg», «sich bedanken», e si segna un segno. | /regeln/bergpreis/ (bergpreis) | nessuna parola di tavolo attestata. «dichiarare» è altrove riservato ai saggi | ringraziare | |
+| Ausmachregel | regola di chiusura | Che cos'è la regola di chiusura nel jass? | /regeln/ausmachregel/ (ausmachregel) | forma creata da noi |  | |
+| Schreibpunkte (Pandur) | punti di lavagna | Obiettivo: arrivare per primo a 17 punti di lavagna | /varianten/pandur/ (variants_strategic_pandur) | forma creata da noi |  | |
+| Zielpunkte (Sidi-Barrani) | punti obiettivo | Il contro raddoppia solo i punti obiettivo | /varianten/sidi-barrani/ (variants_strategic_sidi_barrani) | forma creata da noi |  | |
+| Nuller, abverdienen | zero, cancellare | Chi ha uno dei due totali più alti riceve uno zero | /varianten/hindersi-4-spieler/ (variants_specialty_hindersi_vier) | scelto da noi |  | |
+
+### Tattica
+
+| Tedesco | La nostra scelta | Frase d'esempio | Articolo (indirizzo su jasswiki.ch) | Perché la domanda | Altra forma | Sì / io dico … |
+|---|---|---|---|---|---|---|
+| Nachschmeissen | «Nachschmeissen», fare seguire |  | non ancora in un articolo | parola dell'app, verbo creato da noi. Una carta dell'app dice «Sbloccare» | sbloccare | |
+| schmieren | caricare | B carica il suo Banner: è lo «schmieren» | /varianten/sidi-barrani/ (variants_strategic_sidi_barrani) | ripreso dalla briscola |  | |
+| am Drücker, Wand, Brättli | in tedesco, tra virgolette |  | non ancora in un articolo | parole tedesche mantenute |  | |
+| Hoch-Tief, Tief-höher | «Hoch-Tief», «Tief-höher» |  | non ancora in un articolo | parola tedesca mantenuta | alto-basso | |
+| übergeben (Slalom) | cedere la mano |  | non ancora in un articolo | forma creata da noi |  | |
+| Austrumpfen | tirare briscola | Briscola: tirare briscola, «Tirare briscola alto o basso», «Nell prima del Puur» | /schieber/ (general_schieber) | parola dell'app |  | |
+| Untertrumpfen | «Untertrumpfen», giocare una briscola più bassa | Nel jass si può giocare una briscola più bassa? | /regeln/regelgrundlagen/ (general_most_important_rules) | nessuna fonte, parola tedesca mantenuta | sottotagliare | |
+
+### Tipi di jass
+
+| Tedesco | La nostra scelta | Frase d'esempio | Articolo (indirizzo su jasswiki.ch) | Perché la domanda | Altra forma | Sì / io dico … |
+|---|---|---|---|---|---|---|
+| Bieten, Gebot, Meistbietender | offrire, offerta, il miglior offerente | Il miglior offerente · Il suo partner · Ogni «Bauer» | /varianten/bieter/ (variants_strategic_bieder) | scelto da noi | licitare, licitazione | |
+| Doppeln, Kontern | contrare, surcontrare | Match in Bock, offerto e contrato · 1542 | /varianten/bolschewik-4-spieler/ (variants_strategic_bolschewik) | ripreso dal bridge |  | |
+| Bockmatsch (Bolschewik) | match in Bock | Match in Bock, offerto e contrato · 1542 | /varianten/bolschewik-4-spieler/ (variants_strategic_bolschewik) | forma creata da noi |  | |
+| Puur zu dritt, Nell zu viert | Puur terzo, Nell quarto | La scala va per decine: 50 Nell terzo, 60 Puur terzo, 70 Nell quarto, 80 Puur quarto, fino a 120 Puur sesto. | /varianten/sidi-barrani/ (variants_strategic_sidi_barrani) | ripreso dal bridge |  | |
+| Eröffnung, Hilfe, Ass-Ansage (Sidi-Barrani) | apertura, aiuto, offerta d'asso | L'offerta d'asso è però un'offerta come un'altra. | /varianten/sidi-barrani/ (variants_strategic_sidi_barrani) | forma creata da noi |  | |
+| Passe (EDJV-Turnier) | serie («Passen») | Un turno ha 16 mani, 4 serie («Passen») di 4 mani ciascuna | /varianten/differenzler-verdeckt/ (variants_strategic_differenzler_verdeckt) | scelto da noi | passata | |
+| Ansage beim Differenzler | pronostico | Il mazziere dà il suo pronostico per ultimo. | /varianten/differenzler-zu-dritt/ (variants_strategic_differenzler_drei) | scelto da noi |  | |
+| Differenz | differenza | Nel torneo dell'EDJV conta solo la differenza. | /varianten/differenzler-verdeckt/ (variants_strategic_differenzler_verdeckt) | scelto da noi | scarto | |
+| Gutschrift | abbuono | Dopo ogni mano toglie l'abbuono dalla sua differenza | /varianten/differenzler-zu-dritt/ (variants_strategic_differenzler_drei) | scelto da noi |  | |
+| Ansage beim Chratze | chiamata | Che cosa significa «Chratze» come chiamata? | /varianten/chratze/ (variants_chratze) | scelto da noi |  | |
+| Bieter und Schafhauser: König, Bauern, Bauernpartei | «König», «Bauern», «Bauernpartei» | La «Bauernpartei» segna il «match con premio» | /varianten/bieter/ (variants_strategic_bieder) | nomi tedeschi dei ruoli mantenuti | il re, i contadini | |
+| Ränge beim Arschlöchle | «König», «Vize-König», «Bürger», «Vize-Arschloch», «Arschloch» | Il «Vize-Arschloch» e il «Vize-König» scambiano una carta ciascuno. | /varianten/arschloechle/ (variants_multi_player_arschloechle) | nomi tedeschi dei ruoli mantenuti |  | |
+| Coiffeur-Schieber | «Coiffeur-Schieber» | Come al Coiffeur-Schieber, ma ognuno per sé. | /varianten/einzel/ (variants_family_einzel_coiffeur) | parola tedesca mantenuta |  | |
+| fällt herunter (Zuger) | va sotto | Come si passa da un mazzo all'altro si trova sotto le carte da jass. | /regeln/kartenverteilung/jass-regionen/ (general_geography_regions) | scelto da noi |  | |
+| Mehrling, Paar, Drilling | gruppo, coppia, tris | Si apre con una carta singola o con un gruppo, cioè una coppia, un tris o più carte dello stesso valore | /varianten/arschloechle/ (variants_multi_player_arschloechle) | ripreso dal poker |  | |
+| Ablupf, schlecken, rauben, Blinder, Kehr | in tedesco, tra virgolette | Che cosa significa «schlecken» nel jass Zwick? | /varianten/zwick/ (variants_multi_player_zwick_jass) | parole tedesche mantenute |  | |
+| Sack, Härdöpfel, Vogel, Papagei, Rampo, Belli | in tedesco, Papagei con «pappagallo» | Resta fuori, si chiama «Papagei» (pappagallo) e segna 10 punti in ogni mano, comunque vada. | /varianten/zuger/ (variants_specialty_zuger_drei) | parole tedesche mantenute |  | |
+| bessern | migliorare («bessern») | Servono a migliorare il gioco, è il «bessern» | /varianten/handjass-taktiken-2-spieler/ (variants_two_player_handjass_bessern) | tradotto da noi | cambiare | |
+| Umgang (jeder hat einmal gegeben) | giro | Un giro, cioè 4 mani, è una partita. | /varianten/hindersi-4-spieler/ (variants_specialty_hindersi_vier) | scelto da noi |  | |
+| Hose abe: klopfen, schwimmen | bussare, «nuotare» | Chi ha perso tutte le poste «nuota», in tedesco «schwimmt». | /varianten/hose-abe-schnauz-schwimmen/ (variants_family_hose_abe) | tradotto da noi |  | |
+| Spielverrat | «Spielverrat» | Che cosa succede in caso di «Spielverrat»? | /regeln/sonderregeln/spielverrat/ (spielverrat) | parola tedesca mantenuta | tradimento del gioco | |
+| Jasstafel (App-Art), Computerspieler | lavagna del jass, giocatore virtuale | Si gioca contro l'avversaria virtuale Olga. | /jassapps/online-jass/jass-app-ch/ (jassapps_jass_fuer_windows) | forma creata da noi |  | |

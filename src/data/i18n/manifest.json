@@ -695,5 +695,389 @@
       "uebersetzt": "2026-12-22",
       "lektorat": "offen"
     }
+  },
+  "ausmachregel": {
+    "deHash": "51801191819813308f2c3a46a9ede347c1fd812e50fc7239130a5b3095e13735",
+    "deStand": "b82d926",
+    "fr": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "offen"
+    },
+    "it": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "offen"
+    }
+  },
+  "bergpreis": {
+    "deHash": "7b52c70da959702d1a031c5f8b771540eea70c75a0ade621514c4911428fd827",
+    "deStand": "b82d926",
+    "fr": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "offen"
+    },
+    "it": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "offen"
+    }
+  },
+  "falscher_spieler": {
+    "deHash": "1c1473b3018036273407992e8ac17b2efe29a1d7ea1cb717d388fcb4fd931da8",
+    "deStand": "b82d926",
+    "fr": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "offen"
+    },
+    "it": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "offen"
+    }
+  },
+  "fehlende_karte": {
+    "deHash": "87fc99bf55690b8c718e4923ae58ea965e543f63f6dc6f733f49c736a7d56651",
+    "deStand": "b82d926",
+    "fr": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "offen"
+    },
+    "it": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "offen"
+    }
+  },
+  "general_playing_errors": {
+    "deHash": "af20e7f0310ea2e1c7504eed895dd3318b544f0bd7923655b219dbb7619a1d96",
+    "deStand": "b82d926",
+    "fr": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "offen"
+    },
+    "it": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "offen"
+    }
+  },
+  "karte_faellt_runter": {
+    "deHash": "437ee53f726e842bbb4969d94236345f52a6038f6f8176496d57fb66c12d6e27",
+    "deStand": "b82d926",
+    "fr": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "offen"
+    },
+    "it": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "offen"
+    }
+  },
+  "karte_zu_frueh": {
+    "deHash": "8ddd477c9c42c912e94f3eefa58c650a5fe9e7f0548c694c74c876927a0e9b5f",
+    "deStand": "b82d926",
+    "fr": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "offen"
+    },
+    "it": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "offen"
+    }
+  },
+  "nichtfarben": {
+    "deHash": "a002f8974f4307cd8115e307bfab3192355e387b3865481cfa31e2c8982a8eb3",
+    "deStand": "b82d926",
+    "fr": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "offen"
+    },
+    "it": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "offen"
+    }
+  },
+  "regeln_verschlagen": {
+    "deHash": "2ffdc496f124ab6775d28c75ff506dd659d7b967684ba416076febc30e7c7ae7",
+    "deStand": "b82d926",
+    "fr": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "offen"
+    },
+    "it": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "offen"
+    }
+  },
+  "stechwert_verlieren": {
+    "deHash": "816192a188a5cfda4ae994028776928873beff94f0a853aadc386a1a066db5f4",
+    "deStand": "b82d926",
+    "fr": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "offen"
+    },
+    "it": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "offen"
+    }
+  },
+  "zwei_karten_spielen": {
+    "deHash": "22dd2c659775d953ec5c61c0f17c295634c55a64061bbb7972dd3f828e9be874",
+    "deStand": "b82d926",
+    "fr": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "offen"
+    },
+    "it": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "offen"
+    }
+  },
+  "abheben": {
+    "deHash": "7f1b8d16a1db33317878590a85b507752f628d2b3761e1662639d4df7bd3b704",
+    "deStand": "b82d926",
+    "fr": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "offen"
+    },
+    "it": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "offen"
+    }
+  },
+  "general_dealing_methods": {
+    "deHash": "03804f07fe8429293883e0b0673900ad054fd0501114818cd63cd218c699c21a",
+    "deStand": "b82d926",
+    "fr": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "offen"
+    },
+    "it": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "offen"
+    }
+  },
+  "general_dealing_special": {
+    "deHash": "c8b6a80e193bca6fbbb16d8333b6f401caf28a9fb55d955803918f2d122ed69d",
+    "deStand": "b82d926",
+    "fr": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "offen"
+    },
+    "it": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "offen"
+    }
+  },
+  "general_geography_regions": {
+    "deHash": "f37f2ccb3c14260b8c94a7d3fd42ef2447fd2d203685dcdba148299e35ef62dc",
+    "deStand": "b82d926",
+    "fr": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "offen"
+    },
+    "it": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "offen"
+    }
+  },
+  "mischen": {
+    "deHash": "3a51644cea3d7193fefd5f15c63ca84e02499e73cb689ceb74d9c746ea157a66",
+    "deStand": "b82d926",
+    "fr": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "offen"
+    },
+    "it": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "offen"
+    }
+  },
+  "spiel_geben": {
+    "deHash": "bade286ea91a4c1f6f8c72659a45b57559f13bd8772eadf81e3e7c483244c3a9",
+    "deStand": "b82d926",
+    "fr": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "offen"
+    },
+    "it": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "offen"
+    }
+  },
+  "spiel_vergeben": {
+    "deHash": "50de3db8360db62eaed4f7ca88b57d687e4f44383a796c9ee16427bf95c4aede",
+    "deStand": "b82d926",
+    "fr": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "offen"
+    },
+    "it": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "offen"
+    }
+  },
+  "regeln_offizielle_jassregeln": {
+    "deHash": "b9011451584c20facc2dd49a95b1d4a5ca5af3fcbbc43730cc562d542a2ddc7c",
+    "deStand": "b82d926",
+    "fr": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "offen"
+    },
+    "it": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "offen"
+    }
+  },
+  "fragen_waehrend_spiel": {
+    "deHash": "c068aeff3834dcce88305c91258d6bbba64e2459437cf0b11fe8af845ec6fa4c",
+    "deStand": "b82d926",
+    "fr": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "offen"
+    },
+    "it": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "offen"
+    }
+  },
+  "liegengelassene_stiche": {
+    "deHash": "450a9c206ae064164150eeceb82b766ae16b5b85fb8016a6657b1962be750e13",
+    "deStand": "b82d926",
+    "fr": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "offen"
+    },
+    "it": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "offen"
+    }
+  },
+  "nachschauen_gekehrter_stiche": {
+    "deHash": "d9ed8323057ede2d8605737cec14057b384d8cbc98afc615c68ed05b507aa39d",
+    "deStand": "b82d926",
+    "fr": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "offen"
+    },
+    "it": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "offen"
+    }
+  },
+  "ausspiel": {
+    "deHash": "899dd2e76030cf3a5a308e2471f5d5f940cc83a5d4ba802b49a2b5c53bc57105",
+    "deStand": "b82d926",
+    "fr": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "offen"
+    },
+    "it": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "offen"
+    }
+  },
+  "bodentrumpf": {
+    "deHash": "3720f8fc7c1122092ac4e5cff08734a43223d06d62acde0cb81d2e693fd09777",
+    "deStand": "b82d926",
+    "fr": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "offen"
+    },
+    "it": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "offen"
+    }
+  },
+  "trumpfansage": {
+    "deHash": "2b0d27f396ea71a3bb2f34090b083aba85650de1dcb8ed7eff9f0179a63d6750",
+    "deStand": "b82d926",
+    "fr": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "offen"
+    },
+    "it": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "offen"
+    }
+  },
+  "vorspielen": {
+    "deHash": "df4851ee454ddfddb67ec2ce0df72780f93be76db029ee34587f042d17148fc3",
+    "deStand": "b82d926",
+    "fr": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "offen"
+    },
+    "it": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "offen"
+    }
+  },
+  "general_game_end": {
+    "deHash": "2fc08bcd31512355ae57e11a73640963b16db30b3aaea0f7498d2b0f5d036df6",
+    "deStand": "b82d926",
+    "fr": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "offen"
+    },
+    "it": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "offen"
+    }
+  },
+  "rest_machen": {
+    "deHash": "0b58caa8a72160fd47844e570f68cdaa523910fe9b8d65b56818feee91072f2a",
+    "deStand": "b82d926",
+    "fr": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "offen"
+    },
+    "it": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "offen"
+    }
+  },
+  "spiel_annullieren": {
+    "deHash": "37fbdb9b1eeb3f5ff9df404a45c35fe17aca335bb04347aaf81ece27dea75e97",
+    "deStand": "b82d926",
+    "fr": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "offen"
+    },
+    "it": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "offen"
+    }
+  },
+  "spielverlust": {
+    "deHash": "dbbe174193a3562273ce025029d6ec31693195d634b4ff9dd448dec19abe4d3d",
+    "deStand": "b82d926",
+    "fr": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "offen"
+    },
+    "it": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "offen"
+    }
+  },
+  "zusammenwerfen": {
+    "deHash": "0ef9f509a661c9b21ab211412522e4db3456b0182474dda5cb08c401a0dcdf29",
+    "deStand": "b82d926",
+    "fr": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "offen"
+    },
+    "it": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "offen"
+    }
+  },
+  "regeln_tischregel": {
+    "deHash": "4a7e93aa4a9b28cd59239948f962728f277d031c1f7928692760b6cbd452b850",
+    "deStand": "b82d926",
+    "fr": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "offen"
+    },
+    "it": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "offen"
+    }
   }
 }

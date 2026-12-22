@@ -1,4 +1,92 @@
 {
+  "abheben": {
+    "faqs": [
+      {
+        "answer": "Le joueur à gauche du donneur.",
+        "question": "Qui coupe au jass ?"
+      },
+      {
+        "answer": "Au moins trois. Au moins une carte doit rester sur la table.",
+        "question": "Combien de cartes faut-il couper ?"
+      },
+      {
+        "answer": "Oui, dans chaque sorte de jass.",
+        "question": "Faut-il couper au jass ?"
+      }
+    ],
+    "id": "abheben",
+    "metadata": {
+      "seoDescription": "Couper est obligatoire au jass. Le joueur à gauche du donneur soulève au moins trois cartes et en laisse au moins une.",
+      "seoTitle": "Couper au jass : qui, combien, pourquoi | Jass-Wiki",
+      "titel": "Couper les cartes"
+    },
+    "text": "Couper est obligatoire dans chaque sorte de jass. C'est l'assurance la moins chère contre un donneur qui mélange trop bien.\n\nVoici comment :\n\n- Le donneur mélange (siehe Begriff \"mischen\") et pose le paquet face cachée.\n- Le joueur assis à sa gauche en soulève une partie. Il faut au moins trois cartes, et au moins une reste sur la table.\n- La partie du dessous vient sur celle du dessus. Puis on donne.\n\nÀ la table, la coupe s'appelle aussi «Ablupf» (siehe Begriff \"expressions_ablupf\")."
+  },
+  "ausmachregel": {
+    "faqs": [
+      {
+        "answer": "Elle décide qui gagne lorsque les deux équipes atteignent le but au même pli. Les Stöck passent avant l'annonce, l'annonce avant le pli.",
+        "question": "Qu'est-ce que la règle de fin de partie au jass ?"
+      },
+      {
+        "answer": "Au premier pli. Ensuite, gagne l'équipe qui déclare la première avoir atteint le but et qui a assez de points.",
+        "question": "Quand vaut Stöck, Wys, Stich ?"
+      },
+      {
+        "answer": "Stöck avant annonce, annonce avant pli. Un autre ordre vaut s'il est d'usage sur place.",
+        "question": "Que vaut-il si rien n'a été convenu ?"
+      }
+    ],
+    "id": "ausmachregel",
+    "metadata": {
+      "seoDescription": "Les deux équipes atteignent le but au même pli : qui gagne ? Stöck avant annonce, annonce avant pli. La règle de fin de partie avec exemple et variantes.",
+      "seoTitle": "Fin de partie : Stöck, Wys, Stich au jass | Jass-Wiki",
+      "titel": "Règle de fin de partie"
+    },
+    "text": "Deux équipes atteignent le but au même pli. Chacune est convaincue d'avoir gagné. C'est pour ce moment précis qu'existe la règle de fin de partie. Si rien d'autre n'a été convenu et que rien d'autre n'est d'usage sur place, elle dit : Stöck avant annonce, annonce avant pli.\n\n## L'ordre\n\n1. **Stöck :** l'équipe qui atteint le but avec les Stöck (siehe Begriff \"weis_rules_stock\") gagne. Dans ce cas, on peut les signaler tout de suite, même au premier pli.\n2. **Annonce :** si personne n'a les Stöck, gagne l'équipe qui atteint le but avec son annonce (siehe Begriff \"expressions_weis\").\n3. **Pli :** les points des cartes viennent en dernier.\n\n## Un exemple\n\nOn joue en 1000 points. Le score est de 982 à 975. Au premier pli, l'équipe à 975 points en gagne 26 et arrive à 1001. L'autre équipe signale les Stöck pour 20 points et arrive à 1002. Les deux ont atteint le but. L'équipe aux Stöck gagne, parce que les Stöck passent avant le pli. Qu'elle ait aussi un point de plus ne joue aucun rôle.\n\n## Quand elle s'applique\n\nElle tranche au premier pli, car une annonce ne compte que là. À partir du deuxième pli, gagne l'équipe qui déclare la première avoir atteint le but, «sich bedanken» (siehe Begriff \"bedanken\"), et qui a assez de points.\n\nLe même ordre vaut pour le «Berg» (siehe Begriff \"bergpreis\") et pour le rubicon (siehe Begriff \"schneider\").\n\n## D'autres ordres\n\nRépandu aussi : Stöck, Stich, Wys. Au Vorarlberg, on dit souvent Stich, Stöck, Wys. Qui veut jouer ainsi le dit avant la première donne. Après, plus personne ne le croit."
+  },
+  "ausspiel": {
+    "faqs": [
+      {
+        "answer": "Le joueur en main, c'est-à-dire le joueur à droite du donneur. Cela vaut aussi quand il a chibré.",
+        "question": "Qui joue la première carte au Chibre ?"
+      },
+      {
+        "answer": "Celui qui a choisi la variante.",
+        "question": "Qui entame au Coiffeur ?"
+      },
+      {
+        "answer": "Toute carte de sa main.",
+        "question": "Quelle carte a-t-on le droit d'entamer ?"
+      }
+    ],
+    "id": "ausspiel",
+    "metadata": {
+      "seoDescription": "Au Chibre, le joueur en main entame, même s'il a chibré. Au Coiffeur entame celui qui a choisi. Ce qu'on a le droit d'entamer.",
+      "seoTitle": "Entamer au jass : qui pose la première carte ? | Jass-Wiki",
+      "titel": "Entame"
+    },
+    "text": "Avant le premier pli, presque toujours quelqu'un demande : « Qui entame ? » La réponse dépend de la sorte de jass.\n\n| Sorte de jass | Qui joue la première carte ? |\n|---|---|\n| Chibre (siehe Begriff \"general_schieber\") | Le joueur en main (siehe Begriff \"expressions_vorhand\"), même s'il a chibré |\n| Coiffeur (siehe Begriff \"variants_family_coiffeur_schieber\") | Celui qui a choisi la variante |\n| Sidi-Barrani (siehe Begriff \"variants_strategic_sidi_barrani\") | Le preneur |\n| Pandur (siehe Begriff \"variants_strategic_pandur\") | Le preneur |\n\nAu Chibre, cela vaut pour chaque choix, aussi pour le Slalom, le Guschti et le Trio.\n\n## Ce qu'on a le droit d'entamer\n\nToute carte de sa main est permise. Qui a la couleur jouée doit la fournir (siehe Begriff \"nichtfarben\") ou couper. Le pli suivant est ouvert par celui qui a fait le précédent.\n\n## Quand la première carte fixe l'atout\n\nAu Pandur (siehe Begriff \"variants_strategic_pandur\"), la première carte peut être en même temps le choix. Si quelqu'un a pris la donne avec un nombre de points et pose la carte sans rien dire, sa couleur est atout. S'il en veut une autre, il doit le dire en entamant. Pour les enchères « Pandur avec atout » et « Misère avec atout », c'est toujours la couleur de la première carte qui vaut."
+  },
+  "bergpreis": {
+    "faqs": [
+      {
+        "answer": "Un trait pour l'équipe qui atteint la première la moitié du but. Dans une partie en 2000 points, le « Berg » est à 1000.",
+        "question": "Qu'est-ce que le Bergpreis au jass ?"
+      },
+      {
+        "answer": "Le « Berg » revient aux adversaires.",
+        "question": "Que se passe-t-il si l'on déclare le « Berg » trop tôt ?"
+      }
+    ],
+    "id": "bergpreis",
+    "metadata": {
+      "seoDescription": "Qui atteint le premier la moitié du but et le déclare obtient le « Berg » et marque un trait. Ce qui vaut si l'on se trompe.",
+      "seoTitle": "Bergpreis au jass : un trait pour la moitié | Jass-Wiki",
+      "titel": "Bergpreis"
+    },
+    "text": "Qui a le « Berg » n'a encore rien gagné, sauf un trait et de la bonne humeur. Le Bergpreis revient à l'équipe qui atteint la première la moitié du but. Si l'on joue en 2000 points, le « Berg » est à 1000.\n\n## Comment l'obtenir\n\nOn déclare avoir atteint le « Berg », «sich bedanken» (siehe Begriff \"bedanken\"), et on marque un trait. La partie continue et le trait compte à la fin.\n\n## Deux cas litigieux\n\n- **Les deux en même temps :** si les deux équipes atteignent le « Berg » au premier pli, la règle de fin de partie (siehe Begriff \"ausmachregel\") tranche, donc Stöck avant annonce, annonce avant pli. On peut signaler les Stöck tout de suite pour cela.\n- **Déclaré trop tôt :** s'il manque encore des points, le « Berg » revient aux adversaires."
+  },
   "bietrunde": {
     "faqs": [
       {
@@ -29,6 +117,25 @@
       "titel": "Tour d'enchères"
     },
     "text": "Aux enchères, les joueurs disent à tour de rôle combien de points ils s'engagent à faire. Celui qui enchérit le plus prend la donne. Il en va ainsi dans tous les jeux à enchères. Chaque variante fixe ses propres chiffres.\n\n## Le déroulement\n\n1. On donne les cartes. Les enchères viennent après : chaque joueur connaît donc son jeu\n2. Le [joueur en main](/begriffe/grundbegriffe/vorhand/) ouvre : il fait une enchère ou dit [« fort »](/begriffe/spielaktionen/fort/). Si tous les joueurs disent « fort », on redonne\n3. À tour de rôle dans le sens du jeu, chacun surenchérit sur l'enchère en cours ou dit « fort » et se retire de ces enchères. Le [Bieter](/varianten/bieter/) fait exception : un « fort » n'y est définitif que si quelqu'un a déjà enchéri\n4. Les enchères font le tour de la table jusqu'à ce que, après une enchère, les trois autres joueurs aient dit « fort ». Au [Sidi-Barrani](/varianten/sidi-barrani/) et au [Bolschewik](/varianten/bolschewik-4-spieler/), un contre clôt aussi les enchères, au [Pandur](/varianten/pandur/) le « Pandur avec »\n5. Le plus offrant prend la donne : il devient le preneur, au Bieter on l'appelle « König ». Il choisit la sorte de jeu quand la variante lui en laisse le choix\n\nChaque enchère dépasse la précédente. Au Sidi-Barrani, au Bolschewik et au Pandur, le plus offrant entame aussi, au Bieter c'est le « König » à la première donne.\n\n## Ce que fixe chaque variante\n\n| Jeu à enchères | Enchère minimale | Montée minimale |\n|---|---|---|\n| [Bieter à trois](/varianten/bieter/) | 600, en Suisse centrale 500 | 10, en Suisse centrale 5 |\n| [Bieter à quatre](/varianten/bieter/#bieter-zu-viert) | 350 | 10 |\n| [Bieter à cinq](/varianten/bieter/#bieter-zu-fuenft) | 600 | 10 |\n| [Bolschewik](/varianten/bolschewik-4-spieler/) | 90 | 5 |\n| [Palette](/varianten/palette/) | 110 | 1 |\n| [Pandur](/varianten/pandur/) | 100 | 10 |\n| [Sidi-Barrani](/varianten/sidi-barrani/) | 50 | 5 |\n\n## Ce que dit une enchère\n\nAu Sidi-Barrani et au Bolschewik, une enchère dit deux choses : le nombre de points et la couleur qui deviendra atout. Au Bieter, au Pandur et au Palette, elle ne dit que le nombre de points. Le plus offrant choisit ensuite la sorte de jeu.\n\n[[karten: eichel-under, rosen-under, schellen-under, schilten-under | Quatre couleurs au choix, chacune avec son bour comme atout le plus haut]]\n\nOutre les quatre couleurs, plusieurs jeux à enchères admettent des sortes de jeu sans atout, comme l'[Obenabe](/ansagen/obenabe/) ou l'[Undenufe](/ansagen/undenufe/). En bien des endroits, l'enchère la plus haute est le [match](/begriffe/punktebegriffe/matsch/) : au Palette, seul un « match seul » bat un « match avec partenaire », au Sidi-Barrani le match, enchéri à 157, soit tous les points d'une donne, est l'enchère la plus haute.\n\n## Qui joue avec qui\n\nAu Sidi-Barrani et au Bolschewik, les [équipes](/begriffe/grundbegriffe/team/) sont formées avant les enchères. Au Bieter à trois et à quatre, le plus offrant affronte en « König » les autres joueurs, au Pandur il joue seul contre les deux autres. Au Bieter à cinq, il nomme une carte, au Palette il peut en demander une : qui la tient devient son partenaire.\n\n## À quoi engage l'enchère\n\nAu Sidi-Barrani, au Bolschewik et au Pandur, l'enchère vaut pour une donne : si le preneur atteint son chiffre, les points vont à son camp, s'il le manque, au camp adverse, au Pandur aussi au donneur qui ne joue pas. Au Sidi-Barrani, seuls les points des cartes comptent, au Pandur les points des cartes et les annonces ensemble. Au Bieter, l'enchère vaut pour toute la partie : le « König » cumule ses points sur plusieurs donnes et gagne dès qu'il atteint son enchère avant que la « Bauernpartei » arrive à 1000. Ce qui va sur l'ardoise, chaque variante le règle à sa façon. Plusieurs jeux à enchères augmentent cette valeur par le [contre et le surcontre](/begriffe/spielaktionen/doppeln-und-kontern/).\n\nQui veut encore changer le niveau ou la couleur le fait pendant les enchères, par une nouvelle enchère plus haute. Dès que les autres ont dit « fort », la donne est arrêtée."
+  },
+  "bodentrumpf": {
+    "faqs": [
+      {
+        "answer": "La carte du dessous du paquet après la coupe. Sa couleur est atout pour cette donne.",
+        "question": "Qu'est-ce que le Bodentrumpf ?"
+      },
+      {
+        "answer": "On redonne.",
+        "question": "Que vaut-il si la carte d'atout est face cachée ?"
+      }
+    ],
+    "id": "bodentrumpf",
+    "metadata": {
+      "seoDescription": "Au Bodentrumpf, la carte du dessous du paquet fixe l'atout. Combien de temps elle reste visible et ce qui vaut si elle est face cachée.",
+      "seoTitle": "Bodentrumpf au jass : la carte du dessous décide | Jass-Wiki",
+      "titel": "Bodentrumpf"
+    },
+    "text": "Au Bodentrumpf, personne ne choisit. Après la coupe (siehe Begriff \"abheben\"), la carte du dessous du paquet fixe l'atout. Tous doivent s'en accommoder et personne n'est fautif.\n\nPendant la donne, elle est posée face visible sur la table. Elle y reste jusqu'à ce que le joueur en main (siehe Begriff \"expressions_vorhand\") entame. Ensuite, il faut se souvenir de l'atout.\n\nSi elle est face cachée, on redonne. Dans certaines sortes de jass, on peut la «rauben» (siehe Begriff \"expressions_rauben\")."
   },
   "expressions_doppeln_kontern": {
     "faqs": [
@@ -201,6 +308,59 @@
     },
     "text": "Une annonce (en allemand **Weis**, à la table en suisse allemand **Wys**) est une combinaison de cartes qui rapporte des points avant que le premier pli soit joué. Qui en détient une l'annonce avec sa première carte. Marque l'équipe qui détient la plus haute annonce de la table. Il en existe deux sortes : **des cartes qui se suivent dans la même couleur** et **quatre cartes de même valeur**. S'y ajoutent les Stöck (siehe Begriff \"weis_rules_stock\"), qui suivent leurs propres règles. Cet article décrit les règles de la [Fédération Suisse de Jass](https://jassverband.ch). Si une table convient d'autre chose avant le début du jeu, cela vaut pour elle comme règle de table (siehe Begriff \"regeln_tischregel\").\n\n## De la suite de trois à la suite de neuf : les suites\n\nUne suite se compose de trois cartes ou plus qui se suivent dans la même couleur. Selon sa longueur, on parle de suite de trois, de quatre, de cinq et ainsi de suite jusqu'à la suite de neuf. **Les cartes qui forment une suite sont les mêmes dans chaque couleur et chaque sorte de jeu :** six, sept, huit, neuf, Banner, Under, Ober, roi, as. Pour l'annonce, le bour et le nell restent à leur place. Pour prendre un pli, ils comptent comme les atouts les plus forts. Le bout de la suite qui compte comme le plus haut dépend de la sorte de jeu : à l'atout et en obenabe l'as, en undenufe le six (voir plus bas). Toutes les suites de cet article se lisent ainsi : la carte la plus basse à gauche, la plus haute à droite.\n\nChaque carte de plus élève l'annonce d'un échelon, à partir de la suite de quatre de 50 points par carte.\n\n[[karten: schellen-ober, schellen-koenig, schellen-ass | Suite de trois, 20 points : trois cartes qui se suivent dans la même couleur, ici Ober, roi, as | Suite de trois]]\n\n[[karten: schellen-under, schellen-ober, schellen-koenig, schellen-ass | Suite de quatre, 50 points : la même suite avec une carte de plus, ici de l'Under à l'as | Suite de quatre]]\n\n[[karten: rosen-banner, rosen-under, rosen-ober, rosen-koenig, rosen-ass | Suite de cinq, 100 points : du Banner à l'as | Suite de cinq]]\n\n[[karten: eichel-8, eichel-9, eichel-banner, eichel-under, eichel-ober, eichel-koenig | Suite de six, 150 points : la suite peut se trouver n'importe où dans la couleur, ici du huit au roi | Suite de six]]\n\n[[karten: schilten-8, schilten-9, schilten-banner, schilten-under, schilten-ober, schilten-koenig, schilten-ass | Suite de sept, 200 points : du huit à l'as | Suite de sept]]\n\n[[karten: rosen-6, rosen-7, rosen-8, rosen-9, rosen-banner, rosen-under, rosen-ober, rosen-koenig | Suite de huit, 250 points : du six au roi | Suite de huit]]\n\n[[karten: eichel-6, eichel-7, eichel-8, eichel-9, eichel-banner, eichel-under, eichel-ober, eichel-koenig, eichel-ass | Suite de neuf, 300 points : toute la couleur dans une main | Suite de neuf]]\n\n## Les carrés\n\nQuatre cartes du même rang, une de chaque couleur. Elles n'ont rien à voir avec les suites et ont leurs propres valeurs :\n\n[[karten: eichel-ass, rosen-ass, schellen-ass, schilten-ass | Carré, 100 points : ici les quatre as. Il en va de même pour quatre Banner, quatre Ober, quatre rois | Carré]]\n\n[[karten: eichel-9, rosen-9, schellen-9, schilten-9 | Quatre nells, 150 points : les quatre neuf | Quatre nells]]\n\n[[karten: eichel-under, rosen-under, schellen-under, schilten-under | Quatre bours, 200 points : les quatre Under, la plus haute annonce parmi les carrés | Quatre bours]]\n\n[[karten: eichel-6, rosen-6, schellen-6, schilten-6 | Quatre six, 100 points, comme quatre sept et quatre huit. Des règles plus anciennes ne les admettaient pas. Qui joue ainsi le convient avant la partie | Quatre six]]\n\n## Les Stöck\n\n[[karten: rosen-ober, rosen-koenig | Les Stöck, ici en Rosen : roi et Ober de la même couleur, et cette couleur doit être l'atout. 20 points | Stöck]]\n\nLes Stöck sont l'annonce aux règles propres : ils se signalent avec la deuxième des deux cartes, quel que soit le moment où elle tombe, et ils comptent pour leur équipe même lorsque les adversaires détiennent la plus haute annonce. Tout à ce sujet se trouve dans l'article Stöck (siehe Begriff \"weis_rules_stock\").\n\n## Toutes les annonces et leurs points\n\n| Annonce | Cartes | Points |\n|---|---|---|\n| Suite de trois | 3 à la suite, une couleur | 20 |\n| Suite de quatre | 4 à la suite | 50 |\n| Suite de cinq | 5 à la suite | 100 |\n| Suite de six | 6 à la suite | 150 |\n| Suite de sept | 7 à la suite | 200 |\n| Suite de huit | 8 à la suite | 250 |\n| Suite de neuf | 9 à la suite, toute la couleur | 300 |\n| Carré | six, sept, huit, Banner, Ober, roi ou as | 100 |\n| Quatre nells | les quatre neuf | 150 |\n| Quatre bours | les quatre Under | 200 |\n| Stöck | roi et Ober à l'atout | 20 |\n\nLà où le chibre (siehe Begriff \"general_schieber\") se joue avec des multiplicateurs, l'annonce compte comme les points des cartes, avec le multiplicateur de la sorte d'atout : une suite de trois compte 40 lorsque la sorte d'atout compte double.\n\n## Qui marque\n\n**C'est la plus haute annonce individuelle de la table qui compte.** L'équipe qui la détient marque toutes ses annonces, même les petites. Deux suites de trois d'un côté font ensemble 40 et perdent contre une seule suite de quatre de 50 de l'autre : l'équipe à la suite de quatre marque 50, l'autre rien.\n\nLes Stöck font exception : leur équipe les marque dans tous les cas.\n\n## Quelle annonce est la plus haute ?\n\nDeux annonces se comparent dans cet ordre. Dès qu'une étape tranche, la comparaison s'arrête :\n\n| Étape | Ce qui tranche | Exemple |\n|---|---|---|\n| 1 | Le plus grand nombre de points | Suite de quatre 50 bat suite de trois 20 |\n| 2 | À points égaux et sortes différentes : plus de cartes | Suite de cinq 100 bat quatre rois 100 |\n| 3 | À sorte égale : la carte la plus haute. Si la donne commence par le bas, la plus basse | Suite de trois à l'as bat suite de trois au roi |\n| 4 | Si c'est encore égal : l'annonce dans la couleur d'atout | Suite de trois au roi à l'atout bat suite de trois au roi dans une autre couleur |\n| 5 | Si c'est encore égal : l'annonce faite en premier | Le joueur en main annonce d'abord, puis chacun à son tour |\n\nL'étape 2 signifie en même temps : **une suite bat un carré de même valeur**, car elle a toujours plus de cartes. Entre carrés, ce sont d'abord les points qui tranchent, quatre bours à 200 avant quatre nells à 150. À points égaux, la carte la plus haute tranche, quatre as avant quatre rois.\n\nL'étape 4 s'applique lorsque deux équipes détiennent la même suite dans des couleurs différentes. L'annonce dans la couleur d'atout gagne alors. Si Rosen est atout et qu'une équipe détient une suite de trois au roi en Rosen, l'autre la même en Eichel, c'est l'équipe avec Rosen qui marque. Au Trio (siehe Begriff \"expressions_trio\"), c'est sa couleur d'atout qui compte pour cela.\n\nL'étape 5 s'applique lorsque les deux annonces sont hors de la couleur d'atout. Sans atout, donc en obenabe, en undenufe, au Slalom et au Quer, elle s'applique toujours. L'annonce faite en premier gagne alors : marque l'équipe du joueur qui devait annoncer le premier. Si le joueur en main annonce une suite de trois au roi en Eichel et le joueur suivant une suite de trois au roi en Schellen, c'est l'équipe du joueur en main qui marque.\n\n[[karten: rosen-banner, rosen-under, rosen-ober, rosen-koenig, rosen-ass | Une suite de cinq, 100 points, cinq cartes | Suite de cinq]]\n\n[[karten: eichel-koenig, rosen-koenig, schellen-koenig, schilten-koenig | Quatre rois, également 100 points, mais quatre cartes : la suite de cinq gagne | Quatre rois]]\n\n[[karten: eichel-ober, eichel-koenig, eichel-ass | Suite de trois à l'as, 20 points : la carte la plus haute est l'as | Suite de trois à l'as]]\n\n[[karten: schilten-under, schilten-ober, schilten-koenig | Suite de trois au roi, également 20 : la carte la plus haute est le roi, la suite de trois à l'as la bat donc. Si toutes deux vont à l'as, celle dans la couleur d'atout gagne, puis celle faite en premier | Suite de trois au roi]]\n\n## Annoncer à la table\n\nChaque joueur décide avec sa **première carte** s'il annonce. S'il détient plusieurs annonces, il choisit lui-même lesquelles il déclare. Les Stöck (siehe Begriff \"weis_rules_stock\"), il les signale toujours. On ne dit d'abord que le nombre de points. Une fois que le joueur suivant a posé sa carte, il est trop tard. Le dernier du pli a le temps jusqu'à ce que le pli soit retourné. Les cartes restent en main.\n\n| Qui | Dit | Ce que cela signifie |\n|---|---|---|\n| La main, avec la première carte | « Cinquante » | Je détiens une annonce de 50 |\n| Un adversaire, avec sa carte | « Cinquante aussi » | J'en détiens autant, on compare maintenant |\n| La main | « À l'as » | Ma suite va jusqu'à l'as |\n| L'adversaire | « Bon » | La tienne est plus haute |\n\nOn précise la hauteur seulement quand deux équipes annoncent autant. Les deux disent alors ce qu'il faut pour comparer : la sorte d'annonce et la carte la plus haute. Si elles sont aussi égales, l'annonce dans la couleur d'atout gagne, puis celle faite en premier : le joueur en main d'abord, puis chacun à son tour.\n\nUne fois établi quelle équipe détient la plus haute annonce, **chaque joueur de cette équipe nomme après le premier pli ses annonces avec la couleur et la carte la plus haute**, par exemple « suite de quatre à l'as de Rosen ». Qui détient plusieurs annonces nomme d'abord la plus précieuse. Le délai court jusqu'à ce qu'il joue sa carte au deuxième pli, ensuite l'annonce est perdue. C'est ce que prévoit le règlement officiel suisse du jass (*Offizielles Schweizer Jassreglement*).\n\n**Seule l'équipe qui marque montre son annonce.** Elle la montre dès qu'un joueur veut la voir après le premier pli. L'équipe battue garde son annonce pour elle.\n\n## Kreuzweis\n\nUne carte peut appartenir à la fois à une suite et à un carré : c'est le Kreuzweis. Les deux annonces valent, leurs points s'additionnent.\n\n[[karten: rosen-ober, rosen-koenig!, rosen-ass | La suite de trois en Rosen. Le roi de Rosen compte en même temps, avec les trois autres rois, comme carré, ensemble 120 points | Kreuzweis]]\n\nL'annonce, le rang et les donnes qui l'excluent : tout à ce sujet se trouve dans l'article Kreuzweis (siehe Begriff \"weis_rules_kreuzweis\").\n\n## Annonces en obenabe et en undenufe\n\nSuites et carrés valent dans chaque sorte de jeu. **En undenufe (siehe Begriff \"expressions_undenufe\"), le six est le bout supérieur de la suite**, car il y est la carte la plus forte : une suite de trois huit, sept, six bat une suite de trois neuf, huit, sept. Le même ordre vaut en undenufe pour les carrés de même valeur : la carte la plus basse gagne. En obenabe (siehe Begriff \"expressions_obenabe\"), l'ordre habituel à partir de l'as s'applique. Quatre nells comptent 150 et quatre bours 200 même là où il n'y a pas d'atout. Les Stöck supposent un atout et disparaissent dans les deux sortes de jeu.\n\nLe Slalom (siehe Begriff \"expressions_slalom\") et le Quer (siehe Begriff \"expressions_guschti\") suivent le sens dans lequel la donne commence : si elle commence en undenufe, la carte la plus basse l'emporte dans la comparaison. Si elle commence en obenabe, la plus haute l'emporte. Au Trio (siehe Begriff \"expressions_trio\"), la plus haute l'emporte toujours.\n\n[[karten: schellen-6, schellen-7, schellen-8 | En undenufe la meilleure suite de trois, 20 points : le six y est la carte la plus haute | Suite de trois en undenufe]]\n\n[[karten: schellen-7, schellen-8, schellen-9 | En undenufe la suite de trois la plus faible, 20 points : elle ne va que jusqu'au sept. En obenabe, cette suite de trois gagnerait, car le neuf s'y place au-dessus du huit | Suite de trois en undenufe]]\n\n## Une annonce compte même sans pli\n\nQui annonce et ne fait ensuite aucun pli marque tout de même son annonce.\n\n## Annonce erronée\n\nL'annonce erronée est biffée. Les adversaires décident alors de la suite. Ils ont deux possibilités :\n\n- **Continuer à jouer :** qui s'est tu à cause de l'annonce erronée annonce la sienne après coup. La comparaison se fait comme d'habitude : marque l'équipe qui détient la plus haute annonce valable de la table.\n- **Redonner :** la donne est annulée (siehe Begriff \"spiel_annullieren\"). Le même donneur redonne.\n\nUn exemple : A annonce « Cent », son adversaire B détient une suite de quatre et se tait. Après le premier pli, on constate que l'annonce de A était erronée. Elle est biffée. B et son partenaire choisissent alors : soit B annonce après coup sa suite de quatre, et son équipe marque 50 si c'est la plus haute annonce valable de la table. Soit ils font annuler la donne.\n\nLe choix se fait dès que l'erreur est connue. La table convient avant la partie de toute sanction supplémentaire.\n\n"
   },
+  "falscher_spieler": {
+    "faqs": [
+      {
+        "answer": "La carte revient en main et perd sa valeur de prise. Ensuite entame celui dont c'était le tour. Les points du pli reviennent aux adversaires du joueur fautif.",
+        "question": "Que se passe-t-il si le mauvais joueur entame ?"
+      },
+      {
+        "answer": "La carte y garde sa valeur de prise, parce que la perdre serait un avantage. Les adversaires décident si le joueur fautif entame le pli suivant ou le joueur à sa droite.",
+        "question": "Que vaut-il au Différenzler si le mauvais joueur entame ?"
+      }
+    ],
+    "id": "falscher_spieler",
+    "metadata": {
+      "seoDescription": "Au jass, le mauvais joueur a entamé : la carte revient en main et perd sa valeur de prise. Qui continue et ce qui change au Différenzler.",
+      "seoTitle": "Le mauvais joueur entame : que vaut-il au jass ? | Jass-Wiki",
+      "titel": "Entame par le mauvais joueur"
+    },
+    "text": "Si le mauvais joueur a entamé, il reprend la carte en main. Puis entame celui dont c'était le tour. Cela arrive, le plus souvent après une bonne blague.\n\n## Ce que cela coûte\n\n- La carte reprise perd sa valeur de prise (siehe Begriff \"stechwert_verlieren\") et garde ses points.\n- Les points de ce pli reviennent aux adversaires du joueur fautif.\n- Le pli suivant est entamé par le joueur assis à droite du joueur fautif.\n\nIl existe un cas particulier : un joueur de l'autre équipe a déjà joué dans le pli et le joueur à sa droite a entamé à tort. Le joueur de l'autre équipe reste alors dans le pli.\n\n## Là où c'est différent\n\nDans certaines sortes de jass, une carte sans valeur de prise serait un avantage. Elle la garde donc : au Différenzler, au Schellenjass et dans les jass de la famille Hindersi (siehe Begriff \"expressions_hindersi\") comme le Molotow. En échange, les adversaires décident si le joueur fautif doit entamer le pli suivant ou le joueur à sa droite."
+  },
+  "fehlende_karte": {
+    "faqs": [
+      {
+        "answer": "Avant le premier pli, le jeu de cartes est remplacé et le même donneur redonne. En cours de donne, les adversaires du joueur concerné décident si l'on redonne ou si l'on joue jusqu'au bout.",
+        "question": "Que vaut-il si une carte manque au jass ?"
+      }
+    ],
+    "id": "fehlende_karte",
+    "metadata": {
+      "seoDescription": "Une carte manque. Ce qui vaut dépend du moment où on le remarque : avant le premier pli, le même redonne, ensuite les adversaires décident.",
+      "seoTitle": "Une carte manque au jass : que vaut-il ? | Jass-Wiki",
+      "titel": "Carte manquante"
+    },
+    "text": "On regarde d'abord sous la table. Si la carte reste introuvable, le moment compte : avant le premier pli, on redonne, ensuite les adversaires ont le choix.\n\n## Avant le premier pli\n\nLe jeu de cartes est remplacé et le même donneur redonne. Il en va de même si une carte est abîmée.\n\n## En cours de donne\n\nLes adversaires du joueur à qui la carte manque choisissent :\n\n- La donne est annulée (siehe Begriff \"spiel_annullieren\") et on redonne.\n- La donne est jouée jusqu'au bout. La carte manquante n'a alors plus de valeur de prise."
+  },
+  "fragen_waehrend_spiel": {
+    "faqs": [
+      {
+        "answer": "Tout ce qui ne trahit rien des cartes, par exemple à qui c'est le tour ou où en est l'ardoise.",
+        "question": "Que peut-on demander pendant la donne ?"
+      },
+      {
+        "answer": "Non. La question est un « Spielverrat », et la réponse aussi.",
+        "question": "Peut-on demander si une carte a déjà été jouée ?"
+      }
+    ],
+    "id": "fragen_waehrend_spiel",
+    "metadata": {
+      "seoDescription": "« À qui le tour ? » est permis au jass, « L'as est-il déjà tombé ? » est interdit. Où passe la limite.",
+      "seoTitle": "Que peut-on demander au jass ? | Jass-Wiki",
+      "titel": "Questions pendant le jeu"
+    },
+    "text": "On peut poser des questions tant que la réponse ne trahit rien des cartes.\n\n| Permis | Interdit |\n|---|---|\n| « À qui le tour ? » | « L'as est-il déjà tombé ? » |\n| « Où en est l'ardoise ? » | « Schellen a-t-il déjà été joué ? » |\n\nCe qui était dans les plis, chacun doit l'avoir en tête. Qui le demande commet un «Spielverrat» (siehe Begriff \"spielverrat\"). Qui répond aussi."
+  },
   "general_card_values": {
     "faqs": [
       {
@@ -223,6 +383,86 @@
       "titel": "Valeurs des cartes"
     },
     "text": "En obenabe, le Banner perd contre l'Under, l'Ober et le roi. Pourtant, il vaut plus que les trois réunis. Au jass, force et points sont deux choses différentes.\n\n| Carte | Couleur d'atout | Autres couleurs | Obenabe | Undenufe |\n|---|---|---|---|---|\n| As | 11 | 11 | 11 | 0 |\n| Roi | 4 | 4 | 4 | 4 |\n| Ober | 3 | 3 | 3 | 3 |\n| Under | 20 (bour) | 2 | 2 | 2 |\n| Banner | 10 | 10 | 10 | 10 |\n| Neuf | 14 (nell) | 0 | 0 | 0 |\n| Huit | 0 | 0 | 8 | 8 |\n| Sept | 0 | 0 | 0 | 0 |\n| Six | 0 | 0 | 0 | 11 |\n\nDans le jeu français (siehe Begriff \"expressions_kartenfarben\"), l'Ober, l'Under et le Banner s'appellent dame, valet et dix. Les valeurs sont les mêmes.\n\n## À l'atout\n\nDeux cartes font carrière : l'Under devient le bour (siehe Begriff \"expressions_trumpf_bauer\") et compte 20 points au lieu de 2. Le neuf devient le nell (siehe Begriff \"expressions_nell\") et compte 14 au lieu de rien.\n\n## Sans atout\n\nEn obenabe (siehe Begriff \"expressions_obenabe\") et en undenufe (siehe Begriff \"expressions_undenufe\"), il n'y a ni bour ni nell. Il manque ainsi 32 points. Les quatre huit, à 8 points chacun, les compensent. En undenufe, le six, carte la plus forte, prend en plus les 11 points de l'as.\n\nLes cartes totalisent ainsi toujours 152 points. Avec les 5 du dernier pli, on arrive à 157."
+  },
+  "general_dealing_methods": {
+    "faqs": [
+      {
+        "answer": "Dans le sens inverse des aiguilles d'une montre. Le donneur commence par le joueur à sa droite.",
+        "question": "Dans quel sens donne-t-on au jass ?"
+      },
+      {
+        "answer": "Trois. Après trois tours, chacun en a neuf.",
+        "question": "Combien de cartes donne-t-on à la fois au Chibre ?"
+      }
+    ],
+    "id": "general_dealing_methods",
+    "metadata": {
+      "seoDescription": "Au jass, on donne dans le sens inverse des aiguilles d'une montre, d'abord au joueur de droite, au Chibre trois fois trois cartes. Le sens suit la gifle.",
+      "seoTitle": "Donner les cartes au jass : sens et nombre | Jass-Wiki",
+      "titel": "Cartes de jass : façons de donner"
+    },
+    "text": "Ailleurs, on donne les cartes le plus souvent dans le sens des aiguilles d'une montre. En Suisse, on donne dans le sens inverse et on joue aussi ainsi. Qui n'arrive pas à s'en souvenir peut s'aider du dicton : « Toujours dans le sens de la gifle. » Cela vaut pour les droitiers.\n\n## Comment on fait au Chibre\n\n1. Le donneur commence à sa droite, par le joueur en main (siehe Begriff \"expressions_vorhand\").\n2. Chacun reçoit trois cartes.\n3. Le donneur le fait trois fois. À la fin, chacun a neuf cartes et les 36 sont distribuées.\n\n## Là où c'est différent\n\n| Sorte de jass | Comment on donne |\n|---|---|\n| «Bieter à trois» (siehe Begriff \"variants_strategic_bieder\"), première donne | deux fois cinq, six cartes restent sur la table |\n| Bieter à trois, dès la deuxième donne | trois fois quatre |\n| Schnüffler (siehe Begriff \"variants_two_player_schnueffler\") | trois fois quatre, douze cartes restent au talon |\n\nTout le reste, du mélange à la réclamation, se trouve sous «Donner les cartes» (siehe Begriff \"spiel_geben\")."
+  },
+  "general_dealing_special": {
+    "faqs": [
+      {
+        "answer": "Oui, selon la sorte de jass. À l'Aucho à quatre, le donneur ne se donne aucune carte, au Ramset un « Blinder » est posé sur la table.",
+        "question": "Y a-t-il au jass des règles spéciales pour la donne ?"
+      },
+      {
+        "answer": "Oui. On mélange d'abord, puis on coupe.",
+        "question": "Faut-il couper dans chaque sorte de jass ?"
+      }
+    ],
+    "id": "general_dealing_special",
+    "metadata": {
+      "seoDescription": "Au Zwick on « schleckt », à l'Aucho le donneur ne reçoit rien et au Ramset un jeu reste pour personne. Règles spéciales de la donne.",
+      "seoTitle": "Donne spéciale : Schlecken, Lukas, Blinder | Jass-Wiki",
+      "titel": "Règles spéciales de la donne"
+    },
+    "text": "À l'Aucho à quatre, le donneur donne des cartes à tous, sauf à lui-même. D'autres sortes de jass ont aussi leurs propres règles pour la donne.\n\n| Sorte de jass | Ce qui change à la donne |\n|---|---|\n| Zwick-Jass (siehe Begriff \"variants_multi_player_zwick_jass\") | Qui coupe peut «schlecken» (siehe Begriff \"expressions_schlecken\") : regarder jusqu'à cinq cartes du dessous et garder les bonnes |\n| «Aucho à quatre» (siehe Begriff \"variants_strategic_aucho_vier\") | Le donneur donne neuf cartes à chacun des trois autres et aucune à lui-même. Le reste s'appelle «Lukas» (siehe Begriff \"expressions_lukas\") |\n| Ramset (siehe Begriff \"variants_multi_player_ramset\") | Chacun reçoit cinq cartes. Jusqu'à cinq joueurs, un «Blinder» (siehe Begriff \"expressions_blinder\") est posé en plus sur la table |\n| «Handjass à trois» (siehe Begriff \"variants_strategic_handjass_bessern_drei\") | Chacun reçoit neuf cartes et trois cartes cachées en plus, pour améliorer son jeu, «bessern» (siehe Begriff \"expressions_bessern\") |\n\nLe début est partout le même : on mélange d'abord (siehe Begriff \"mischen\"), puis on coupe (siehe Begriff \"abheben\")."
+  },
+  "general_game_end": {
+    "faqs": [
+      {
+        "answer": "Quand une équipe a atteint le but et le déclare.",
+        "question": "Quand une partie de jass est-elle terminée ?"
+      },
+      {
+        "answer": "Entre deux parties.",
+        "question": "Quand peut-on changer de place au jass ?"
+      }
+    ],
+    "id": "general_game_end",
+    "metadata": {
+      "seoDescription": "Une partie se termine quand une équipe déclare avoir atteint le but avec assez de points. Comment une donne finit plus tôt et quand on change de place.",
+      "seoTitle": "Fin de partie au jass : quand est-ce fini ? | Jass-Wiki",
+      "titel": "Fin de partie : règles"
+    },
+    "text": "Une partie (siehe Begriff \"expressions_partie\") peut se terminer au milieu d'une donne : dès qu'une équipe a atteint le but et le déclare, «sich bedanken» (siehe Begriff \"bedanken\"). Sinon, on joue les neuf plis. Puis on compte, on marque et on redonne.\n\n## Quand une donne finit plus tôt\n\n- **« Zusammenwerfen »** (siehe Begriff \"zusammenwerfen\") : les deux équipes sont d'accord pour oublier cette donne. On redonne.\n- **Annuler** (siehe Begriff \"spiel_annullieren\") : après une infraction grave, la donne est biffée.\n\n## Changer de place\n\nOn change de place entre deux parties. Qui se lève avant pour échapper à la mauvaise place doit se rasseoir."
+  },
+  "general_geography_regions": {
+    "faqs": [
+      {
+        "answer": "En Suisse centrale avec Lucerne et Zoug, à Zurich, Glaris, Schaffhouse, Saint-Gall, dans les deux Appenzell et en Argovie à l'est de la Reuss.",
+        "question": "Dans quels cantons jasse-t-on avec les cartes suisses alémaniques ?"
+      },
+      {
+        "answer": "En Romandie, à Berne, Soleure, dans les deux Bâle, en Valais, au Tessin, en Thurgovie, dans une grande partie des Grisons et en Argovie à l'ouest de la Reuss.",
+        "question": "Dans quels cantons jasse-t-on avec les cartes françaises ?"
+      },
+      {
+        "answer": "Le long de la ligne Brünig-Napf-Reuss, au milieu de la Suisse alémanique. Le Röstigraben se trouve de 50 à 100 kilomètres plus à l'ouest.",
+        "question": "Où passe la frontière des cartes en Suisse ?"
+      }
+    ],
+    "id": "general_geography_regions",
+    "metadata": {
+      "seoDescription": "À Lucerne, on jasse avec Rosen et Schilten, à Berne avec cœur et pique. Où passe la frontière des cartes et quel canton joue avec quelles cartes.",
+      "seoTitle": "Frontière des cartes : qui jasse avec quoi ? | Jass-Wiki",
+      "titel": "La frontière des cartes en Suisse"
+    },
+    "text": "Qui va de Berne à Lucerne change de jeu de cartes en route. À Berne, ce sont cœur et pique qui sont sur la table, à Lucerne Rosen et Schilten. On jasse ici comme là selon les mêmes règles.\n\n## Où passe la frontière\n\nLa frontière des cartes passe au milieu de la Suisse alémanique. Elle suit la limite orientale du canton de Berne, continue entre Lucerne et l'Argovie, puis longe la Reuss et l'Aar. Les ethnologues l'appellent ligne Brünig-Napf-Reuss. Le Röstigraben se trouve de 50 à 100 kilomètres plus à l'ouest.\n\n## Qui jasse avec quelles cartes\n\n| Cartes suisses alémaniques | Cartes françaises |\n|---|---|\n| Suisse centrale avec Lucerne et Zoug | Romandie |\n| Zurich | Berne, Soleure et les deux Bâle |\n| Glaris | Valais et Tessin |\n| Schaffhouse | Thurgovie |\n| Saint-Gall et les deux Appenzell | une grande partie des Grisons |\n| Argovie à l'est de la Reuss | Argovie à l'ouest de la Reuss |\n\nL'Argovie n'a pas pu se décider. La Thurgovie, en revanche, sait exactement ce qu'elle veut : elle se trouve loin à l'est, entre Rosen et Schilten, et joue avec cœur et pique.\n\n## Pourquoi justement là\n\nL'Office fédéral de la culture y voit une ancienne frontière : d'un côté la région bernoise réformée, de l'autre la Suisse centrale catholique. Le linguiste Walter Haas arrive à une date plus récente. Selon lui, l'image française des cartes d'aujourd'hui est arrivée en Suisse probablement vers 1860 et ne s'est imposée comme carte de jass que vers 1900. Comme frontière des cartes, l'ancienne ligne serait donc plus jeune que le chemin de fer suisse.\n\nComment passer d'un jeu à l'autre se trouve sous les cartes de jass (siehe Begriff \"expressions_kartenfarben\").\n\n## Sources\n\n- [Jassen](https://www.lebendige-traditionen.ch/de/jassen), Traditions vivantes de Suisse, Office fédéral de la culture, description détaillée de mars 2024.\n- Walter Haas : « Die ‹französischen Jasskarten›. Über den Wandel von Objekten der Alltagskultur », Schweizerisches Archiv für Volkskunde 109 (2013), p. 133 à 148."
   },
   "general_most_important_rules": {
     "faqs": [
@@ -254,6 +494,25 @@
       "titel": "Règles de base"
     },
     "text": "Ces règles valent dans presque toutes les sortes de jass. La plupart d'entre elles en partent et changent le nombre de cartes, de plis ou le décompte.\n\n## Déroulement d'une donne\n\n- **Ordre :** on joue dans le sens inverse des aiguilles d'une montre, donc vers la droite. Le joueur en main (siehe Begriff \"expressions_vorhand\"), à droite du donneur, entame.\n- **Pli :** chacun pose une carte. Quatre cartes forment un pli. Le pli revient à l'atout le plus haut. Sinon, il revient à la carte la plus forte de la couleur jouée, en Undenufe à la plus basse.\n- **Enchaînement des plis :** qui fait le pli entame le pli suivant.\n- **Fin de la donne :** après neuf plis, la donne est terminée. On compte les points des cartes, les annonces, les Stöck, le match et le dernier pli (siehe Begriff \"general_scoring_rules\").\n\n## Règles essentielles\n\n- **Fournir la couleur (« farben ») :** qui a la couleur jouée doit la fournir. Avec un atout (siehe Begriff \"expressions_trumpffarbe\"), on peut couper même si l'on a la couleur. Qui n'a pas la couleur peut jouer n'importe quelle carte (siehe Begriff \"nichtfarben\"). On peut garder le bour, même quand atout est entamé (siehe Begriff \"expressions_trumpf_bauer\").\n- **Sous-couper :** si une autre couleur est entamée et qu'un atout est déjà dans le pli, un nouvel atout doit être plus haut. Couper est facultatif. Qui n'a plus que des atouts peut couper plus bas. Dans les jeux de Hindersi, une règle à part s'applique (siehe Begriff \"untertrumpfen\").\n\n## Variantes\n\nSelon la sorte de jass, de petites variantes s'appliquent. Ce qu'une table convient avant la donne est une règle de table (siehe Begriff \"regeln_tischregel\").\n\n## Quand quelqu'un enfreint une règle\n\nQui enfreint l'une de ces règles perd, selon le cas, la valeur de prise de sa carte ou la donne."
+  },
+  "general_playing_errors": {
+    "faqs": [
+      {
+        "answer": "Le pli revient aux adversaires. La mauvaise carte est échangée contre la bonne et les deux perdent leur valeur de prise. Si on ne le remarque qu'après avoir retourné le pli, ce pli et tous les suivants reviennent aux adversaires.",
+        "question": "Que se passe-t-il si l'on joue la mauvaise couleur au jass ?"
+      },
+      {
+        "answer": "Non. Qui a joué trop tôt laisse la carte sur la table. Elle revient en main si le mauvais joueur a entamé. En cas de mauvaise couleur, elle est échangée.",
+        "question": "Peut-on reprendre une carte jouée ?"
+      }
+    ],
+    "id": "general_playing_errors",
+    "metadata": {
+      "seoDescription": "Mauvaise couleur, carte tombée, jouée trop tôt, regard dans les plis : ce qui vaut au jass. La vue d'ensemble pour les cas litigieux.",
+      "seoTitle": "Fautes au jass : ce qui vaut quand ça rate | Jass-Wiki",
+      "titel": "Fautes de jeu : vue d'ensemble"
+    },
+    "text": "Même aux bons jasseurs, il arrive qu'une carte tombe de la main. Ce qui vaut alors, mieux vaut le clarifier avant que quelqu'un hausse le ton.\n\n## En jouant\n\n| Ce qui s'est passé | Ce qui vaut |\n|---|---|\n| «Mauvaise couleur jouée» (siehe Begriff \"nichtfarben\"), remarqué avant de retourner le pli | Le pli revient aux adversaires, la carte est échangée, les deux cartes perdent leur valeur de prise |\n| Mauvaise couleur jouée, remarqué seulement après avoir retourné le pli | Ce pli et tous les suivants reviennent aux adversaires |\n| «Le mauvais joueur entame» (siehe Begriff \"falscher_spieler\") | La carte revient en main et perd sa valeur de prise, le bon joueur entame, les points du pli reviennent aux adversaires |\n| «Joué trop tôt» (siehe Begriff \"vorspielen\") | La carte reste sur la table |\n| «Deux cartes à la fois» (siehe Begriff \"zwei_karten_spielen\") | Les deux perdent leur valeur de prise, les adversaires disent laquelle compte |\n| «Carte tombée de la main» (siehe Begriff \"karte_faellt_runter\") | Les adversaires décident de la suite |\n| «Une carte manque en cours de donne» (siehe Begriff \"fehlende_karte\") | Les adversaires décident : redonner ou jouer jusqu'au bout |\n\n## Avec les plis\n\n| Ce qui s'est passé | Ce qui vaut |\n|---|---|\n| «Regard dans des plis retournés» (siehe Begriff \"nachschauen_gekehrter_stiche\") | Les points de ces cartes reviennent aux adversaires |\n| «Pli laissé ouvert» (siehe Begriff \"liegengelassene_stiche\") | Dès que le pli suivant est terminé, l'ancien appartient aux adversaires |\n| «Personne n'a compté» (siehe Begriff \"kartenpunkte_nicht_gezaehlt\") | Les deux équipes estiment et se mettent d'accord |\n\n## En parlant\n\n| Ce qui s'est passé | Ce qui vaut |\n|---|---|\n| «Cartes trahies» (siehe Begriff \"spielverrat\") | Les adversaires peuvent faire annuler la donne |\n\nUne carte qui perd sa valeur de prise (siehe Begriff \"stechwert_verlieren\") ne peut plus faire de pli. Ses points continuent de compter. Et au-dessus de tout se trouve la règle de table (siehe Begriff \"regeln_tischregel\") : ce que la table a convenu avant la première donne vaut."
   },
   "general_schieber": {
     "faqs": [
@@ -418,6 +677,49 @@
     },
     "text": "Une appli d'ardoise de jass marque (siehe Begriff \"schreiben\") les points à la table, fait les totaux et affiche le score. Dans les App Stores, plusieurs applis de fournisseurs différents portent le nom « Jasstafel ». État : novembre 2026.\n\n## Aperçu des applis d'ardoise de jass\n\n| Appli | Fournisseur | Plateformes | Variantes |\n|---|---|---|---|\n| JassGuru | Jassverband Schweiz | Navigateur, iPhone, Android | Chibre |\n| Schweizer Jasstafel, sur Android « Jasstafel » | Simon Steinmann | iPhone, Android | Chibre, Coiffeur, Molotow |\n| Jasstafel by NiceApps | NiceApps GmbH | iPhone, Android | Chibre |\n| Jasstafel | Sandro Meier | iPhone | Chibre, Coiffeur, Differenzler |\n| Jasstafel Pro | Yannick Mueller | iPhone | Chibre, Coiffeur, Molotow, Differenzler |\n| Jasstafel Pro by NiceApps | NiceApps GmbH | iPhone | Chibre |\n| Molotow | Lukas Egli | iPhone, Android | Molotow |\n| [Jasstafel de wyys.ch](https://wyys.ch/werkzeuge/jasstafel) | wyys.ch | Navigateur | Chibre, Coiffeur |\n\nLes indications proviennent des fournisseurs et des App Stores.\n\n## L'ardoise de la Fédération\n\nL'ardoise de JassGuru (siehe Begriff \"jassapps_jassguru\") est celle de la Fédération Suisse de Jass. Elle marque les points, les traits, le « Berg » et la victoire. Chaque partie est enregistrée : le groupe de jass en tire ses statistiques et son classement.\n\n## Ce que certaines applis offrent en plus\n\n- La Schweizer Jasstafel de Simon Steinmann est open source et gère plusieurs profils par ardoise\n- Jasstafel Pro de Yannick Mueller propose aussi des ardoises pour le Canasta et le Tichu et exporte les statistiques de jeu\n- Molotow de Lukas Egli vérifie que les plis totalisent 157 points"
   },
+  "karte_faellt_runter": {
+    "faqs": [
+      {
+        "answer": "Les adversaires décident : continuer, annuler la donne ou réclamer le pli en cours. La carte perd dans tous les cas sa valeur de prise.",
+        "question": "Que se passe-t-il si une carte tombe de la main au jass ?"
+      }
+    ],
+    "id": "karte_faellt_runter",
+    "metadata": {
+      "seoDescription": "Si au jass une carte tombe visible sur la table, les adversaires décident : continuer, annuler ou réclamer le pli.",
+      "seoTitle": "Carte tombée de la main : que vaut-il au jass ? | Jass-Wiki",
+      "titel": "Carte tombée"
+    },
+    "text": "Si pendant la donne une carte tombe de la main de telle façon que les autres la voient, les adversaires décident. Ils ont trois possibilités :\n\n- **Continuer à jouer :** la donne se poursuit normalement.\n- **Redonner :** la donne est annulée (siehe Begriff \"spiel_annullieren\"). Le même donneur redonne.\n- **Réclamer le pli :** le pli en cours leur revient. Ensuite entame le joueur assis à droite du malchanceux, comme pour le «Nichtfarben» (siehe Begriff \"nichtfarben\").\n\nDans tous les cas, la carte tombée de la main perd sa valeur de prise (siehe Begriff \"stechwert_verlieren\"). Si c'était le bour, cela fait particulièrement mal."
+  },
+  "karte_zu_frueh": {
+    "faqs": [
+      {
+        "answer": "Pendant un pli en cours, oui, tant que ce n'est pas un signe. Avant que le nouveau pli ait commencé, c'est interdit.",
+        "question": "Peut-on prendre sa carte en main à l'avance ?"
+      }
+    ],
+    "id": "karte_zu_frueh",
+    "metadata": {
+      "seoDescription": "Tenir sa prochaine carte prête avant que le pli commence est interdit au jass. Pendant le pli, c'est permis tant que ce n'est pas un signe.",
+      "titel": "Prendre sa carte en main trop tôt"
+    },
+    "text": "La prochaine carte reste dans le jeu jusqu'à ce que le nouveau pli ait commencé. La prendre en main avant est interdit. Qui le fait montre à tous qu'il n'a plus besoin de réfléchir.\n\nSi le pli est déjà en cours, on peut tenir sa carte prête, tant que cela ne devient pas un signe. Sinon, c'est du «Spielverrat» (siehe Begriff \"spielverrat\")."
+  },
+  "liegengelassene_stiche": {
+    "faqs": [
+      {
+        "answer": "Si le pli suivant est terminé et que l'ancien est encore ouvert, ses cartes reviennent aux adversaires.",
+        "question": "Que se passe-t-il si l'on laisse un pli sur la table ?"
+      }
+    ],
+    "id": "liegengelassene_stiche",
+    "metadata": {
+      "seoDescription": "Qui fait un pli le retourne aussitôt. S'il reste ouvert jusqu'à la fin du pli suivant, il revient aux adversaires au jass.",
+      "titel": "Plis laissés sur la table"
+    },
+    "text": "Qui fait un pli le prend vers lui et le retourne aussitôt. S'il est encore ouvert quand le pli suivant est terminé, les cartes appartiennent aux adversaires.\n\nCela paraît sévère. Mais un pli ouvert est une antisèche pour toute la table."
+  },
   "matsch": {
     "faqs": [
       {
@@ -449,6 +751,215 @@
     },
     "text": "Au Chibre (siehe Begriff \"general_schieber\"), la valeur des cartes dépend du choix. À l'atout, en Obenabe et en Undenufe, les cartes totalisent chaque fois 152 points, 157 avec le dernier pli.\n\n| Carte | Couleur d'atout | Autres couleurs à l'atout | Obenabe | Undenufe |\n|---|---|---|---|---|\n| As | 11 | 11 | 11 | 0 |\n| Roi | 4 | 4 | 4 | 4 |\n| Ober | 3 | 3 | 3 | 3 |\n| Under | 20 (bour) | 2 | 2 | 2 |\n| Banner | 10 | 10 | 10 | 10 |\n| Neuf | 14 (nell) | 0 | 0 | 0 |\n| Huit | 0 | 0 | 8 | 8 |\n| Sept | 0 | 0 | 0 | 0 |\n| Six | 0 | 0 | 0 | 11 |\n\nChoix par choix :\n\n**Obenabe :**\n• En Obenabe, les as valent 11 points chacun et les huit 8 points\n\n**Undenufe :**\n• En Undenufe, les six valent 11 points chacun et les huit 8 points\n\n**Slalom :**\n• Au Slalom, ce sont soit les as, SOIT les six qui valent 11 points chacun, selon qu'on commence en Obenabe ou en Undenufe\n• Les huit valent 8 points\n\n**Quer/Guschti :**\n• Comme au Slalom, au Quer ce sont soit les as, SOIT les six qui valent 11 points chacun, selon qu'on commence en Obenabe ou en Undenufe\n• Les huit valent 8 points\n\n**3x3/Trio :**\n• Au Trio, le bour vaut 20 points et le nell 14 points\n• Les as valent 11 points, qu'on commence en Obenabe ou en Undenufe\n• Il est aussi courant que les six valent 11 points à la place des as. La table le fixe comme règle de table"
   },
+  "mischen": {
+    "faqs": [
+      {
+        "answer": "Le donneur, avant chaque donne.",
+        "question": "Qui mélange au jass ?"
+      },
+      {
+        "answer": "Oui, chacun à la table le peut, même le partenaire du donneur. Après la coupe, il est trop tard.",
+        "question": "Peut-on exiger que les cartes soient mélangées encore une fois ?"
+      }
+    ],
+    "id": "mischen",
+    "metadata": {
+      "seoDescription": "Avant chaque donne, le donneur mélange. Qui peut le faire mélanger encore une fois et à partir de quand il est trop tard pour réclamer.",
+      "titel": "Mélanger"
+    },
+    "text": "Avant chaque donne, le donneur mélange soigneusement les cartes. Chacun à la table peut exiger qu'il mélange encore une fois, même son partenaire.\n\nIl faut réclamer avant la coupe (siehe Begriff \"abheben\"). Ensuite, le mélange est considéré comme accepté, aussi mauvais que soit son propre jeu."
+  },
+  "nachschauen_gekehrter_stiche": {
+    "faqs": [
+      {
+        "answer": "Non. Qui le fait perd les points de ces cartes au profit des adversaires. Au Différenzler, on peut regarder ses propres plis.",
+        "question": "Peut-on regarder les plis retournés ?"
+      },
+      {
+        "answer": "À beaucoup de tables, oui. C'est une règle de table qui se convient avant la donne.",
+        "question": "Peut-on revoir le premier pli ?"
+      }
+    ],
+    "id": "nachschauen_gekehrter_stiche",
+    "metadata": {
+      "seoDescription": "Les plis retournés restent fermés au jass. Ce que coûte un regard et où il est permis : au Différenzler et souvent pour le premier pli.",
+      "seoTitle": "Peut-on regarder les plis au jass ? | Jass-Wiki",
+      "titel": "Regarder les plis retournés"
+    },
+    "text": "Retourné, c'est retourné. Qui regarde un pli retourné pendant la donne perd les points de ces cartes au profit des adversaires. Il n'en résulte pas de match.\n\nIl existe deux exceptions :\n\n- **Différenzler :** chacun peut y regarder ses propres plis. Il doit savoir combien de points lui manquent encore pour son pronostic.\n- **Le premier pli :** à beaucoup de tables, on peut le regarder à tout moment. C'est une règle de table (siehe Begriff \"regeln_tischregel\") qui se convient avant la donne."
+  },
+  "nichtfarben": {
+    "faqs": [
+      {
+        "answer": "Oui, qui a la couleur jouée doit la fournir ou couper avec un atout.",
+        "question": "Faut-il fournir la couleur au jass ?"
+      },
+      {
+        "answer": "Si on le remarque avant que le pli soit retourné, le pli revient aux adversaires et la carte est échangée. Si on ne le remarque qu'après, ce pli et tous les suivants reviennent aux adversaires.",
+        "question": "Que se passe-t-il quand on ne fournit pas ?"
+      },
+      {
+        "answer": "Non, il peut rester en main.",
+        "question": "Faut-il donner le bour quand on joue atout ?"
+      }
+    ],
+    "id": "nichtfarben",
+    "metadata": {
+      "seoDescription": "Qui a la couleur jouée doit la fournir ou couper. Ce qui vaut si quelqu'un n'a pas fourni et qu'on le remarque tout de suite ou plus tard.",
+      "seoTitle": "Ne pas fournir au jass : règle et sanction | Jass-Wiki",
+      "titel": "Fournir la couleur"
+    },
+    "text": "Qui a la couleur jouée doit la fournir ou couper. Qui pose autre chose ne fournit pas : c'est le « Nichtfarben ». Cela coûte au moins le pli. Le plus souvent, la faute en revient à une carte cachée derrière une autre.\n\nFournir la couleur se dit à la table « farben », « Farbe angeben » ou «Leih halten» (siehe Begriff \"expressions_leih_halten\").\n\n## Ce qui est permis\n\n- **Couper :** dans la plupart des sortes de jass, on peut jouer un atout même si l'on a la couleur. La limite est fixée par la règle du sous-coupage (siehe Begriff \"untertrumpfen\").\n- **Garder le bour :** si l'on joue atout, le bour (siehe Begriff \"expressions_trumpf_bauer\") peut rester en main.\n- **Jouer librement :** qui n'a pas la couleur pose ce qu'il veut. La limite du sous-coupage vaut aussi ici.\n\n## Ce que cela coûte\n\n| Remarqué | Ce qui vaut |\n|---|---|\n| avant que le pli soit retourné | Le pli revient aux adversaires. La mauvaise carte est échangée contre la bonne. Les deux perdent leur valeur de prise (siehe Begriff \"stechwert_verlieren\") et gardent leurs points |\n| après que le pli a été retourné | Ce pli et tous les suivants reviennent aux adversaires, même s'il en résulte un match (siehe Begriff \"expressions_matsch\") ou un match à rebours (siehe Begriff \"kontermatsch\") |\n\nSi le joueur a plusieurs cartes de la bonne couleur, il doit donner la plus haute lors de l'échange. Le bour fait exception.\n\nLe pli suivant est entamé par le joueur assis à droite du joueur fautif. Si le joueur à sa gauche a déjà joué dans le pli, c'est lui qui continue.\n\n## Là où la sanction tombe\n\nDans des sortes de jeu comme la Misère (siehe Begriff \"expressions_misere\"), on ne veut faire aucun pli. Une carte sans valeur de prise serait un cadeau. C'est pourquoi cette règle tombe.\n\n## Avec quelle sévérité\n\nBeaucoup de tables sont plus souples : les deux cartes perdent leur valeur de prise, mais les plis suivants restent à ceux qui les ont gagnés."
+  },
+  "regeln_offizielle_jassregeln": {
+    "faqs": [
+      {
+        "answer": "Oui. La Fédération Suisse de Jass appuie ses règles surtout sur « STÖCK WYS STICH » de Dani Müller (2015) et les développe sur certains points. Elles figurent intégralement dans le JassWiki.",
+        "question": "Existe-t-il un règlement officiel du jass ?"
+      },
+      {
+        "answer": "« PUUR NÄLL ASS, Offizielles Schweizer Jassreglement » de Göpf Egg et Albert Hagenbucher ainsi que « STÖCK WYS STICH, Der neue Schweizer Jassführer » de Dani Müller (2015).",
+        "question": "Quels livres forment la base des règles officielles du jass ?"
+      },
+      {
+        "answer": "Oui. Ce que la table convient avant la première donne vaut à sa table.",
+        "question": "Les règles de table ont-elles la priorité sur les règles officielles du jass ?"
+      },
+      {
+        "answer": "2 traits, parce que tous deux réussissent si rarement.",
+        "question": "Comment le rubicon et le match à rebours sont-ils désormais comptés ?"
+      }
+    ],
+    "id": "regeln_offizielle_jassregeln",
+    "metadata": {
+      "seoDescription": "Les règles de jass de la Fédération Suisse de Jass et leur base : « Puur Näll Ass » d'Egg et Hagenbucher et « Stöck Wys Stich » de Dani Müller.",
+      "seoTitle": "Règles officielles du jass : base et sources | Jass-Wiki",
+      "titel": "Règles officielles du jass"
+    },
+    "text": "Ici figurent les règles de jass de la Fédération Suisse de Jass, complètes et ouvertes à tous. Elles reposent sur les épaules de deux livres.\n\nDeux livres comme base :\nLa première pierre a été posée par Göpf Egg et Albert Hagenbucher avec [« PUUR NÄLL ASS, Offizielles Schweizer Jassreglement »](/referenzen/). Les jasseurs se réfèrent à ce règlement depuis des décennies.\n\nDani Müller l'a poursuivi en 2015 avec [« STÖCK WYS STICH, Der neue Schweizer Jassführer »](/referenzen/). Il formule les règles plus précisément et simplifie certaines règles spéciales compliquées.\n\nC'est pourquoi la [Fédération Suisse de Jass](https://jassverband.ch) suit Dani Müller dans la plupart des questions. Sur certains points, elle va un pas plus loin : le rubicon et le match à rebours comptent 2 traits, parce qu'ils réussissent si rarement.\n\nÀ sa propre table vaut ce que la table convient. La règle de table passe avant toute règle d'ici."
+  },
+  "regeln_tischregel": {
+    "faqs": [
+      {
+        "answer": "Un accord que la table passe avant la première donne.",
+        "question": "Qu'est-ce qu'une règle de table au jass ?"
+      },
+      {
+        "answer": "Oui. Ce que la table a convenu vaut à sa table.",
+        "question": "La règle de table passe-t-elle avant les règles officielles ?"
+      }
+    ],
+    "id": "regeln_tischregel",
+    "metadata": {
+      "seoDescription": "Au jass, une règle de table passe avant toute autre règle. Quand on la convient et quelles questions valent la peine avant la première donne.",
+      "seoTitle": "Règle de table au jass : ce qui est convenu vaut | Jass-Wiki",
+      "titel": "Règle de table"
+    },
+    "text": "Une règle de table, c'est ce que la table convient avant la première donne. Elle passe avant toute autre règle, aussi avant celle de la Fédération Suisse de Jass. À une table inconnue, la question vaut donc la peine : « Comment jouez-vous ? »\n\nTrois choses diffèrent à beaucoup de tables :\n\n- si l'on peut revoir le premier pli (siehe Begriff \"nachschauen_gekehrter_stiche\")\n- quelle règle de fin de partie (siehe Begriff \"ausmachregel\") vaut quand les deux équipes atteignent le but au même pli\n- quels choix sont permis à côté de l'atout, d'obenabe et d'undenufe\n\nQui ne pose la question qu'au neuvième pli reçoit la réponse qui arrange les autres."
+  },
+  "regeln_verschlagen": {
+    "faqs": [
+      {
+        "answer": "Jouer exprès la mauvaise couleur pour que sa propre carte forte perde sa valeur de prise et que le partenaire puisse faire les plis restants.",
+        "question": "Que veut dire « Verschlagen » au jass ?"
+      },
+      {
+        "answer": "C'est la règle de table qui en décide.",
+        "question": "Le « Verschlagen » est-il permis ?"
+      }
+    ],
+    "id": "regeln_verschlagen",
+    "metadata": {
+      "seoDescription": "« Verschlagen » veut dire : jouer exprès la mauvaise couleur pour qu'une carte forte ne gêne pas le partenaire. Si c'est permis.",
+      "titel": "Verschlagen"
+    },
+    "text": "Le « Verschlagen » est un «Nichtfarben» (siehe Begriff \"nichtfarben\") volontaire : on joue la mauvaise couleur pour que la carte perde sa valeur de prise. Si c'est permis, la règle de table (siehe Begriff \"regeln_tischregel\") en décide.\n\nOn en arrive là lorsque le partenaire pourrait faire tous les plis restants et que son propre «Bock» (siehe Begriff \"expressions_bock\") sec (siehe Begriff \"expressions_solokarte\") lui barre la route. Sans valeur de prise, l'obstacle disparaît. Une sanction devient ainsi un avantage."
+  },
+  "rest_machen": {
+    "faqs": [
+      {
+        "answer": "Quand tous les plis restants sont sûrs, seul ou avec le partenaire.",
+        "question": "Quand peut-on faire le reste ?"
+      },
+      {
+        "answer": "Tous les plis restants reviennent aux adversaires, même si un pli pour eux était improbable.",
+        "question": "Que se passe-t-il si le reste n'est pas juste ?"
+      }
+    ],
+    "id": "rest_machen",
+    "metadata": {
+      "seoDescription": "Qui est sûr de tous les plis restants dit « le reste » et abat ses cartes. Ce qui se passe si ce n'est finalement pas juste.",
+      "seoTitle": "Faire le reste au jass : abréger avec risque | Jass-Wiki",
+      "titel": "Faire le reste"
+    },
+    "text": "Si tous les plis restants sont sûrs, on peut abréger la donne. On dit « le reste » et on abat ses cartes face visible. Cela vaut aussi si on n'y arrive qu'avec le partenaire.\n\nSi ce n'est pas juste, tous les plis restants reviennent aux adversaires. Il suffit pour cela que l'un d'eux puisse en théorie encore faire un pli, par exemple avec une carte «geklemmt» (siehe Begriff \"expressions_klemmen\").\n\nSi le preneur est sûr des neuf plis dès avant le premier pli, c'est un «match abattu» (siehe Begriff \"hingelegter_matsch\"). La sanction y est encore plus lourde."
+  },
+  "spiel_annullieren": {
+    "faqs": [
+      {
+        "answer": "Rien n'en compte, même les points d'annonce marqués sont biffés. Le même donneur redonne.",
+        "question": "Que se passe-t-il quand une donne est annulée ?"
+      }
+    ],
+    "id": "spiel_annullieren",
+    "metadata": {
+      "seoDescription": "Si une donne est annulée, rien n'en compte, pas même les points d'annonce. Le même donneur redonne. Quand on en arrive là.",
+      "titel": "Annuler la donne"
+    },
+    "text": "Une donne annulée n'a jamais existé. Ses points ne sont pas marqués et les points d'annonce déjà sur l'ardoise sont biffés. Le même donneur redonne.\n\nOn en arrive là par exemple après un «Spielverrat» (siehe Begriff \"spielverrat\"), si les adversaires l'exigent. Si les deux équipes se mettent d'accord pour redonner, cela s'appelle «Zusammenwerfen» (siehe Begriff \"zusammenwerfen\")."
+  },
+  "spiel_geben": {
+    "faqs": [
+      {
+        "answer": "Après chaque donne, le joueur suivant à droite. Après une partie terminée, les perdants désignent qui donne.",
+        "question": "Qui donne au jass ?"
+      },
+      {
+        "answer": "Avec 9 cartes par joueur, trois fois 3, avec 12 trois fois 4 ou quatre fois 3.",
+        "question": "Combien de cartes donne-t-on à la fois ?"
+      },
+      {
+        "answer": "Chacun peut réclamer jusqu'à ce qu'il joue sa première carte. Une fois le premier pli retourné, on en reste là.",
+        "question": "Que vaut-il si le mauvais joueur a donné ?"
+      }
+    ],
+    "id": "spiel_geben",
+    "metadata": {
+      "seoDescription": "Mélanger, couper, donner dans le sens inverse des aiguilles d'une montre : qui donne au jass, combien de cartes à la fois et jusqu'à quand réclamer.",
+      "seoTitle": "Donner les cartes au jass : qui donne et comment | Jass-Wiki",
+      "titel": "Donner les cartes"
+    },
+    "text": "Personne n'a besoin de se porter volontaire pour donner. Après chaque donne, c'est au suivant à droite.\n\n## Le déroulement\n\n1. Le donneur mélange (siehe Begriff \"mischen\").\n2. Le joueur à sa gauche coupe (siehe Begriff \"abheben\").\n3. Le donneur donne par le dessus, dans le sens inverse des aiguilles d'une montre, d'abord au joueur à sa droite. C'est le joueur en main (siehe Begriff \"expressions_vorhand\").\n4. Les cartes restent faces cachées.\n\n## Combien à la fois\n\n| Cartes par joueur | On donne |\n|---|---|\n| 12 | trois fois 4 ou quatre fois 3 |\n| 10 | deux fois 5 |\n| 9 | trois fois 3 |\n| 8 | deux fois 4 |\n| 7 | une fois 4, une fois 3 |\n\n## Qui commence\n\nQui donne la toute première donne, chaque sorte de jass le règle elle-même. Après une partie (siehe Begriff \"expressions_partie\") terminée, les perdants désignent qui donne ensuite. Une petite consolation.\n\n## Si le mauvais joueur donne\n\nSi l'on donne dans le mauvais ordre, chacun peut réclamer jusqu'à ce qu'il joue sa première carte. Redonne alors celui dont c'aurait été le tour. Une fois le premier pli retourné, on en reste là.\n\n## S'il reste des cartes\n\nSi les cartes restantes forment un talon (siehe Begriff \"expressions_stapel\"), le donneur compte s'il ne manque rien. Si l'on remarque seulement plus tard qu'une carte manque ou est en trop, les donnes dont le premier pli était déjà retourné restent valables. Plus de détails sous «Carte manquante» (siehe Begriff \"fehlende_karte\")."
+  },
+  "spiel_vergeben": {
+    "faqs": [
+      {
+        "answer": "Quand quelqu'un a trop ou trop peu de cartes, quand la face d'une carte était visible pendant la donne ou quand une carte manque.",
+        "question": "Quand faut-il redonner au jass ?"
+      }
+    ],
+    "id": "spiel_vergeben",
+    "metadata": {
+      "seoDescription": "Nombre de cartes inégal, une figure était visible ou une carte manque : il y a alors maldonne et on redonne.",
+      "seoTitle": "Maldonne au jass : quand faut-il redonner ? | Jass-Wiki",
+      "titel": "Maldonne"
+    },
+    "text": "Il y a maldonne lorsque quelque chose a raté pendant la donne. On redonne alors. Si le donneur est aussi pardonné, c'est la table qui le décide.\n\nTrois fautes comptent :\n\n- Les joueurs n'ont pas reçu le même nombre de cartes.\n- Pendant la donne, la face d'une carte était visible.\n- Après la donne, une carte manque.\n\nQui redonne, le même ou le suivant, est indiqué pour chaque sorte de jass. Si une carte manque (siehe Begriff \"fehlende_karte\") complètement, on remplace d'abord le jeu de cartes et le même donneur redonne."
+  },
+  "spielverlust": {
+    "faqs": [
+      {
+        "answer": "Par exemple quand on jette ses cartes. L'équipe ne reçoit aucun point et les adversaires peuvent marquer un match.",
+        "question": "Quand perd-on toute la donne au jass ?"
+      }
+    ],
+    "id": "spielverlust",
+    "metadata": {
+      "seoDescription": "Qui jette ses cartes au jass perd toute la donne. Ce que les adversaires peuvent alors marquer et ce qui vaut en cas d'annonce erronée.",
+      "titel": "Perte de la donne"
+    },
+    "text": "Beaucoup de fautes coûtent un pli. Qui jette ses cartes perd toute la donne.\n\nElle n'est pas rejouée. L'équipe fautive ne reçoit aucun point, les adversaires peuvent marquer un match (siehe Begriff \"expressions_matsch\"). Qui jette ses cartes par dépit d'un mauvais jeu en fait donc le pire de la soirée.\n\nEn cas d'annonce erronée (siehe Begriff \"expressions_weis\"), l'annonce est biffée. Les adversaires choisissent alors si l'on continue ou si l'on redonne. La table convient avant la partie d'une sanction plus lourde."
+  },
   "spielverrat": {
     "faqs": [
       {
@@ -471,6 +982,52 @@
       "titel": "Spielverrat"
     },
     "text": "Au jass, on parle avec les cartes. Tout le reste qui en révèle quelque chose est du « Spielverrat », la trahison du jeu.\n\n## Ce qui en fait partie\n\n- Les remarques (siehe Begriff \"expressions_schnorren\") sur des cartes déjà jouées\n- Les allusions à des cartes fortes, même un « Bock » (siehe Begriff \"expressions_bock\") dit à voix basse\n- Les indications sur des couleurs que quelqu'un a attirées ou défaussées\n- Les conseils de tactique\n- Les commentaires sur les points que l'adversaire est en train de faire dans cette donne\n- Frapper sur la table\n- Les regards, les gestes et les mimiques\n- Les questions qui révèlent quelque chose, par exemple « À qui est ce pli ? »\n\nLa réponse à une telle question est aussi interdite. « Combien d'atouts sont sortis ? » met donc deux joueurs à la fois dans l'embarras.\n\n## Ce que cela coûte\n\nLes adversaires peuvent exiger que la donne soit annulée (siehe Begriff \"spiel_annullieren\"), avec les points déjà marqués.\n\n## Ce qui est permis\n\nTout ce qui ne révèle rien sur les cartes et les points de cette donne. Cela vaut aussi pour les questions (siehe Begriff \"fragen_waehrend_spiel\"). À l'Aucho (siehe Begriff \"variants_strategic_aucho_vier\"), trois questions sont permises : s'il faut prendre le pli ou charger, s'il faut entamer haut ou bas, s'il faut poser une petite carte ou une carte haute."
+  },
+  "stechwert_verlieren": {
+    "faqs": [
+      {
+        "answer": "Elle ne peut plus faire de pli. Elle garde ses points.",
+        "question": "Que veut dire qu'une carte perd sa valeur de prise ?"
+      },
+      {
+        "answer": "Seulement au dernier pli. Le joueur de droite fixe alors la couleur avec sa carte.",
+        "question": "Peut-on entamer avec une carte sans valeur de prise ?"
+      },
+      {
+        "answer": "Oui. Il garde ses 20 points.",
+        "question": "Le bour peut-il aussi perdre sa valeur de prise ?"
+      }
+    ],
+    "id": "stechwert_verlieren",
+    "metadata": {
+      "seoDescription": "Après certaines fautes, une carte perd sa valeur de prise. Elle garde ses points. Ce qu'on peut encore faire avec elle et ce qui vaut pour le bour.",
+      "seoTitle": "Carte sans valeur de prise : que vaut-il ? | Jass-Wiki",
+      "titel": "Perdre la valeur de prise"
+    },
+    "text": "Cela peut même toucher le bour : après certaines fautes, une carte ne prend plus de pli. Elle garde ses points.\n\n## Quand cela arrive\n\nPar exemple lors de ces fautes :\n\n- «Le mauvais joueur entame» (siehe Begriff \"falscher_spieler\")\n- «Mauvaise couleur jouée» (siehe Begriff \"nichtfarben\")\n- «Deux cartes à la fois» (siehe Begriff \"zwei_karten_spielen\")\n- «Carte tombée de la main» (siehe Begriff \"karte_faellt_runter\")\n\n## Ce qu'on peut encore faire avec elle\n\n- **Charger** (siehe Begriff \"expressions_schmieren\") : si l'on n'a plus la couleur jouée, on peut poser la carte dans le pli du partenaire.\n- **Ouvrir le dernier pli :** on ne peut l'entamer qu'au dernier pli. Le joueur de droite fixe alors la couleur avec sa carte. Le partenaire peut tout de même prendre le pli, avec un atout ou avec une carte plus haute de cette couleur.\n\n## Le bour sans valeur de prise\n\nLe bour (siehe Begriff \"expressions_trumpf_bauer\") aussi perd sa valeur de prise, par exemple ainsi :\n\n- On l'entame par inadvertance.\n- On le joue avec une deuxième carte.\n- On doit l'échanger après un « Nichtfarben ».\n- On le montre dans une annonce inutile (siehe Begriff \"expressions_weis\").\n\nSes 20 points lui restent. On peut le charger comme toute autre carte sans valeur de prise."
+  },
+  "trumpfansage": {
+    "faqs": [
+      {
+        "answer": "C'est ce qui est dit en premier qui vaut. Un lapsus corrigé d'un même souffle, des adversaires fair-play l'acceptent.",
+        "question": "Peut-on corriger son choix au jass ?"
+      },
+      {
+        "answer": "La couleur de la première carte jouée est atout, même avec un as ou un six.",
+        "question": "Que vaut-il si l'on oublie de choisir au Chibre ?"
+      },
+      {
+        "answer": "Dès que le joueur en main a choisi ou chibré.",
+        "question": "Quand le partenaire peut-il prendre ses cartes ?"
+      }
+    ],
+    "id": "trumpfansage",
+    "metadata": {
+      "seoDescription": "Pour le choix, c'est le premier mot qui vaut. Qui ne dit rien au Chibre fixe quand même l'atout avec sa première carte.",
+      "seoTitle": "Choisir l'atout : lapsus, choix oublié | Jass-Wiki",
+      "titel": "Choix de l'atout"
+    },
+    "text": "Pour le choix, c'est le premier mot qui vaut. Qui dit « Eichel » en pensant « Schilten » joue Eichel. S'il se corrige d'un même souffle, des adversaires fair-play l'acceptent.\n\n## Si personne ne dit rien\n\nC'est aussi un choix. Si le joueur en main (siehe Begriff \"expressions_vorhand\") entame sans rien dire au Chibre (siehe Begriff \"general_schieber\"), la couleur de sa première carte est atout. Cela vaut même pour un as ou un six. Qui veut jouer obenabe (siehe Begriff \"expressions_obenabe\"), undenufe (siehe Begriff \"expressions_undenufe\") ou Slalom (siehe Begriff \"expressions_slalom\") doit donc le dire. Le penser ne suffit pas.\n\n## Le partenaire attend\n\nTant que le joueur en main n'a ni choisi ni chibré, son partenaire laisse ses cartes sur la table. Qui ne connaît pas encore son jeu ne peut rien trahir (siehe Begriff \"spielverrat\")."
   },
   "untertrumpfen": {
     "faqs": [
@@ -1614,6 +2171,25 @@
     },
     "text": "Au Schnüffler (« renifleur »), chaque pli rapporte deux choses : des points et une nouvelle carte. Qui fait les plis renifle ainsi le talon (siehe Begriff \"expressions_stapel\") carte après carte.\n\nEn bref :\n• Joueurs : 2\n• Cartes : 36 cartes de jass, 12 par personne, 12 au talon\n• But : le plus souvent 500 ou 1000 points\n• Particularité : qui fait le pli prend la carte visible du talon\n\n## Distribution et atout\n\n• Chaque personne reçoit 12 cartes, en 3 tours de 4\n• Les 12 cartes restantes forment le talon, posé face cachée sur la table. Les nouvelles cartes en proviennent.\n• La carte du dessus du talon est retournée et indique la couleur d'atout (siehe Begriff \"bodentrumpf\")\n• Qui a le six d'atout peut l'échanger contre la carte d'atout retournée, c'est le «rauben» (siehe Begriff \"expressions_rauben\"), tant qu'il reste des cartes au talon\n\n## Déroulement d'une donne\n\n• Le joueur en main (siehe Begriff \"expressions_vorhand\"), c'est-à-dire l'adversaire du donneur, entame le premier pli\n• Qui fait un pli prend la carte visible du talon. L'autre prend la carte en dessous, face cachée. Ensuite, on retourne la suivante\n• Une fois le talon épuisé, on termine la donne avec les cartes en main (siehe Begriff \"expressions_handkarten\")\n\n## Ce qui compte\n\n• La carte visible du talon montre ce que rapportera le prochain pli\n• Chaque nouvelle carte change le jeu. Ce qu'on garde et ce qu'on lâche se décide donc pli après pli\n\n## Fin de la partie\n\nOn joue le plus souvent en 500 ou 1000 points."
   },
+  "vorspielen": {
+    "faqs": [
+      {
+        "answer": "Poser une carte avant que ce soit son tour. Elle reste sur la table.",
+        "question": "Que veut dire jouer avant son tour au jass ?"
+      },
+      {
+        "answer": "Oui. Chacun n'a plus qu'une carte, cela n'a donc aucune conséquence.",
+        "question": "Peut-on jouer avant son tour au dernier pli ?"
+      }
+    ],
+    "id": "vorspielen",
+    "metadata": {
+      "seoDescription": "Qui pose une carte au jass avant que ce soit son tour la laisse sur la table. Ce qui vaut si c'était en plus la mauvaise couleur.",
+      "seoTitle": "Jouer avant son tour au jass : que vaut-il ? | Jass-Wiki",
+      "titel": "Jouer avant son tour"
+    },
+    "text": "Qui pose sa carte avant que ce soit son tour joue avant son tour. La carte reste sur la table, on n'a pas le droit de la reprendre. Ceux qui jouent encore avant lui la connaissent déjà. C'est une sanction suffisante.\n\nEn dialecte, on dit aussi « vorgeben ».\n\n## Si c'était en plus la mauvaise couleur\n\nCe sont alors les règles du «Nichtfarben» (siehe Begriff \"nichtfarben\") qui s'appliquent : le pli revient aux adversaires, la carte est échangée contre la bonne. Les deux cartes perdent leur valeur de prise et gardent leurs points. Le pli suivant est entamé par le joueur assis à droite du joueur fautif.\n\n## Au dernier pli\n\nIci, jouer avant son tour est permis. Chacun n'a plus qu'une carte, l'ordre ne change plus rien."
+  },
   "weis_rules_stock": {
     "faqs": [
       {
@@ -1680,5 +2256,38 @@
       "titel": "Stöck"
     },
     "text": "Les Stöck sont le roi et l'Ober de la couleur d'atout réunis dans le même jeu. Ils valent 20 points et forment l'annonce aux règles propres : on les signale avec la deuxième des deux cartes, et ils comptent pour leur équipe même quand les adversaires détiennent l'annonce la plus haute ou ne lui laissent aucun pli. Cet article décrit les règles de la [Fédération Suisse de Jass](https://jassverband.ch). Si une table convient d'autre chose avant le début du jeu, cela vaut pour elle comme règle de table (siehe Begriff \"regeln_tischregel\").\n\n## Ce que sont les Stöck\n\n[[karten: rosen-ober, rosen-koenig | Les Stöck à l'atout Rosen : roi et Ober de la couleur d'atout, 20 points | Stöck]]\n\nLe roi et l'Ober ne deviennent les Stöck que parce que leur couleur est l'atout (siehe Begriff \"expressions_trumpffarbe\"). Si l'atout change à la donne suivante, ce sont de nouveau deux cartes ordinaires. En obenabe (siehe Begriff \"expressions_obenabe\") et en undenufe (siehe Begriff \"expressions_undenufe\"), il n'y a donc pas de Stöck.\n\nEn allemand, à la table, on dit **die Stöck**, au singulier comme au pluriel.\n\n## Quand et comment signaler les Stöck\n\nPour ses autres annonces, le joueur choisit lui-même lesquelles il déclare. Les Stöck, il les signale toujours.\n\nUne annonce ordinaire se fait lorsque le joueur joue sa première carte de la donne, quelle qu'elle soit. Les Stöck ne se signalent qu'avec la deuxième de leurs deux cartes. Qui joue le roi et détient encore l'Ober ne dit encore rien. Ce n'est qu'avec la deuxième carte qu'il dit « Stöck », quel que soit le pli où cela se produit.\n\n| Quand | Ce qui vaut |\n|---|---|\n| La première des deux cartes est jouée | Ne rien dire encore. On les signale avec la deuxième |\n| La deuxième des deux cartes est jouée | « Stöck », et les 20 vont aussitôt sur l'ardoise |\n| Le joueur suivant a couvert la deuxième carte | Trop tard, les Stöck sont perdus |\n| Le partenaire remarque que les Stöck n'ont pas été signalés | Il se tait. Seul celui qui détient les Stöck peut les signaler. Si le partenaire le dit à sa place, les Stöck sont perdus |\n| La deuxième carte est la dernière du pli | On peut les signaler jusqu'à ce que le pli soit retourné. C'est ainsi que la Fédération le lit, parce que la même chose vaut pour l'annonce ordinaire |\n\nSi la deuxième carte est couverte ou la donne terminée, les Stöck sont perdus, pendant la donne comme après. C'est ce que prévoit le règlement officiel suisse du jass (*Offizielles Schweizer Jassreglement*).\n\nDeux exceptions permettent de les signaler plus tôt :\n\n• **Les Stöck sont contenus dans une autre annonce.** Qui détient une suite à l'atout qui contient le roi et l'Ober, par exemple une suite de trois à l'as d'atout, peut, avec sa première carte, annoncer la suite et signaler les Stöck. Les Stöck, il les marque dans tous les cas, la suite si son équipe détient la plus haute annonce de la table\n• **Les Stöck suffisent pour terminer.** S'il manque à une équipe 20 points ou moins pour atteindre le but, elle peut montrer les Stöck d'avance à tout moment, même avant qu'une des deux cartes soit jouée, mais au plus tard avec la deuxième. Pour le Bergpreis (siehe Begriff \"bergpreis\") vaut également Stöck avant annonce avant pli (voir plus bas), c'est pourquoi les Stöck peuvent aussi y être montrés d'avance\n\n[[karten: rosen-ober, rosen-koenig, rosen-ass | Suite de trois à l'as d'atout, 20 points, avec les Stöck dedans, encore 20. La suite s'annonce et les Stöck se signalent avec la première carte que le joueur pose dans la donne. Ensemble 40, si son équipe détient la plus haute annonce de la table | Suite de trois avec Stöck]]\n\nLes Stöck comptent en plus de toute autre annonce, le roi et l'Ober peuvent donc figurer dans les deux. Pour la suite et le carré, c'est le Kreuzweis (siehe Begriff \"weis_rules_kreuzweis\") qui le règle.\n\n## Les Stöck restent hors de la comparaison des annonces\n\nPour toutes les autres annonces, seule l'équipe qui détient la plus haute annonce individuelle marque (siehe Begriff \"expressions_weis\"). Les Stöck restent hors de cette comparaison :\n\n| Situation | Annonce ordinaire | Stöck |\n|---|---|---|\n| Les adversaires détiennent l'annonce plus haute | perdue | comptent |\n| La propre équipe ne fait aucun pli, les adversaires font le match (siehe Begriff \"expressions_matsch\") | compte aujourd'hui, était perdue selon les anciennes règles | comptent, autrefois comme aujourd'hui |\n| L'atout compte double | avec le multiplicateur | avec le multiplicateur, donc 40 |\n\nSelon les anciennes règles du jass, en vigueur jusqu'à la fin du XXe siècle, une équipe ne pouvait marquer son annonce que si elle faisait au moins un pli. Les Stöck pouvaient toujours être marqués, l'annonce seulement une fois le pli acquis. C'est pourquoi certaines tables connaissent encore aujourd'hui l'ordre « Stöck, Stich, Wys » (Stöck, pli, annonce) : le pli était acquis, l'annonce pas encore.\n\nAu chibre (siehe Begriff \"general_schieber\") avec multiplicateurs, le multiplicateur de la couleur d'atout vaut de la même manière pour les points des cartes, l'annonce et les Stöck : avec une couleur d'atout qui compte double, les Stöck marquent 40.\n\n## Stöck, Wys, Stich\n\nLa formule nomme la règle de fin de partie (siehe Begriff \"ausmachregel\") : si les deux équipes atteignent le but au premier pli de la dernière donne, c'est l'ordre Stöck avant annonce avant pli qui tranche, peu importe qui s'est le premier déclaré arrivé au but, «sich bedanken» (siehe Begriff \"bedanken\").\n\n| Situation avant la dernière donne, but 1000 | Équipe A | Équipe B |\n|---|---|---|\n| Avant la donne | 981 | 971 |\n| Le premier pli, 30 points, va à B | 981 | 1001 |\n| A montre les Stöck | 1001 | 1001 |\n| Qui gagne | **A, car les Stöck passent avant le pli** | |\n\nSi les Stöck seuls suffisent pour atteindre le but, leur équipe gagne. S'ils ne suffisent qu'avec une annonce, la comparaison ordinaire vaut pour cette annonce : une suite de quatre des adversaires bat Stöck et suite de trois ensemble.\n\nCet ordre ne vaut qu'au premier pli. Dès qu'on a joué au deuxième pli, gagne qui déclare le premier avoir atteint le but avec assez de points, et qui signale ses Stöck seulement après la déclaration des adversaires arrive trop tard. C'est pourquoi il vaut la peine de montrer les Stöck d'avance dès qu'ils suffisent pour atteindre le but. D'autres ordres, par exemple Stöck, Stich, Wys, une table les convient avant la partie.\n\n## Les Stöck dans certaines sortes de jass\n\n• **Chibre :** comme ci-dessus, avec le multiplicateur de la couleur d'atout\n• **Bieter** (siehe Begriff \"variants_strategic_bieder\") : si le « König », le joueur seul, renonce à une donne, les deux adversaires, la « Bauernpartei », ajoutent leurs Stöck aux 257 points. Le « König » ne marque ses Stöck que s'il joue\n• **Hindersi** (siehe Begriff \"variants_specialty_hindersi_vier\") : seuls les points des cartes y comptent. Annonces et Stöck restent hors jeu"
+  },
+  "zusammenwerfen": {
+    "faqs": [
+      {
+        "answer": "Les deux équipes se mettent d'accord pour interrompre la donne. Il n'y a pas de points et on redonne.",
+        "question": "Que veut dire « Zusammenwerfen » au jass ?"
+      },
+      {
+        "answer": "Non, les deux doivent être d'accord. Qui jette seul ses cartes a perdu la donne.",
+        "question": "Une équipe peut-elle « zusammenwerfen » seule ?"
+      }
+    ],
+    "id": "zusammenwerfen",
+    "metadata": {
+      "seoDescription": "« Zusammenwerfen » veut dire : les deux équipes interrompent la donne et redonnent. Quand on le fait et pourquoi tous doivent être d'accord.",
+      "titel": "Zusammenwerfen"
+    },
+    "text": "« Zusammenwerfen » veut dire : les deux équipes sont d'accord qu'il vaut mieux oublier cette donne. Peut-être que quelque chose a raté pendant la donne, peut-être que les cartes sont si mal réparties que personne n'y prend plaisir. Il n'y a pas de points, on mélange et on redonne.\n\nIl faut le oui des deux équipes. Qui jette seul ses cartes a perdu la donne (siehe Begriff \"spielverlust\")."
+  },
+  "zwei_karten_spielen": {
+    "faqs": [
+      {
+        "answer": "Les adversaires disent laquelle compte dans le pli. Les deux cartes perdent leur valeur de prise, leurs points continuent de compter.",
+        "question": "Que se passe-t-il si l'on joue deux cartes en même temps ?"
+      }
+    ],
+    "id": "zwei_karten_spielen",
+    "metadata": {
+      "seoDescription": "Qui pose deux cartes à la fois au jass laisse le choix aux adversaires. Les deux cartes perdent leur valeur de prise.",
+      "seoTitle": "Deux cartes jouées à la fois au jass | Jass-Wiki",
+      "titel": "Jouer deux cartes"
+    },
+    "text": "Parfois, deux cartes collent ensemble. Si les deux sont sur la table face visible, les adversaires choisissent celle qui compte dans le pli. L'autre revient en main.\n\nLes deux cartes perdent leur valeur de prise (siehe Begriff \"stechwert_verlieren\"), elles gardent leurs points."
   }
 }
