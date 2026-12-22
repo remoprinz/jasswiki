@@ -70,6 +70,10 @@
     "it": {
       "uebersetzt": "2026-12-22",
       "lektorat": "offen"
+    },
+    "en": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "offen"
     }
   },
   "general_card_values": {
@@ -80,6 +84,10 @@
       "lektorat": "offen"
     },
     "it": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "offen"
+    },
+    "en": {
       "uebersetzt": "2026-12-22",
       "lektorat": "offen"
     }
@@ -94,6 +102,11 @@
     "it": {
       "uebersetzt": "2026-12-22",
       "lektorat": "offen"
+    },
+    "en": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "offen",
+      "neu": true
     }
   },
   "general_schieber": {
@@ -104,6 +117,10 @@
       "lektorat": "offen"
     },
     "it": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "offen"
+    },
+    "en": {
       "uebersetzt": "2026-12-22",
       "lektorat": "offen"
     }
@@ -128,6 +145,10 @@
       "lektorat": "offen"
     },
     "it": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "offen"
+    },
+    "en": {
       "uebersetzt": "2026-12-22",
       "lektorat": "offen"
     }
@@ -214,6 +235,10 @@
     "it": {
       "uebersetzt": "2026-12-22",
       "lektorat": "offen"
+    },
+    "en": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "offen"
     }
   },
   "variants_family_einzel_coiffeur": {
@@ -224,6 +249,10 @@
       "lektorat": "offen"
     },
     "it": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "offen"
+    },
+    "en": {
       "uebersetzt": "2026-12-22",
       "lektorat": "offen"
     }
@@ -237,6 +266,10 @@
     },
     "it": {
       "uebersetzt": "2026-12-20",
+      "lektorat": "offen"
+    },
+    "en": {
+      "uebersetzt": "2026-12-22",
       "lektorat": "offen"
     }
   },
@@ -274,6 +307,10 @@
     "it": {
       "uebersetzt": "2026-12-20",
       "lektorat": "offen"
+    },
+    "en": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "offen"
     }
   },
   "variants_learning_tschau_sepp": {
@@ -296,6 +333,10 @@
       "lektorat": "offen"
     },
     "it": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "offen"
+    },
+    "en": {
       "uebersetzt": "2026-12-22",
       "lektorat": "offen"
     }
@@ -322,6 +363,10 @@
     "it": {
       "uebersetzt": "2026-12-20",
       "lektorat": "offen"
+    },
+    "en": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "offen"
     }
   },
   "variants_multi_player_rumba": {
@@ -333,6 +378,10 @@
     },
     "it": {
       "uebersetzt": "2026-12-20",
+      "lektorat": "offen"
+    },
+    "en": {
+      "uebersetzt": "2026-12-22",
       "lektorat": "offen"
     }
   },
@@ -346,6 +395,10 @@
     "it": {
       "uebersetzt": "2026-12-20",
       "lektorat": "offen"
+    },
+    "en": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "offen"
     }
   },
   "variants_specialty_hindersi_drei": {
@@ -358,6 +411,10 @@
     "it": {
       "uebersetzt": "2026-12-20",
       "lektorat": "offen"
+    },
+    "en": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "offen"
     }
   },
   "variants_specialty_hindersi_vier": {
@@ -368,6 +425,10 @@
       "lektorat": "offen"
     },
     "it": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "offen"
+    },
+    "en": {
       "uebersetzt": "2026-12-22",
       "lektorat": "offen"
     }
@@ -382,6 +443,10 @@
     "it": {
       "uebersetzt": "2026-12-20",
       "lektorat": "offen"
+    },
+    "en": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "offen"
     }
   },
   "variants_specialty_stich_differenzler": {
@@ -394,6 +459,10 @@
     "it": {
       "uebersetzt": "2026-12-20",
       "lektorat": "offen"
+    },
+    "en": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "offen"
     }
   },
   "variants_specialty_zuger_drei": {
@@ -405,6 +474,10 @@
     },
     "it": {
       "uebersetzt": "2026-12-20",
+      "lektorat": "offen"
+    },
+    "en": {
+      "uebersetzt": "2026-12-22",
       "lektorat": "offen"
     }
   },
@@ -478,6 +551,10 @@
     "it": {
       "uebersetzt": "2026-12-22",
       "lektorat": "offen"
+    },
+    "en": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "offen"
     }
   },
   "variants_strategic_differenzler_offen": {
@@ -488,6 +565,10 @@
       "lektorat": "offen"
     },
     "it": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "offen"
+    },
+    "en": {
       "uebersetzt": "2026-12-22",
       "lektorat": "offen"
     }
@@ -502,6 +583,10 @@
     "it": {
       "uebersetzt": "2026-12-22",
       "lektorat": "offen"
+    },
+    "en": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "offen"
     }
   },
   "variants_strategic_handjass": {
@@ -513,6 +598,10 @@
     },
     "it": {
       "uebersetzt": "2026-12-20",
+      "lektorat": "offen"
+    },
+    "en": {
+      "uebersetzt": "2026-12-22",
       "lektorat": "offen"
     }
   },
@@ -526,6 +615,10 @@
     "it": {
       "uebersetzt": "2026-12-20",
       "lektorat": "offen"
+    },
+    "en": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "offen"
     }
   },
   "variants_strategic_handjass_blinder": {
@@ -536,6 +629,10 @@
       "lektorat": "offen"
     },
     "it": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "offen"
+    },
+    "en": {
       "uebersetzt": "2026-12-22",
       "lektorat": "offen"
     }
@@ -610,6 +707,10 @@
     "it": {
       "uebersetzt": "2026-12-20",
       "lektorat": "offen"
+    },
+    "en": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "offen"
     }
   },
   "variants_traditional_kaiserjass": {
@@ -645,6 +746,10 @@
     },
     "it": {
       "uebersetzt": "2026-12-20",
+      "lektorat": "offen"
+    },
+    "en": {
+      "uebersetzt": "2026-12-22",
       "lektorat": "offen"
     }
   },
@@ -682,6 +787,10 @@
     "it": {
       "uebersetzt": "2026-12-20",
       "lektorat": "offen"
+    },
+    "en": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "offen"
     }
   },
   "weis_rules_stock": {
@@ -692,6 +801,10 @@
       "lektorat": "offen"
     },
     "it": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "offen"
+    },
+    "en": {
       "uebersetzt": "2026-12-22",
       "lektorat": "offen"
     }
@@ -1234,6 +1347,10 @@
     "it": {
       "uebersetzt": "2026-12-22",
       "lektorat": "offen"
+    },
+    "en": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "offen"
     }
   },
   "expressions_minuspunkte": {
@@ -1366,6 +1483,10 @@
     "it": {
       "uebersetzt": "2026-12-22",
       "lektorat": "offen"
+    },
+    "en": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "offen"
     }
   },
   "expressions_slalom": {
@@ -1390,6 +1511,10 @@
     "it": {
       "uebersetzt": "2026-12-22",
       "lektorat": "offen"
+    },
+    "en": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "offen"
     }
   },
   "expressions_trumpffarbe": {
@@ -1400,6 +1525,10 @@
       "lektorat": "offen"
     },
     "it": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "offen"
+    },
+    "en": {
       "uebersetzt": "2026-12-22",
       "lektorat": "offen"
     }
@@ -1486,6 +1615,10 @@
     "it": {
       "uebersetzt": "2026-12-22",
       "lektorat": "offen"
+    },
+    "en": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "offen"
     }
   },
   "jassen_lernen": {
@@ -1496,6 +1629,10 @@
       "lektorat": "offen"
     },
     "it": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "offen"
+    },
+    "en": {
       "uebersetzt": "2026-12-22",
       "lektorat": "offen"
     }
@@ -1510,6 +1647,11 @@
     "it": {
       "uebersetzt": "2026-12-22",
       "lektorat": "offen"
+    },
+    "en": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "offen",
+      "neu": true
     }
   },
   "history_etymology": {
@@ -2384,6 +2526,10 @@
       "lektorat": "offen"
     },
     "it": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "offen"
+    },
+    "en": {
       "uebersetzt": "2026-12-22",
       "lektorat": "offen"
     }
