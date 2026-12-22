@@ -212,6 +212,65 @@
     },
     "text": "Un «Härdöpfel» (patata) è uno zero (siehe Begriff \"expressions_nuller\"), cioè un segno che deve sparire. Il nome appartiene soprattutto all'Aucho (siehe Begriff \"variants_strategic_aucho_vier\"). Lì segna un «Härdöpfel» chi perde la sua mano. Chi perde perfino la mano con il «Lukas» (siehe Begriff \"expressions_lukas\") ne riceve due. Nessuno se ne sazia."
   },
+  "expressions_kartenfarben": {
+    "faqs": [
+      {
+        "answer": "36 carte: quattro semi di nove carte ciascuno. Vale per entrambi i mazzi, quello svizzero-tedesco come quello francese.",
+        "question": "Quante carte ha un mazzo da jass?"
+      },
+      {
+        "answer": "Fuori dal seme di briscola, dalla più alta alla più bassa: asso, re, Ober, Under, Banner, nove, otto, sette, sei. Nel mazzo francese l'Ober e l'Under si chiamano donna e fante, il Banner si chiama dieci. In briscola l'Under (Puur) e il nove (Nell) passano in testa.",
+        "question": "Come si chiamano le nove carte di un seme?"
+      },
+      {
+        "answer": "Quattro per mazzo: nel mazzo svizzero-tedesco si chiamano Eichel, Rosen, Schellen e Schilten, in quello francese quadri, cuori, fiori e picche.",
+        "question": "Quali semi ci sono nel jass?"
+      },
+      {
+        "answer": "Una ghianda, una rosa gialla con il centro rosso, un sonaglio, cioè un campanellino, e uno scudo.",
+        "question": "Che cosa mostrano i simboli delle carte da jass svizzero-tedesche?"
+      },
+      {
+        "answer": "Fiori (in svizzero tedesco Kreuz, ♣), cuori (Herz, ♥), quadri (Ecke, ♦, in Germania Karo) e picche (Schaufel, ♠, in Germania Pik).",
+        "question": "Che cosa mostrano i simboli delle carte da jass francesi?"
+      },
+      {
+        "answer": "Sì. Si gioca secondo le stesse regole, cambiano solo le figure sulle carte.",
+        "question": "I due mazzi si equivalgono?"
+      },
+      {
+        "answer": "Nel seme di briscola l'Under si chiama Puur e vale 20 punti, il nove si chiama Nell e vale 14 punti.",
+        "question": "Quale carta si chiama Puur e quale Nell?"
+      },
+      {
+        "answer": "Nel seme di briscola: Under (Puur) 20, nove (Nell) 14, asso 11, Banner 10, re 4, Ober 3, e otto, sette, sei zero ciascuno. Negli altri semi: asso 11, Banner 10, re 4, Ober 3, Under 2, e dal nove al sei zero.",
+        "question": "Quanti punti vale ogni carta da jass?"
+      },
+      {
+        "answer": "157: 152 dalle carte e 5 per l'ultima presa. Questa somma resta uguale con ogni scelta, briscola, Obenabe o Undenufe.",
+        "question": "Quanti punti ha in tutto una mano di jass?"
+      },
+      {
+        "answer": "Il confine passa lungo la linea Brünig-Napf-Reuss, al centro della Svizzera tedesca. A ovest, in Romandia, a Berna, Soletta, nei due Basilea, in Vallese e nell'Argovia occidentale, sul tavolo ci sono carte francesi, a est, nella Svizzera centrale, a Zurigo e nella Svizzera orientale, carte svizzero-tedesche. L'Argovia è divisa lungo la Reuss. Carte francesi ci sono inoltre in Ticino, in parte dei Grigioni e, secondo Walter Haas, anche in Turgovia.",
+        "question": "Dove si gioca con le carte tedesche e dove con quelle francesi?"
+      },
+      {
+        "answer": "L'Under del seme di briscola, il Puur, seguito dal nove, il Nell. Poi vengono asso, re, Ober, Banner, otto, sette, sei.",
+        "question": "Quale carta è la più alta in briscola?"
+      },
+      {
+        "answer": "Eichel si chiama quadri, Rosen cuori, Schellen fiori e Schilten picche. In svizzero tedesco Ecke, Herz, Kreuz e Schaufel, in Germania Karo, Herz, Kreuz e Pik.",
+        "question": "Come si chiamano Eichel, Rosen, Schellen e Schilten nel mazzo francese?"
+      }
+    ],
+    "id": "expressions_kartenfarben",
+    "metadata": {
+      "seoDescription": "Quante carte ha un mazzo da jass, che cosa mostrano i simboli, quanto vale ogni carta? Le 36 carte dei due mazzi in immagine, con i valori.",
+      "seoTitle": "Carte da jass: le 36 carte, simboli e valori | Jass-Wiki",
+      "titel": "Carte da jass"
+    },
+    "text": "Nel jass svizzero si usano due mazzi, quello svizzero-tedesco e quello francese. Entrambi hanno quattro semi di nove carte ciascuno, quindi 36 carte in tutto. Con entrambi si gioca secondo le stesse regole, cambiano solo le figure sulle carte. Chi dice «carte da jass tedesche» intende il mazzo svizzero-tedesco.\n\nIl mazzo svizzero-tedesco ha Eichel, Rosen, Schellen e Schilten, quello francese quadri, cuori, fiori e picche (in svizzero tedesco Ecke, Herz, Kreuz e Schaufel). La Federazione Svizzera di Jass equipara Eichel e quadri, Rosen e cuori, Schellen e fiori, Schilten e picche.\n\n## Entrambi i mazzi, tutte le carte\n\nPrima il mazzo svizzero-tedesco, sotto quello francese, una colonna per seme. L'ordine mostrato è quello delle prese fuori dal seme di briscola, in alto la carta più alta, in basso la più bassa.\n\nLe immagini delle carte riprodotte provengono da [schweizerjass.ch](https://schweizerjass.ch): il grafico svizzero Jens Riedweg ha ridisegnato in grafica vettoriale il classico mazzo svizzero-tedesco e il mazzo francese. Secondo il fornitore le carte sono stampate in Svizzera. Su jassverband.ch schweizerjass.ch è indicato come fonte per acquistare carte da jass.\n\n## Le nove carte di un seme\n\nFuori dal seme di briscola le nove carte di un seme prendono in quest'ordine, dalla più alta alla più bassa: asso, re, Ober, Under, Banner, nove, otto, sette, sei. Nel mazzo francese Ober, Under e Banner si chiamano donna, fante e dieci, le altre carte hanno lo stesso nome. In dialetto si dice anche Neuner, Achter, Siebner e Sechser.\n\nDue di queste carte cambiano nome appena il loro seme diventa briscola: l'Under si chiama allora Puur (siehe Begriff \"expressions_trumpf_bauer\") e vale 20 punti, il nove si chiama Nell (siehe Begriff \"expressions_nell\") e vale 14. In briscola sono loro le carte più alte: Puur, Nell, asso, re, Ober, Banner, otto, sette, sei (siehe Begriff \"expressions_trumpffarbe\"). Quanto vale ogni carta si trova più sotto.\n\nDue nomi si spiegano con la figura: il Banner è il dieci e mostra una bandiera con il segno del seme, da qui il nome. L'asso del mazzo svizzero-tedesco mostra due segni invece di uno. In origine era il due, il «Daus», che verso la fine del XV secolo fu posto sopra il re e diventò l'asso.\n\n## Che cosa mostrano i quattro simboli\n\nIl mazzo svizzero-tedesco mostra una ghianda (siehe Begriff \"color_eichel\"), una rosa gialla con il centro rosso (siehe Begriff \"color_rosen\"), un sonaglio (siehe Begriff \"color_schellen\"), cioè un campanellino, e uno scudo (siehe Begriff \"color_schilten\").\n\nIl mazzo francese mostra i quattro segni che valgono anche a livello internazionale:\n\n| Simbolo svizzero-tedesco | Simbolo francese | Internazionale |\n|---|---|---|\n| Eichel | quadri, in svizzero tedesco Ecke | ♦, in Germania Karo |\n| Rosen | cuori, in svizzero tedesco Herz | ♥ |\n| Schellen | fiori, in svizzero tedesco Kreuz | ♣ |\n| Schilten | picche, in svizzero tedesco Schaufel | ♠, in Germania Pik |\n\n## Quanto vale ogni carta\n\nDue carte cambiano valore con la briscola, tutte le altre valgono lo stesso in tutti i semi:\n\n| Carta | Nel seme di briscola | Negli altri semi |\n|---|---|---|\n| Under, il Puur (siehe Begriff \"expressions_trumpf_bauer\") | 20 | 2 |\n| Nell (siehe Begriff \"expressions_nell\"), il nove | 14 | 0 |\n| Asso | 11 | 11 |\n| Banner (siehe Begriff \"expressions_banner\"), il dieci | 10 | 10 |\n| Re | 4 | 4 |\n| Ober | 3 | 3 |\n| Otto, sette, sei | 0 | 0 |\n\nOgni mano vale 157 punti, 152 dalle carte e 5 per l'ultima presa (siehe Begriff \"general_scoring_rules\"). In Obenabe (siehe Begriff \"expressions_obenabe\") e in Undenufe (siehe Begriff \"expressions_undenufe\") il Puur e il Nell vengono meno. Lì l'otto vale 8 punti, e in Undenufe il sei vale 11 e l'asso zero. La somma resta uguale con ogni scelta, briscola, Obenabe o Undenufe. Tutto al riguardo si trova sotto i valori delle carte (siehe Begriff \"general_card_values\").\n\nQuesti valori valgono per il jass. I giochi di carte che usano solo lo stesso mazzo contano diversamente: nell'Hose abe (siehe Begriff \"variants_family_hose_abe\"), per esempio, re, Ober e Under valgono dieci ciascuno.\n\n## Quale mazzo, dove?\n\nQuale mazzo arriva sul tavolo dipende dalla regione. Il confine attraversa il centro della Svizzera tedesca, lungo la linea Brünig-Napf-Reuss: a ovest, in Romandia, a Berna, Soletta, nei due Basilea, in Vallese e nell'Argovia occidentale, sul tavolo ci sono carte francesi, a est, nella Svizzera centrale, a Zurigo e nella Svizzera orientale, carte svizzero-tedesche. L'Argovia è divisa lungo la Reuss. Carte francesi ci sono inoltre in Ticino, in parte dei Grigioni e, secondo Walter Haas, anche in Turgovia. Il confine linguistico tra tedesco e francese, il Röstigraben, si trova da 50 a 100 chilometri più a ovest. Di più sotto «Il confine delle carte in Svizzera» (siehe Begriff \"general_geography_regions\").\n\n## Come si è sviluppata l'immagine svizzera delle carte\n\nL'odierna immagine delle carte svizzero-tedesche risale al XIX secolo. Le figure con i loro volti e le loro vesti risalgono a Jakob Peyer e al fabbricante di carte A. Bühlmann di Hasle, l'odierna immagine a due teste la stampò J. Müller a Sciaffusa dagli anni 1920. L'odierna immagine francese arrivò in Svizzera probabilmente verso il 1860 e si impose come carta da jass intorno al 1900 e dopo. Anche il confine delle carte è recente: si formò nel XIX secolo e si consolidò intorno al 1900 e dopo. Sull'immagine francese e sul confine delle carte: Walter Haas, «Die ‹französischen Jasskarten›. Über den Wandel von Objekten der Alltagskultur», Schweizerisches Archiv für Volkskunde 109 (2013), pp. 133 a 148.\n\nDi più sull'origine delle carte da gioco sotto «Da dove vengono le carte da gioco?» (siehe Begriff \"history_origin\"), sulla loro fabbricazione sotto «I fabbricanti di carte svizzeri» (siehe Begriff \"history_swiss_production\").\n"
+  },
   "expressions_leih_halten": {
     "faqs": [
       {

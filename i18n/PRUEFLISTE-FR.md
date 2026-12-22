@@ -130,3 +130,17 @@ Chaque ligne donne le mot allemand, notre choix en français, une phrase tirée 
 | oben übergeben, unten übergeben (Slalom) | « passer la main en haut », « passer la main en bas » | Il existe pour cela une convention répandue pour la défausse : une carte au-dessus du Banner veut dire « passer la main en haut », une carte en dessous « passer la main en bas ». | /ansagen/slalom-zickzack/ (expressions_slalom) | forme créée par nous |  | |
 | Verwerfen | défausse, se défausser | Pour la défausse, on choisit entre la défausse classique et le « Querverwerfen » | /jassapps/online-jass/jass-app-ch/ (jassapps_jass_fuer_windows) | mot de l'appli |  | |
 | Eine Ansage ohne Trumpf | un choix sans atout | Un choix sans atout avec l'ordre inversé. | /ansagen/undenufe/ (expressions_undenufe) | choisi par nous pour réserver « annonce » aux annonces |  | |
+
+### Menus du site
+
+| Allemand | Notre choix | Phrase d'exemple | Article (adresse sur jasswiki.ch) | Pourquoi la question | Autre forme | Oui / je dis … |
+|---|---|---|---|---|---|---|
+| Vermeidungsspiele (Rubrik: Jassarten ohne Stiche oder Punkte) | jeux d'évitement |  | pas encore dans un article | forme créée par nous | jeux à ne pas prendre | |
+| Ansagen (Rubrik) | Choix |  | pas encore dans un article | choisi par nous pour réserver « annonce » aux annonces | Annonces de jeu | |
+
+### Cartes, suite
+
+| Allemand | Notre choix | Phrase d'exemple | Article (adresse sur jasswiki.ch) | Pourquoi la question | Autre forme | Oui / je dis … |
+|---|---|---|---|---|---|---|
+| Eichel, Schelle, Schild (Bild der Farbzeichen) | gland, grelot, écu | Un gland, une rose jaune au cœur rouge, un grelot, c'est-à-dire une petite clochette, et un écu. | /grundlagen-kultur/jasskarten/ (expressions_kartenfarben) | traduit par nous | bouclier, clochette | |
+| Deutschschweizer Blatt, «deutsche Jasskarten» | jeu suisse alémanique, « cartes de jass allemandes » | L'as du jeu suisse alémanique montre deux signes au lieu d'un. | /grundlagen-kultur/jasskarten/ (expressions_kartenfarben) | plusieurs formes courantes | cartes allemandes | |

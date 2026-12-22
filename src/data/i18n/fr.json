@@ -212,6 +212,65 @@
     },
     "text": "Un « Härdöpfel » (pomme de terre) est un zéro (siehe Begriff \"expressions_nuller\"), donc un trait qui doit repartir. Le nom appartient surtout à l'Aucho (siehe Begriff \"variants_strategic_aucho_vier\"). Là, marque un « Härdöpfel » qui perd sa donne. Qui perd même la donne avec le «Lukas» (siehe Begriff \"expressions_lukas\") en reçoit deux. Personne n'en est rassasié."
   },
+  "expressions_kartenfarben": {
+    "faqs": [
+      {
+        "answer": "36 cartes : quatre couleurs de neuf cartes chacune. Cela vaut pour les deux jeux, le suisse alémanique comme le français.",
+        "question": "Combien de cartes compte un jeu de jass ?"
+      },
+      {
+        "answer": "Hors de la couleur d'atout, de la plus haute à la plus basse : as, roi, Ober, Under, Banner, neuf, huit, sept, six. Dans le jeu français, l'Ober et l'Under s'appellent dame et valet, le Banner s'appelle dix. À l'atout, l'Under (bour) et le neuf (nell) passent en tête.",
+        "question": "Comment s'appellent les neuf cartes d'une couleur ?"
+      },
+      {
+        "answer": "Quatre par jeu : dans le jeu suisse alémanique, elles s'appellent Eichel, Rosen, Schellen et Schilten, dans le jeu français carreau, cœur, trèfle et pique.",
+        "question": "Quelles couleurs de cartes y a-t-il au jass ?"
+      },
+      {
+        "answer": "Un gland, une rose jaune au cœur rouge, un grelot, c'est-à-dire une petite clochette, et un écu.",
+        "question": "Que montrent les symboles des cartes de jass suisses alémaniques ?"
+      },
+      {
+        "answer": "Trèfle (en suisse allemand Kreuz, ♣), cœur (Herz, ♥), carreau (Ecke, ♦, en Allemagne Karo) et pique (Schaufel, ♠, en Allemagne Pik).",
+        "question": "Que montrent les symboles des cartes de jass françaises ?"
+      },
+      {
+        "answer": "Oui. On joue selon les mêmes règles, seules les images sur les cartes diffèrent.",
+        "question": "Les deux jeux sont-ils équivalents ?"
+      },
+      {
+        "answer": "Dans la couleur d'atout, l'Under s'appelle bour et vaut 20 points, le neuf s'appelle nell et vaut 14 points.",
+        "question": "Quelle carte s'appelle bour et laquelle nell ?"
+      },
+      {
+        "answer": "Dans la couleur d'atout : Under (bour) 20, neuf (nell) 14, as 11, Banner 10, roi 4, Ober 3, et huit, sept, six zéro chacun. Dans les autres couleurs : as 11, Banner 10, roi 4, Ober 3, Under 2, et du neuf au six zéro.",
+        "question": "Combien de points vaut chaque carte de jass ?"
+      },
+      {
+        "answer": "157 : 152 des cartes et 5 pour le dernier pli. Cette somme reste la même à chaque choix, atout, obenabe ou undenufe.",
+        "question": "Combien de points compte une donne de jass en tout ?"
+      },
+      {
+        "answer": "La frontière passe le long de la ligne Brünig-Napf-Reuss, au milieu de la Suisse alémanique. À l'ouest, en Romandie, à Berne, Soleure, dans les deux Bâle, en Valais et dans l'ouest de l'Argovie, ce sont des cartes françaises qui sont sur la table, à l'est, en Suisse centrale, à Zurich et en Suisse orientale, des cartes suisses alémaniques. L'Argovie est partagée le long de la Reuss. Les cartes françaises sont aussi sur la table au Tessin, dans une partie des Grisons et, selon Walter Haas, en Thurgovie.",
+        "question": "Où joue-t-on avec les cartes allemandes et où avec les cartes françaises ?"
+      },
+      {
+        "answer": "L'Under de la couleur d'atout, le bour, suivi du neuf, le nell. Ensuite viennent as, roi, Ober, Banner, huit, sept, six.",
+        "question": "Quelle carte est la plus haute à l'atout ?"
+      },
+      {
+        "answer": "Eichel s'appelle carreau, Rosen cœur, Schellen trèfle et Schilten pique. En suisse allemand Ecke, Herz, Kreuz et Schaufel, en Allemagne Karo, Herz, Kreuz et Pik.",
+        "question": "Comment s'appellent Eichel, Rosen, Schellen et Schilten dans le jeu français ?"
+      }
+    ],
+    "id": "expressions_kartenfarben",
+    "metadata": {
+      "seoDescription": "Combien de cartes compte un jeu de jass, que montrent les symboles, que vaut chaque carte ? Les 36 cartes des deux jeux en image, avec leurs valeurs.",
+      "seoTitle": "Cartes de jass : 36 cartes, symboles et valeurs | Jass-Wiki",
+      "titel": "Cartes de jass"
+    },
+    "text": "Au jass suisse, deux jeux sont en usage, le jeu suisse alémanique et le jeu français. Les deux ont quatre couleurs de neuf cartes chacune, donc 36 cartes en tout. On joue avec les deux selon les mêmes règles, seules les images sur les cartes diffèrent. Qui dit « cartes de jass allemandes » pense au jeu suisse alémanique.\n\nLe jeu suisse alémanique a Eichel, Rosen, Schellen et Schilten, le jeu français carreau, cœur, trèfle et pique (en suisse allemand Ecke, Herz, Kreuz et Schaufel). La Fédération Suisse de Jass met en équivalence Eichel et carreau, Rosen et cœur, Schellen et trèfle, Schilten et pique.\n\n## Les deux jeux, toutes les cartes\n\nD'abord le jeu suisse alémanique, en dessous le jeu français, une colonne par couleur. L'ordre montré est celui des plis hors de la couleur d'atout, en haut la carte la plus haute, en bas la plus basse.\n\nLes images de cartes reproduites proviennent de [schweizerjass.ch](https://schweizerjass.ch) : le graphiste suisse Jens Riedweg a redessiné en graphisme vectoriel le jeu suisse alémanique classique et le jeu français. Selon le fournisseur, les cartes sont imprimées en Suisse. Sur jassverband.ch, schweizerjass.ch figure comme adresse pour acheter des cartes de jass.\n\n## Les neuf cartes d'une couleur\n\nHors de la couleur d'atout, les neuf cartes d'une couleur prennent dans cet ordre, de la plus haute à la plus basse : as, roi, Ober, Under, Banner, neuf, huit, sept, six. Dans le jeu français, Ober, Under et Banner s'appellent dame, valet et dix, les autres cartes ont le même nom. En dialecte, on dit aussi Neuner, Achter, Siebner et Sechser.\n\nDeux de ces cartes changent de nom dès que leur couleur devient atout : l'Under s'appelle alors bour (siehe Begriff \"expressions_trumpf_bauer\") et vaut 20 points, le neuf s'appelle nell (siehe Begriff \"expressions_nell\") et vaut 14. À l'atout, ces deux-là sont les cartes les plus hautes : bour, nell, as, roi, Ober, Banner, huit, sept, six (siehe Begriff \"expressions_trumpffarbe\"). Ce que vaut chaque carte se trouve plus bas.\n\nDeux noms s'expliquent par l'image : le Banner est le dix et montre un drapeau avec le signe de la couleur, d'où son nom. L'as du jeu suisse alémanique montre deux signes au lieu d'un. C'était à l'origine le deux, le « Daus », placé au-dessus du roi vers la fin du XVe siècle et devenu l'as.\n\n## Ce que montrent les quatre symboles\n\nLe jeu suisse alémanique montre un gland (siehe Begriff \"color_eichel\"), une rose jaune au cœur rouge (siehe Begriff \"color_rosen\"), un grelot (siehe Begriff \"color_schellen\"), c'est-à-dire une petite clochette, et un écu (siehe Begriff \"color_schilten\").\n\nLe jeu français montre les quatre signes qui valent aussi au niveau international :\n\n| Symbole suisse alémanique | Symbole français | International |\n|---|---|---|\n| Eichel | carreau, en suisse allemand Ecke | ♦, en Allemagne Karo |\n| Rosen | cœur, en suisse allemand Herz | ♥ |\n| Schellen | trèfle, en suisse allemand Kreuz | ♣ |\n| Schilten | pique, en suisse allemand Schaufel | ♠, en Allemagne Pik |\n\n## Ce que vaut chaque carte\n\nDeux cartes changent de valeur avec l'atout, toutes les autres valent autant dans toutes les couleurs :\n\n| Carte | Dans la couleur d'atout | Dans les autres couleurs |\n|---|---|---|\n| Under, le bour (siehe Begriff \"expressions_trumpf_bauer\") | 20 | 2 |\n| Nell (siehe Begriff \"expressions_nell\"), le neuf | 14 | 0 |\n| As | 11 | 11 |\n| Banner (siehe Begriff \"expressions_banner\"), le dix | 10 | 10 |\n| Roi | 4 | 4 |\n| Ober | 3 | 3 |\n| Huit, sept, six | 0 | 0 |\n\nChaque donne vaut 157 points, 152 des cartes et 5 pour le dernier pli (siehe Begriff \"general_scoring_rules\"). En obenabe (siehe Begriff \"expressions_obenabe\") et en undenufe (siehe Begriff \"expressions_undenufe\"), le bour et le nell disparaissent. Le huit y vaut 8 points, et en undenufe le six vaut 11 et l'as zéro. La somme reste la même à chaque choix, atout, obenabe ou undenufe. Tout à ce sujet se trouve sous les valeurs des cartes (siehe Begriff \"general_card_values\").\n\nCes valeurs valent pour le jass. Les jeux de cartes qui utilisent seulement le même jeu comptent autrement : au Hose abe (siehe Begriff \"variants_family_hose_abe\"), par exemple, le roi, l'Ober et l'Under valent dix chacun.\n\n## Quel jeu, où ?\n\nLe jeu qui arrive sur la table dépend de la région. La frontière passe au milieu de la Suisse alémanique, le long de la ligne Brünig-Napf-Reuss : à l'ouest, en Romandie, à Berne, Soleure, dans les deux Bâle, en Valais et dans l'ouest de l'Argovie, ce sont des cartes françaises qui sont sur la table, à l'est, en Suisse centrale, à Zurich et en Suisse orientale, des cartes suisses alémaniques. L'Argovie est partagée le long de la Reuss. Les cartes françaises sont aussi sur la table au Tessin, dans une partie des Grisons et, selon Walter Haas, en Thurgovie. La frontière des langues entre l'allemand et le français, le Röstigraben, se trouve de 50 à 100 kilomètres plus à l'ouest. Plus de détails sous «La frontière des cartes en Suisse» (siehe Begriff \"general_geography_regions\").\n\n## Comment l'image suisse des cartes s'est développée\n\nL'image actuelle des cartes suisses alémaniques date du XIXe siècle. Les figures avec leurs visages et leurs habits remontent à Jakob Peyer et au fabricant de cartes A. Bühlmann à Hasle, l'image actuelle à deux têtes a été imprimée par J. Müller à Schaffhouse à partir des années 1920. L'image française actuelle est arrivée en Suisse probablement vers 1860 et s'est imposée comme carte de jass vers 1900 et après. La frontière des cartes est elle aussi récente : elle s'est formée au XIXe siècle et s'est affermie vers 1900 et après. Sur l'image française et sur la frontière des cartes : Walter Haas, « Die ‹französischen Jasskarten›. Über den Wandel von Objekten der Alltagskultur », Schweizerisches Archiv für Volkskunde 109 (2013), p. 133 à 148.\n\nPlus de détails sur l'origine des cartes à jouer sous «D'où viennent les cartes à jouer ?» (siehe Begriff \"history_origin\"), sur leur fabrication sous «Les fabricants de cartes suisses» (siehe Begriff \"history_swiss_production\").\n"
+  },
   "expressions_leih_halten": {
     "faqs": [
       {

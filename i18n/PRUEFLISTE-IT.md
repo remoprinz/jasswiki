@@ -26,7 +26,7 @@ Ogni riga riporta la parola tedesca, la nostra scelta in italiano, una frase tra
 |---|---|---|---|---|---|---|
 | Trumpf | briscola | Quanto valgono le carte con la briscola? | /regeln/punktezaehlung/schieber-varianten/ (matsch) | parola dell'app, le notizie di jassverband.ch dicono «atout» | atout | |
 | Under, Ober, Banner | Under, Ober, Banner | Re e Ober del seme di briscola, 20 punti. | /weis-regeln/weispunkte/ (expressions_weis) | nomi tedeschi delle carte mantenuti. Carte francesi: fante, donna, dieci | fante, donna, dieci | |
-| Puur, Nell | Puur, Nell | Se era il Puur, fa particolarmente male. | /regeln/fehler-verstoesse/karte-faellt-runter/ (karte_faellt_runter) | parole tedesche come nell'app | buur, näll | |
+| Puur, Nell | Puur, Nell | Quale carta si chiama Puur e quale Nell? | /grundlagen-kultur/jasskarten/ (expressions_kartenfarben) | parole tedesche come nell'app | buur, näll | |
 | blutter Puur, blutte Karte | Puur singolo, carta singola | Il «König» può allora saltare singole mani | /varianten/bieter/ (variants_strategic_bieder) | ripreso dal bridge | secco | |
 | Bock (höchste verbliebene Karte einer Farbe) | «Bock» | Chi offre nomina un seme come briscola oppure «Bock». | /varianten/bolschewik-4-spieler/ (variants_strategic_bolschewik) | parola tedesca mantenuta | carta franca | |
 | Schilten im französischen Blatt der App | Schilten (wiki), «Picche» (app) | Asso e re di Schilten portano almeno 15. | /varianten/sidi-barrani/ (variants_strategic_sidi_barrani) | diverso dall'app |  | |
@@ -100,7 +100,7 @@ Ogni riga riporta la parola tedesca, la nostra scelta in italiano, una frase tra
 | Bieter und Schafhauser: König, Bauern, Bauernpartei | «König», «Bauern», «Bauernpartei» | La «Bauernpartei» segna il «match con premio» | /varianten/bieter/ (variants_strategic_bieder) | nomi tedeschi dei ruoli mantenuti | il re, i contadini | |
 | Ränge beim Arschlöchle | «König», «Vize-König», «Bürger», «Vize-Arschloch», «Arschloch» | Il «Vize-Arschloch» e il «Vize-König» scambiano una carta ciascuno. | /varianten/arschloechle/ (variants_multi_player_arschloechle) | nomi tedeschi dei ruoli mantenuti |  | |
 | Coiffeur-Schieber | «Coiffeur-Schieber» | Come al Coiffeur-Schieber, ma ognuno per sé. | /varianten/einzel/ (variants_family_einzel_coiffeur) | parola tedesca mantenuta |  | |
-| fällt herunter (Zuger) | va sotto | Quanto vale ogni carta si trova sotto i valori delle carte. | /regeln/punktezaehlung/wichtige-punkteregeln/ (general_scoring_rules) | scelto da noi |  | |
+| fällt herunter (Zuger) | va sotto | Tutto al riguardo si trova sotto i valori delle carte. | /grundlagen-kultur/jasskarten/ (expressions_kartenfarben) | scelto da noi |  | |
 | Mehrling, Paar, Drilling | gruppo, coppia, tris | Si apre con una carta singola o con un gruppo, cioè una coppia, un tris o più carte dello stesso valore | /varianten/arschloechle/ (variants_multi_player_arschloechle) | ripreso dal poker |  | |
 | Ablupf, schlecken, rauben, Blinder, Kehr | in tedesco, tra virgolette | Che cosa significa «schlecken» nel jass Zwick? | /varianten/zwick/ (variants_multi_player_zwick_jass) | parole tedesche mantenute |  | |
 | Sack, Härdöpfel, Vogel, Papagei, Rampo, Belli | in tedesco, Papagei con «pappagallo» | Resta fuori, si chiama «Papagei» (pappagallo) e segna 10 punti in ogni mano, comunque vada. | /varianten/zuger/ (variants_specialty_zuger_drei) | parole tedesche mantenute |  | |
@@ -130,3 +130,17 @@ Ogni riga riporta la parola tedesca, la nostra scelta in italiano, una frase tra
 | oben übergeben, unten übergeben (Slalom) | «cedere la mano in alto», «cedere la mano in basso» | Per questo c'è una convenzione diffusa per lo scarto: una carta sopra il Banner significa «cedere la mano in alto», una carta sotto «cedere la mano in basso». | /ansagen/slalom-zickzack/ (expressions_slalom) | forma creata da noi |  | |
 | Verwerfen | scarto, scartare | Segnali tra partner: la panoramica, il «Querverwerfen», «Scarto nello Slalom», «Scarto nel Quer» | /schieber/ (general_schieber) | parola dell'app |  | |
 | Eine Ansage ohne Trumpf | una scelta senza briscola | Una scelta senza briscola con l'ordine rovesciato. | /ansagen/undenufe/ (expressions_undenufe) | scelto da noi per riservare «dichiarare» ai saggi |  | |
+
+### Menu del sito
+
+| Tedesco | La nostra scelta | Frase d'esempio | Articolo (indirizzo su jasswiki.ch) | Perché la domanda | Altra forma | Sì / io dico … |
+|---|---|---|---|---|---|---|
+| Vermeidungsspiele (Rubrik: Jassarten ohne Stiche oder Punkte) | giochi a non prendere |  | non ancora in un articolo | forma creata da noi, come nel Ciapanò | giochi di evitamento | |
+| Chronik (Rubrik) | Cronistoria |  | non ancora in un articolo | scelto da noi | Cronologia | |
+
+### Carte, seguito
+
+| Tedesco | La nostra scelta | Frase d'esempio | Articolo (indirizzo su jasswiki.ch) | Perché la domanda | Altra forma | Sì / io dico … |
+|---|---|---|---|---|---|---|
+| Eichel, Schelle, Schild (Bild der Farbzeichen) | ghianda, sonaglio, scudo | Una ghianda, una rosa gialla con il centro rosso, un sonaglio, cioè un campanellino, e uno scudo. | /grundlagen-kultur/jasskarten/ (expressions_kartenfarben) | tradotto da noi | campanello | |
+| Deutschschweizer Blatt, «deutsche Jasskarten» | mazzo svizzero-tedesco, «carte da jass tedesche» | L'asso del mazzo svizzero-tedesco mostra due segni invece di uno. | /grundlagen-kultur/jasskarten/ (expressions_kartenfarben) | più forme in uso | carte tedesche | |
