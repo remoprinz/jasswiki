@@ -824,6 +824,25 @@
     },
     "text": "À l'Aucho à quatre, le donneur donne des cartes à tous, sauf à lui-même. D'autres sortes de jass ont aussi leurs propres règles pour la donne.\n\n| Sorte de jass | Ce qui change à la donne |\n|---|---|\n| Zwick-Jass (siehe Begriff \"variants_multi_player_zwick_jass\") | Qui coupe peut «schlecken» (siehe Begriff \"expressions_schlecken\") : regarder jusqu'à cinq cartes du dessous et garder les bonnes |\n| «Aucho à quatre» (siehe Begriff \"variants_strategic_aucho_vier\") | Le donneur donne neuf cartes à chacun des trois autres et aucune à lui-même. Le reste s'appelle «Lukas» (siehe Begriff \"expressions_lukas\") |\n| Ramset (siehe Begriff \"variants_multi_player_ramset\") | Chacun reçoit cinq cartes. Jusqu'à cinq joueurs, un «Blinder» (siehe Begriff \"expressions_blinder\") est posé en plus sur la table |\n| «Handjass à trois» (siehe Begriff \"variants_strategic_handjass_bessern_drei\") | Chacun reçoit neuf cartes et trois cartes cachées en plus, pour améliorer son jeu, «bessern» (siehe Begriff \"expressions_bessern\") |\n\nLe début est partout le même : on mélange d'abord (siehe Begriff \"mischen\"), puis on coupe (siehe Begriff \"abheben\")."
   },
+  "general_european_context": {
+    "faqs": [
+      {
+        "answer": "Au klaverjassen aux Pays-Bas, à la belote en France, au Klaberjass en Allemagne et à d'autres. Partout, le valet d'atout à 20 points est la carte la plus haute, suivi du neuf d'atout à 14.",
+        "question": "À quels jeux de cartes le jass est-il apparenté ?"
+      },
+      {
+        "answer": "Le jass a 36 cartes et 157 points, la belote 32 cartes et 162 points. À la belote, qui n'a pas la couleur jouée doit couper, sauf si le partenaire est maître. Au jass, on peut.",
+        "question": "Quelle est la différence entre le jass et la belote ?"
+      }
+    ],
+    "id": "general_european_context",
+    "metadata": {
+      "seoDescription": "La belote en France, le klaverjassen aux Pays-Bas, le Klaberjass en Allemagne : ce que les parents du jass ont en commun et où ils comptent autrement.",
+      "seoTitle": "Belote, klaverjassen et jass : la famille | Jass-Wiki",
+      "titel": "Les parents du jass"
+    },
+    "text": "Qui joue au klaverjassen à Amsterdam prend de préférence avec le boer et la nel. Le boer est le valet et vaut 20 points, la nel est le neuf d'atout et vaut 14. Cela rappelle quelque chose.\n\n## À quoi on reconnaît la famille\n\nLe bour et le nell sont le signe de famille. Là où le valet d'atout à 20 points et le neuf d'atout à 14 points sont tout en haut, un parent est à la table :\n\n- **Pays-Bas :** klaverjassen\n- **France :** belote et coinche\n- **Allemagne :** Klaberjass\n- **Hongrie :** alsós\n- **Chypre :** pilotta\n- **Arabie saoudite et Koweït :** baloot\n- **États-Unis :** clabber\n\nLa famille est née aux Pays-Bas. C'est de là aussi que le jass est venu en Suisse (siehe Begriff \"history_origin\"). C'est le clabber qui a voyagé le plus loin : on le joue à Evansville, dans l'État de l'Indiana.\n\n## Où l'on compte autrement\n\nLe jass a 36 cartes. La belote et le klaverjassen laissent de côté les six et se contentent de 32. Le six ne vaut rien à l'atout, c'est pourquoi il y a ici comme là 152 points dans les cartes. La différence vient du dernier pli : au jass, il rapporte 5 points, à la belote et au klaverjassen 10. Chez nous, le compte tombe sur 157, là-bas sur 162.\n\nLe roi et l'Ober de la couleur d'atout, nos Stöck (siehe Begriff \"weis_rules_stock\"), valent aussi 20 chez les deux. En France, on dit « belote » et « rebelote », aux Pays-Bas « stuk ».\n\n## Où l'on doit couper\n\nQui n'a pas la couleur jouée à la belote doit couper, sauf si le partenaire est maître. Au jass, on peut. Si on aurait dû, on l'apprend après la donne.\n\n## On jasse aussi chez les voisins\n\nLe jass lui-même a aussi passé la frontière. Le Liechtenstein joue avec des cartes suisses alémaniques, le Vorarlberg avec cœur, grelots, feuilles et glands (Herz, Schellen, Laub et Eichel).\n\n## Sources\n\n- John McLeod : [Jass Group](https://www.pagat.com/jass/), [Belote](https://www.pagat.com/jass/belote.html), [Klaverjassen](https://www.pagat.com/jass/klaverjassen.html) et [Swiss Jass](https://www.pagat.com/jass/swjass.html), pagat.com."
+  },
   "general_game_end": {
     "faqs": [
       {
@@ -1083,6 +1102,25 @@
       "titel": "Comment le jass a conquis la Suisse"
     },
     "text": "En 1796, il faut encore expliquer au Conseil de Schaffhouse ce qu'est le jass. Une centaine d'années plus tard, selon l'Idiotikon, le jeu a « peu à peu évincé presque entièrement tous les autres jeux de cartes ».\n\n## D'abord l'est\n\nEn Suisse orientale, cela est allé vite. Autour de Zurich, le jass avait évincé vers 1850 presque tous les autres jeux de cartes. Même le jeu du Kaiser, que les voisins avaient joué surtout les soirs d'hiver, a dû lui céder la place.\n\nZurzach avait une belle réputation. Aux grandes foires de Zurzach, on trouvait des joueurs si habiles qu'un connaisseur s'appelait encore longtemps après, dans la région de Zurich, un « Zurzach-Jasser » : quelqu'un qui comprend le jass « à fond ».\n\n## L'ouest prend son temps\n\nDans une liste des jeux de cartes neuchâtelois de 1890, le jass manque. Il n'a gagné la Romandie que peu avant et pendant la Première Guerre mondiale. Au service actif, il y avait beaucoup de frontière et beaucoup de temps.\n\n## Une révolution pour 36 cartes\n\nEn 1891, Heinrich Koch voit un peuple qui a grandi avec le jass « de toutes les fibres de son cœur ». Si quelqu'un voulait interdire le jeu, une révolution éclaterait. La Révolution française n'aurait été, à côté, « qu'un jeu d'enfant ». Tout au plus serait comparable l'émeute de Munich « quand la chope de bière augmente d'un pfennig ». Le livre de jass de Koch (siehe Begriff \"history_koch_1891\") est une satire. Elle montre jusqu'où le jass était allé : on pouvait faire des blagues sur lui et tout le monde les comprenait.\n\n## D'abord le règlement de jass, ensuite le Code pénal\n\nChaque région défendait ses propres règles. En 1936, la Société des cafetiers a donc publié un « Schweizerisches Jass-Reglement ». L'Office fédéral de la culture lui reconnaît d'avoir apporté « calme et ordre » parmi les Confédérés jasseurs. Le Code pénal suisse n'est entré en vigueur qu'en 1942. Le pays savait ce qui pressait le plus.\n\n## Sources\n\n- [Schweizerisches Idiotikon](https://archive.org/details/schweizerischesi03antiuoft), volume III, colonnes 69 et 70, « Jass » et « Zurzach-Jasser », colonne 514, « chaisere ».\n- [Geschichte der Spielkarten](https://schweizerjass.ch/geschichte-der-spielkarten/), schweizerjass.ch (Zurich vers 1850, Neuchâtel 1890, service actif).\n- Heinrich Koch : [Der Jass](https://doi.org/10.3931/e-rara-84819), Saint-Gall 1891, page 20.\n- [Jassen](https://www.lebendige-traditionen.ch/de/jassen), Traditions vivantes de Suisse, Office fédéral de la culture (règlement de 1936)."
+  },
+  "history_koch_1891": {
+    "faqs": [
+      {
+        "answer": "Un livre satirique sur le jass, paru en 1891 à Saint-Gall, 53 pages avec 47 illustrations. Il est en libre accès sur e-rara.",
+        "question": "Qu'est-ce que « Der Jass » de Heinrich Koch ?"
+      },
+      {
+        "answer": "Entre autres un manuel de l'art du jass, un examen de jass pour les recrues, tous les deux ans une fête fédérale du jass et un maître fédéral du jass à Bâle. Peu de choses y étaient sérieuses.",
+        "question": "Qu'exigeait Heinrich Koch du Conseil fédéral ?"
+      }
+    ],
+    "id": "history_koch_1891",
+    "metadata": {
+      "seoDescription": "En 1891, Heinrich Koch exige un maître fédéral du jass, une fête du jass et un examen de jass pour les recrues : le livre satirique « Der Jass ».",
+      "seoTitle": "Le livre de jass de Heinrich Koch, 1891 | Jass-Wiki",
+      "titel": "Le livre de jass de Heinrich Koch, 1891"
+    },
+    "text": "Les recrues passent un examen de jass. Qui échoue n'a pas le droit de voter pendant un an. C'est ce que veut Heinrich Koch en 1891, dans une pétition en douze points au Conseil fédéral. Il y exige aussi un maître fédéral du jass siégeant à Bâle et, tous les deux ans, une fête fédérale du jass. Au roi du jass, le président de la Confédération remet « la médaille d'or du mérite ». Les sociétés qui n'ont pas le jass dans leurs statuts sont dissoutes « immédiatement ».\n\nLa pétition se trouve à la fin d'un livre : « Der Jass. Freunden und Feinden des edeln Spiels gewidmet » (Le jass. Dédié aux amis et aux ennemis du noble jeu), 53 pages avec 47 illustrations, dessiné et édité par J. Stauffacher à Saint-Gall. Peu de choses y sont sérieuses. À la table de jass, beaucoup restent vraies aujourd'hui.\n\n## Disputes à coups de cruches et de bouteilles d'un litre\n\nLe jass unit toujours plus le peuple suisse, écrit Koch. Il y aurait pourtant souvent des disputes où l'on a même « argumenté avec des cruches, des verres et des bouteilles d'un litre ». Cela tiendrait uniquement à « l'incertitude des lois du jass ». Ici vaudrait « Stöck, Stich, Wise », là « Stich, Stöck, Wise ». En plus : « à l'Adler, le sous-coupage est permis, au Bären il est interdit ». Koch demande, inquiet : « Faudra-t-il en venir pour cela à une guerre civile sanglante ? »\n\nCe qui vaut aujourd'hui se trouve sous Sous-couper (siehe Begriff \"untertrumpfen\"). Le Conseil fédéral ne s'est pas encore manifesté.\n\n## Les joueurs d'échecs sous surveillance\n\nAu jass, le paysan, le « Bauer », est « l'instance dernière et suprême ». Koch trouve cela « vraiment républicain, vraiment populaire, bien suisse ». Les échecs, en revanche, placeraient « des coursiers immatures, des animaux domestiques et des bâtiments au-dessus du paysan ». Tous devraient se sacrifier pour un roi pesant. Il conseille donc aux autorités de sécurité « d'avoir un œil vigilant sur les clubs d'échecs et les amis des échecs ».\n\nLa Confédération doit confisquer les cartes françaises. Il serait aussi « choquant que des jeunes gens jouent déjà avec des cœurs ».\n\n## Deux jasseurs qu'on connaît encore aujourd'hui\n\nLe colérique tape ses atouts sur la table : « Comme les verres sautent et les bouteilles vacillent ! » Le flegmatique est assis à côté. « Il ne mange pas et ne boit pas, il ne siffle pas et ne chante pas, il ne jure pas et ne bavarde pas, il fume seulement. » Selon Koch, il gagne bien plus qu'il ne perd. Quand il rentre tard dans la nuit, il explique à sa femme : « Du, Alti, sie hend mi weder emol müese verhalte do im Sterne hine. » (« Dis, ma vieille, ils ont encore dû me retenir là-bas au Sternen. »)\n\n## Le nell fait carrière\n\nSi sa couleur n'est pas atout, le neuf ne vaut rien. Si elle devient atout, il fait « une carrière extrêmement rapide et monte à la deuxième place ». On sait seulement de lui « qu'il serait très riche ». Parce qu'en fonction, il « reste le même ‹ zéro › intellectuel qu'avant », il s'appellerait maintenant nell (siehe Begriff \"expressions_nell\").\n\n## Le jass contre le mal de dents\n\nLe Steffenhannes est en route chez le dentiste avec une rage de dents. Au Hirschen, il boit encore un demi-litre pour se donner du « Guraschi », du courage. On l'invite alors à un jass. Il perd et la douleur augmente. Avant la dernière donne, il manque encore dix points aux autres, à lui 179. Il ramasse alors quatre Under, les quatre « Bauern ». Il bondit de sa chaise, le bandage vole par terre et le mal de dents a disparu. Il rentre chez lui « et laisse le docteur être docteur ».\n\n![Deux gravures sur bois : à gauche Steffenhannes la joue bandée, à droite le même homme riant avec quatre Under](/bilder/geschichte/koch-1891-steffenhannes.webp \"Steffenhannes dans la malchance et dans la chance, dessiné par J. Stauffacher\")\n\n## Jasseuses de 1891\n\nLes femmes s'assoient « de temps en temps » à trois ou à quatre pour un jass, écrit Koch. Des aubergistes courageuses s'assoient avec les hommes. Il se moque là aussi, puis s'écrie : « Chapeau bas devant de telles Suissesses ! » Peu après, il recommande à la fille pour le bal le « Schellenunderkleid », jeu de mots entre l'Under de Schellen et le jupon.\n\n## Les exigences de Koch et la situation aujourd'hui\n\nSelon le Dictionnaire historique de la Suisse, il existe des championnats suisses de jass depuis 1969.\n\n| Koch exige en 1891 | Aujourd'hui |\n|---|---|\n| Un manuel avec toutes les sortes de jass, lois et expressions, « approuvé par l'Église et l'État » | Le JassWiki avec plus de 200 articles. L'approbation de l'Église manque. |\n| Une fête fédérale du jass, tous les deux ans | Le premier JassMasters a eu lieu le 31 octobre 2026 à Zurich. |\n| Dans les universités, des « séminaires jassologiques » | La Haute école spécialisée du Nord-Ouest de la Suisse fait de la recherche sur l'IA de jass (siehe Begriff \"jass_ki\"). |\n| Le jass dans les leçons de calcul | La Fédération Suisse de Jass met sur pied une école de jass. |\n| Un maître fédéral du jass à Bâle | Le poste est vacant. |\n\n## Source\n\nHeinrich Koch : [Der Jass. Freunden und Feinden des edeln Spiels gewidmet](https://doi.org/10.3931/e-rara-84819), Saint-Gall 1891. Bibliothèque centrale de Zurich, en libre accès sur e-rara."
   },
   "history_linguistics": {
     "faqs": [
@@ -1700,6 +1738,37 @@
       "titel": "Faire le reste"
     },
     "text": "Si tous les plis restants sont sûrs, on peut abréger la donne. On dit « le reste » et on abat ses cartes face visible. Cela vaut aussi si on n'y arrive qu'avec le partenaire.\n\nSi ce n'est pas juste, tous les plis restants reviennent aux adversaires. Il suffit pour cela que l'un d'eux puisse en théorie encore faire un pli, par exemple avec une carte «geklemmt» (siehe Begriff \"expressions_klemmen\").\n\nSi le preneur est sûr des neuf plis dès avant le premier pli, c'est un «match abattu» (siehe Begriff \"hingelegter_matsch\"). La sanction y est encore plus lourde."
+  },
+  "samschtig_jass": {
+    "faqs": [
+      {
+        "answer": "Le Différenzler, en trois tours.",
+        "question": "Que joue-t-on au Samschtig-Jass ?"
+      },
+      {
+        "answer": "Le samedi à 18.40 heures sur SRF 1.",
+        "question": "Quand passe le Samschtig-Jass ?"
+      },
+      {
+        "answer": "Une personnalité, deux jasseurs du public et une personne au téléphone.",
+        "question": "Qui jasse au Samschtig-Jass ?"
+      },
+      {
+        "answer": "La sorte de jass de l'émission est le Différenzler. Plusieurs applis de jass proposent le Différenzler en ligne. Le Chibre se joue en ligne sur JassGuru, l'appli de la Fédération Suisse de Jass.",
+        "question": "Peut-on jouer au Samschtig-Jass en ligne ?"
+      },
+      {
+        "answer": "SRF retient que Kurt Felix a inventé l'émission en 1967. Le 4 janvier 2025 a été diffusée la 1000e émission.",
+        "question": "Depuis quand le Samschtig-Jass existe-t-il ?"
+      }
+    ],
+    "id": "samschtig_jass",
+    "metadata": {
+      "seoDescription": "Le Samschtig-Jass de SRF : on y joue le Différenzler en trois tours. Qui jasse, comment l'émission est née, où jouer au Différenzler et au Chibre en ligne.",
+      "seoTitle": "Samschtig-Jass : émission, jass, en ligne | Jass-Wiki",
+      "titel": "Samschtig-Jass"
+    },
+    "text": "Le Samschtig-Jass est l'émission de jass de la télévision suisse SRF. À la table de télévision, on joue le Différenzler. L'émission passe le samedi à 18.40 heures sur SRF 1.\n\nEn bref :\n• Chaîne : SRF 1, samedi, 18.40 heures\n• Sorte de jass : Différenzler, trois tours\n• À la table : une personnalité, deux jasseurs du public et une personne au téléphone\n• Prix : la coupe de jass et le titre de roi ou de reine du jass\n• Présentation : Fabienne Gyr, depuis début 2020\n• Arbitre : Jörg Abderhalden, depuis 2018\n\n## Ce qui se joue au Samschtig-Jass\n\nOn joue le Différenzler (siehe Begriff \"variants_strategic_differenzler\"). Chaque personne jasse pour elle et dit avant la donne combien de points de cartes elle fera. Est évalué l'écart entre le pronostic et le résultat. Une émission comprend trois tours. On joue tour à tour avec des cartes suisses alémaniques et avec des cartes françaises.\n\n## Histoire\n\nSRF retient que Kurt Felix a inventé l'émission en 1967. En 1968, elle s'appelait « Stöck-Wys-Stich », Kurt Felix la présentait et Göpf Egg était arbitre. Plus tard, Ernst Marti et Dani Müller ont été arbitres de l'émission. Le 4 janvier 2025 a été diffusée la 1000e émission. SRF dit du Samschtig-Jass que c'est la plus ancienne émission de divertissement d'Europe encore diffusée.\n\n## Donnschtig-Jass\n\nDans le Donnschtig-Jass de SRF, deux localités s'affrontent. On joue cinq tours de Différenzler. La localité qui a le moins de points d'écart devient le prochain lieu de l'émission.\n\n## Jouer au Samschtig-Jass en ligne\n\nQui veut jasser au téléphone pendant l'émission s'inscrit auprès de SRF. Qui veut jouer en ligne la sorte de jass de l'émission trouve le Différenzler chez plusieurs fournisseurs. Ils figurent dans la vue d'ensemble [Jass en ligne](/jassapps/online-jass/).\n\nLe Chibre (siehe Begriff \"general_schieber\"), la sorte de jass la plus répandue en Suisse, se joue en ligne dans l'Arena de JassGuru (siehe Begriff \"jassapps_jassguru\"), même en invité. L'IA de jass (siehe Begriff \"jass_ki\") Albis 001 joue comme partenaire et comme adversaire. Tous les chemins figurent sur la page [Jasser en ligne](https://jassguru.ch/online-jassen/) de jassguru.ch.\n\n## Sources\n\n- SRF : portrait de l'émission « Samschtig-Jass », srf.ch, consulté le 22 novembre 2026\n- SRF : portrait de l'émission « Donnschtig-Jass », srf.ch, consulté le 22 novembre 2026\n- SRF, Hallo SRF : contributions sur la 1000e émission, sur la participation et sur les cartes de jass de l'émission, srf.ch, consulté le 22 novembre 2026"
   },
   "schneider": {
     "faqs": [
