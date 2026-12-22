@@ -68,6 +68,33 @@
     },
     "text": "Before the first trick, someone almost always asks: “Who leads?” The answer depends on the Jass variant.\n\n| Jass variant | Who plays the first card? |\n|---|---|\n| Schieber (siehe Begriff \"general_schieber\") | \"Forehand\" (siehe Begriff \"expressions_vorhand\") (Swiss German: Vorhand), even after passing |\n| Coiffeur (siehe Begriff \"variants_family_coiffeur_schieber\") | The player who chose the contract |\n| Sidi-Barrani (siehe Begriff \"variants_strategic_sidi_barrani\") | The player who took on the round |\n| Pandur (siehe Begriff \"variants_strategic_pandur\") | The player who took on the round |\n\nIn Schieber this applies in every contract, including Slalom, Guschti and Trio.\n\n## What you may lead\n\nAny card from your own hand is allowed. If you have the suit led, you must \"follow it\" (siehe Begriff \"nichtfarben\") or trump. The next trick is opened by the player who won the previous one.\n\n## When the first card sets trump\n\nIn Pandur (siehe Begriff \"variants_strategic_pandur\"), the first card can be the announcement at the same time. If someone has taken on the round with a number of points and puts the card down without a word, its suit is trump. If they want another suit, they must say so when leading. With the bids “Pandur with trump” and “Misère with trump”, the suit of the first card always applies."
   },
+  "bedanken": {
+    "faqs": [
+      {
+        "answer": "By going out, a team declares that it has reached the target. The team that does so first and has enough points wins the game.",
+        "question": "What does going out (sich bedanken) mean in Jass?"
+      },
+      {
+        "answer": "If even one point is missing, the game is lost.",
+        "question": "What happens if you go out too early?"
+      },
+      {
+        "answer": "Yes, if the cards already in this trick are enough.",
+        "question": "Can you go out in the middle of a trick?"
+      },
+      {
+        "answer": "Yes. It applies to both at once and cannot be taken back.",
+        "question": "Does going out apply to your partner too?"
+      }
+    ],
+    "id": "bedanken",
+    "metadata": {
+      "seoDescription": "Once you have reached the target, you must say so (sich bedanken), only then is the game won. If you do it too early, you lose. The rules in detail.",
+      "seoTitle": "Going out in Jass (Bedanken): when and how | JassWiki",
+      "titel": "Going out (Bedanken)"
+    },
+    "text": "In Jass, having enough points is not what wins. The winner is the team that has enough points and says so first. This is called going out, in Swiss German “sich bedanken”, to say thank you.\n\n## What you say\n\n“Wir bedanken uns” (we say thank you), “Wir haben genug” (we have enough), “Mir sind dusse” (we are out): any sentence counts that everyone understands as going out. It applies at once and for your partner too. It cannot be taken back.\n\n## When you may do it\n\nAt any time, even when it is not your turn and no matter who is keeping score. It works in the middle of a trick as well. If you play a Bock (siehe Begriff \"expressions_bock\"), the highest card left in its suit, you may go out if the cards already in this trick are enough. What the others have yet to play does not count.\n\n## If you are too early\n\nIf even one point is missing, the game is lost. A mistake in adding up is no excuse.\n\nOne special case: the points were enough only thanks to a card that the opponent played wrongly by mistake. If points are missing after the correction, going out is invalid.\n\n## Go out or play for the match?\n\nA team with enough points may stay silent and play for a match (siehe Begriff \"expressions_matsch\") (Matsch), all nine tricks. That is brave. If the opponents go out first in the meantime, the game is gone.\n\nConversely, you may not spoil the opponents' match by quickly going out. They may play the round to the end and go out after that."
+  },
   "bergpreis": {
     "faqs": [
       {
@@ -137,6 +164,389 @@
     },
     "text": "With Bodentrumpf (Boden means bottom), nobody chooses. After the cut (siehe Begriff \"abheben\"), the bottom card of the pack sets trump. Everyone has to live with it and nobody is to blame.\n\nDuring the deal it is laid face up on the table. It stays there until \"forehand\" (siehe Begriff \"expressions_vorhand\") (Swiss German: Vorhand), the player to the dealer's right, leads the first card. After that you have to remember what is trump.\n\nIf it lies face down, the cards are dealt again. In some Jass variants you may rob (siehe Begriff \"expressions_rauben\") it."
   },
+  "color_ecke": {
+    "faqs": [
+      {
+        "answer": "Eichel.",
+        "question": "What are diamonds called in the Swiss German deck?"
+      },
+      {
+        "answer": "Yes, both mean diamonds. In Germany people say Karo, in French Carreau, at the Swiss German Jass table Ecke.",
+        "question": "Is Ecke the same as Karo?"
+      }
+    ],
+    "id": "color_ecke",
+    "metadata": {
+      "seoDescription": "Diamonds, Ecke in Swiss German, is the red ♦ in the French Jass deck. In the Swiss German deck it is Eichel, in Germany Karo.",
+      "seoTitle": "Diamonds in Jass (Ecke): the red ♦ | JassWiki",
+      "titel": "Diamonds (Ecke)"
+    },
+    "text": "In Germany it is called Karo, in French Carreau, at the Swiss German Jass table Ecke: diamonds, the suit with the red ♦ in the French deck.\n\nIn the Swiss German deck, the same suit is [Eichel](/begriffe/kartenbezeichnungen/eichel/) (acorns). So the king of diamonds and the Eichel king are the same card, only in different clothes.\n\n**As trump:** The jack of diamonds becomes the Puur (siehe Begriff \"expressions_trumpf_bauer\") and counts 20 points, the nine of diamonds becomes the Nell (siehe Begriff \"expressions_nell\") and counts 14."
+  },
+  "color_eichel": {
+    "faqs": [
+      {
+        "answer": "Diamonds (Ecke), with the sign ♦.",
+        "question": "Which suit is Eichel in the French deck?"
+      },
+      {
+        "answer": "The Eichel Under is the Puur and counts 20 points, the Eichel nine is the Nell and counts 14.",
+        "question": "What do the Under and nine count when Eichel is trump?"
+      }
+    ],
+    "id": "color_eichel",
+    "metadata": {
+      "seoDescription": "Eichel (acorn) is one of the four suits of the Swiss German deck, diamonds in the French deck. Its cards, its trump, its place in Coiffeur.",
+      "seoTitle": "Eichel in Jass: the suit and its cards | JassWiki",
+      "titel": "Eichel"
+    },
+    "text": "The Eichel Under carries an oak twig in each hand, as if he had to prove whom he belongs to. Eichel (acorn) is one of the four suits of the Swiss German deck.\n\n[[karten: eichel-6, eichel-7, eichel-8, eichel-9, eichel-banner, eichel-under, eichel-ober, eichel-koenig, eichel-ass | The nine Eichel cards, the highest on the right. This applies when Eichel is not trump | Eichel]]\n\n**As trump:** The Under becomes the Puur (siehe Begriff \"expressions_trumpf_bauer\") and counts 20 points, the nine becomes the Nell (siehe Begriff \"expressions_nell\") and counts 14.\n\n**In the French deck** the same suit is [diamonds](/begriffe/kartenbezeichnungen/ecke/) (Ecke), its sign is ♦.\n\n**In Coiffeur** (siehe Begriff \"variants_family_coiffeur_schieber\"), according to Dani Müller, Eichel is the most modest contract: it counts single."
+  },
+  "color_herz": {
+    "faqs": [
+      {
+        "answer": "Rosen.",
+        "question": "What are hearts called in the Swiss German deck?"
+      },
+      {
+        "answer": "Schellenjass with French cards. The player with the most hearts in their tricks has lost.",
+        "question": "What is Herzjass?"
+      }
+    ],
+    "id": "color_herz",
+    "metadata": {
+      "seoDescription": "Hearts ♥ is one of the four suits of the French Jass deck, Rosen in the Swiss German deck. In Herzjass nobody wants to have them.",
+      "seoTitle": "Hearts in Jass (Herz): the suit ♥ and its Jass | JassWiki",
+      "titel": "Hearts (Herz)"
+    },
+    "text": "Hearts, Herz in Swiss German and Cœur in French, is the suit with the ♥ in the French deck. In the Swiss German deck, the same suit is [Rosen](/begriffe/kartenbezeichnungen/rosen/) (roses).\n\n**As trump:** The jack of hearts becomes the Puur (siehe Begriff \"expressions_trumpf_bauer\") and counts 20 points, the nine of hearts becomes the Nell (siehe Begriff \"expressions_nell\") and counts 14.\n\n**In Herzjass** (hearts Jass), love is over. This is the name of Schellenjass (siehe Begriff \"variants_strategic_schellenjass\") with French cards: the player with the most hearts in their tricks has lost."
+  },
+  "color_kreuz": {
+    "faqs": [
+      {
+        "answer": "Schellen.",
+        "question": "What are clubs called in the Swiss German deck?"
+      },
+      {
+        "answer": "In Ramset it is the Belli. Only the ace of trumps beats it.",
+        "question": "What is special about the seven of clubs?"
+      }
+    ],
+    "id": "color_kreuz",
+    "metadata": {
+      "seoDescription": "Clubs ♣ is one of the four suits of the French Jass deck. In the Swiss German deck it is Schellen. In Ramset, its seven is the Belli.",
+      "seoTitle": "Clubs in Jass (Kreuz): the suit ♣ and the Belli | JassWiki",
+      "titel": "Clubs (Kreuz)"
+    },
+    "text": "In the black ♣, the Swiss Germans see a cross, Kreuz, and the French-speaking Swiss a clover leaf: in French the suit is called Trèfle, clover. In English it is clubs, one of the four suits of the French deck.\n\nIn the Swiss German deck, the same suit is [Schellen](/begriffe/kartenbezeichnungen/schellen/) (bells).\n\n**As trump:** The jack of clubs becomes the Puur (siehe Begriff \"expressions_trumpf_bauer\") and counts 20 points, the nine of clubs becomes the Nell (siehe Begriff \"expressions_nell\") and counts 14.\n\n**In Ramset** (siehe Begriff \"variants_multi_player_ramset\"), the seven of clubs has its big moment. It is called Belli (siehe Begriff \"expressions_belli\") and is beaten only by the ace of trumps."
+  },
+  "color_rosen": {
+    "faqs": [
+      {
+        "answer": "Hearts (Herz), with the sign ♥.",
+        "question": "Which suit is Rosen in the French deck?"
+      },
+      {
+        "answer": "The Rosen Under is the Puur and counts 20 points, the Rosen nine is the Nell and counts 14.",
+        "question": "What do the Under and nine count when Rosen is trump?"
+      }
+    ],
+    "id": "color_rosen",
+    "metadata": {
+      "seoDescription": "Rosen (roses) is one of the four suits of the Swiss German deck, hearts in the French deck. Its cards, its trump, its place in Coiffeur.",
+      "seoTitle": "Rosen in Jass: the suit and its cards | JassWiki",
+      "titel": "Rosen"
+    },
+    "text": "The rose on the Jass cards is yellow with a red centre. It is the sign for Rosen (roses), one of the four suits of the Swiss German deck. The Rosen Under holds one in his hand and smokes a pipe.\n\n[[karten: rosen-6, rosen-7, rosen-8, rosen-9, rosen-banner, rosen-under, rosen-ober, rosen-koenig, rosen-ass | The nine Rosen cards, the highest on the right. This applies when Rosen is not trump | Rosen]]\n\n**As trump:** The Under becomes the Puur (siehe Begriff \"expressions_trumpf_bauer\") and counts 20 points, the nine becomes the Nell (siehe Begriff \"expressions_nell\") and counts 14.\n\n**In the French deck** the same suit is [hearts](/begriffe/kartenbezeichnungen/herz/) (Herz), its sign is ♥.\n\n**In Coiffeur** (siehe Begriff \"variants_family_coiffeur_schieber\"), Rosen counts double."
+  },
+  "color_schaufel": {
+    "faqs": [
+      {
+        "answer": "Schilten.",
+        "question": "What are spades called in the Swiss German deck?"
+      },
+      {
+        "answer": "Yes, both mean spades. In Germany people say Pik, in French Pique, at the Swiss German Jass table Schaufel.",
+        "question": "Is Schaufel the same as Pik?"
+      }
+    ],
+    "id": "color_schaufel",
+    "metadata": {
+      "seoDescription": "Spades ♠, Schaufel in Swiss German, is one of the four suits of the French Jass deck. In the Swiss German deck it is Schilten.",
+      "seoTitle": "Spades in Jass (Schaufel): the ♠ and its queen | JassWiki",
+      "titel": "Spades (Schaufel)"
+    },
+    "text": "The black ♠ in the French deck, spades in English, is called Pik in Germany and Pique in French. At the Swiss German Jass table people see a shovel in it, Schaufel, and call it that too.\n\nIn the Swiss German deck, the same suit is [Schilten](/begriffe/kartenbezeichnungen/schilten/) (shields).\n\n**As trump:** The jack of spades becomes the Puur (siehe Begriff \"expressions_trumpf_bauer\") and counts 20 points, the nine of spades becomes the Nell (siehe Begriff \"expressions_nell\") and counts 14.\n\n**The queen of spades**, Schaufel-Dame, has \"a Jass of her own\" (siehe Begriff \"variants_specialty_schaufel_dame\"). She is not honoured there: a player who has her in their tricks collects 100 minus points."
+  },
+  "color_schellen": {
+    "faqs": [
+      {
+        "answer": "Clubs (Kreuz), with the sign ♣.",
+        "question": "Which suit is Schellen in the French deck?"
+      },
+      {
+        "answer": "The Schellen Under is the Puur and counts 20 points, the Schellen nine is the Nell and counts 14.",
+        "question": "What do the Under and nine count when Schellen is trump?"
+      }
+    ],
+    "id": "color_schellen",
+    "metadata": {
+      "seoDescription": "Schellen (bells) is one of the four suits of the Swiss German deck, clubs in the French deck. Its cards, its trump and a Jass of its own.",
+      "seoTitle": "Schellen in Jass: the suit and its cards | JassWiki",
+      "titel": "Schellen"
+    },
+    "text": "Schellen are little bells like those on a jester's collar. One of the four suits of the Swiss German deck has the same name. There is a jester to go with it too: the Schellen Under. If Schellen becomes trump, the jester is the highest card in the game.\n\n[[karten: schellen-6, schellen-7, schellen-8, schellen-9, schellen-banner, schellen-under, schellen-ober, schellen-koenig, schellen-ass | The nine Schellen cards, the highest on the right. This applies when Schellen is not trump | Schellen]]\n\n**As trump:** The Under becomes the Puur (siehe Begriff \"expressions_trumpf_bauer\") and counts 20 points, the nine becomes the Nell (siehe Begriff \"expressions_nell\") and counts 14.\n\n**In the French deck** the same suit is [clubs](/begriffe/kartenbezeichnungen/kreuz/) (Kreuz), its sign is ♣.\n\n**In Schellenjass** (siehe Begriff \"variants_strategic_schellenjass\") nobody wants to have them. There the player with the most Schellen in their tricks loses. All nine at once, on the other hand, are a bull's-eye again."
+  },
+  "color_schilten": {
+    "faqs": [
+      {
+        "answer": "Spades (Schaufel), with the sign ♠.",
+        "question": "Which suit is Schilten in the French deck?"
+      },
+      {
+        "answer": "The Schilten Under is the Puur and counts 20 points, the Schilten nine is the Nell and counts 14.",
+        "question": "What do the Under and nine count when Schilten is trump?"
+      }
+    ],
+    "id": "color_schilten",
+    "metadata": {
+      "seoDescription": "Schilten (shields) is one of the four suits of the Swiss German deck, spades in the French deck. Its cards, its trump, its sign.",
+      "seoTitle": "Schilten in Jass: the suit and its cards | JassWiki",
+      "titel": "Schilten"
+    },
+    "text": "Schilten is the suit with the shield, one of four in the Swiss German deck. The Schilten Under holds a letter in his hand. In all these years, nobody has found out what it says.\n\n[[karten: schilten-6, schilten-7, schilten-8, schilten-9, schilten-banner, schilten-under, schilten-ober, schilten-koenig, schilten-ass | The nine Schilten cards, the highest on the right. This applies when Schilten is not trump | Schilten]]\n\n**As trump:** The Under becomes the Puur (siehe Begriff \"expressions_trumpf_bauer\") and counts 20 points, the nine becomes the Nell (siehe Begriff \"expressions_nell\") and counts 14.\n\n**In the French deck** the same suit is [spades](/begriffe/kartenbezeichnungen/schaufel/) (Schaufel), its sign is ♠.\n\n**In Coiffeur** (siehe Begriff \"variants_family_coiffeur_schieber\"), according to Dani Müller, Schilten counts fourfold, more than any other suit. According to Göpf Egg it counts triple, and there Schellen counts fourfold."
+  },
+  "expressions_ablupf": {
+    "faqs": [
+      {
+        "answer": "The cutting of the cards and the result of it. If forehand has a good hand afterwards, it was a good Ablupf.",
+        "question": "What is the Ablupf in Jass?"
+      },
+      {
+        "answer": "The player to the dealer's left. They lift off at least three cards.",
+        "question": "Who does the Ablupf?"
+      }
+    ],
+    "id": "expressions_ablupf",
+    "metadata": {
+      "seoDescription": "Ablupf is the cutting of the cards and also what comes of it. Why some Jass players consider it the most important moment of the game.",
+      "seoTitle": "Ablupf in Jass: the cut and what comes of it | JassWiki",
+      "titel": "Ablupf"
+    },
+    "text": "Ablupf means the cutting of the cards and at the same time what comes of it. If forehand, the player to the dealer's right, has a good hand, it was a good Ablupf. If they have a bad one, it was a good one too, but for the opponents.\n\nCutting (siehe Begriff \"abheben\") is compulsory in every Jass variant. The player to the dealer's left does it. They lift off at least three cards.\n\nSome Jass players consider the Ablupf the most important thing in the whole game. They cut with superstitious zeal and theatrical rituals. The cards show no sign of noticing."
+  },
+  "expressions_am_druecker": {
+    "faqs": [
+      {
+        "answer": "“Am Drücker” is the team that chose the contract. The player who chose decides how the round goes, and their partner plays to them.",
+        "question": "What does “am Drücker” mean in Jass?"
+      }
+    ],
+    "id": "expressions_am_druecker",
+    "metadata": {
+      "seoDescription": "“Am Drücker” is the team that chose the contract. What the partner of the player who chose does and what the first card reveals.",
+      "seoTitle": "Am Drücker in Jass: the team that chose trump | JassWiki",
+      "titel": "Am Drücker"
+    },
+    "text": "“Am Drücker” (in the driving seat) is the team (siehe Begriff \"expressions_team\") that chose the contract. The player who chose sets the tone. Their partner puts their own plans aside and plays to them.\n\nTo do this, they must read what the player who chose is showing. If that player chooses Obenabe (siehe Begriff \"expressions_obenabe\"), without trump and from the top down, and begins with the Schellen ace, they are probably strong in Schellen. Then every Schellen card you bring them later helps."
+  },
+  "expressions_banner": {
+    "faqs": [
+      {
+        "answer": "The ten in the Swiss German deck. It counts 10 points.",
+        "question": "What is a Banner in Jass?"
+      },
+      {
+        "answer": "Average. The ace, king, Ober and Under beat it. It beats the nine, eight, seven and six itself.",
+        "question": "How strong is the Banner at winning tricks?"
+      }
+    ],
+    "id": "expressions_banner",
+    "metadata": {
+      "seoDescription": "The Banner is the ten in the Swiss German deck: worth 10 points but only average at winning tricks. So people like to put it in their partner's trick.",
+      "seoTitle": "Banner in Jass: the ten, worth 10 points | JassWiki",
+      "titel": "Banner"
+    },
+    "text": "The Banner is the ten in the Swiss German deck. It counts 10 points. In an ordinary suit, only the ace with 11 counts more. At winning tricks it is average: the ace, king, Ober and Under rank above it.\n\n[[karten: rosen-banner, schellen-banner, eichel-banner, schilten-banner | The four Banners. A flag flies on each one | Banner]]\n\nWorth a lot and poorly protected: so people like best to put the Banner into a trick that already belongs to their partner. This is called smearing (siehe Begriff \"expressions_schmieren\"). In the French deck it is the ten and has no name of its own."
+  },
+  "expressions_bauernpartei": {
+    "faqs": [
+      {
+        "answer": "In Bieter, all the players who play against the König, that is, against the highest bidder.",
+        "question": "What is the Bauernpartei in Jass?"
+      },
+      {
+        "answer": "To 1000 in every game.",
+        "question": "To how many points does the Bauernpartei play?"
+      }
+    ],
+    "id": "expressions_bauernpartei",
+    "metadata": {
+      "seoDescription": "In Bieter, the Bauernpartei is everyone who plays against the König. It plays to 1000 points in every game.",
+      "seoTitle": "Bauernpartei in Bieter: peasants against king | JassWiki",
+      "titel": "Bauernpartei"
+    },
+    "text": "In Bieter (siehe Begriff \"variants_strategic_bieder\"), the highest bidder becomes König (king). All the others are Bauern (peasants). Together they form the Bauernpartei, the peasants' team.\n\nThe König chose their target themselves, at least 600 points with three and with five players, at least 350 with four. In Central Switzerland, bidding with three starts at 500. The Bauern were not asked: they always play to 1000. In return, they outnumber the König. With three, two Bauern stand against the König, with four, three. With five, the König finds a partner. Then it is three against two. Whoever reaches their target first has won."
+  },
+  "expressions_belli": {
+    "faqs": [
+      {
+        "answer": "In Ramset the seven of Schellen or the seven of clubs, in Zwick Jass each of the four sevens. Only the ace of trumps ranks above them.",
+        "question": "What is the Belli in Jass?"
+      }
+    ],
+    "id": "expressions_belli",
+    "metadata": {
+      "seoDescription": "The Belli is a seven with special rights. In Ramset it is the second-highest card, in Zwick Jass there are four of them.",
+      "seoTitle": "Belli in Jass: when the seven beats almost all | JassWiki",
+      "titel": "Belli"
+    },
+    "text": "In Jass, the seven is a card nobody fights over. Unless it is called Belli.\n\n| Jass variant | Which card is the Belli? | Rank |\n|---|---|---|\n| Ramset (siehe Begriff \"variants_multi_player_ramset\") | the seven of Schellen, in the French deck the seven of clubs | in second place, whatever is trump |\n| \"Zwick Jass\" (siehe Begriff \"variants_multi_player_zwick_jass\") | all four sevens | right after the ace of trumps |\n\nIn both Jass variants, only the ace of trumps ranks above the Bellis."
+  },
+  "expressions_bessern": {
+    "faqs": [
+      {
+        "answer": "Laying down bad cards and taking new ones for them, for example in Handjass for two or for three.",
+        "question": "What does Bessern mean in Jass?"
+      },
+      {
+        "answer": "In Handjass for three, always all three or none.",
+        "question": "How many cards do you swap in Bessern?"
+      }
+    ],
+    "id": "expressions_bessern",
+    "metadata": {
+      "seoDescription": "Bessern (improving) means laying down bad cards and taking new ones. In Handjass for three you always swap all three at once.",
+      "seoTitle": "Bessern in Handjass: swapping three cards | JassWiki",
+      "titel": "Bessern"
+    },
+    "text": "Bessern (improving) means: you lay down bad cards and take new ones. That does not mean they are better. The word is a hope.\n\nIn \"Handjass for three\" (siehe Begriff \"variants_strategic_handjass_bessern_drei\"), three face-down cards lie ready for each player. You take all three or none. First you lay down three of your own, then you look at the new ones. If they are bad too, you may still drop out.\n\nA player who miscounts when laying down gets a Sack (siehe Begriff \"expressions_sack\"), a zero. The opponents each score a mark. Players also improve in \"Handjass for two\" (siehe Begriff \"variants_two_player_handjass_bessern\")."
+  },
+  "expressions_blatt": {
+    "faqs": [
+      {
+        "answer": "The whole deck, the cards in your own hand or, when melding, the length of a sequence, for example Dreiblatt, three in a row.",
+        "question": "What does Blatt mean in Jass?"
+      }
+    ],
+    "id": "expressions_blatt",
+    "metadata": {
+      "seoDescription": "In Jass, Blatt means three things: the whole deck, the cards in the hand and the length of a sequence when melding.",
+      "seoTitle": "Blatt in Jass: one word, three meanings | JassWiki",
+      "titel": "Blatt"
+    },
+    "text": "“Ich hatte kein Blatt” (I had no hand) means at the Jass table: I had nine cards, but the wrong ones. The Swiss German word Blatt has three meanings.\n\n- **The deck:** The Swiss German and the French deck each have \"36 cards\" (siehe Begriff \"expressions_kartenfarben\").\n- **The cards in the hand:** This is how people talk of a good or a bad hand.\n- **The sequence when melding:** Dreiblatt, Vierblatt, Fünfblatt and on up to Neunblatt, that is, \"three in a row to nine in a row\" (siehe Begriff \"expressions_weis\"). The number names the length of the sequence."
+  },
+  "expressions_blinder": {
+    "faqs": [
+      {
+        "answer": "An extra hand that lies on the table. In some Jass variants you may swap your cards for it.",
+        "question": "What is the Blinder in Jass?"
+      },
+      {
+        "answer": "In Ramset and in Handjass with the Blinder.",
+        "question": "In which Jass variants is there a Blinder?"
+      }
+    ],
+    "id": "expressions_blinder",
+    "metadata": {
+      "seoDescription": "The Blinder is a hand that belongs to no one. In Ramset and in Handjass with the Blinder, you may swap your own hand for it.",
+      "seoTitle": "The Blinder in Jass: Ramset and Handjass | JassWiki",
+      "titel": "Blinder"
+    },
+    "text": "The Blinder (the blind one) is a hand that belongs to no one. It is dealt along with the others and stays on the table. A player who is unhappy with their own cards may swap them for it.\n\nIn Ramset (siehe Begriff \"variants_multi_player_ramset\"), \"forehand\" (siehe Begriff \"expressions_vorhand\") (Swiss German: Vorhand), the player to the dealer's right, may swap first. In \"Handjass with the Blinder\" (siehe Begriff \"variants_strategic_handjass_blinder\"), there are nine cards in the Blinder. If forehand declines, the second player has the turn, then the third. Whoever takes it must play. Swapping back is not possible."
+  },
+  "expressions_bock": {
+    "faqs": [
+      {
+        "answer": "The highest card still in play in a suit. Only a trump can beat it.",
+        "question": "What is a Bock in Jass?"
+      },
+      {
+        "answer": "Yes, as soon as the eight other cards of its suit have been played.",
+        "question": "Can a six be a Bock too?"
+      }
+    ],
+    "id": "expressions_bock",
+    "metadata": {
+      "seoDescription": "The Bock is the highest card still in play in a suit. How the title passes from the ace to the king and why the trumps have to go first.",
+      "seoTitle": "Bock in Jass: the highest card left in a suit | JassWiki",
+      "titel": "Bock"
+    },
+    "text": "The Bock, also called Bockkarte, is the highest card still in play in a suit. In its suit it beats every other card. Only a trump (siehe Begriff \"expressions_trumpffarbe\") can beat it.\n\n## From the ace to the six\n\nThe title is inherited. At the start, the ace is the Bock. Once it has been played, the king takes over. Once the ace, king and Ober have been played, it is the Under's turn. The line of succession goes down to the six: once the eight other cards of a suit have been played, even the six is a Bock. In Undenufe (siehe Begriff \"expressions_undenufe\"), from the bottom up, the order is reversed: there the six is the Bock from the start.\n\n[[karten: rosen-ober!, rosen-koenig, rosen-ass | The ace and king have been played. Now the Rosen Ober is the Bock | Rosen Ober as the Bock]]\n\nIn the trump suit, two others are at the top: the Puur (siehe Begriff \"expressions_trumpf_bauer\"), the Under of trumps, and the Nell (siehe Begriff \"expressions_nell\"), the nine of trumps. There the ace has to queue behind them.\n\n## Keeping count\n\nNobody tells you whether your own card is a Bock, because arrangements and signs are forbidden at the table. What remains is keeping count. Each suit has nine cards. If you know which have been played, you know the Bock.\n\n## Draw trumps first\n\nAs long as an opponent still holds a trump, the Bock of another suit is a promise. The six of trumps is enough to break it. So the team that chose trump begins by \"drawing trumps\" (siehe Begriff \"schieber_taktiken_austrumpfen\"). Once the opponents hold no more trumps, the promise becomes a trick."
+  },
+  "expressions_braettli": {
+    "faqs": [
+      {
+        "answer": "The six, seven, eight and nine. When there is trump they count 0 points, only the Nell in the trump suit counts 14.",
+        "question": "What are Brättli in Jass?"
+      }
+    ],
+    "id": "expressions_braettli",
+    "metadata": {
+      "seoDescription": "In Jass, the six, seven, eight and nine are called Brättli. They usually count 0 points. When the nine, eight and six have their big moment.",
+      "seoTitle": "Brättli in Jass: the six to the nine | JassWiki",
+      "titel": "Brättli"
+    },
+    "text": "Brättli (little boards) are the four low cards of a suit: six, seven, eight and nine. In an ordinary suit, they count 0 points when there is trump.\n\n[[karten: eichel-6, eichel-7, eichel-8, eichel-9 | Four Brättli in Eichel | Brättli]]\n\nThree of them still have their big moment. In trumps, the nine becomes the Nell (siehe Begriff \"expressions_nell\") with 14 points. In Obenabe and in Undenufe, the eight counts 8 points. In Undenufe (siehe Begriff \"expressions_undenufe\"), from the bottom up, the six is even the highest card and counts 11. In Schieber, the seven is still waiting for its moment.\n\nAll four are needed for discarding (siehe Begriff \"schieber_taktiken_verwerfen\"): a Brättli shows your partner something and usually costs no points."
+  },
+  "expressions_doppeln_kontern": {
+    "faqs": [
+      {
+        "answer": "The opponents do not trust the bid. In Sidi-Barrani, what is scored at the end doubles, and the target in card points stays.",
+        "question": "What does doubling mean in Jass?"
+      },
+      {
+        "answer": "The answer of the team that made the bid. In Sidi-Barrani, 120 target points become 240 when doubled and 480 when redoubled.",
+        "question": "What is redoubling (Kontern)?"
+      },
+      {
+        "answer": "As soon as a bid stands and until the next player has bid or said “fort”.",
+        "question": "When may you double?"
+      }
+    ],
+    "id": "expressions_doppeln_kontern",
+    "metadata": {
+      "seoDescription": "In Sidi-Barrani and in Bolschewik, doubling and redoubling raise what is scored. When you may do it and what it earns.",
+      "seoTitle": "Doubling and redoubling in Jass: the rules | JassWiki",
+      "titel": "Doubling and redoubling"
+    },
+    "text": "Doubling is the polite way of saying: you will never make it. Redoubling, Kontern in Swiss German, is the answer: we will.\n\nThe opponents double, and the team that made the bid redoubles. Both raise what is scored at the end. The target in card points stays as it was bid. If the bidding team reaches its target, it scores the raised value. If it misses the target, the opponents score it.\n\n## What it earns\n\nIn Sidi-Barrani (siehe Begriff \"variants_strategic_sidi_barrani\"), each step doubles the target points. A bid of 120:\n\n| | To be taken | Scored |\n|---|---|---|\n| Bid | 120 | 120 |\n| Doubled | 120 | 240 |\n| Redoubled | 120 | 480 |\n\nAfter that it is over, it goes no higher.\n\nIn Bolschewik (siehe Begriff \"variants_strategic_bolschewik\"), doubling adds the value of the match once more. A match (Matsch) that was bid counts 1028 points, doubled 1542.\n\n## When you double\n\nDoubling ends the bidding (siehe Begriff \"bietrunde\"). The bid that currently stands is played. Either of the two opponents may double until the next player has bid or said \"fort\" (siehe Begriff \"expressions_fort\") (gone). At some tables you may still double when the first card is led. The table agrees on this before the game as a \"house rule\" (siehe Begriff \"regeln_tischregel\").\n\nKontern has only the name in common with the Kontermatsch, the counter-match (siehe Begriff \"kontermatsch\")."
+  },
+  "expressions_erben": {
+    "faqs": [
+      {
+        "answer": "In Aucho for four, the dealer gets two marks if the player who took on the round wins. The dealer does not play themselves.",
+        "question": "What does inheriting (Erben) mean in Jass?"
+      }
+    ],
+    "id": "expressions_erben",
+    "metadata": {
+      "seoDescription": "In Aucho for four, the dealer does not play. If the player who made trump wins, the dealer inherits two marks.",
+      "seoTitle": "Inheriting in Aucho (Erben): marks for watching | JassWiki",
+      "titel": "Inheriting (Erben)"
+    },
+    "text": "In Jass you can inherit without anyone dying. In Aucho (siehe Begriff \"variants_strategic_aucho_vier\") for four, the dealer gives the three others nine cards each, keeps none and watches the round. If the player who took on the round wins, both get two marks each: one for the work, the other for dealing. This is called Erben, inheriting.\n\n\"With three\" (siehe Begriff \"variants_strategic_aucho_drei\"), the dealer plays too. Then there is nothing to inherit."
+  },
+  "expressions_fort": {
+    "faqs": [
+      {
+        "answer": "You drop out of the bidding. “Ich passe” means the same.",
+        "question": "What does “fort” mean in Jass?"
+      },
+      {
+        "answer": "In Pandur and in Sidi-Barrani, a player who has said “fort” stays out. In Bieter, a player who said “fort” before the first bid may bid again.",
+        "question": "May you bid again after “fort”?"
+      }
+    ],
+    "id": "expressions_fort",
+    "metadata": {
+      "seoDescription": "With “fort” (gone) you drop out of the bidding. In Pandur and in Sidi-Barrani for good, in Bieter only once there is a bid.",
+      "seoTitle": "Fort in Jass: dropping out of the bidding | JassWiki",
+      "titel": "Fort"
+    },
+    "text": "You say “fort” (gone) in the bidding (siehe Begriff \"bietrunde\") when it gets too expensive for you. “Ich passe” (I pass) means the same.\n\nHow final it is depends on the Jass variant.\n\n| Jass variant | What “fort” does |\n|---|---|\n| Pandur (siehe Begriff \"variants_strategic_pandur\") | If you are out, you stay out |\n| Sidi-Barrani (siehe Begriff \"variants_strategic_sidi_barrani\") | Likewise. Coming back in is also common as a house rule |\n| Bieter (siehe Begriff \"variants_strategic_bieder\") | Before the first bid it is not binding. You may still come in as soon as someone bids. In Central Switzerland, every “fort” is final |"
+  },
   "expressions_guschti": {
     "faqs": [
       {
@@ -170,6 +580,63 @@
       "titel": "Härdöpfel"
     },
     "text": "A Härdöpfel (potato) is a zero (siehe Begriff \"expressions_nuller\"), that is, a mark that has to go again. The name belongs above all to Aucho (siehe Begriff \"variants_strategic_aucho_vier\"). There a player who loses the round they took on writes a Härdöpfel. A player who even loses the round with the Lukas (siehe Begriff \"expressions_lukas\"), the nine cards on the table, gets two. Nobody gets full on them."
+  },
+  "expressions_handkarten": {
+    "faqs": [
+      {
+        "answer": "Nine in Schieber. Other Jass variants deal more or fewer.",
+        "question": "How many cards do you have in your hand in Jass?"
+      },
+      {
+        "answer": "No. Showing it or talking about it is Spielverrat (table talk).",
+        "question": "May your partner see your hand?"
+      }
+    ],
+    "id": "expressions_handkarten",
+    "metadata": {
+      "seoDescription": "Your hand is the cards you hold. In Schieber there are nine. Only you may see them.",
+      "seoTitle": "Your hand in Jass: what you may show | JassWiki",
+      "titel": "Cards in hand"
+    },
+    "text": "Your hand, Handkarten in Swiss German, is the cards you hold. In Schieber (siehe Begriff \"general_schieber\") there are nine. You fan them out, sort them and put on a face that reveals nothing. The face is the difficult part.\n\nYour own cards are none of the others' business, not even your partner's. A player who shows them or talks about them commits Spielverrat (siehe Begriff \"spielverrat\") (table talk)."
+  },
+  "expressions_hindersi": {
+    "faqs": [
+      {
+        "answer": "Backwards: the player with the fewest points or tricks wins, for example in Molotow or in Misère.",
+        "question": "What does Hindersi mean in Jass?"
+      },
+      {
+        "answer": "Yes, as soon as you do not have the suit led.",
+        "question": "May you undertrump in Hindersi variants?"
+      }
+    ],
+    "id": "expressions_hindersi",
+    "metadata": {
+      "seoDescription": "Hindersi is the name for Jass variants in which the fewest points win. Which ones belong to it and which rule is different there.",
+      "seoTitle": "Hindersi: Jass variants where fewest wins | JassWiki",
+      "titel": "Hindersi"
+    },
+    "text": "Hindersi means backwards. This is the name for Jass variants in which the player with the fewest points or tricks wins. They include Molotow (siehe Begriff \"variants_molotow\") and Misère (siehe Begriff \"expressions_misere\").\n\nAn ace is a burden here: it wins the trick and brings the points along with it. What you want is low cards and a neighbour who has to win the trick.\n\nOne rule is more generous than usual. You may already undertrump (siehe Begriff \"untertrumpfen\") when you do not have the suit led."
+  },
+  "expressions_joker": {
+    "faqs": [
+      {
+        "answer": "One of the two free contracts. They count sevenfold and eightfold. The team chooses for itself: a trump suit, Obenabe or Undenufe.",
+        "question": "What is the Joker in Coiffeur?"
+      },
+      {
+        "answer": "This is the name of the fifth player in Schieber for five. The table agrees on how they are used.",
+        "question": "Who is the Knecht in Jass?"
+      }
+    ],
+    "id": "expressions_joker",
+    "metadata": {
+      "seoDescription": "In Coiffeur, the Jokers are the two free contracts, sevenfold and eightfold. In Schieber for five, the fifth player goes by that name.",
+      "seoTitle": "Joker and Knecht in Jass: three meanings | JassWiki",
+      "titel": "Joker/Knecht"
+    },
+    "text": "There is no joker in the Jass deck. At the Jass table there is one all the same.\n\n**In Coiffeur** (siehe Begriff \"variants_family_coiffeur_schieber\") this is the name of the last two contracts on the chalkboard. They count sevenfold and eightfold. The team chooses freely: a trump suit, Obenabe (from the top down) or Undenufe (from the bottom up). Each team has both exactly once.\n\n**In Schieber for five** this is the name of the fifth player, also called Knecht (servant). There is no uniform rule for it. The table agrees before the game when they step in and for whom.\n\n**In Arschlöchle** (siehe Begriff \"variants_multi_player_arschloechle\") it is a card that beats everything, even four aces. In the Jass deck, one card is made the joker, for example the six of Rosen."
   },
   "expressions_kartenfarben": {
     "faqs": [
@@ -229,6 +696,101 @@
       "titel": "Jass cards"
     },
     "text": "Swiss Jass uses two decks, the Swiss German and the French. Both have four suits of nine cards each, 36 cards in all. The same rules apply to both. Only the pictures on the cards differ. Anyone who says “German Jass cards” means the Swiss German deck.\n\nThe Swiss German deck has Eichel, Rosen, Schellen and Schilten, the French deck diamonds, hearts, clubs and spades (Ecke, Herz, Kreuz and Schaufel in Swiss German, and Carreau, Cœur, Trèfle and Pique in French). The Jassverband Schweiz treats Eichel and diamonds, Rosen and hearts, Schellen and clubs, Schilten and spades as the same suit.\n\n## Both decks, all cards\n\nFirst the Swiss German deck, below it the French deck, one column per suit. The order shown is the ranking outside the trump suit, with the highest card at the top and the lowest at the bottom.\n\nThe card design shown comes from [schweizerjass.ch](https://schweizerjass.ch): the Swiss graphic designer Jens Riedweg redrew the classic Swiss German deck and the French deck as vector graphics. According to the supplier, the cards are printed in Switzerland. On jassverband.ch, schweizerjass.ch is listed as a supplier of Jass cards.\n\n## The nine cards of a suit\n\nOutside the trump suit, the nine cards of a suit rank in this order, from highest to lowest: ace, king, Ober, Under, Banner, nine, eight, seven, six. In the French deck, the Ober, Under and Banner are called the queen, jack and ten. The other cards have the same names. In dialect, the nine, eight, seven and six are also called Neuner, Achter, Siebner and Sechser.\n\nTwo of these cards change their name as soon as their suit becomes trump: the Under is then called the Puur (siehe Begriff \"expressions_trumpf_bauer\") and counts 20 points, and the nine becomes the Nell (siehe Begriff \"expressions_nell\") and counts 14. In trumps, these two rank highest: Puur, Nell, ace, king, Ober, Banner, eight, seven, six (siehe Begriff \"expressions_trumpffarbe\"). The value of each card is shown further down.\n\nThe pictures explain two of the cards: the Banner is the ten and shows a banner, a flag with the suit sign, hence the name. The ace of the Swiss German deck shows two signs instead of one. It was originally the two, the “Daus”, which was ranked above the king towards the end of the 15th century and became the ace.\n\n## What the four symbols show\n\nThe Swiss German deck shows an acorn for Eichel (siehe Begriff \"color_eichel\"), a yellow rose with a red centre for Rosen (siehe Begriff \"color_rosen\"), a small bell for Schellen (siehe Begriff \"color_schellen\") and a shield for Schilten (siehe Begriff \"color_schilten\").\n\nThe French deck shows the four signs that are also used internationally:\n\n| Swiss German symbol | French symbol | International |\n|---|---|---|\n| Eichel | Ecke, in French Carreau | ♦ diamonds, in Germany Karo |\n| Rosen | Herz, in French Cœur | ♥ hearts |\n| Schellen | Kreuz, in French Trèfle | ♣ clubs |\n| Schilten | Schaufel, in French Pique | ♠ spades, in Germany Pik |\n\n## What each card counts\n\nTwo cards change their value when their suit is trump. All the others count the same in every suit:\n\n| Card | In the trump suit | In the other suits |\n|---|---|---|\n| Under, the Puur (siehe Begriff \"expressions_trumpf_bauer\") | 20 | 2 |\n| Nell (siehe Begriff \"expressions_nell\"), the nine | 14 | 0 |\n| Ace | 11 | 11 |\n| Banner (siehe Begriff \"expressions_banner\"), the ten | 10 | 10 |\n| King | 4 | 4 |\n| Ober | 3 | 3 |\n| Eight, seven, six | 0 | 0 |\n\nEvery round is worth 157 points, 152 from the cards and 5 for the \"last trick\" (siehe Begriff \"general_scoring_rules\"). In Obenabe (siehe Begriff \"expressions_obenabe\") and Undenufe (siehe Begriff \"expressions_undenufe\"), there is no Puur and no Nell. There the eight counts 8 points, and in Undenufe the six counts 11 and the ace nothing. The total stays the same for every contract, whether trump, Obenabe or Undenufe. All the details are under \"Card values\" (siehe Begriff \"general_card_values\").\n\nThese values apply to Jass. Card games that merely use the same deck count differently: in \"Hose abe\" (siehe Begriff \"variants_family_hose_abe\"), for example, the king, Ober and Under count ten each.\n\n## Which deck where?\n\nWhich deck comes to the table depends on the region. The border runs right through German-speaking Switzerland, along the Brünig-Napf-Reuss line. West of it, in French-speaking Switzerland (the Romandie), in Bern, Solothurn, both Basel cantons, Valais and western Aargau, people play with French cards. East of it, in Central Switzerland, Zurich and Eastern Switzerland, they play with Swiss German cards. Aargau is divided along the Reuss. French cards are also used in Ticino, in parts of Graubünden and, according to Walter Haas, in Thurgau. The language border between German and French, known as the Röstigraben, lies 50 to 100 kilometres further west. More on this under \"The card border of Switzerland\" (siehe Begriff \"general_geography_regions\").\n\n## How the Swiss card design developed\n\nToday's Swiss German card design dates from the 19th century. The figures with their faces and robes go back to Jakob Peyer and the card maker A. Bühlmann in Hasle. The double-headed design used today was printed by J. Müller in Schaffhausen from the 1920s onwards. Today's French card design probably came to Switzerland around 1860 and caught on as Jass cards around and after 1900. The card border is recent too: it formed in the 19th century and became fixed around and after 1900. On the French design and the card border: Walter Haas, “Die ‘französischen Jasskarten’. Über den Wandel von Objekten der Alltagskultur”, Schweizerisches Archiv für Volkskunde 109 (2013), pp. 133 to 148.\n\nMore on the origins of Jass is under \"Where does Jass come from?\" (siehe Begriff \"history_origin\"), and more on how the cards are made under \"Swiss card makers\" (siehe Begriff \"history_swiss_production\").\n"
+  },
+  "expressions_kehr": {
+    "faqs": [
+      {
+        "answer": "The dealer turns up the cards of the Lukas one by one until someone calls “Halt”. That suit is then trump.",
+        "question": "What is a Kehr in Aucho?"
+      },
+      {
+        "answer": "The player who asked for the Kehr writes a Härdöpfel, and their opponents each score a mark.",
+        "question": "What happens if nobody takes on the round in a Kehr?"
+      }
+    ],
+    "id": "expressions_kehr",
+    "metadata": {
+      "seoDescription": "In Aucho you can ask for a Kehr. The dealer turns up card after card until someone calls Halt. What happens if nobody calls.",
+      "seoTitle": "Kehr in Aucho: card by card to trump | JassWiki",
+      "titel": "Kehr"
+    },
+    "text": "In Aucho (siehe Begriff \"variants_strategic_aucho_vier\"), a player who does not want to make trump can ask for a Kehr (turning). The dealer then turns up the Lukas (siehe Begriff \"expressions_lukas\"), the nine cards on the table, card by card. If a suit fits someone, they call “Halt” (stop) and take on the round with that suit as trump.\n\nEvery turned-up card except the last may be robbed (siehe Begriff \"expressions_rauben\") with the six of the same suit.\n\nIf nobody calls, it gets expensive for the player who asked for the Kehr: they write a Härdöpfel (siehe Begriff \"expressions_haerdoepfel\"), a zero, and their opponents a mark each."
+  },
+  "expressions_klemmen": {
+    "faqs": [
+      {
+        "answer": "Holding back a strong card although it would win the trick, in order to make better use of it later.",
+        "question": "What does Klemmen mean in Jass?"
+      },
+      {
+        "answer": "That the suit is not led again. Then the strong card ends up in one of the opponents' tricks.",
+        "question": "What is the risk of holding up?"
+      }
+    ],
+    "id": "expressions_klemmen",
+    "metadata": {
+      "seoDescription": "Klemmen means holding back a strong card although it would win the trick. What it is good for and what it can cost.",
+      "seoTitle": "Holding up in Jass (Klemmen): keeping the Bock | JassWiki",
+      "titel": "Holding up (Klemmen)"
+    },
+    "text": "Holding up, Klemmen in Swiss German, means: you could win the trick and you do not. The strong card, usually a Bock (siehe Begriff \"expressions_bock\"), the highest card left in its suit, stays in the hand for a better moment. If you hold up the Eichel ace, you are hoping for a trick with more points or want to give your partner the lead later.\n\nWaiting has its price. If nobody plays Eichel any more, the ace never gets its chance and ends up in someone else's trick. Eleven points then go to patience."
+  },
+  "expressions_koenigspartei": {
+    "faqs": [
+      {
+        "answer": "In Bieter for five, the highest bidder and their partner. They play against the three other players.",
+        "question": "What is the Königspartei in Jass?"
+      },
+      {
+        "answer": "They name a card. Whoever holds it is their partner for the whole game.",
+        "question": "How does the König find their partner?"
+      }
+    ],
+    "id": "expressions_koenigspartei",
+    "metadata": {
+      "seoDescription": "In Bieter for five, the highest bidder plays with a partner. They find them by naming a card. Together they are the Königspartei.",
+      "seoTitle": "Königspartei in Bieter for five | JassWiki",
+      "titel": "Königspartei"
+    },
+    "text": "In Bieter (siehe Begriff \"variants_strategic_bieder\"), the König (king) rules alone. Only with five players do they get help. The two are then called the Königspartei, the king's team, and the other three are the Bauernpartei (siehe Begriff \"expressions_bauernpartei\"), the peasants' team.\n\nThe König does not choose their partner by liking. They name a card they are missing. Whoever holds it belongs to them for the whole game, whether they like it or not."
+  },
+  "expressions_leih_halten": {
+    "faqs": [
+      {
+        "answer": "If you have the suit led, you play it. People also say farben or Farbe angeben.",
+        "question": "What does Leih halten mean in Jass?"
+      },
+      {
+        "answer": "In Schieber and in most Jass variants, yes. In Ramset only once you no longer have the suit.",
+        "question": "May you trump although you have the suit?"
+      }
+    ],
+    "id": "expressions_leih_halten",
+    "metadata": {
+      "seoDescription": "Leih halten means: if you have the suit led, you play it. You may trump all the same. And the Puur may stay in the hand.",
+      "seoTitle": "Leih halten: following suit in Jass | JassWiki",
+      "titel": "Leih halten"
+    },
+    "text": "Leih halten is another expression for following suit: if you have the suit led, you play it.\n\nIn Schieber (siehe Begriff \"general_schieber\") and in most Jass variants there are two freedoms. You may trump even if you have the suit. And if trump is led, the Puur (siehe Begriff \"expressions_trumpf_bauer\"), the Under of trumps, may stay in the hand. It is the only card that does not put up with this rule.\n\nRamset (siehe Begriff \"variants_multi_player_ramset\") is stricter: there you may trump only once you no longer have the suit.\n\nA player who should follow suit and does not commits a revoke (siehe Begriff \"nichtfarben\"), Nichtfarben in Swiss German."
+  },
+  "expressions_lukas": {
+    "faqs": [
+      {
+        "answer": "The stock in Aucho: nine cards left over after the deal.",
+        "question": "What is the Lukas in Jass?"
+      },
+      {
+        "answer": "If the dealer wins, they score four marks. If they lose, they get two Härdöpfel.",
+        "question": "What does a round with the Lukas earn?"
+      }
+    ],
+    "id": "expressions_lukas",
+    "metadata": {
+      "seoDescription": "The Lukas is the stock in Aucho: nine cards that nobody has. In a Kehr they are turned up, and if need be the dealer plays with them.",
+      "seoTitle": "Lukas in Aucho: the stock of nine cards | JassWiki",
+      "titel": "Lukas"
+    },
+    "text": "In Aucho (siehe Begriff \"variants_strategic_aucho_vier\") for four, the dealer gives cards only to the three others. The nine remaining cards stay on the table as the stock. This stock is called the Lukas.\n\nIf a player asks for a Kehr (siehe Begriff \"expressions_kehr\"), the dealer turns up the Lukas card by card until a suit fits someone as trump. If nobody wants to make trump and nobody wants a Kehr, the dealer may play with the Lukas themselves, alone against three. If they win, they score four marks. If they lose, it is two Härdöpfel (siehe Begriff \"expressions_haerdoepfel\"), zeros."
   },
   "expressions_matsch": {
     "faqs": [
@@ -318,6 +880,29 @@
     },
     "text": "The Banner (siehe Begriff \"expressions_banner\"), the ten, is worth ten points and otherwise has little say: four cards rank above it. In Mitte (middle) it is the highest card of all. From there it goes on alternately up and down. Other names are Tännli and Mezzo.\n\n[[karten: eichel-6, eichel-7, eichel-8, eichel-9, eichel-banner!, eichel-under, eichel-ober, eichel-koenig, eichel-ass | The Banner stands in the middle of the suit. Four cards lie to the left of it, four to the right | Mitte]]\n\n## Mitte Obenabe\n\nAfter the Banner comes first the card above it, the Under. The whole order: Banner, Under, nine, Ober, eight, king, seven, ace, six.\n\n## Mitte Undenufe\n\nHere the card below comes first, the nine. The whole order: Banner, nine, Under, eight, Ober, seven, king, six, ace.\n\n## What counts\n\nThere is no trump, and the eights count 8 points. The rest depends on the contract: in Mitte Obenabe the ace counts 11 points, in Mitte Undenufe the six. Both are the second-weakest card when it comes to winning tricks. So here you hunt for aces or sixes with the Banner."
   },
+  "expressions_nell": {
+    "faqs": [
+      {
+        "answer": "The nine of the trump suit. The ten is called the Banner.",
+        "question": "Is the Nell the 9 or the 10?"
+      },
+      {
+        "answer": "Only the Puur. The ace of trumps ranks below the Nell.",
+        "question": "Which card beats the Nell?"
+      },
+      {
+        "answer": "No. Without trump, the nine is an ordinary card and counts 0 points.",
+        "question": "Is there a Nell in Obenabe?"
+      }
+    ],
+    "id": "expressions_nell",
+    "metadata": {
+      "seoDescription": "The Nell is the nine of the trump suit: second-highest card, 14 points. It beats even the ace of trumps.",
+      "seoTitle": "Nell in Jass: the nine of trumps, 14 points | JassWiki",
+      "titel": "Nell"
+    },
+    "text": "The Nell is the nine of the \"trump suit\" (siehe Begriff \"expressions_trumpffarbe\"). It counts 14 points and is the second-highest card in the game. Only the Puur (siehe Begriff \"expressions_trumpf_bauer\"), the Under of trumps, can beat it. The ace of trumps loses to the Nell.\n\n[[karten: schellen-9! | The Nell with Schellen as trump: the nine of Schellen, 14 points | Nell]]\n\nThe promotion applies for one round. In the other suits, the nine counts 0 points and beats only the eight, seven and six."
+  },
   "expressions_nuller": {
     "faqs": [
       {
@@ -375,6 +960,40 @@
     },
     "text": "In \"Differenzler with open predictions\" (siehe Begriff \"variants_strategic_differenzler_offen\"), everyone says out loud how many points they will make. After that, all three opponents know exactly how to spoil your sum.\n\n\"Forehand\" (siehe Begriff \"expressions_vorhand\") (Swiss German: Vorhand), the player to the dealer's right, begins, and the dealer predicts last. The dealer has it easiest: they know the three other numbers and know that there are 157 points to be had in every round."
   },
+  "expressions_partie": {
+    "faqs": [
+      {
+        "answer": "A round lasts nine tricks. A game runs over several rounds until a team has reached the target, in Schieber often 1000 or 2500 points.",
+        "question": "What is the difference between a round (Spiel) and a game (Partie)?"
+      }
+    ],
+    "id": "expressions_partie",
+    "metadata": {
+      "seoDescription": "A round is over after nine tricks, a game only when a team has reached the target and gone out. The difference in brief.",
+      "seoTitle": "Game and round in Jass: the difference | JassWiki",
+      "titel": "Game (Partie)"
+    },
+    "text": "A round (Spiel) lasts nine tricks. A game (Partie) consists of several rounds and runs until a team has reached the agreed target. In Schieber, this is often 1000 or 2500 points.\n\nOnly the game is won. A team that loses three rounds and then makes a match (siehe Begriff \"expressions_matsch\") (Matsch), all nine tricks, is back in it. A team that has reached the target still has to \"go out\" (siehe Begriff \"bedanken\"), in Swiss German “sich bedanken”. Only then is it over."
+  },
+  "expressions_passe": {
+    "faqs": [
+      {
+        "answer": "A session of several rounds at a tournament. The same players stay at the table.",
+        "question": "What is a Passe in Jass?"
+      },
+      {
+        "answer": "That is stated in the announcement: a fixed number of rounds or a fixed time.",
+        "question": "How long does a Passe last?"
+      }
+    ],
+    "id": "expressions_passe",
+    "metadata": {
+      "seoDescription": "A Passe is one session of a Jass tournament. While it lasts, everyone stays at the same table. After that, the tables are drawn up anew.",
+      "seoTitle": "Passe at a Jass tournament: what is it? | JassWiki",
+      "titel": "Passe"
+    },
+    "text": "A Passe is one session of a Jass tournament. It consists of several rounds. While it lasts, everyone stays at the same table, even if after the second round you would love to trade in your partner.\n\nAfter that, the tables are drawn up anew. How many rounds or minutes a Passe lasts is stated in the tournament announcement."
+  },
   "expressions_rampo": {
     "faqs": [
       {
@@ -390,6 +1009,40 @@
     },
     "text": "In Schellenjass (siehe Begriff \"variants_strategic_schellenjass\"), the player with the most Schellen loses. If two or more players have the same number and at the same time the most, the scorekeeper draws a line across on the chalkboard. That is the Rampo.\n\nNothing is decided by it yet. The Rampo stays until one of those involved resolves it in the next round."
   },
+  "expressions_rauben": {
+    "faqs": [
+      {
+        "answer": "You swap one of your own cards, usually the six of trumps, for the face-up trump card on the table.",
+        "question": "What does robbing (Rauben) mean in Jass?"
+      },
+      {
+        "answer": "No. In Handjass for four, in Differenzler and in Hindersi it is not possible.",
+        "question": "May you rob in every Jass variant?"
+      }
+    ],
+    "id": "expressions_rauben",
+    "metadata": {
+      "seoDescription": "Robbing means swapping one of your own cards, usually the six of trumps, for the face-up trump card. In which Jass variants it is possible.",
+      "seoTitle": "Robbing in Jass (Rauben): the six of trumps | JassWiki",
+      "titel": "Robbing (Rauben)"
+    },
+    "text": "In Jass, robbing (Rauben) is allowed, even in front of witnesses. You take the face-up trump card from the table and put down one of your own for it. Usually that is the six of trumps, the lowest card of the suit.\n\n| Jass variant | Who robs? |\n|---|---|\n| Schnüffler (siehe Begriff \"variants_two_player_schnueffler\") | The player with the six of trumps, as long as there are cards in the stock |\n| \"Handjass with the Blinder\" (siehe Begriff \"variants_strategic_handjass_blinder\") | The player with the six of trumps who is playing |\n| Aucho (siehe Begriff \"variants_strategic_aucho_vier\") | In a Kehr (siehe Begriff \"expressions_kehr\"), the player with the six of the suit turned up. With two, the player with the six of trumps |\n| Ramset (siehe Begriff \"variants_multi_player_ramset\") | The dealer |\n| \"Handjass for four\" (siehe Begriff \"variants_strategic_handjass\"), Differenzler (siehe Begriff \"variants_strategic_differenzler_offen\"), Hindersi (siehe Begriff \"variants_specialty_hindersi_vier\") | Nobody |\n\nIn the other Jass variants, you settle it before the first round."
+  },
+  "expressions_rest": {
+    "faqs": [
+      {
+        "answer": "The announcement that all the remaining tricks are certain. You lay your cards face up with it. If it is wrong, these tricks go to the opponents.",
+        "question": "What does “Rest” mean in Jass?"
+      }
+    ],
+    "id": "expressions_rest",
+    "metadata": {
+      "seoDescription": "In Jass, a player says “Rest” when all the remaining tricks are certain. What applies then and what a hasty “Rest” costs.",
+      "seoTitle": "Saying “Rest” in Jass: all the tricks certain | JassWiki",
+      "titel": "Rest"
+    },
+    "text": "A player says “Rest” (the rest) when all the remaining tricks are certain, alone or with their partner. They lay their cards face up and the round is over. It saves time and looks good.\n\nSaid too soon, it gets expensive: if an opponent could still take a trick, all the remaining tricks go to the opponents. The exact rule is under \"Claiming the rest\" (siehe Begriff \"rest_machen\")."
+  },
   "expressions_sack": {
     "faqs": [
       {
@@ -404,6 +1057,78 @@
       "titel": "Sack"
     },
     "text": "Sack (sack) is another word for the zero (siehe Begriff \"expressions_nuller\"), Nuller in Swiss German. You get it when you miss the aim you announced. You carry it until you make up for it in one of the next rounds. If you have two of them, you know where the word comes from."
+  },
+  "expressions_schieben": {
+    "faqs": [
+      {
+        "answer": "Forehand leaves the choice of contract to someone else. In Schieber that is the partner, in Coiffeur the next player round the table.",
+        "question": "What does passing (Schieben) mean in Jass?"
+      },
+      {
+        "answer": "No. In Schieber they must choose.",
+        "question": "May the partner pass back?"
+      }
+    ],
+    "id": "expressions_schieben",
+    "metadata": {
+      "seoDescription": "Schieben means: forehand leaves the choice of contract to their partner. In Coiffeur the choice goes round the table, to the opponents too.",
+      "seoTitle": "Passing in Jass (Schieben): handing on the choice | JassWiki",
+      "titel": "Passing (Schieben)"
+    },
+    "text": "Passing, Schieben (to push) in Swiss German, means: the player who may choose leaves the choice to someone else. In Schieber (siehe Begriff \"general_schieber\") that is the partner. They must then choose, and passing back is not possible. The game takes its name from this polite moment.\n\nYou say “geschoben” (passed) and nothing else. If you add that you simply have nothing at all, you are already committing Spielverrat (siehe Begriff \"spielverrat\") (table talk).\n\nIn Coiffeur (siehe Begriff \"variants_family_coiffeur_schieber\"), by Dani Müller's rules, passing goes round the table, so first to an opponent. If all four pass, \"forehand\" (siehe Begriff \"expressions_vorhand\") (Swiss German: Vorhand), the player to the dealer's right, has the turn again and must choose.\n\nWhen passing pays off is shown by our study (siehe Begriff \"schieber_studie_schieben_ansagen_austrumpfen\") on Schieber."
+  },
+  "expressions_schlecken": {
+    "faqs": [
+      {
+        "answer": "In Zwick Jass, the player who has cut may look at up to five cards from the bottom and keep the good ones.",
+        "question": "What is Schlecken in Jass?"
+      }
+    ],
+    "id": "expressions_schlecken",
+    "metadata": {
+      "seoDescription": "Schlecken belongs to Zwick Jass: the player who cuts may look at up to five cards from the bottom and keep the good ones.",
+      "seoTitle": "Schlecken in Zwick Jass: cards from the bottom | JassWiki",
+      "titel": "Schlecken"
+    },
+    "text": "Schlecken (licking) belongs to \"Zwick Jass\" (siehe Begriff \"variants_multi_player_zwick_jass\"). The player who has cut looks at the bottom card of their Ablupf (siehe Begriff \"expressions_ablupf\"), the cut-off packet, and keeps it if they like it. They may “schlecken” up to five cards this way. If they decline altogether, it is the dealer's turn.\n\nElsewhere this is called peeking."
+  },
+  "expressions_schmieren": {
+    "faqs": [
+      {
+        "answer": "Putting a card worth many points into your partner's trick, for example a Banner with 10 points.",
+        "question": "What does smearing (Schmieren) mean in Jass?"
+      },
+      {
+        "answer": "When the trick is certain for your partner, for example because you play last and they are winning.",
+        "question": "When should you smear?"
+      }
+    ],
+    "id": "expressions_schmieren",
+    "metadata": {
+      "seoDescription": "Smearing (Schmieren) means putting points into a trick that already belongs to your partner. With which cards and when it goes wrong.",
+      "seoTitle": "Smearing in Jass: points for your partner | JassWiki",
+      "titel": "Smearing (Schmieren)"
+    },
+    "text": "Smearing, Schmieren in Swiss German, also means bribing. At the Jass table it is allowed and even welcome. You put a card worth many points into a trick that your partner is winning anyway. The Banner (siehe Begriff \"expressions_banner\"), the ten, is best suited: it counts 10 points and seldom wins anything itself.\n\nThe condition is a certain trick. It is certain if you play last and your partner is winning, or if they have played a Bock (siehe Begriff \"expressions_bock\"), the highest card left in its suit, and the opponents hold no more trumps. In all other cases you may be smearing for the opponents."
+  },
+  "expressions_schnorren": {
+    "faqs": [
+      {
+        "answer": "Remarks or signs during the round that reveal something about the cards. This is forbidden and counts as Spielverrat (table talk).",
+        "question": "What does Schnorren mean in Jass?"
+      },
+      {
+        "answer": "The opponents may demand that the round be cancelled, including the points already written down.",
+        "question": "What happens if someone does it?"
+      }
+    ],
+    "id": "expressions_schnorren",
+    "metadata": {
+      "seoDescription": "Schnorren means remarks that reveal something about the cards. What counts, from a sentence to a sigh, what it costs and what you may talk about.",
+      "seoTitle": "Schnorren in Jass: talking about the cards | JassWiki",
+      "titel": "Schnorren"
+    },
+    "text": "Schnorren (chattering) means: saying something during the round that reveals the cards. “Play some Schellen” is one example, “I have a good trump” another. A deep sigh counts too, and so does hesitating for a long time over a card you had to play anyway.\n\nIt is forbidden because only one side benefits from it. Schnorren is Spielverrat (siehe Begriff \"spielverrat\") (table talk): the opponents may demand that the round be cancelled, including the points already written down.\n\nYou may talk about the weather, and about the sausage too. As soon as it is about cards, you stay silent."
   },
   "expressions_slalom": {
     "faqs": [
@@ -424,6 +1149,93 @@
     },
     "text": "In Slalom the direction changes after every trick. What was just the strongest card is the weakest right afterwards. At the table, the contract is also called Zickzack (zigzag).\n\n## How it works\n\nPlay is without trump, alternately in Obenabe (siehe Begriff \"expressions_obenabe\") (from the top down) and Undenufe (siehe Begriff \"expressions_undenufe\") (from the bottom up). The player who chooses Slalom sets the start. If they start from the top, tricks 1, 3, 5, 7 and 9 go in Obenabe and the four in between in Undenufe. If they start from the bottom, it is the other way round.\n\n## What counts\n\nThe points do not change along with it. Counting stays as in the first trick until the end: if Slalom starts from the top, the aces count 11 points, if it starts from the bottom, the sixes. The eights always count 8. So in a Slalom from the top, the six is the highest card in every second trick and still counts 0.\n\n## Discarding in Slalom\n\nWhen handing over the lead, two things matter here: the suit and the direction. There is a common agreement for this when discarding: a card above the Banner means “hand over at the top”, one below it “hand over at the bottom”. More on this under \"Discarding in Slalom\" (siehe Begriff \"schieber_taktiken_verwerfen_slalom\")."
   },
+  "expressions_solokarte": {
+    "faqs": [
+      {
+        "answer": "The only card of a suit in your hand. At the table it is called “blutt”, bare.",
+        "question": "What is a singleton (Solokarte) in Jass?"
+      },
+      {
+        "answer": "A low one as early as possible. If its suit is led afterwards, you can discard or trump. One that takes a trick itself you keep.",
+        "question": "When do you play a bare card?"
+      }
+    ],
+    "id": "expressions_solokarte",
+    "metadata": {
+      "seoDescription": "A singleton (Solokarte) is the only card of a suit in your hand. At the table it is called “blutt”. When you play it and when you wait.",
+      "seoTitle": "Singleton in Jass: the “blutt” card | JassWiki",
+      "titel": "Singleton (Solokarte)"
+    },
+    "text": "A singleton, Solokarte in Swiss German, is the only card of a suit in your hand. At the table people say it is “blutt”, bare: there is no second one to protect it.\n\nIf its suit is led, it must go on the table or you trump. So a bare Banner (siehe Begriff \"expressions_banner\"), the ten, often goes to the opponents with its 10 points.\n\nA bare ace you like to keep, because it takes a trick itself. A bare six you had better get rid of early. If that suit is led afterwards, you may discard (siehe Begriff \"schieber_taktiken_verwerfen\") or trump."
+  },
+  "expressions_stapel": {
+    "faqs": [
+      {
+        "answer": "The pack is all the cards before the deal. The stock is what is left after the deal.",
+        "question": "What is the difference between the pack (Stapel) and the stock (Stock)?"
+      },
+      {
+        "answer": "The marriage: the king and Ober of the trump suit in one hand.",
+        "question": "So what are the Stöck?"
+      }
+    ],
+    "id": "expressions_stapel",
+    "metadata": {
+      "seoDescription": "The pack (Stapel) is all the cards before the deal. The stock (Stock) is what is left after the deal. And the Stöck are something else again.",
+      "seoTitle": "Pack and stock in Jass: the difference | JassWiki",
+      "titel": "Pack and stock (Stapel, Stock)"
+    },
+    "text": "The pack, Stapel in Swiss German, is the shuffled cards before the deal. It is \"cut\" (siehe Begriff \"abheben\"). In some Jass variants its bottom card shows \"trump\" (siehe Begriff \"bodentrumpf\").\n\nThe stock, Stock in Swiss German, is what is left after the deal. In Schieber (siehe Begriff \"general_schieber\") there is none, because all 36 cards are dealt. In Schnüffler (siehe Begriff \"variants_two_player_schnueffler\"), twelve cards lie in the stock and are picked up little by little.\n\nThe Stöck (siehe Begriff \"weis_rules_stock\") have nothing to do with either. They are the marriage: the king and Ober of the trump suit in one hand."
+  },
+  "expressions_stechkarten": {
+    "faqs": [
+      {
+        "answer": "Cards with which you can take a trick. Which ones they are depends on the contract and on what has already been played.",
+        "question": "What are trick-winning cards (Stechkarten) in Jass?"
+      }
+    ],
+    "id": "expressions_stechkarten",
+    "metadata": {
+      "seoDescription": "Trick-winning cards are cards that can take a trick. Which ones they are depends on the contract and changes with every trick.",
+      "seoTitle": "Trick-winning cards in Jass (Stechkarten) | JassWiki",
+      "titel": "Trick-winning cards"
+    },
+    "text": "A trick-winning card, Stechkarte in Swiss German, is a card with which you can take a trick. Which ones they are is decided by the contract: with trump it is first of all the Puur (siehe Begriff \"expressions_trumpf_bauer\"), the Under of trumps, in Obenabe (from the top down) the ace, in Undenufe (from the bottom up) the six.\n\nThe rank is not fixed for the whole round. Once the ace has been played, the king moves up. The highest card still left in a suit is called the Bock (siehe Begriff \"expressions_bock\")."
+  },
+  "expressions_stich": {
+    "faqs": [
+      {
+        "answer": "The cards of one turn round the table: everyone plays one. The player of the highest card takes them and leads to the next trick.",
+        "question": "What is a trick (Stich) in Jass?"
+      },
+      {
+        "answer": "Nine with four players, because everyone holds nine cards. The last one is worth 5 additional points.",
+        "question": "How many tricks does a round have?"
+      }
+    ],
+    "id": "expressions_stich",
+    "metadata": {
+      "seoDescription": "With four players, a trick has four cards, and after nine tricks the round is over. Who wins it, who leads next and what the last one is worth.",
+      "seoTitle": "Trick in Jass: four cards, nine per round | JassWiki",
+      "titel": "Trick (Stich)"
+    },
+    "text": "A trick, Stich in Swiss German, is one turn round the table: one player leads, the others each add a card. With four players that makes four cards. After nine tricks the round is over.\n\nThe highest trump (siehe Begriff \"expressions_trumpffarbe\") wins the trick. If there is none, the highest card of the suit led wins. The player who wins the trick takes the cards and leads to the next one. For that they already need another good card.\n\nThe last trick is worth \"5 additional points\" (siehe Begriff \"general_scoring_rules\"). A team that takes all nine has a match (siehe Begriff \"expressions_matsch\") (Matsch)."
+  },
+  "expressions_streichpasse": {
+    "faqs": [
+      {
+        "answer": "A Passe, a session of several rounds, that is struck from the ranking at the tournament, as a rule the worst one.",
+        "question": "What is a Streichpasse?"
+      }
+    ],
+    "id": "expressions_streichpasse",
+    "metadata": {
+      "seoDescription": "The Streichpasse is the session of a tournament that is struck from the ranking. It is usually the worst one.",
+      "seoTitle": "Streichpasse: the worst result does not count | JassWiki",
+      "titel": "Streichpasse"
+    },
+    "text": "The Streichpasse is the friendliest invention of tournament Jass. One Passe (siehe Begriff \"expressions_passe\"), a session of several rounds, is struck from the ranking, as a rule the worst one. So a single botched hour puts nobody out of the running.\n\nWhether there is one is stated in the tournament announcement."
+  },
   "expressions_striche": {
     "faqs": [
       {
@@ -443,6 +1255,25 @@
     },
     "text": "A mark, Strich in Swiss German, is two things in Jass: a prize and a sign on the chalkboard.\n\n## The mark as a prize\n\nSchieber (siehe Begriff \"general_schieber\") is played for points and settled in marks.\n\n| For | Marks |\n|---|---|\n| Win | 2 |\n| Berg (siehe Begriff \"bergpreis\"), first to reach half the target | 1 |\n| Match (siehe Begriff \"expressions_matsch\") (Matsch), all nine tricks | 1 |\n| Schneider (siehe Begriff \"schneider\"), opponents below half the target | 2 |\n| Counter-match (siehe Begriff \"kontermatsch\") | 2 |\n\nOlder rules give only 1 mark for Schneider and counter-match. More on this under \"Counting marks\" (siehe Begriff \"zaehlweise_striche\").\n\n## The mark on the chalkboard\n\nPoints too are \"written with marks\" (siehe Begriff \"weis_rules_notation_basics\"). There it depends on the place: at the top a mark stands for 100 points, in the middle for 50 and at the bottom for 20."
   },
+  "expressions_team": {
+    "faqs": [
+      {
+        "answer": "The two players who sit opposite each other.",
+        "question": "Who plays together in Schieber?"
+      },
+      {
+        "answer": "With the cards, by calling and discarding. Remarks about the cards are forbidden.",
+        "question": "How do you communicate with your partner?"
+      }
+    ],
+    "id": "expressions_team",
+    "metadata": {
+      "seoDescription": "In Schieber, two partners sit opposite each other, win together and lose together. They may talk about it only after the round.",
+      "seoTitle": "Team in Schieber: the two partners | JassWiki",
+      "titel": "Team"
+    },
+    "text": "In Schieber, the two players who sit opposite each other form a team. They add their tricks together, win together and lose together.\n\nThe difficulty: they may not say a word about the cards. You can communicate only with the cards themselves, by calling (siehe Begriff \"schieber_taktiken_anziehen\") and discarding (siehe Begriff \"schieber_taktiken_verwerfen\"). Whether your partner has understood shows in the next trick. It is discussed after the round, and then usually at length.\n\nIn some Jass variants, three play against three."
+  },
   "expressions_trio": {
     "faqs": [
       {
@@ -461,6 +1292,52 @@
       "titel": "Trio/3×3"
     },
     "text": "Trio is the three-course menu: three tricks with trump (siehe Begriff \"expressions_trumpffarbe\"), three in Obenabe (siehe Begriff \"expressions_obenabe\") (from the top down), three in Undenufe (siehe Begriff \"expressions_undenufe\") (from the bottom up). The player who chose the contract sets the order. Another name is 3×3.\n\n## What counts\n\nCounting is as with trump throughout: the Puur (siehe Begriff \"expressions_trumpf_bauer\"), the Under of trumps, counts 20 points, the Nell (siehe Begriff \"expressions_nell\"), the nine of trumps, 14. The aces count 11 points, whatever it starts with. It is also common for the sixes to count 11 points instead of the aces. The table agrees on this as a house rule.\n\n## The Puur has to go along\n\nAs long as trump applies, you may keep the Puur in your hand. In the six other tricks it is an ordinary Under. If its suit is led and it is the only card of that suit you have left, it must go on the table.\n\n## The stricter form\n\nWith a free order, Trio suits many hands. So some tables fix trump in the middle, on tricks 4 to 6. The player who chose the contract then only decides whether it starts from the top or from the bottom.\n\n## Source\n\nDani Müller lists Trio in [“Stöck Wys Stich”](/referenzen/) as an option in extended Schieber."
+  },
+  "expressions_trumpf_bauer": {
+    "faqs": [
+      {
+        "answer": "The Under of the trump suit. It is the highest card and counts 20 points.",
+        "question": "What is the Puur in Jass?"
+      },
+      {
+        "answer": "You may keep it. That applies only to the Puur, any other trump you must play.",
+        "question": "Do you have to play the Puur when trump is led?"
+      }
+    ],
+    "id": "expressions_trumpf_bauer",
+    "metadata": {
+      "seoDescription": "The Puur is the Under (jack) of the trump suit: highest card, 20 points and the only one you may keep in your hand when trump is led.",
+      "seoTitle": "Puur in Jass: the highest card, 20 points | JassWiki",
+      "titel": "Puur (Trumpf-Bauer)"
+    },
+    "text": "The Puur is the Under of the trump suit, also called Buur, Trumpf-Bauer or, in the French deck, the jack of trumps. It beats every other card and counts 20 points. If another suit is trump, the same Under counts only 2 points. It all depends on where you happen to be needed.\n\n[[karten: schilten-under! | The Puur with Schilten as trump: the Schilten Under, 20 points | Puur]]\n\n## The Puur's privilege\n\nIf trump is led, everyone who has a trump must play one. The Puur is the exception: if it is the only trump you hold, you may keep it and play any card. That usually tells the opponents where it is.\n\nThere is one restriction in Trio (siehe Begriff \"expressions_trio\"): in the tricks in Obenabe and Undenufe, the Puur is an ordinary Under and has to go along."
+  },
+  "expressions_trumpf_bauer_kombinationen": {
+    "faqs": [
+      {
+        "answer": "The player holds the Puur and two more cards of the trump suit, so three trumps in all. The card named is included. Likewise, “Nell fourth” means: the Nell and three more trump cards, four in all.",
+        "question": "What does “Puur third” (Puur zu dritt) mean?"
+      },
+      {
+        "answer": "Yes. “Third” means three trump cards in all: the Puur and two more. In the same way, “fourth” is the Puur and three more.",
+        "question": "Is the Puur included in “third”?"
+      },
+      {
+        "answer": "Meld points come from the two kinds of meld: three to nine cards of the same suit in sequence, and four of a kind. “Puur third”, on the other hand, describes the length of the trump suit and serves the player as a measure for their choice.",
+        "question": "Is “Puur third” a meld?"
+      },
+      {
+        "answer": "With them, a player counts before the choice how many trumps they have. As a rule of thumb: if you hold the Puur third or the Nell fourth, you have a strong trump in your hand. In Sidi-Barrani, each of these counts has a fixed bid: 60 for the Puur third, 80 for the Puur fourth, 50 for the Nell third, 70 for the Nell fourth.",
+        "question": "What are the expressions “third” and “fourth” for?"
+      }
+    ],
+    "id": "expressions_trumpf_bauer_kombinationen",
+    "metadata": {
+      "seoDescription": "“Puur third” means the Puur and two more trumps. How to count the length of your trumps and which bid each count has in Sidi-Barrani.",
+      "seoTitle": "Puur third, Nell fourth: counting your trumps | JassWiki",
+      "titel": "Puur third, Nell fourth"
+    },
+    "text": "“Puur zu dritt” (Puur third), “Nell zu viert” (Nell fourth): this is how a Jass player describes how strong their trump is. The number says how many cards of the trump suit they hold in all, including the card named.\n\n## What the number counts\n\n| Expression | Cards of the trump suit in the hand |\n|---|---|\n| third (zu dritt) | the card named and 2 more |\n| fourth (zu viert) | the card named and 3 more |\n| fifth (zu fünft) | the card named and 4 more |\n| sixth (zu sechst) | the card named and 5 more |\n\nSo “Puur third” means: the [Puur](/begriffe/kartenbezeichnungen/trumpf-bauer/), the Under of trumps, and two more trump cards, three in all. “Nell fourth” means: the [Nell](/begriffe/kartenbezeichnungen/nell/), the nine of trumps, and three more, four in all. Which the other cards are remains open. What is counted is the length of the trump suit. The card named says how high it goes.\n\n## What the count is for\n\nIt tells a player before the choice how much their hand can carry. As a rule of thumb for the [trump suit](/ansagen/trumpffarbe/): if you hold the Puur third or the Nell fourth, you have a strong trump in your hand.\n\nMeld points come about in another way. There are two kinds of [meld](/weis-regeln/weispunkte/) (Wys): three to nine cards of the same suit in sequence, and four of a kind. If you count your trumps, you know which tricks you can still win. If you meld, you put a sequence in one suit or four of a kind on the table.\n\n## In bidding\n\nIn [Sidi-Barrani](/varianten/sidi-barrani/), each of these counts has a fixed bid: 60 stands for the Puur third, 80 for the Puur fourth, 50 for the Nell third, 70 for the Nell fourth. Each further card raises the bid by twenty points."
   },
   "expressions_trumpffarbe": {
     "faqs": [
@@ -527,6 +1404,25 @@
     },
     "text": "Undenufe, Swiss German for “from the bottom up”, is the six's big day. In a trump game you throw it away without a glance. Here it is the strongest card and the ace the weakest.\n\n## What wins the trick\n\nThere is no trump. The lowest card of the suit led wins the trick.\n\n[[karten: schilten-6!, schilten-7, schilten-8, schilten-9, schilten-banner, schilten-under, schilten-ober, schilten-koenig, schilten-ass | The order in Undenufe, with the card that beats all the others on the left | Undenufe]]\n\nIn its suit, the king now beats exactly one card: the ace.\n\n## What counts\n\n| Card | Points |\n|---|---|\n| Six | 11 |\n| Banner (siehe Begriff \"expressions_banner\") | 10 |\n| Eight | 8 |\n| King | 4 |\n| Ober | 3 |\n| Under | 2 |\n| Seven, nine, ace | 0 |\n\nSo the six and the ace swap their points too. Everything else counts as in Obenabe (siehe Begriff \"expressions_obenabe\"). With the last trick, the total is 157 points.\n\n## Melding\n\nThe reversed order also applies to Wys, the melds (siehe Begriff \"expressions_weis\"). So three in a row from the six beats three in a row to the ace. In Coiffeur (siehe Begriff \"variants_family_coiffeur_schieber\") Undenufe counts sixfold."
   },
+  "expressions_unterzug": {
+    "faqs": [
+      {
+        "answer": "You deliberately play a low card from a strong, long suit and give the trick away.",
+        "question": "What is an Unterzug in Jass?"
+      },
+      {
+        "answer": "Your partner gets the trick or the opponent gives up their high card of this suit. Your own high cards remain for later.",
+        "question": "What is an Unterzug for?"
+      }
+    ],
+    "id": "expressions_unterzug",
+    "metadata": {
+      "seoDescription": "With an Unterzug you deliberately play a low card from a strong suit and give the trick away. When that pays off.",
+      "seoTitle": "Unterzug in Jass: leading low from strength | JassWiki",
+      "titel": "Unterzug"
+    },
+    "text": "With an Unterzug (underlead), you give away a trick although you could have it. You hold a strong, long suit and play a low card from it.\n\nThis is no accident. The trick is meant to go to your partner, or the opponent is meant to give up their high card of this suit. After that, your own high cards take the tricks.\n\nYou may explain it to your partner only after the round."
+  },
   "expressions_verdeckte_ansage": {
     "faqs": [
       {
@@ -560,6 +1456,40 @@
       "titel": "Vogel"
     },
     "text": "A Vogel (bird) is a “V” on the Jass chalkboard. It looks like a bird drawn by a child. Whether you are happy about it depends on the Jass variant.\n\n- **In Schieber** (siehe Begriff \"general_schieber\") it stands for 500 points.\n- **In Zwick Jass** (siehe Begriff \"variants_multi_player_zwick_jass\") it stands for five zeros (siehe Begriff \"expressions_nuller\"). You get it when you join in and do not take a single trick. Then you have to work it off."
+  },
+  "expressions_vorhand": {
+    "faqs": [
+      {
+        "answer": "The player to the dealer's right. In Schieber they choose first or pass, then they lead the first card.",
+        "question": "What is forehand (Vorhand) in Jass?"
+      },
+      {
+        "answer": "In Schieber still forehand. In Coiffeur the player who chose the contract leads.",
+        "question": "Who leads if forehand has passed?"
+      }
+    ],
+    "id": "expressions_vorhand",
+    "metadata": {
+      "seoDescription": "Forehand sits to the dealer's right, chooses first in Schieber and leads the first card. Even after passing.",
+      "seoTitle": "Forehand in Jass (Vorhand): who leads first | JassWiki",
+      "titel": "Forehand (Vorhand)"
+    },
+    "text": "Forehand, Vorhand in Swiss German, is the player who sits to the dealer's right. Jass is played anticlockwise, so this seat is first in turn.\n\nIn Schieber (siehe Begriff \"general_schieber\"), forehand has two tasks. They choose the contract or pass (siehe Begriff \"expressions_schieben\") and leave the choice to their partner. Then they lead the first card, even if the partner chose. So you may hand over the responsibility, but the first card stays with you.\n\nIn Coiffeur (siehe Begriff \"variants_family_coiffeur_schieber\") it is different: there the player who chose the contract leads."
+  },
+  "expressions_wand": {
+    "faqs": [
+      {
+        "answer": "Many cards of the same suit in one hand. With the high cards among them, it takes trick after trick.",
+        "question": "What is a Wand in Jass?"
+      }
+    ],
+    "id": "expressions_wand",
+    "metadata": {
+      "seoDescription": "A Wand (wall) is many cards of the same suit in one hand. If they are high and the opponents have no trumps left, it takes trick after trick.",
+      "seoTitle": "Wand in Jass: a wall of one suit | JassWiki",
+      "titel": "Wand"
+    },
+    "text": "A Wand (wall) is many cards of the same suit in one hand. If the high ones are among them, you play them out one after the other. The opponents watch.\n\nIn Obenabe (siehe Begriff \"expressions_obenabe\"), from the top down, a Wand from the ace down stands at once. If there is trump, you first have to \"draw trumps\" (siehe Begriff \"schieber_taktiken_austrumpfen\"). Otherwise a single trump is enough to knock a hole in it."
   },
   "expressions_weis": {
     "faqs": [
