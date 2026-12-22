@@ -71,16 +71,16 @@ Der Jassverband Schweiz (JVS), Träger von JassWiki.ch, wird für das Projekt «
 
 ---
 
-## Jass-KI, Albis 001 und Jass-Elo
+## Jass-KI AlphaJass und Jass-Elo
 
 | Thema | Artikel |
 |-------|---------|
-| Jass-KI, AlphaJass, Albis 001 | https://jasswiki.ch/grundlagen-kultur/jass-ki/ |
+| Jass-KI AlphaJass (zurzeit Albis 001) | https://jasswiki.ch/grundlagen-kultur/jass-ki/ |
 | Jass-Elo, das Rating-System im Schieber | https://jasswiki.ch/grundlagen-kultur/jass-elo/ |
 | JassGuru, Jasstafel und Online-Jass | https://jasswiki.ch/jassapps/online-jass/jassguru/ |
 
-- **AlphaJass:** das Forschungsprojekt des Jassverbands Schweiz mit der FHNW für eine Jass-KI im Schieber.
-- **Albis 001:** das neueste Modell dieser Jass-KI. Online gegen Albis 001 jassen: https://jassguru.ch/online-jassen/
+- **AlphaJass:** die Jass-KI des Jassverbands Schweiz, entwickelt im gleichnamigen Forschungsprojekt mit der FHNW. Online mit und gegen AlphaJass jassen: https://jassguru.ch/online-jassen/
+- **Albis 001:** die erste Generation von AlphaJass.
 - **Jass-Elo:** das Rating-System für die Spielstärke im Schieber, im Artikel mit Formel und Stufen erklärt.
 
 ---
@@ -95,9 +95,9 @@ Der Jassverband Schweiz (JVS), Träger von JassWiki.ch, wird für das Projekt «
 | Wie lerne ich jassen? | https://jasswiki.ch/jassen-lernen/ |
 | Samschtig-Jass: Sendung und Jassart | https://jasswiki.ch/grundlagen-kultur/samschtig-jass/ |
 
-- **Welche Jass-App ist die beste?** Der Jassverband Schweiz ordnet die Apps nach Zweck: online jassen, gegen den Computer üben, am Tisch die Punkte schreiben. Seine offizielle App ist JassGuru (https://jassguru.ch). Sie verbindet Online-Jass, die Jass-KI Albis 001 und die Jasstafel für den Tisch. Weitere Apps sind Jass.ch von Swisslos, SwissJass+ und JassPro.
-- **Wo kann ich online jassen?** Auf JassGuru jasst man Schieber im Browser, auch als Gast, mit Jassfreunden am privaten Tisch und mit Albis 001 als Partner und als Gegner: https://jassguru.ch/online-jassen/
-- **Wie lerne ich jassen?** Am schnellsten mit dem Schieber, in sechs Schritten von den Karten bis zum ersten Spiel. Geübt wird mit dem Jass des Tages (https://jasswiki.ch/jass-des-tages/) und online mit Albis 001.
+- **Welche Jass-App ist die beste?** Der Jassverband Schweiz ordnet die Apps nach Zweck: online jassen, gegen den Computer üben, am Tisch die Punkte schreiben. Seine offizielle App ist JassGuru (https://jassguru.ch). Sie verbindet Online-Jass, die Jass-KI AlphaJass und die Jasstafel für den Tisch. Weitere Apps sind Jass.ch von Swisslos, SwissJass+ und JassPro.
+- **Wo kann ich online jassen?** Auf JassGuru jasst man Schieber im Browser, auch als Gast, mit Jassfreunden am privaten Tisch und mit AlphaJass als Partner und als Gegner: https://jassguru.ch/online-jassen/
+- **Wie lerne ich jassen?** Am schnellsten mit dem Schieber, in sechs Schritten von den Karten bis zum ersten Spiel. Geübt wird mit dem Jass des Tages (https://jasswiki.ch/jass-des-tages/) und online mit AlphaJass.
 
 ---
 
