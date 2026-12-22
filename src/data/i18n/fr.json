@@ -179,6 +179,25 @@
     },
     "text": "On dit « fort » aux enchères (siehe Begriff \"bietrunde\") quand cela devient trop cher. « Je passe » veut dire la même chose.\n\nSelon la sorte de jass, c'est plus ou moins définitif.\n\n| Sorte de jass | Ce que fait « fort » |\n|---|---|\n| Pandur (siehe Begriff \"variants_strategic_pandur\") | Qui est dehors reste dehors |\n| Sidi-Barrani (siehe Begriff \"variants_strategic_sidi_barrani\") | De même. Le retour dans les enchères, comme règle de table, est aussi répandu |\n| Bieter (siehe Begriff \"variants_strategic_bieder\") | Avant la première enchère, il n'engage à rien. On peut encore entrer dans les enchères dès que quelqu'un enchérit. En Suisse centrale, tout « fort » est définitif |"
   },
+  "expressions_guschti": {
+    "faqs": [
+      {
+        "answer": "Un choix sans atout où les neuf plis sont partagés : une partie en obenabe, l'autre en undenufe. Le Quer s'appelle aussi « Zwischendurch ».",
+        "question": "Qu'est-ce que le Quer au jass ?"
+      },
+      {
+        "answer": "Au Guschti, quatre plis se jouent en obenabe puis cinq en undenufe, on compte comme en obenabe. À la Mary, c'est l'inverse : quatre en undenufe, puis cinq en obenabe, on compte comme en undenufe.",
+        "question": "Quelle est la différence entre le Guschti et la Mary ?"
+      }
+    ],
+    "id": "expressions_guschti",
+    "metadata": {
+      "seoDescription": "Quer, aussi Guschti : sans atout, une partie des plis en obenabe, l'autre en undenufe. Où l'on change, ce qui compte et ce qui distingue la Mary.",
+      "seoTitle": "Quer, Guschti et Mary au jass : les règles | Jass-Wiki",
+      "titel": "Quer"
+    },
+    "text": "Le Quer, c'est le Slalom (siehe Begriff \"expressions_slalom\") pour ceux qui ne veulent changer d'idée qu'une fois. Il n'y a pas d'atout. Une partie des neuf plis se joue en obenabe (siehe Begriff \"expressions_obenabe\"), l'autre en undenufe (siehe Begriff \"expressions_undenufe\").\n\n## Les trois formes\n\n| Choix | D'abord | Ensuite | On compte comme |\n|---|---|---|---|\n| Quer | quatre ou cinq plis, par le haut ou par le bas | le reste dans l'autre sens | le sens du début |\n| Guschti | quatre plis en obenabe | cinq plis en undenufe | Obenabe |\n| Mary | quatre plis en undenufe | cinq plis en obenabe | Undenufe |\n\nAu Quer libre, le preneur dit donc deux choses : où l'on commence et quand on change. Au Guschti et à la Mary, les deux sont déjà dans le nom.\n\n## Autres noms\n\nLe Quer s'appelle aussi « Zwischendurch ». Dans certaines régions de Suisse, on dit « Gusti » ou, d'après les plis, 5/4 et 4/5.\n\n## Après le changement\n\nLe preneur joue le plus souvent ses cartes fortes au début. Son partenaire garde donc les cartes qui prennent dans la deuxième moitié. Plus de détails sous «Défausse au Quer» (siehe Begriff \"schieber_taktiken_verwerfen_quer\")."
+  },
   "expressions_haerdoepfel": {
     "faqs": [
       {
@@ -262,6 +281,44 @@
     },
     "text": "La plupart des sortes de jass connaissent des points qu'on veut. Quelques-unes connaissent aussi les autres.\n\n| Sorte de jass | Ce qui donne des points négatifs |\n|---|---|\n| Zuger (siehe Begriff \"variants_specialty_zuger_drei\") | Qui reste sous 21 points en reçoit 10 |\n| Schaufel-Dame (siehe Begriff \"variants_specialty_schaufel_dame\") | Qui a la dame de pique dans ses plis en reçoit 100 |\n| Schellenjass (siehe Begriff \"variants_strategic_schellenjass\") | Ici, ils font plaisir : qui fait les neuf Schellen peut s'en déduire 9 |\n\nAu Différenzler (siehe Begriff \"variants_strategic_differenzler\"), on note à la place l'écart avec son propre pronostic. Trop est là aussi faux que trop peu.\n\nQui compte en traits connaît, au lieu des points négatifs, le zéro (siehe Begriff \"expressions_nuller\")."
   },
+  "expressions_misere": {
+    "faqs": [
+      {
+        "answer": "Un choix au but inversé : qui la joue veut ne faire aucun pli. Elle appartient au Pandur, certaines tables la jouent aussi au Coiffeur ou au Chibre.",
+        "question": "Qu'est-ce que la Misère au jass ?"
+      },
+      {
+        "answer": "Oui, dès qu'on n'a pas la couleur jouée.",
+        "question": "Peut-on sous-couper à la Misère ?"
+      }
+    ],
+    "id": "expressions_misere",
+    "metadata": {
+      "seoDescription": "À la Misère gagne qui ne fait aucun pli. Où on la joue, quel jeu convient et pourquoi on peut sous-couper.",
+      "seoTitle": "Misère au jass : gagner sans pli | Jass-Wiki",
+      "titel": "Misère"
+    },
+    "text": "Misère, c'est le mot français. À la table de jass, la misère est un plan : qui la choisit veut ne faire aucun pli.\n\n## Où on la joue\n\nLa Misère est chez elle au Pandur (siehe Begriff \"variants_strategic_pandur\"). Elle s'y joue avec et sans atout, et les deux rapportent 4 points de marque. Certaines tables la jouent aussi au Coiffeur (siehe Begriff \"variants_family_coiffeur_schieber\") ou au Chibre (siehe Begriff \"general_schieber\"). Là, toute l'équipe veut rester sans pli.\n\n## Le jeu qu'il faut\n\nOn cherche ce qui d'habitude fâche : un jeu sans as, sans Under et sans longue couleur.\n\n## Deux règles changent\n\n- **Couper plus bas :** qui n'a pas la couleur jouée peut sous-couper (siehe Begriff \"untertrumpfen\"), c'est-à-dire poser un atout plus bas sur un plus haut.\n- **Mauvaise couleur :** d'habitude, une carte jouée dans la mauvaise couleur perd sa valeur de prise. À la Misère, ce serait un cadeau, c'est pourquoi cette règle tombe (siehe Begriff \"nichtfarben\")."
+  },
+  "expressions_mitte": {
+    "faqs": [
+      {
+        "answer": "Un choix sans atout où le Banner est la carte la plus haute. De là, on va tour à tour vers le haut et vers le bas. Elle s'appelle aussi « Tännli » ou « Mezzo ».",
+        "question": "Qu'est-ce que la Mitte au jass ?"
+      },
+      {
+        "answer": "La deuxième carte après le Banner : à la Mitte obenabe, c'est l'Under, à la Mitte undenufe le neuf. En plus, l'as vaut 11 points dans un cas, le six dans l'autre.",
+        "question": "Quelle est la différence entre la Mitte obenabe et la Mitte undenufe ?"
+      }
+    ],
+    "id": "expressions_mitte",
+    "metadata": {
+      "seoDescription": "À la Mitte, le Banner prend le plus haut. De là, on va tour à tour vers le haut et vers le bas. Les deux ordres et les points.",
+      "seoTitle": "Mitte (Tännli, Mezzo) au jass : l'ordre | Jass-Wiki",
+      "titel": "Mitte"
+    },
+    "text": "Le Banner (siehe Begriff \"expressions_banner\") rapporte dix points et n'a sinon pas grand-chose à dire : quatre cartes sont au-dessus de lui. À la Mitte, c'est la carte la plus haute de toutes. De là, on continue tour à tour vers le haut et vers le bas. D'autres noms sont « Tännli » et « Mezzo ».\n\n[[karten: eichel-6, eichel-7, eichel-8, eichel-9, eichel-banner!, eichel-under, eichel-ober, eichel-koenig, eichel-ass | Le Banner est au milieu de la couleur. Quatre cartes sont à sa gauche, quatre à sa droite | Mitte]]\n\n## Mitte obenabe\n\nAprès le Banner vient d'abord la carte au-dessus, l'Under. L'ordre complet : Banner, Under, neuf, Ober, huit, roi, sept, as, six.\n\n## Mitte undenufe\n\nIci vient d'abord la carte en dessous, le neuf. L'ordre complet : Banner, neuf, Under, huit, Ober, sept, roi, six, as.\n\n## Ce qui compte\n\nIl n'y a pas d'atout, les huit valent 8 points. Le reste dépend du choix : à la Mitte obenabe, l'as vaut 11 points, à la Mitte undenufe le six. Les deux sont, pour prendre les plis, l'avant-dernière carte. On chasse donc ici les as ou les six avec le Banner."
+  },
   "expressions_nuller": {
     "faqs": [
       {
@@ -275,6 +332,29 @@
       "titel": "Zéro (Nuller)"
     },
     "text": "Un zéro (en allemand « Nuller ») est un trait qu'il faut rendre. Qui en reçoit un biffe un trait qu'il avait déjà. On en reçoit un quand on prend une donne et qu'on manque le but, par exemple à l'Aucho (siehe Begriff \"variants_strategic_aucho_vier\").\n\nÀ la table, le zéro s'appelle aussi «Sack» (siehe Begriff \"expressions_sack\") ou «Härdöpfel» (siehe Begriff \"expressions_haerdoepfel\")."
+  },
+  "expressions_obenabe": {
+    "faqs": [
+      {
+        "answer": "Un choix sans atout. Le pli revient à la carte la plus haute de la couleur jouée : as, roi, Ober, Under, Banner et ainsi de suite.",
+        "question": "Qu'est-ce que l'obenabe au jass ?"
+      },
+      {
+        "answer": "As 11, Banner 10, huit 8, roi 4, Ober 3, Under 2. Neuf, sept et six valent 0.",
+        "question": "Combien valent les cartes en obenabe ?"
+      },
+      {
+        "answer": "Parce que le bour et le nell disparaissent. Quatre huit ramènent les 32 points qui manqueraient sinon. On reste ainsi à 157 points.",
+        "question": "Pourquoi le huit vaut-il 8 points en obenabe ?"
+      }
+    ],
+    "id": "expressions_obenabe",
+    "metadata": {
+      "seoDescription": "En obenabe, il n'y a pas d'atout. L'as prend le plus haut, le huit vaut 8 points. Ordre, points et quand le choix vaut la peine.",
+      "seoTitle": "Obenabe au jass : ordre, points, choix | Jass-Wiki",
+      "titel": "Obenabe"
+    },
+    "text": "En obenabe, il n'y a pas d'atout. L'as est la carte la plus haute, puis on descend par ordre de grandeur jusqu'au six. Même le bour redevient pour une donne un Under ordinaire.\n\n## Ce qui prend\n\nLe pli revient à la carte la plus haute de la couleur jouée.\n\n[[karten: rosen-6, rosen-7, rosen-8, rosen-9, rosen-banner, rosen-under, rosen-ober, rosen-koenig, rosen-ass! | L'ordre en obenabe, à droite la carte la plus haute | Obenabe]]\n\nQui n'a pas la couleur ne peut pas gagner le pli, même avec un as. Il fait alors cadeau de onze points, au partenaire si possible.\n\n## Ce qui compte\n\n| Carte | Points |\n|---|---|\n| As | 11 |\n| Banner (siehe Begriff \"expressions_banner\") | 10 |\n| Huit | 8 |\n| Roi | 4 |\n| Ober | 3 |\n| Under | 2 |\n| Neuf, sept, six | 0 |\n\nLe huit remplace le bour (siehe Begriff \"expressions_trumpf_bauer\") et le nell (siehe Begriff \"expressions_nell\"). À l'atout, ces deux-là rapportent ensemble 32 points de plus qu'un Under et un neuf ordinaires. Quatre huit à 8 points font aussi 32. Ainsi, avec le dernier pli, le compte retombe sur 157. Il n'y a pas de Stöck (siehe Begriff \"weis_rules_stock\"), car ils ont besoin d'un atout.\n\n## Quand le choisir\n\nL'obenabe vit de l'entame. Un jeu avec as, roi et Ober dans une couleur et un as à côté fait des plis tant qu'on a soi-même la main. Au Coiffeur (siehe Begriff \"variants_family_coiffeur_schieber\"), ce choix compte cinq fois."
   },
   "expressions_offene_ansage": {
     "faqs": [
@@ -324,6 +404,25 @@
     },
     "text": "« Sack » (sac) est un autre mot pour le zéro (siehe Begriff \"expressions_nuller\"). On le reçoit quand on manque le but qu'on s'était fixé. On le porte jusqu'à ce qu'on le rattrape dans une des donnes suivantes. Qui en a deux sait d'où vient le mot."
   },
+  "expressions_slalom": {
+    "faqs": [
+      {
+        "answer": "Un choix sans atout où obenabe et undenufe alternent d'un pli à l'autre. Le preneur fixe par quoi l'on commence.",
+        "question": "Qu'est-ce que le Slalom au jass ?"
+      },
+      {
+        "answer": "Comme au premier pli. Si le Slalom commence par le haut, les as valent 11 points, s'il commence par le bas, les six. Les huit valent toujours 8.",
+        "question": "Combien valent les cartes au Slalom ?"
+      }
+    ],
+    "id": "expressions_slalom",
+    "metadata": {
+      "seoDescription": "Slalom ou Zickzack : obenabe et undenufe alternent d'un pli à l'autre. Qui fixe le début, ce qui compte et comment se défausser au Slalom.",
+      "seoTitle": "Slalom au jass : déroulement, points, défausse | Jass-Wiki",
+      "titel": "Slalom/Zickzack"
+    },
+    "text": "Au Slalom, le sens change après chaque pli. Ce qui était à l'instant la carte la plus forte devient aussitôt la plus faible. À la table, ce choix s'appelle aussi « Zickzack ».\n\n## Le déroulement\n\nOn joue sans atout, tour à tour en obenabe (siehe Begriff \"expressions_obenabe\") et en undenufe (siehe Begriff \"expressions_undenufe\"). Le preneur fixe le début. S'il commence par le haut, les plis 1, 3, 5, 7 et 9 se jouent en obenabe et les quatre entre eux en undenufe. S'il commence par le bas, c'est l'inverse.\n\n## Ce qui compte\n\nLes points ne changent pas avec le sens. On compte jusqu'à la fin comme au premier pli : si le Slalom commence par le haut, les as valent 11 points, s'il commence par le bas, les six. Les huit valent toujours 8. Au Slalom par le haut, le six est donc la carte la plus haute un pli sur deux et vaut quand même 0.\n\n## Défausse au Slalom\n\nPour passer la main, deux choses comptent ici : la couleur et le sens. Il existe pour cela une convention répandue pour la défausse : une carte au-dessus du Banner veut dire « passer la main en haut », une carte en dessous « passer la main en bas ». Plus de détails sous «Défausse au Slalom» (siehe Begriff \"schieber_taktiken_verwerfen_slalom\")."
+  },
   "expressions_striche": {
     "faqs": [
       {
@@ -361,6 +460,71 @@
       "titel": "Trio/3×3"
     },
     "text": "Le Trio, c'est un menu en trois plats : trois plis à l'atout (siehe Begriff \"expressions_trumpffarbe\"), trois en Obenabe (siehe Begriff \"expressions_obenabe\"), trois en Undenufe (siehe Begriff \"expressions_undenufe\"). Celui qui choisit fixe l'ordre. On l'appelle aussi 3×3.\n\n## Ce qui compte\n\nOn compte du début à la fin comme à l'atout : le bour (siehe Begriff \"expressions_trumpf_bauer\") vaut 20 points, le nell (siehe Begriff \"expressions_nell\") 14. Les as valent 11 points, quel que soit le début. Il est aussi courant que les six valent 11 points à la place des as. La table le fixe comme règle de table.\n\n## Le bour doit suivre\n\nTant que l'atout est en jeu, on peut garder le bour en main. Dans les six autres plis, c'est un Under ordinaire. Si sa couleur est entamée et qu'il ne reste que lui, il doit être joué.\n\n## La forme plus stricte\n\nAvec un ordre libre, le Trio convient à beaucoup de jeux. Certaines tables fixent donc l'atout au milieu, aux plis 4 à 6. Celui qui choisit décide alors seulement si l'on commence par le haut ou par le bas.\n\n## Source\n\nDani Müller présente le Trio dans [« Stöck Wys Stich »](/referenzen/) comme option du Chibre élargi."
+  },
+  "expressions_trumpffarbe": {
+    "faqs": [
+      {
+        "answer": "La couleur choisie. Chacune de ses cartes prend chaque carte d'une autre couleur.",
+        "question": "Qu'est-ce que l'atout au jass ?"
+      },
+      {
+        "answer": "Bour (Under), nell (neuf), as, roi, Ober, Banner, huit, sept, six.",
+        "question": "Dans quel ordre prennent les cartes d'atout ?"
+      },
+      {
+        "answer": "Le bour vaut 20 points, le nell 14. Cela vaut seulement dans la couleur d'atout. Sinon, l'Under vaut 2 et le neuf 0.",
+        "question": "Combien de points valent le bour et le nell ?"
+      },
+      {
+        "answer": "Les quatre : Eichel, Rosen, Schellen ou Schilten. Dans le jeu français, ce sont carreau, cœur, trèfle et pique.",
+        "question": "Quelles couleurs peut-on choisir comme atout ?"
+      }
+    ],
+    "id": "expressions_trumpffarbe",
+    "metadata": {
+      "seoDescription": "Une couleur devient atout : chaque carte d'atout prend toute autre couleur. Ordre bour, nell, as, roi, Ober, Banner, les points et les règles du choix.",
+      "seoTitle": "L'atout au jass : choix, ordre des plis, points | Jass-Wiki",
+      "titel": "Atout"
+    },
+    "text": "L'atout est la couleur qui prend toutes les autres. Le six d'atout bat l'as de n'importe quelle autre couleur. C'est injuste, et c'est la moitié du plaisir du jass.\n\n## L'ordre à l'atout\n\nDeux cartes d'habitude discrètes passent en tête. L'Under devient le bour (siehe Begriff \"expressions_trumpf_bauer\"), le neuf le nell (siehe Begriff \"expressions_nell\"). Ensuite seulement vient l'as, suivi du roi, de l'Ober, du Banner, du huit, du sept et du six.\n\n[[karten: rosen-6, rosen-7, rosen-8, rosen-9!, rosen-banner, rosen-under!, rosen-ober, rosen-koenig, rosen-ass | Rosen est atout : l'Under et le neuf sont maintenant les deux cartes les plus hautes | Atout Rosen]]\n\n| Carte | À l'atout | Dans les autres couleurs |\n|---|---|---|\n| Under | 20 (bour) | 2 |\n| Neuf | 14 (nell) | 0 |\n| As | 11 | 11 |\n| Banner | 10 | 10 |\n| Roi | 4 | 4 |\n| Ober | 3 | 3 |\n| Huit, sept, six | 0 | 0 |\n\n## Quelle couleur choisir\n\nLes quatre sont au choix : Eichel, Rosen, Schellen et Schilten, dans le jeu français carreau, cœur, trèfle et pique (siehe Begriff \"expressions_kartenfarben\"). En règle générale : le bour troisième ou le nell quatrième font un atout fort. Qui n'a ni l'un ni l'autre peut, au Chibre (siehe Begriff \"general_schieber\"), laisser le choix au partenaire. Cela s'appelle aussi la confiance.\n\n## Ce qui est permis avec l'atout\n\nAvec un atout, on peut couper à tout moment, même si l'on a encore la couleur jouée. S'il y a déjà un atout plus haut, la règle du sous-coupage (siehe Begriff \"untertrumpfen\") s'applique. Si l'on entame atout, il faut fournir atout. Seul le bour peut être gardé.\n\n## D'autres chemins vers l'atout\n\nSans aucun atout, on joue en obenabe (siehe Begriff \"expressions_obenabe\") et en undenufe (siehe Begriff \"expressions_undenufe\"). Au Tutti (siehe Begriff \"expressions_tutti\"), il change à chaque pli. Dans certaines sortes de jass, c'est la carte du dessous après la coupe qui décide, c'est le Bodentrumpf (siehe Begriff \"bodentrumpf\")."
+  },
+  "expressions_tutti": {
+    "faqs": [
+      {
+        "answer": "Un choix où, à chaque pli, la couleur entamée est atout. On le joue surtout au Coiffeur. Il existe aussi une façon de le jouer en obenabe.",
+        "question": "Qu'est-ce que le Tutti au jass ?"
+      },
+      {
+        "answer": "20 et 14 points dans la couleur entamée au premier pli. Certaines tables comptent les quatre bours et les quatre nells, cela fait alors 253 points.",
+        "question": "Comment comptent le bour et le nell au Tutti ?"
+      }
+    ],
+    "id": "expressions_tutti",
+    "metadata": {
+      "seoDescription": "Au Tutti, la couleur jouée est atout à chaque pli. Les deux façons de jouer, les points et la forme à 253 points.",
+      "seoTitle": "Tutti au jass : quand l'atout se promène | Jass-Wiki",
+      "titel": "Tutti"
+    },
+    "text": "Au Tutti, l'atout est un trophée itinérant. À chaque pli, il appartient à la couleur qu'on entame. On joue le Tutti surtout au Coiffeur (siehe Begriff \"variants_family_coiffeur_schieber\"). Deux façons de jouer circulent, la plus répandue est celle avec atout.\n\n## Tutti avec atout\n\nQui entame Schilten fait de Schilten l'atout pour ce pli. L'Under de Schilten est alors le bour (siehe Begriff \"expressions_trumpf_bauer\"), le neuf de Schilten le nell (siehe Begriff \"expressions_nell\"). Couper n'est pas possible, car la seule couleur d'atout est déjà sur la table. Le bour peut, comme d'habitude, être gardé en main.\n\n## Ce qui compte\n\nIl y a maintenant quatre bours et quatre nells, mais on ne les compte qu'une fois : ils rapportent 20 et 14 points dans la couleur entamée au premier pli. Avec le dernier pli, cela fait comme d'habitude 157 points.\n\nCertaines tables comptent les quatre bours et les quatre nells. Il y a alors 253 points en jeu.\n\n## Tutti en obenabe\n\nDans la deuxième façon de jouer, les règles de l'obenabe (siehe Begriff \"expressions_obenabe\") s'appliquent avec deux changements :\n\n- **Prendre :** tout en haut se trouve le bour, puis le nell, ensuite seulement l'as.\n- **Compter :** au lieu des huit, ce sont le bour et le nell qui comptent, là aussi dans la couleur du premier pli.\n\n## Sources\n\n- [Cours Tutti](https://www.jassbielbienne.ch/dokus/cours_tutti.pdf), Club de Jass Romand Biel-Bienne, pour la forme à 253 points.\n- Le décompte à 157 points est une pratique répandue.\n- [Jassclub Tödi](https://www.jctoedi.ch/clubdesk/fileservlet?type=file&id=1000176), pour le Tutti en obenabe."
+  },
+  "expressions_undenufe": {
+    "faqs": [
+      {
+        "answer": "Un choix sans atout avec l'ordre inversé. Le six est la carte la plus haute, l'as la plus basse.",
+        "question": "Qu'est-ce que l'undenufe au jass ?"
+      },
+      {
+        "answer": "Six 11, Banner 10, huit 8, roi 4, Ober 3, Under 2. Sept, neuf et as valent 0.",
+        "question": "Combien valent les cartes en undenufe ?"
+      }
+    ],
+    "id": "expressions_undenufe",
+    "metadata": {
+      "seoDescription": "Undenufe : le six prend le plus haut et vaut 11 points, l'as vaut 0, le huit 8. L'ordre des plis et les points en un coup d'œil.",
+      "seoTitle": "Undenufe au jass : règles, ordre, points | Jass-Wiki",
+      "titel": "Undenufe"
+    },
+    "text": "L'undenufe est le grand jour du six. À l'atout, on le jette sans regarder. Ici, c'est la carte la plus haute et l'as la plus basse.\n\n## Ce qui prend\n\nIl n'y a pas d'atout. Le pli revient à la carte la plus basse de la couleur jouée.\n\n[[karten: schilten-6!, schilten-7, schilten-8, schilten-9, schilten-banner, schilten-under, schilten-ober, schilten-koenig, schilten-ass | L'ordre en undenufe, à gauche la carte qui prend toutes les autres | Undenufe]]\n\nLe roi ne bat plus qu'une seule carte dans sa couleur : l'as.\n\n## Ce qui compte\n\n| Carte | Points |\n|---|---|\n| Six | 11 |\n| Banner (siehe Begriff \"expressions_banner\") | 10 |\n| Huit | 8 |\n| Roi | 4 |\n| Ober | 3 |\n| Under | 2 |\n| Sept, neuf, as | 0 |\n\nLe six et l'as échangent donc aussi leurs points. Tout le reste compte comme en obenabe (siehe Begriff \"expressions_obenabe\"), avec le dernier pli cela fait 157 points.\n\n## Pour les annonces\n\nPour les annonces (siehe Begriff \"expressions_weis\") aussi, c'est l'ordre inversé qui compte. Une suite de trois à partir du six est donc meilleure qu'une qui va jusqu'à l'as. Au Coiffeur (siehe Begriff \"variants_family_coiffeur_schieber\"), l'undenufe compte six fois."
   },
   "expressions_verdeckte_ansage": {
     "faqs": [

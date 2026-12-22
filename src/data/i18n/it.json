@@ -179,6 +179,25 @@
     },
     "text": "«Fort» si dice nelle offerte (siehe Begriff \"bietrunde\") quando diventa troppo caro. «Passo» vuol dire lo stesso.\n\nQuanto sia definitivo dipende dal tipo di jass.\n\n| Tipo di jass | Che effetto ha «fort» |\n|---|---|\n| Pandur (siehe Begriff \"variants_strategic_pandur\") | Chi è fuori resta fuori |\n| Sidi-Barrani (siehe Begriff \"variants_strategic_sidi_barrani\") | Lo stesso. È diffuso anche, come regola del tavolo, il rientro nelle offerte |\n| Bieter (siehe Begriff \"variants_strategic_bieder\") | Prima della prima offerta non vincola. Si può ancora entrare nelle offerte appena qualcuno offre. Nella Svizzera centrale ogni «fort» è definitivo |"
   },
+  "expressions_guschti": {
+    "faqs": [
+      {
+        "answer": "Una scelta senza briscola in cui le nove prese vengono divise: una parte in Obenabe, l'altra in Undenufe. Il Quer si chiama anche «Zwischendurch».",
+        "question": "Che cos'è il Quer nel jass?"
+      },
+      {
+        "answer": "Nel Guschti quattro prese si giocano in Obenabe e poi cinque in Undenufe, si conta come in Obenabe. Nella Mary è il contrario: quattro in Undenufe, poi cinque in Obenabe, si conta come in Undenufe.",
+        "question": "Qual è la differenza tra Guschti e Mary?"
+      }
+    ],
+    "id": "expressions_guschti",
+    "metadata": {
+      "seoDescription": "Quer, detto anche Guschti: senza briscola, parte delle prese in Obenabe, il resto in Undenufe. Dove si cambia, che cosa conta, che cosa distingue la Mary.",
+      "seoTitle": "Quer, Guschti e Mary nel jass: le regole | Jass-Wiki",
+      "titel": "Quer"
+    },
+    "text": "Il Quer è lo Slalom (siehe Begriff \"expressions_slalom\") per chi vuole cambiare idea una volta sola. Non c'è briscola. Una parte delle nove prese si gioca in Obenabe (siehe Begriff \"expressions_obenabe\"), l'altra in Undenufe (siehe Begriff \"expressions_undenufe\").\n\n## Le tre forme\n\n| Scelta | Prima | Poi | Si conta come |\n|---|---|---|---|\n| Quer | quattro o cinque prese, dall'alto o dal basso | il resto nell'altra direzione | la direzione dell'inizio |\n| Guschti | quattro prese in Obenabe | cinque prese in Undenufe | Obenabe |\n| Mary | quattro prese in Undenufe | cinque prese in Obenabe | Undenufe |\n\nNel Quer libero chi sceglie dice quindi due cose: da dove si comincia e quando si cambia. Nel Guschti e nella Mary entrambe le cose sono già nel nome.\n\n## Altri nomi\n\nIl Quer si chiama anche «Zwischendurch». In alcune parti della Svizzera si dice «Gusti» o, secondo le prese, 5/4 e 4/5.\n\n## Dopo il cambio\n\nChi ha scelto di solito gioca le sue carte forti all'inizio. Il suo partner tiene perciò le carte che prendono nella seconda metà. Di più sotto «Scarto nel Quer» (siehe Begriff \"schieber_taktiken_verwerfen_quer\")."
+  },
   "expressions_haerdoepfel": {
     "faqs": [
       {
@@ -262,6 +281,44 @@
     },
     "text": "La maggior parte dei tipi di jass conosce punti che si vogliono. Alcuni conoscono anche gli altri.\n\n| Tipo di jass | Per che cosa ci sono punti negativi |\n|---|---|\n| Zuger (siehe Begriff \"variants_specialty_zuger_drei\") | Chi resta sotto i 21 punti ne riceve 10 |\n| Schaufel-Dame (siehe Begriff \"variants_specialty_schaufel_dame\") | Chi ha la donna di picche nelle sue prese ne riceve 100 |\n| Schellenjass (siehe Begriff \"variants_strategic_schellenjass\") | Qui fanno piacere: chi fa tutti e nove gli Schellen può togliersene 9 |\n\nNel Differenzler (siehe Begriff \"variants_strategic_differenzler\") si annota invece quanto si è rimasti lontani dal proprio pronostico. Troppo è lì sbagliato quanto troppo poco.\n\nChi conta in segni conosce, al posto dei punti negativi, lo zero (siehe Begriff \"expressions_nuller\")."
   },
+  "expressions_misere": {
+    "faqs": [
+      {
+        "answer": "Una scelta con l'obiettivo rovesciato: chi la gioca vuole non fare nessuna presa. Appartiene al Pandur, alcuni tavoli la giocano anche nel Coiffeur o nello Schieber.",
+        "question": "Che cos'è la Misère nel jass?"
+      },
+      {
+        "answer": "Sì, appena non si ha il seme giocato.",
+        "question": "Nella Misère si può giocare una briscola più bassa?"
+      }
+    ],
+    "id": "expressions_misere",
+    "metadata": {
+      "seoDescription": "Nella Misère vince chi non fa nessuna presa. Dove si gioca, quali carte servono e perché si può giocare una briscola più bassa.",
+      "seoTitle": "Misère nel jass: vincere senza prese | Jass-Wiki",
+      "titel": "Misère"
+    },
+    "text": "Misère è francese e significa miseria. Al tavolo da jass la miseria è un piano: chi la sceglie vuole non fare nemmeno una presa.\n\n## Dove si gioca\n\nLa Misère è di casa nel Pandur (siehe Begriff \"variants_strategic_pandur\"). Lì c'è con e senza briscola ed entrambe portano 4 punti di lavagna. Alcuni tavoli la giocano anche nel Coiffeur (siehe Begriff \"variants_family_coiffeur_schieber\") o nello Schieber (siehe Begriff \"general_schieber\"). Lì tutta la squadra vuole restare senza prese.\n\n## Le carte che servono\n\nSi cerca ciò che di solito fa arrabbiare: carte senza asso, senza Under e senza seme lungo.\n\n## Due regole cambiano\n\n- **Tagliare più basso:** chi non ha il seme giocato può fare «Untertrumpfen» (siehe Begriff \"untertrumpfen\"), cioè posare una briscola più bassa su una più alta.\n- **Seme sbagliato:** di solito una carta giocata nel seme sbagliato perde il valore di presa. Nella Misère sarebbe un regalo, perciò questa regola non si applica (siehe Begriff \"nichtfarben\")."
+  },
+  "expressions_mitte": {
+    "faqs": [
+      {
+        "answer": "Una scelta senza briscola in cui il Banner è la carta più alta. Da lì si va alternando verso l'alto e verso il basso. Si chiama anche «Tännli» o «Mezzo».",
+        "question": "Che cos'è la Mitte nel jass?"
+      },
+      {
+        "answer": "La seconda carta dopo il Banner: nella Mitte Obenabe è l'Under, nella Mitte Undenufe il nove. Inoltre vale 11 punti una volta l'asso, una volta il sei.",
+        "question": "Qual è la differenza tra Mitte Obenabe e Mitte Undenufe?"
+      }
+    ],
+    "id": "expressions_mitte",
+    "metadata": {
+      "seoDescription": "Nella Mitte il Banner prende più di tutti. Da lì si va alternando verso l'alto e verso il basso. Entrambi gli ordini e i punti.",
+      "seoTitle": "Mitte (Tännli, Mezzo) nel jass: l'ordine | Jass-Wiki",
+      "titel": "Mitte"
+    },
+    "text": "Il Banner (siehe Begriff \"expressions_banner\") porta dieci punti e per il resto conta poco: quattro carte stanno sopra di lui. Nella Mitte è la carta più alta di tutte. Da lì si prosegue alternando verso l'alto e verso il basso. Altri nomi sono «Tännli» e «Mezzo».\n\n[[karten: eichel-6, eichel-7, eichel-8, eichel-9, eichel-banner!, eichel-under, eichel-ober, eichel-koenig, eichel-ass | Il Banner sta al centro del seme. Quattro carte sono alla sua sinistra, quattro alla sua destra | Mitte]]\n\n## Mitte Obenabe\n\nDopo il Banner viene prima la carta sopra, l'Under. L'ordine completo: Banner, Under, nove, Ober, otto, re, sette, asso, sei.\n\n## Mitte Undenufe\n\nQui viene prima la carta sotto, il nove. L'ordine completo: Banner, nove, Under, otto, Ober, sette, re, sei, asso.\n\n## Che cosa conta\n\nNon c'è briscola, gli otto valgono 8 punti. Il resto dipende dalla scelta: nella Mitte Obenabe l'asso vale 11 punti, nella Mitte Undenufe il sei. Entrambi sono, per fare la presa, la penultima carta. Qui si dà quindi la caccia agli assi o ai sei con il Banner."
+  },
   "expressions_nuller": {
     "faqs": [
       {
@@ -275,6 +332,29 @@
       "titel": "Zero (Nuller)"
     },
     "text": "Uno zero (in tedesco «Nuller») è un segno che si deve restituire. Chi ne riceve uno cancella un segno che aveva già. Lo si riceve quando si prende un gioco e si manca l'obiettivo, per esempio nell'Aucho (siehe Begriff \"variants_strategic_aucho_vier\").\n\nAl tavolo lo zero si chiama anche «Sack» (siehe Begriff \"expressions_sack\") o «Härdöpfel» (siehe Begriff \"expressions_haerdoepfel\")."
+  },
+  "expressions_obenabe": {
+    "faqs": [
+      {
+        "answer": "Una scelta senza briscola. La presa va alla carta più alta del seme giocato: asso, re, Ober, Under, Banner e così via.",
+        "question": "Che cos'è l'Obenabe nel jass?"
+      },
+      {
+        "answer": "Asso 11, Banner 10, otto 8, re 4, Ober 3, Under 2. Nove, sette e sei valgono 0.",
+        "question": "Quanto valgono le carte in Obenabe?"
+      },
+      {
+        "answer": "Perché il Puur e il Nell vengono meno. Quattro otto riportano i 32 punti che altrimenti mancherebbero. Così si resta a 157 punti.",
+        "question": "Perché l'otto vale 8 punti in Obenabe?"
+      }
+    ],
+    "id": "expressions_obenabe",
+    "metadata": {
+      "seoDescription": "In Obenabe non c'è briscola. L'asso prende più di tutti, l'otto vale 8 punti. Ordine, punti e quando conviene sceglierlo.",
+      "seoTitle": "Obenabe nel jass: ordine, punti, scelta | Jass-Wiki",
+      "titel": "Obenabe"
+    },
+    "text": "In Obenabe non c'è briscola. L'asso è la carta più alta, poi si scende in ordine fino al sei. Perfino il Puur torna per una mano a essere un Under qualsiasi.\n\n## Che cosa prende\n\nLa presa va alla carta più alta del seme giocato.\n\n[[karten: rosen-6, rosen-7, rosen-8, rosen-9, rosen-banner, rosen-under, rosen-ober, rosen-koenig, rosen-ass! | L'ordine in Obenabe, a destra la carta più alta | Obenabe]]\n\nChi non ha il seme non può vincere la presa nemmeno con un asso. Regala allora undici punti, possibilmente al partner.\n\n## Che cosa conta\n\n| Carta | Punti |\n|---|---|\n| Asso | 11 |\n| Banner (siehe Begriff \"expressions_banner\") | 10 |\n| Otto | 8 |\n| Re | 4 |\n| Ober | 3 |\n| Under | 2 |\n| Nove, sette, sei | 0 |\n\nL'otto prende il posto del Puur (siehe Begriff \"expressions_trumpf_bauer\") e del Nell (siehe Begriff \"expressions_nell\"). In briscola questi due portano insieme 32 punti più di un Under e di un nove qualsiasi. Quattro otto da 8 punti fanno anch'essi 32. Così, con l'ultima presa, il conto torna a 157. La mazza (siehe Begriff \"weis_rules_stock\") non c'è, perché ha bisogno di una briscola.\n\n## Quando sceglierlo\n\nL'Obenabe vive dell'uscita. Delle carte con asso, re e Ober in un seme e un asso accanto fanno prese finché si è di mano. Nel Coiffeur (siehe Begriff \"variants_family_coiffeur_schieber\") questa scelta conta cinque volte."
   },
   "expressions_offene_ansage": {
     "faqs": [
@@ -324,6 +404,25 @@
     },
     "text": "«Sack» (sacco) è un'altra parola per lo zero (siehe Begriff \"expressions_nuller\"). Lo si riceve quando si manca l'obiettivo che ci si era dati. Lo si porta finché lo si recupera in una delle mani successive. Chi ne ha due sa da dove viene la parola."
   },
+  "expressions_slalom": {
+    "faqs": [
+      {
+        "answer": "Una scelta senza briscola in cui Obenabe e Undenufe si alternano da una presa all'altra. Chi sceglie decide con che cosa si comincia.",
+        "question": "Che cos'è lo Slalom nel jass?"
+      },
+      {
+        "answer": "Come alla prima presa. Se lo Slalom comincia dall'alto, gli assi valgono 11 punti, se comincia dal basso, i sei. Gli otto valgono sempre 8.",
+        "question": "Quanto valgono le carte nello Slalom?"
+      }
+    ],
+    "id": "expressions_slalom",
+    "metadata": {
+      "seoDescription": "Slalom o Zickzack: Obenabe e Undenufe si alternano da una presa all'altra. Chi decide l'inizio, che cosa conta e come si scarta nello Slalom.",
+      "seoTitle": "Slalom nel jass: svolgimento, punti, scarto | Jass-Wiki",
+      "titel": "Slalom/Zickzack"
+    },
+    "text": "Nello Slalom la direzione cambia dopo ogni presa. Quella che un attimo prima era la carta più forte diventa subito la più debole. Al tavolo questa scelta si chiama anche «Zickzack».\n\n## Lo svolgimento\n\nSi gioca senza briscola, alternando Obenabe (siehe Begriff \"expressions_obenabe\") e Undenufe (siehe Begriff \"expressions_undenufe\"). Chi sceglie decide l'inizio. Se comincia dall'alto, le prese 1, 3, 5, 7 e 9 si giocano in Obenabe e le quattro in mezzo in Undenufe. Se comincia dal basso, è il contrario.\n\n## Che cosa conta\n\nI punti non cambiano con la direzione. Si conta fino alla fine come alla prima presa: se lo Slalom comincia dall'alto, gli assi valgono 11 punti, se comincia dal basso, i sei. Gli otto valgono sempre 8. Nello Slalom dall'alto il sei è quindi una presa su due la carta più alta e vale comunque 0.\n\n## Scarto nello Slalom\n\nPer cedere la mano qui contano due cose: il seme e la direzione. Per questo c'è una convenzione diffusa per lo scarto: una carta sopra il Banner significa «cedere la mano in alto», una carta sotto «cedere la mano in basso». Di più sotto «Scarto nello Slalom» (siehe Begriff \"schieber_taktiken_verwerfen_slalom\")."
+  },
   "expressions_striche": {
     "faqs": [
       {
@@ -361,6 +460,71 @@
       "titel": "Trio/3×3"
     },
     "text": "Il Trio è un menù in tre portate: tre prese con briscola (siehe Begriff \"expressions_trumpffarbe\"), tre in Obenabe (siehe Begriff \"expressions_obenabe\"), tre in Undenufe (siehe Begriff \"expressions_undenufe\"). L'ordine lo decide chi sceglie. Si chiama anche 3×3.\n\n## Che cosa conta\n\nSi conta per tutta la mano come con la briscola: il Puur (siehe Begriff \"expressions_trumpf_bauer\") vale 20 punti, il Nell (siehe Begriff \"expressions_nell\") 14. Gli assi valgono 11 punti, qualunque sia l'inizio. È diffuso anche che i sei valgano 11 punti al posto degli assi. Il tavolo lo stabilisce come regola del tavolo.\n\n## Il Puur va giocato\n\nFinché vale la briscola, il Puur si può tenere in mano. Nelle altre sei prese è un Under qualunque. Se si esce nel suo seme e si ha ormai solo lui, va giocato.\n\n## La forma più rigorosa\n\nCon un ordine libero il Trio va bene con molte carte in mano. Alcuni tavoli fissano perciò la briscola nel mezzo, alle prese da 4 a 6. Chi sceglie decide allora solo se si comincia dall'alto o dal basso.\n\n## Fonte\n\nDani Müller presenta il Trio in [«Stöck Wys Stich»](/referenzen/) come opzione dello Schieber esteso."
+  },
+  "expressions_trumpffarbe": {
+    "faqs": [
+      {
+        "answer": "Il seme scelto. Ognuna delle sue carte prende ogni carta di un altro seme.",
+        "question": "Che cos'è la briscola nel jass?"
+      },
+      {
+        "answer": "Puur (Under), Nell (nove), asso, re, Ober, Banner, otto, sette, sei.",
+        "question": "In che ordine prendono le carte di briscola?"
+      },
+      {
+        "answer": "Il Puur vale 20 punti, il Nell 14. Vale solo nel seme di briscola. Altrimenti l'Under vale 2 e il nove 0.",
+        "question": "Quanti punti valgono il Puur e il Nell?"
+      },
+      {
+        "answer": "Tutti e quattro: Eichel, Rosen, Schellen o Schilten. Nelle carte francesi sono quadri, cuori, fiori e picche.",
+        "question": "Quali semi si possono scegliere come briscola?"
+      }
+    ],
+    "id": "expressions_trumpffarbe",
+    "metadata": {
+      "seoDescription": "Un seme diventa briscola: ogni carta di briscola prende ogni altro seme. Ordine Puur, Nell, asso, re, Ober, Banner, i punti e le regole della scelta.",
+      "seoTitle": "La briscola nel jass: scelta, ordine, punti | Jass-Wiki",
+      "titel": "Briscola"
+    },
+    "text": "La briscola è il seme che prende tutti gli altri. Il sei di briscola batte l'asso di qualsiasi altro seme. È ingiusto, ed è metà del divertimento del jass.\n\n## L'ordine in briscola\n\nDue carte di solito poco appariscenti passano in testa. L'Under diventa il Puur (siehe Begriff \"expressions_trumpf_bauer\"), il nove il Nell (siehe Begriff \"expressions_nell\"). Solo dopo viene l'asso, seguito da re, Ober, Banner, otto, sette e sei.\n\n[[karten: rosen-6, rosen-7, rosen-8, rosen-9!, rosen-banner, rosen-under!, rosen-ober, rosen-koenig, rosen-ass | Rosen è briscola: l'Under e il nove sono ora le due carte più alte | Briscola Rosen]]\n\n| Carta | In briscola | Negli altri semi |\n|---|---|---|\n| Under | 20 (Puur) | 2 |\n| Nove | 14 (Nell) | 0 |\n| Asso | 11 | 11 |\n| Banner | 10 | 10 |\n| Re | 4 | 4 |\n| Ober | 3 | 3 |\n| Otto, sette, sei | 0 | 0 |\n\n## Quale seme scegliere\n\nSi può scegliere fra tutti e quattro: Eichel, Rosen, Schellen e Schilten, nelle carte francesi quadri, cuori, fiori e picche (siehe Begriff \"expressions_kartenfarben\"). Come regola pratica: il Puur terzo o il Nell quarto fanno una briscola forte. Chi non ha né l'uno né l'altro può, nello Schieber (siehe Begriff \"general_schieber\"), lasciare la scelta al partner. Anche questo si chiama fiducia.\n\n## Che cosa è permesso con la briscola\n\nCon una briscola si può tagliare in qualsiasi momento, anche se si ha ancora il seme giocato. Se c'è già una briscola più alta, vale la regola dell'«Untertrumpfen» (siehe Begriff \"untertrumpfen\"). Se si esce di briscola, bisogna rispondere con una briscola. Solo il Puur si può tenere.\n\n## Altre vie alla briscola\n\nDel tutto senza briscola si gioca in Obenabe (siehe Begriff \"expressions_obenabe\") e in Undenufe (siehe Begriff \"expressions_undenufe\"). Nel Tutti (siehe Begriff \"expressions_tutti\") cambia a ogni presa. In alcuni tipi di jass decide la carta in fondo al mazzo dopo l'alzata, è il Bodentrumpf (siehe Begriff \"bodentrumpf\")."
+  },
+  "expressions_tutti": {
+    "faqs": [
+      {
+        "answer": "Una scelta in cui a ogni presa il seme giocato in uscita è briscola. Si gioca soprattutto nel Coiffeur. C'è anche un modo di giocarlo in Obenabe.",
+        "question": "Che cos'è il Tutti nel jass?"
+      },
+      {
+        "answer": "20 e 14 punti nel seme giocato in uscita alla prima presa. Alcuni tavoli contano tutti e quattro i Puur e tutti e quattro i Nell, allora sono 253 punti.",
+        "question": "Come contano il Puur e il Nell nel Tutti?"
+      }
+    ],
+    "id": "expressions_tutti",
+    "metadata": {
+      "seoDescription": "Nel Tutti a ogni presa il seme giocato è briscola. I due modi di giocare, i punti e la forma con 253 punti.",
+      "seoTitle": "Tutti nel jass: quando la briscola gira | Jass-Wiki",
+      "titel": "Tutti"
+    },
+    "text": "Nel Tutti la briscola è un trofeo itinerante. A ogni presa appartiene al seme con cui si esce. Il Tutti si gioca soprattutto nel Coiffeur (siehe Begriff \"variants_family_coiffeur_schieber\"). Circolano due modi di giocare, il più diffuso è quello con la briscola.\n\n## Tutti con briscola\n\nChi esce con Schilten fa di Schilten la briscola per questa presa. L'Under di Schilten è allora il Puur (siehe Begriff \"expressions_trumpf_bauer\"), il nove di Schilten il Nell (siehe Begriff \"expressions_nell\"). Tagliare non è possibile, perché l'unico seme di briscola è già sul tavolo. Il Puur si può tenere in mano come sempre.\n\n## Che cosa conta\n\nOra ci sono quattro Puur e quattro Nell, ma si contano una volta sola: portano 20 e 14 punti nel seme giocato in uscita alla prima presa. Con l'ultima presa sono come al solito 157 punti.\n\nAlcuni tavoli contano tutti e quattro i Puur e tutti e quattro i Nell. Allora sono in gioco 253 punti.\n\n## Tutti in Obenabe\n\nNel secondo modo di giocare valgono le regole dell'Obenabe (siehe Begriff \"expressions_obenabe\") con due cambiamenti:\n\n- **Prendere:** in cima sta il Puur, poi il Nell, solo dopo l'asso.\n- **Contare:** al posto degli otto contano il Puur e il Nell, anche qui nel seme della prima presa.\n\n## Fonti\n\n- [Cours Tutti](https://www.jassbielbienne.ch/dokus/cours_tutti.pdf), Club de Jass Romand Biel-Bienne, per la forma con 253 punti.\n- Il conteggio con 157 punti è prassi diffusa.\n- [Jassclub Tödi](https://www.jctoedi.ch/clubdesk/fileservlet?type=file&id=1000176), per il Tutti in Obenabe."
+  },
+  "expressions_undenufe": {
+    "faqs": [
+      {
+        "answer": "Una scelta senza briscola con l'ordine rovesciato. Il sei è la carta più alta, l'asso la più bassa.",
+        "question": "Che cos'è l'Undenufe nel jass?"
+      },
+      {
+        "answer": "Sei 11, Banner 10, otto 8, re 4, Ober 3, Under 2. Sette, nove e asso valgono 0.",
+        "question": "Quanto valgono le carte in Undenufe?"
+      }
+    ],
+    "id": "expressions_undenufe",
+    "metadata": {
+      "seoDescription": "Undenufe: il sei prende più di tutti e vale 11 punti, l'asso vale 0, l'otto 8. L'ordine delle prese e i punti a colpo d'occhio.",
+      "seoTitle": "Undenufe nel jass: regole, ordine, punti | Jass-Wiki",
+      "titel": "Undenufe"
+    },
+    "text": "L'Undenufe è il grande giorno del sei. Con la briscola lo si butta via senza guardare. Qui è la carta più alta e l'asso la più bassa.\n\n## Che cosa prende\n\nNon c'è briscola. La presa va alla carta più bassa del seme giocato.\n\n[[karten: schilten-6!, schilten-7, schilten-8, schilten-9, schilten-banner, schilten-under, schilten-ober, schilten-koenig, schilten-ass | L'ordine in Undenufe, a sinistra la carta che prende tutte le altre | Undenufe]]\n\nIl re nel suo seme batte ancora una sola carta: l'asso.\n\n## Che cosa conta\n\n| Carta | Punti |\n|---|---|\n| Sei | 11 |\n| Banner (siehe Begriff \"expressions_banner\") | 10 |\n| Otto | 8 |\n| Re | 4 |\n| Ober | 3 |\n| Under | 2 |\n| Sette, nove, asso | 0 |\n\nIl sei e l'asso si scambiano quindi anche i punti. Tutto il resto conta come in Obenabe (siehe Begriff \"expressions_obenabe\"), con l'ultima presa sono 157 punti.\n\n## Nei saggi\n\nAnche nei saggi (siehe Begriff \"expressions_weis\") conta l'ordine rovesciato. Una sequenza di tre a partire dal sei è perciò migliore di una che arriva fino all'asso. Nel Coiffeur (siehe Begriff \"variants_family_coiffeur_schieber\") l'Undenufe conta sei volte."
   },
   "expressions_verdeckte_ansage": {
     "faqs": [

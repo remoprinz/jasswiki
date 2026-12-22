@@ -259,3 +259,16 @@ Prüfliste für die Muttersprachler: `i18n/PRUEFLISTE-FR.md` und `i18n/PRUEFLIST
 | Querstrich (Rampo) | trait en travers | segno di traverso | Vorschlag | |
 | Jassteppich, Zettel | tapis de jass, billet | tappeto da jass, biglietto | Vorschlag | |
 | Härdöpfel, Sack, Vogel | « Härdöpfel » (pomme de terre), « Sack » (sac), « Vogel » (oiseau) | «Härdöpfel» (patata), «Sack» (sacco), «Vogel» (uccello) | offen | Wörter vom Tisch, Bedeutung einmal in Klammern |
+
+## Rest, Paket c, erster Teil: Ansagen (22.12.26)
+
+| DE | FR | IT | Status | Quelle, Begründung |
+|---|---|---|---|---|
+| Trumpf (Artikeltitel) | Atout | Briscola | gesetzt | App |
+| Ansage (Spielart) | choix | scelta | gesetzt | SCHIRI 22.12. |
+| Quer, Guschti, Mary, Mitte, Slalom, Tutti, Misère | Namen bleiben | Namen bleiben | gesetzt | Namen der Ansagen |
+| Zwischendurch, Gusti, Tännli, Mezzo, Zickzack | deutsch in Guillemets | ebenso | offen | Prüfliste |
+| oben / unten übergeben (Slalom) | passer la main en haut / en bas | cedere la mano in alto / in basso | offen | Prüfliste |
+| Verwerfen bei Quer | Défausse au Quer | Scarto nel Quer | Vorschlag | wie App «Défausse au Slalom» |
+| französisches Blatt: Ecke, Herz, Kreuz, Schaufel | carreau, cœur, trèfle, pique | quadri, cuori, fiori, picche | gesetzt | App (Eichel = Ecke) |
+| zählt fünffach / sechsfach (Coiffeur) | compte cinq fois / six fois | conta cinque volte / sei volte | Vorschlag | |

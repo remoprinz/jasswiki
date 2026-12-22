@@ -25,11 +25,11 @@ Chaque ligne donne le mot allemand, notre choix en français, une phrase tirée 
 | Allemand | Notre choix | Phrase d'exemple | Article (adresse sur jasswiki.ch) | Pourquoi la question | Autre forme | Oui / je dis … |
 |---|---|---|---|---|---|---|
 | Under, Ober, Banner | Under, Ober, Banner | Huitième donne : le plus d'Ober possible | /varianten/guggitaler/ (variants_family_guggitaler) | noms allemands des cartes conservés. Jeu français : valet, dame, dix | valet, dame, dix | |
-| Puur (Trumpf-Under) | bour | L'Under compte autant que le bour au jass. | /varianten/tschau-sepp/ (variants_learning_tschau_sepp) | orthographe, minuscule | bourg, Puur | |
-| Nell (Trumpf-Neun) | nell | Le nell est le neuf de la couleur d'atout. | /schieber/ (general_schieber) | orthographe | nel, näll | |
+| Puur (Trumpf-Under) | bour | L'Under devient le bour, le neuf le nell. | /ansagen/trumpffarbe/ (expressions_trumpffarbe) | orthographe, minuscule | bourg, Puur | |
+| Nell (Trumpf-Neun) | nell | L'Under devient le bour, le neuf le nell. | /ansagen/trumpffarbe/ (expressions_trumpffarbe) | orthographe | nel, näll | |
 | blutter Puur, blutte Karte | bour sec, carte sèche | On en arrive là lorsque le partenaire pourrait faire tous les plis restants et que son propre «Bock» sec lui barre la route. | /regeln/fehler-verstoesse/verschlagen/ (regeln_verschlagen) | « sec » vient de la langue générale des cartes |  | |
 | Bock (höchste verbliebene Karte einer Farbe) | « Bock » | Qui enchérit nomme une couleur comme atout ou « Bock ». | /varianten/bolschewik-4-spieler/ (variants_strategic_bolschewik) | mot allemand conservé | carte maîtresse | |
-| Schilten im französischen Blatt der App | Schilten (wiki), « Pique » (appli) | L'as et le roi de Schilten rapportent au moins 15. | /varianten/sidi-barrani/ (variants_strategic_sidi_barrani) | diffère de l'appli |  | |
+| Schilten im französischen Blatt der App | Schilten (wiki), « Pique » (appli) | Les quatre : Eichel, Rosen, Schellen ou Schilten. | /ansagen/trumpffarbe/ (expressions_trumpffarbe) | diffère de l'appli |  | |
 
 ### Déroulement du jeu
 
@@ -82,7 +82,6 @@ Chaque ligne donne le mot allemand, notre choix en français, une phrase tirée 
 | Wand (Kartenreihe) | « Wand » |  | pas encore dans un article | mot allemand conservé |  | |
 | Brättli (Sechser bis Neuner) | « Brättli » |  | pas encore dans un article | mot allemand conservé | petites cartes | |
 | Hoch-Tief, Tief-höher | « Hoch-Tief », « Tief-höher » |  | pas encore dans un article | mot allemand conservé, l'appli dit « Haut-bas » | haut-bas | |
-| übergeben (Slalom) | passer la main |  | pas encore dans un article | forme créée par nous |  | |
 | Untertrumpfen | sous-couper | La limite du sous-coupage vaut aussi ici. | /regeln/fehler-verstoesse/nichtfarben/ (nichtfarben) | repris de la belote |  | |
 
 ### Sortes de jass
@@ -92,7 +91,7 @@ Chaque ligne donne le mot allemand, notre choix en français, une phrase tirée 
 | Bieten, Gebot, Meistbietender | enchérir, enchère, le plus offrant | Qui a enchéri en dernier est le preneur. | /varianten/sidi-barrani/ (variants_strategic_sidi_barrani) | repris de la belote et du bridge |  | |
 | Doppeln, Kontern | contrer, surcontrer | Elle lui reste, même contre le six d'atout | /varianten/schafhauser-3-spieler/ (variants_strategic_schafhauser) | repris de la belote et du bridge |  | |
 | Bockmatsch (Bolschewik) | match en Bock | Une donne en Bock, toutes les cartes et le dernier pli · 250 | /varianten/bolschewik-4-spieler/ (variants_strategic_bolschewik) | forme créée par nous |  | |
-| Puur zu dritt, Nell zu viert | bour troisième, nell quatrième | L'échelle va par dizaines : 50 nell troisième, 60 bour troisième, 70 nell quatrième, 80 bour quatrième, jusqu'à 120 bour sixième. | /varianten/sidi-barrani/ (variants_strategic_sidi_barrani) | repris du bridge |  | |
+| Puur zu dritt, Nell zu viert | bour troisième, nell quatrième | En règle générale : le bour troisième ou le nell quatrième font un atout fort. | /ansagen/trumpffarbe/ (expressions_trumpffarbe) | repris du bridge |  | |
 | Eröffnung, Hilfe, Ass-Ansage (Sidi-Barrani) | ouverture, aide, enchère d'as | L'enchère d'as est pourtant une enchère comme une autre. | /varianten/sidi-barrani/ (variants_strategic_sidi_barrani) | forme créée par nous |  | |
 | Ansage beim Differenzler | pronostic | Exemple : les pronostics totalisent 140. | /varianten/differenzler-zu-dritt/ (variants_strategic_differenzler_drei) | choisi par nous | annonce | |
 | Differenz | écart | Au tournoi de l'EDJV, seul l'écart compte. | /varianten/differenzler-verdeckt/ (variants_strategic_differenzler_verdeckt) | mot de l'appli (Coiffeur) | différence | |
@@ -121,3 +120,13 @@ Chaque ligne donne le mot allemand, notre choix en français, une phrase tirée 
 | Oben, Mitte, unten auf der Tafel | en haut, au milieu, en bas | Cela fait un trait au milieu pour 50, deux traits en bas pour 40 et à droite le chiffre 7. | /regeln/schreiben/schreibweise/ (weis_rules_notation_basics) | traduit par nous |  | |
 | Querstrich (Rampo) | trait en travers | Un trait en travers sur l'ardoise au Schellenjass. | /begriffe/punktebegriffe/rampo/ (expressions_rampo) | forme créée par nous | barre | |
 | Jassteppich | tapis de jass | Le papier est placé face cachée sous le tapis de jass | /varianten/differenzler-verdeckt/ (variants_strategic_differenzler_verdeckt) | traduit par nous |  | |
+
+### Choix
+
+| Allemand | Notre choix | Phrase d'exemple | Article (adresse sur jasswiki.ch) | Pourquoi la question | Autre forme | Oui / je dis … |
+|---|---|---|---|---|---|---|
+| Quer, Guschti, Mary, Mitte, Slalom (Namen der Ansagen) | noms allemands conservés | Quelle est la différence entre le Guschti et la Mary ? | /ansagen/quer/ (expressions_guschti) | mots allemands conservés |  | |
+| Zwischendurch, Gusti, Tännli, Mezzo, Zickzack | « Zwischendurch », « Gusti », « Tännli », « Mezzo », « Zickzack » | D'autres noms sont « Tännli » et « Mezzo ». | /ansagen/mitte/ (expressions_mitte) | mots allemands conservés |  | |
+| oben übergeben, unten übergeben (Slalom) | « passer la main en haut », « passer la main en bas » | Il existe pour cela une convention répandue pour la défausse : une carte au-dessus du Banner veut dire « passer la main en haut », une carte en dessous « passer la main en bas ». | /ansagen/slalom-zickzack/ (expressions_slalom) | forme créée par nous |  | |
+| Verwerfen | défausse, se défausser | Pour la défausse, on choisit entre la défausse classique et le « Querverwerfen » | /jassapps/online-jass/jass-app-ch/ (jassapps_jass_fuer_windows) | mot de l'appli |  | |
+| Eine Ansage ohne Trumpf | un choix sans atout | Un choix sans atout avec l'ordre inversé. | /ansagen/undenufe/ (expressions_undenufe) | choisi par nous pour réserver « annonce » aux annonces |  | |

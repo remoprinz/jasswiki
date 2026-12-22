@@ -37,7 +37,7 @@ Ogni riga riporta la parola tedesca, la nostra scelta in italiano, una frase tra
 |---|---|---|---|---|---|---|
 | Spiel (eine Verteilung) | mano | Ridare le carte: la mano viene annullata. | /weis-regeln/weispunkte/ (expressions_weis) | parola dell'app | smazzata | |
 | Vorhand | chi è di mano | Appena chi è di mano ha scelto o passato. | /regeln/spielablauf/trumpfansage/ (trumpfansage) | parola dell'app |  | |
-| ansagen (Trumpf, Spielart) | scegliere, la scelta | · Il «König» sceglie Schellen come briscola. | /varianten/bieter/ (variants_strategic_bieder) | scelto da noi per riservare «dichiarare» ai saggi. L'app chiama chi sceglie «Dichiaratore» | chiamare | |
+| ansagen (Trumpf, Spielart) | scegliere, la scelta | Chi sceglie decide con che cosa si comincia. | /ansagen/slalom-zickzack/ (expressions_slalom) | scelto da noi per riservare «dichiarare» ai saggi. L'app chiama chi sceglie «Dichiaratore» | chiamare | |
 | schieben, «geschoben» | passare, «passo» | Appena un passo decide, il confronto finisce: | /weis-regeln/weispunkte/ (expressions_weis) | parola detta al tavolo, tradotta da noi | «schiebo», «geschoben» | |
 | ausspielen | uscire, l'uscita | Chi arriva per primo a 17 vince ed esce. | /varianten/pandur/ (variants_strategic_pandur) | più forme in uso | aprire, attaccare | |
 | Stich kehren | girare la presa | L'ultimo della presa ha tempo finché la presa è girata. | /weis-regeln/weispunkte/ (expressions_weis) | forma creata da noi | raccogliere la presa | |
@@ -80,7 +80,6 @@ Ogni riga riporta la parola tedesca, la nostra scelta in italiano, una frase tra
 | schmieren | caricare | B carica il suo Banner: è lo «schmieren» | /varianten/sidi-barrani/ (variants_strategic_sidi_barrani) | ripreso dalla briscola |  | |
 | am Drücker, Wand, Brättli | in tedesco, tra virgolette |  | non ancora in un articolo | parole tedesche mantenute |  | |
 | Hoch-Tief, Tief-höher | «Hoch-Tief», «Tief-höher» |  | non ancora in un articolo | parola tedesca mantenuta | alto-basso | |
-| übergeben (Slalom) | cedere la mano |  | non ancora in un articolo | forma creata da noi |  | |
 | Austrumpfen | tirare briscola | Briscola: tirare briscola, «Tirare briscola alto o basso», «Nell prima del Puur» | /schieber/ (general_schieber) | parola dell'app |  | |
 | Untertrumpfen | «Untertrumpfen», giocare una briscola più bassa | Nel jass si può giocare una briscola più bassa? | /regeln/regelgrundlagen/ (general_most_important_rules) | nessuna fonte, parola tedesca mantenuta | sottotagliare | |
 
@@ -91,11 +90,11 @@ Ogni riga riporta la parola tedesca, la nostra scelta in italiano, una frase tra
 | Bieten, Gebot, Meistbietender | offrire, offerta, il miglior offerente | Il miglior offerente · Il suo partner · Ogni «Bauer» | /varianten/bieter/ (variants_strategic_bieder) | scelto da noi | licitare, licitazione | |
 | Doppeln, Kontern | contrare, surcontrare | Match in Bock, offerto e contrato · 1542 | /varianten/bolschewik-4-spieler/ (variants_strategic_bolschewik) | ripreso dal bridge |  | |
 | Bockmatsch (Bolschewik) | match in Bock | Match in Bock, offerto e contrato · 1542 | /varianten/bolschewik-4-spieler/ (variants_strategic_bolschewik) | forma creata da noi |  | |
-| Puur zu dritt, Nell zu viert | Puur terzo, Nell quarto | La scala va per decine: 50 Nell terzo, 60 Puur terzo, 70 Nell quarto, 80 Puur quarto, fino a 120 Puur sesto. | /varianten/sidi-barrani/ (variants_strategic_sidi_barrani) | ripreso dal bridge |  | |
+| Puur zu dritt, Nell zu viert | Puur terzo, Nell quarto | Come regola pratica: il Puur terzo o il Nell quarto fanno una briscola forte. | /ansagen/trumpffarbe/ (expressions_trumpffarbe) | ripreso dal bridge |  | |
 | Eröffnung, Hilfe, Ass-Ansage (Sidi-Barrani) | apertura, aiuto, offerta d'asso | L'offerta d'asso è però un'offerta come un'altra. | /varianten/sidi-barrani/ (variants_strategic_sidi_barrani) | forma creata da noi |  | |
 | Passe (EDJV-Turnier) | serie («Passen») | Un turno ha 16 mani, 4 serie («Passen») di 4 mani ciascuna | /varianten/differenzler-verdeckt/ (variants_strategic_differenzler_verdeckt) | scelto da noi | passata | |
 | Ansage beim Differenzler | pronostico | Che cos'è il pronostico aperto nel jass? | /begriffe/punktebegriffe/offene-ansage/ (expressions_offene_ansage) | scelto da noi |  | |
-| Differenz | differenza | Qual è la differenza con il pronostico aperto? | /begriffe/punktebegriffe/verdeckte-ansage/ (expressions_verdeckte_ansage) | scelto da noi | scarto | |
+| Differenz | differenza | Qual è la differenza tra Guschti e Mary? | /ansagen/quer/ (expressions_guschti) | scelto da noi | scarto | |
 | Gutschrift | abbuono | Dopo ogni mano toglie l'abbuono dalla sua differenza | /varianten/differenzler-zu-dritt/ (variants_strategic_differenzler_drei) | scelto da noi |  | |
 | Ansage beim Chratze | chiamata | Che cosa significa «Chratze» come chiamata? | /varianten/chratze/ (variants_chratze) | scelto da noi |  | |
 | Bieter und Schafhauser: König, Bauern, Bauernpartei | «König», «Bauern», «Bauernpartei» | La «Bauernpartei» segna il «match con premio» | /varianten/bieter/ (variants_strategic_bieder) | nomi tedeschi dei ruoli mantenuti | il re, i contadini | |
@@ -121,3 +120,13 @@ Ogni riga riporta la parola tedesca, la nostra scelta in italiano, una frase tra
 | Oben, Mitte, unten auf der Tafel | in alto, al centro, in basso | Sono un segno al centro per 50, due segni in basso per 40 e a destra il numero 7. | /regeln/schreiben/schreibweise/ (weis_rules_notation_basics) | tradotto da noi |  | |
 | Querstrich (Rampo) | segno di traverso | Un segno di traverso sulla lavagna nello Schellenjass. | /begriffe/punktebegriffe/rampo/ (expressions_rampo) | forma creata da noi | barra | |
 | Jassteppich | tappeto da jass | Il foglietto va coperto sotto il tappeto da jass | /varianten/differenzler-verdeckt/ (variants_strategic_differenzler_verdeckt) | tradotto da noi |  | |
+
+### Scelte
+
+| Tedesco | La nostra scelta | Frase d'esempio | Articolo (indirizzo su jasswiki.ch) | Perché la domanda | Altra forma | Sì / io dico … |
+|---|---|---|---|---|---|---|
+| Quer, Guschti, Mary, Mitte, Slalom (Namen der Ansagen) | nomi tedeschi mantenuti | Qual è la differenza tra Guschti e Mary? | /ansagen/quer/ (expressions_guschti) | parole tedesche mantenute |  | |
+| Zwischendurch, Gusti, Tännli, Mezzo, Zickzack | «Zwischendurch», «Gusti», «Tännli», «Mezzo», «Zickzack» | Altri nomi sono «Tännli» e «Mezzo». | /ansagen/mitte/ (expressions_mitte) | parole tedesche mantenute |  | |
+| oben übergeben, unten übergeben (Slalom) | «cedere la mano in alto», «cedere la mano in basso» | Per questo c'è una convenzione diffusa per lo scarto: una carta sopra il Banner significa «cedere la mano in alto», una carta sotto «cedere la mano in basso». | /ansagen/slalom-zickzack/ (expressions_slalom) | forma creata da noi |  | |
+| Verwerfen | scarto, scartare | Segnali tra partner: la panoramica, il «Querverwerfen», «Scarto nello Slalom», «Scarto nel Quer» | /schieber/ (general_schieber) | parola dell'app |  | |
+| Eine Ansage ohne Trumpf | una scelta senza briscola | Una scelta senza briscola con l'ordine rovesciato. | /ansagen/undenufe/ (expressions_undenufe) | scelto da noi per riservare «dichiarare» ai saggi |  | |

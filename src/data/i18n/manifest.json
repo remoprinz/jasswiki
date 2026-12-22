@@ -1331,5 +1331,101 @@
       "uebersetzt": "2026-12-22",
       "lektorat": "offen"
     }
+  },
+  "expressions_guschti": {
+    "deHash": "0467467059a9252034e8906732f02a5c16e46a2b56db4424439e432b68f497ec",
+    "deStand": "b82d926",
+    "fr": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "offen"
+    },
+    "it": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "offen"
+    }
+  },
+  "expressions_mitte": {
+    "deHash": "cb384bc9055a467f3c496447c9cfef9871bf2a5c46ef6a377a4907bc3e198f45",
+    "deStand": "b82d926",
+    "fr": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "offen"
+    },
+    "it": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "offen"
+    }
+  },
+  "expressions_obenabe": {
+    "deHash": "80c877e6f0e068999f155fbfbb5aed3397951d90c6c07a9a9676f7e231d366f1",
+    "deStand": "b82d926",
+    "fr": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "offen"
+    },
+    "it": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "offen"
+    }
+  },
+  "expressions_slalom": {
+    "deHash": "8285ebc3f339f841ed63c4856f2060b6f64c0853ca73d152ecc699ce29d7d99b",
+    "deStand": "b82d926",
+    "fr": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "offen"
+    },
+    "it": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "offen"
+    }
+  },
+  "expressions_undenufe": {
+    "deHash": "8515b2bc9f80df44968129aa7672bb7fef10e9b5a9224b1736ac1f72d5f92684",
+    "deStand": "b82d926",
+    "fr": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "offen"
+    },
+    "it": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "offen"
+    }
+  },
+  "expressions_trumpffarbe": {
+    "deHash": "89d303dd2095fac23fea0ee3a01d69f8d1328182622e9f2a4b1fe9302a0952f8",
+    "deStand": "b82d926",
+    "fr": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "offen"
+    },
+    "it": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "offen"
+    }
+  },
+  "expressions_tutti": {
+    "deHash": "b68c1e751e62345827f1930be2d0bb2c51e715e0b7464245fbe3cc2682da4091",
+    "deStand": "b82d926",
+    "fr": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "offen"
+    },
+    "it": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "offen"
+    }
+  },
+  "expressions_misere": {
+    "deHash": "30a278c5f61fb6f47ee2a112aa0ebb7455cfd025e146d6c76f6a66391ba625c2",
+    "deStand": "b82d926",
+    "fr": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "offen"
+    },
+    "it": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "offen"
+    }
   }
 }
