@@ -7,7 +7,7 @@
     },
     "jassapps": {
       "h1": "Online jassen und Jass-Apps",
-      "seoTitle": "Online jassen: alle Jass-Apps im Vergleich | Jass-Wiki",
+      "seoTitle": "Online jassen: alle Jass-Apps im Vergleich | JassWiki",
       "seoDescription": "Wo kann man online jassen? Der Jassverband Schweiz vergleicht Jass-Apps und Jass-Seiten im Browser: Kosten, Konto, Werbung, Jassarten und Geräte.",
       "einleitung": "Jass-Apps dienen drei Zwecken: online jassen, gegen den Computer üben und am Tisch die Punkte schreiben. Der Jassverband Schweiz stellt die Apps hier nach Zweck geordnet vor. Stand: Dezember 2026.\n\nDie offizielle App des Verbands ist JassGuru (siehe Begriff \"jassapps_jassguru\"). Sie dient allen drei Zwecken.\n\n## Wo kann ich online jassen?\n\nSofort auf [JassGuru](https://jassguru.ch/arena/solo/). Man jasst im Browser oder in der App. Gäste starten direkt. Am Tisch sitzt die Jass-KI Albis 001 als Partner, oder man jasst mit Freunden.",
       "faqs": [
@@ -44,7 +44,7 @@
     },
     "jassapps/online-jass": {
       "h1": "Online-Jass",
-      "seoTitle": "Online-Jass: alle Wege, im Netz zu jassen | Jass-Wiki",
+      "seoTitle": "Online-Jass: alle Wege, im Netz zu jassen | JassWiki",
       "seoDescription": "Wo man online jassen kann: die Angebote im Überblick, sachlich beschrieben vom Jassverband Schweiz. Mit Freunden, gegen den Computer und als Gast.",
       "einleitung": "Online jassen kann man im Browser und in Apps: mit Freunden, an offenen Tischen und gegen den Computer. Der Jassverband Schweiz nennt hier die Angebote und was sie nach eigenen Angaben bieten. Stand: November 2026.\n\nDie App des Verbands ist [JassGuru](https://jassguru.ch/online-jassen/). Dort jasst man Schieber online, auch als Gast, mit der Jass-KI (siehe Begriff \"jass_ki\") Albis 001 als Partner und als Gegner. Alle Wege zeigt die Seite [Online jassen](https://jassguru.ch/online-jassen/) auf jassguru.ch.\n\n## Angebote im Überblick\n\n| Angebot | Wo | Jassarten | Mit wem |\n|---|---|---|---|\n| JassGuru (siehe Begriff \"jassapps_jassguru\") | Browser, iPhone, Android | Schieber | Jassfreunde am privaten Tisch, offene Tische, Jass-KI Albis 001 |\n| «Jass.ch» (siehe Begriff \"jassapps_jassch\") von Swisslos | iPhone, iPad, Browser | Differenzler, Schieber, Coiffeur | Computer in der App, Menschen auf der Website |\n| «SwissJass+» (siehe Begriff \"jassapps_swissjass\") | iPhone, iPad, Android | Schieber, Coiffeur, Differenzler | Computer, Mitspieler über WLAN und Bluetooth, online |\n| JassPro (siehe Begriff \"jassapps_jasspro\") | iPhone, iPad, Android, Browser | Einfach, Schaufel doppelt, Obenabe/Undenufe, Slalom | Freunde, andere Spieler, virtuelle Gegner |\n| [wyys.ch](https://wyys.ch/) | Browser | Schieber, Coiffeur, Differenzler, Molotow | Bots oder Freunde per Code, mit einem Namen statt eines Kontos |\n| jassli.ch | Browser | Schieber | Bots oder Freunde |\n| Jassstube (siehe Begriff \"jassapps_jassstube\") | Browser | Schieber, Coiffeur | Drei Computerspieler, Konto entfällt |\n| jass-app.ch (siehe Begriff \"jassapps_jass_fuer_windows\") | Windows 11, Tischjass im Browser | Schieber, Coiffeur, Tischjass | Computerspielerin als Partnerin und zwei Computergegner, im Tischjass eine Computergegnerin |\n| «Chasch Jasse?» (siehe Begriff \"jassapps_chasch_jasse\") | iPhone, iPad, Browser, Android im Betatest | Schieber, Coiffeur, Differenzler, Sidi Barrani und weitere, 19 Spiele | Computerfiguren, Freunde online, öffentlicher Stammtisch |\n| jassfreunde.ch | Website | Schieber, Differenzler, Guggitaler | Mitspieler online |\n| jasse.ch | Browser | Schieber, Molotow | Computerspieler, auch als Gast |\n| Jass von Sensetrails | iPhone, iPad, Android | Schieber, Pomme | Drei virtuelle Gegner, läuft ohne Internet und ohne Konto |\n| Jassen Online von DonkeyCat | iPhone, Android | Schieber | Freunde, Computer, online |\n\nDie Angaben stammen von den Anbietern und aus den App Stores.",
       "faqs": [
@@ -76,7 +76,7 @@
     },
     "jassapps/tisch-jass": {
       "h1": "Jasstafel-Apps",
-      "seoTitle": "Jasstafel-Apps: Punkte schreiben am Tisch | Jass-Wiki",
+      "seoTitle": "Jasstafel-Apps: Punkte schreiben am Tisch | JassWiki",
       "seoDescription": "Apps, die am Jasstisch die Punkte schreiben: für Schieber, Coiffeur und weitere Jassarten. Übersicht des Jassverbands Schweiz.",
       "einleitung": "Apps für den Jasstisch schreiben die Punkte und zeigen den Stand. Die Übersicht aller Apps steht im Artikel «Jasstafel-Apps» (siehe Begriff \"jassapps_jasstafel\")."
     },
@@ -87,10 +87,10 @@
       "einleitung": "Wörter mit eigenem Artikel in einer anderen Rubrik, etwa Schneider, Matsch oder Stöck, führen direkt dorthin."
     },
     "geschichte": {
-      "seoTitle": "Geschichte und Kultur des Jassens: Herkunft, Wörter, Tradition | Jass-Wiki"
+      "seoTitle": "Geschichte und Kultur des Jassens: Herkunft, Wörter, Tradition | JassWiki"
     },
     "weis-regeln": {
-      "seoTitle": "Wys und Stöck: Regeln und Punkte beim Jassen | Jass-Wiki",
+      "seoTitle": "Wys und Stöck: Regeln und Punkte beim Jassen | JassWiki",
       "seoDescription": "Die Regeln zum Wys beim Jassen: welche Kartenfolgen und vier Gleiche zählen, wie viele Punkte sie bringen, welcher Wys höher ist und wann die Stöck zählen."
     }
   },
