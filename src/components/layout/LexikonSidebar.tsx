@@ -4,6 +4,8 @@ import { useRouter } from 'next/router';
 import { ChevronRight } from 'lucide-react';
 import { artikelAdresse } from '@/lib/url-utils';
 import { artikel, einstieg, rubriken, type GEintrag } from '@/lib/gliederung';
+import { fassungDa, sprachPfad, type Sprache } from '@/lib/sprachen';
+import { gliederungsName, useRahmen, type RahmenSchluessel } from '@/lib/rahmen';
 
 /* ---------------------------------------------------------------------------
    SEITENNAVIGATION (Jens, Bauhütte 203, 30.10.2026)
@@ -29,10 +31,20 @@ interface Knoten {
 }
 
 
-const META_SEITEN = [
-  { name: 'Referenzen und Quellen', href: '/referenzen/' },
-  { name: 'Taxonomie des Jassens', href: '/taxonomie/' },
+const META_SEITEN: { wort: RahmenSchluessel; href: string }[] = [
+  { wort: 'nav.referenzen', href: '/referenzen/' },
+  { wort: 'nav.taxonomie', href: '/taxonomie/' },
 ];
+
+/**
+ * In welcher Sprache der Baum steht (KELLE 22.12.2026). Auf einer Sprachseite tragen Bereiche und Kapitel ihren Namen
+ * aus src/data/i18n/rahmen.json. Ein Artikel mit Fassung in dieser Sprache trägt deren Titel und führt zur Sprachseite,
+ * jeder andere bleibt deutsch und führt zum deutschen Artikel. Bereichs- und Kapitelseiten gibt es allein auf Deutsch.
+ */
+interface BaumSprache {
+  sprache: Sprache;
+  titel: Record<string, string>;
+}
 
 /**
  * Der Baum folgt src/data/gliederung.json (Schritt 3, 22.11.2026): Einstieg,
@@ -40,34 +52,38 @@ const META_SEITEN = [
  * ihrer Reihenfolge. Ein Verweis steht als Seite im Baum und führt zum Artikel
  * an seinem eigenen Ort; die Kette der Seite findet zuerst diesen Ort.
  */
-const blatt = (e: GEintrag, ebene: 2 | 3, eltern: string): Knoten[] => {
+const blatt = (e: GEintrag, ebene: 2 | 3, eltern: string, in_?: BaumSprache): Knoten[] => {
   const a = artikel(e.id);
   if (!a) return [];
-  const href = artikelAdresse(a);
-  return [{ key: e.art === 'verweis' ? `${eltern}>${href}` : href, name: a.metadata.category.topic, href, ebene, kinder: [] }];
+  const deutsch = artikelAdresse(a);
+  const uebersetzt = !!in_ && fassungDa(e.id, in_.sprache);
+  const href = uebersetzt ? sprachPfad(deutsch, in_.sprache) : deutsch;
+  const name = (uebersetzt && in_.titel[e.id]) || a.metadata.category.topic;
+  return [{ key: e.art === 'verweis' ? `${eltern}>${deutsch}` : deutsch, name, href, ebene, kinder: [] }];
 };
 
-const baumBauen = (): Knoten[] => {
+const baumBauen = (in_?: BaumSprache): Knoten[] => {
+  const g = (name: string) => gliederungsName(in_?.sprache ?? null, name);
   const baum: Knoten[] = [
-    { key: '/jassen/', name: 'Jassen', href: '/jassen/', ebene: 1, kinder: [] },
-    { key: einstieg.adresse, name: einstieg.name, href: einstieg.adresse, ebene: 1, kinder: [] },
+    { key: '/jassen/', name: g('Jassen'), href: '/jassen/', ebene: 1, kinder: [] },
+    { key: einstieg.adresse, name: g(einstieg.name), href: einstieg.adresse, ebene: 1, kinder: [] },
   ];
   rubriken.forEach((r) => {
     const kinder: Knoten[] = r.teile.flatMap((t) =>
       t.art === 'eintrag'
-        ? blatt(t.eintrag, 2, r.adresse)
+        ? blatt(t.eintrag, 2, r.adresse, in_)
         : [
             {
               key: t.kapitel.href,
-              name: t.kapitel.name,
+              name: g(t.kapitel.name),
               href: t.kapitel.href,
               ebene: 2 as const,
-              kinder: t.kapitel.eintraege.flatMap((e) => blatt(e, 3, t.kapitel.href)),
+              kinder: t.kapitel.eintraege.flatMap((e) => blatt(e, 3, t.kapitel.href, in_)),
             },
           ],
     );
-    if (r.darstellung === 'alphabet') kinder.sort((a, b) => a.name.localeCompare(b.name, 'de'));
-    baum.push({ key: r.adresse, name: r.name, href: r.adresse, ebene: 1, kinder });
+    if (r.darstellung === 'alphabet') kinder.sort((a, b) => a.name.localeCompare(b.name, in_?.sprache ?? 'de'));
+    baum.push({ key: r.adresse, name: g(r.name), href: r.adresse, ebene: 1, kinder });
   });
   return baum;
 };
@@ -76,6 +92,17 @@ let baumEinmal: Knoten[] | null = null;
 const derBaum = (): Knoten[] => {
   baumEinmal ??= baumBauen();
   return baumEinmal;
+};
+
+/** Der Baum einer Sprache, je Sprache einmal gebaut: Die Titel einer Sprache sind auf jeder ihrer Seiten dieselben. */
+const sprachBaeume = new Map<Sprache, Knoten[]>();
+const derSprachBaum = (in_: BaumSprache): Knoten[] => {
+  let baum = sprachBaeume.get(in_.sprache);
+  if (!baum) {
+    baum = baumBauen(in_);
+    sprachBaeume.set(in_.sprache, baum);
+  }
+  return baum;
 };
 
 /** Die Hauptbereiche in der Reihenfolge der Leiste, auch für den Kopf. */
@@ -118,9 +145,9 @@ export const bereichFuer = (pfad: string): { name: string; href: string } | unde
 const offenAus = (kette: Knoten[]): Set<string> =>
   new Set(kette.filter((k) => k.kinder.length > 0).map((k) => k.key));
 
-const Pfeil: React.FC<{ offen: boolean; name: string; ziel: string; onClick: () => void }> = ({
+const Pfeil: React.FC<{ offen: boolean; etikett: string; ziel: string; onClick: () => void }> = ({
   offen,
-  name,
+  etikett,
   ziel,
   onClick,
 }) => (
@@ -129,7 +156,7 @@ const Pfeil: React.FC<{ offen: boolean; name: string; ziel: string; onClick: () 
     className="jw-nav-pfeil"
     aria-expanded={offen}
     aria-controls={ziel}
-    aria-label={offen ? `${name} zuklappen` : `${name} aufklappen`}
+    aria-label={etikett}
     onClick={onClick}
   >
     <ChevronRight aria-hidden className="jw-nav-pfeil-zeichen" width={14} height={14} strokeWidth={2} />
@@ -148,8 +175,10 @@ const idVon = (key: string) => `nav${key.replace(/[^a-z0-9]+/gi, '-')}`.replace(
 // eslint-disable-next-line @typescript-eslint/no-unused-vars
 export const LexikonSidebar = (_props: { telefon?: boolean }) => {
   const router = useRouter();
-  const baum = derBaum();
+  const { sprache, t, titel } = useRahmen();
+  const baum = sprache ? derSprachBaum({ sprache, titel }) : derBaum();
   const pfad = pfadVon(router.asPath);
+  const etikett = (name: string, istOffen: boolean) => t(istOffen ? 'nav.zuklappen' : 'nav.aufklappen', { name });
   const { kette, genau } = useMemo(() => ketteZu(baum, pfad), [baum, pfad]);
   const aktivKey = genau ? kette[kette.length - 1]?.key : undefined;
   const imPfad = useMemo(() => new Set(kette.map((k) => k.key)), [kette]);
@@ -204,7 +233,7 @@ export const LexikonSidebar = (_props: { telefon?: boolean }) => {
         <li key={k.key} className={`jw-nav-bereich${istOffen ? ' ist-offen' : ''}`}>
           <div className={`jw-nav-zeile${k.key === aktivKey ? ' ist-aktiv' : ''}`}>
             {verweis(k, 'jw-nav-haupt')}
-            {hatKinder ? <Pfeil offen={istOffen} name={k.name} ziel={ziel} onClick={() => umschalten(k)} /> : <Wegweiser />}
+            {hatKinder ? <Pfeil offen={istOffen} etikett={etikett(k.name, istOffen)} ziel={ziel} onClick={() => umschalten(k)} /> : <Wegweiser />}
           </div>
           {istOffen && (
             <ul id={ziel} className="jw-nav-liste2">
@@ -220,7 +249,7 @@ export const LexikonSidebar = (_props: { telefon?: boolean }) => {
         <li key={k.key}>
           <div className={`jw-nav-zeile${k.key === aktivKey ? ' ist-aktiv' : ''}`}>
             {verweis(k, 'jw-nav-unter')}
-            {hatKinder ? <Pfeil offen={istOffen} name={k.name} ziel={ziel} onClick={() => umschalten(k)} /> : <Wegweiser />}
+            {hatKinder ? <Pfeil offen={istOffen} etikett={etikett(k.name, istOffen)} ziel={ziel} onClick={() => umschalten(k)} /> : <Wegweiser />}
           </div>
           {istOffen && (
             <ul id={ziel} className="jw-nav-liste3">
@@ -235,8 +264,8 @@ export const LexikonSidebar = (_props: { telefon?: boolean }) => {
   };
 
   return (
-    <nav className="jw-nav" aria-label="Themen">
-      <p className="jw-nav-titel">Themen</p>
+    <nav className="jw-nav" aria-label={t('kopf.themen')}>
+      <p className="jw-nav-titel">{t('kopf.themen')}</p>
       <ul className="jw-nav-liste1">{baum.map(zweig)}</ul>
       <ul className="jw-nav-meta">
         {META_SEITEN.map((m) => {
@@ -248,7 +277,7 @@ export const LexikonSidebar = (_props: { telefon?: boolean }) => {
                 className={`jw-nav-meta-link${aktiv ? ' ist-aktiv' : ''}`}
                 aria-current={aktiv ? 'page' : undefined}
               >
-                {m.name}
+                {t(m.wort)}
               </Link>
             </li>
           );
