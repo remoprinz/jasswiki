@@ -1,10 +1,70 @@
 {
   "_hash": "sha256 von jq -c '.[id] | {text, faqs}' auf src/data/jass-content-v2.json zum Zeitpunkt der Übersetzung. Weicht der heutige Hash ab, ist die Übersetzung veraltet.",
-  "expressions_weis": {
-    "deHash": "23329c3e5af8b4733eabc441b0188e6dccf8a2b135bd1499ceeafdf73fe16af6",
-    "deStand": "3fab5d7",
+  "bietrunde": {
+    "deHash": "f4ce21a97a5ad5624e01aca70659eaafc52bf69c0fc3225998c9ac1635c68e72",
+    "deStand": "63acb4e",
     "fr": {
-      "uebersetzt": "2026-09-28",
+      "uebersetzt": "2026-12-22",
+      "lektorat": "offen"
+    },
+    "it": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "offen"
+    }
+  },
+  "expressions_doppeln_kontern": {
+    "deHash": "c39f729ca93bda21a37d287bab4f1f212cda03d14f7228b510c77d5030d5fc70",
+    "deStand": "6c8509e",
+    "fr": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "offen"
+    },
+    "it": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "offen"
+    }
+  },
+  "expressions_fort": {
+    "deHash": "8bc42cf1f5b2c292a9d341ae3ac9b54cf9f8a9ee65b052632171b33bf2962c05",
+    "deStand": "6c8509e",
+    "fr": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "offen"
+    },
+    "it": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "offen"
+    }
+  },
+  "expressions_leih_halten": {
+    "deHash": "915a2461fdadeafa653ea1c45c9fa392ec91d4e3c21f4b2bf142ade548b0f184",
+    "deStand": "6c8509e",
+    "fr": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "offen"
+    },
+    "it": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "offen"
+    }
+  },
+  "expressions_trio": {
+    "deHash": "f411149179c1769211a3c1201492815e7168ae0083eee44ad75049bf841079b3",
+    "deStand": "6c8509e",
+    "fr": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "offen"
+    },
+    "it": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "offen"
+    }
+  },
+  "expressions_weis": {
+    "deHash": "1a3ae214d79c2cca9299352be97f36fc1030bad773937c42fd1d038b5bb5f108",
+    "deStand": "6c8509e",
+    "fr": {
+      "uebersetzt": "2026-12-22",
       "lektorat": "offen"
     },
     "it": {
@@ -13,11 +73,623 @@
       "neu": true
     }
   },
-  "weis_rules_stock": {
-    "deHash": "17c46970918f9cc2a8ae9a7534d148f7011ff4ac6a08101558ce50b7506760c3",
-    "deStand": "3fab5d7",
+  "general_card_values": {
+    "deHash": "17aa960260265ed333487db604754768fd7ed781989796f7faf64c554477b0bd",
+    "deStand": "6c8509e",
     "fr": {
-      "uebersetzt": "2026-09-28",
+      "uebersetzt": "2026-12-22",
+      "lektorat": "offen"
+    },
+    "it": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "offen"
+    }
+  },
+  "general_most_important_rules": {
+    "deHash": "988fc0a7c27ad71d0ba34ba936d191bae14a4de61ffd43ea2f3ea37b902cb088",
+    "deStand": "6c8509e",
+    "fr": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "offen"
+    },
+    "it": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "offen"
+    }
+  },
+  "general_schieber": {
+    "deHash": "fdc2161fb5c22f02efdfe8f3c82cde5bdc9c0211148255dd39474be5c2bf0eda",
+    "deStand": "6c8509e",
+    "fr": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "offen"
+    },
+    "it": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "offen"
+    }
+  },
+  "jassapps_jass_fuer_windows": {
+    "deHash": "20def848f62533713a9bec93617e94510fc3548b483aa5e9d8cccec2319dab4d",
+    "deStand": "6c8509e",
+    "fr": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "offen"
+    },
+    "it": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "offen"
+    }
+  },
+  "jassapps_jassguru": {
+    "deHash": "33c79f8c49fad271d0f20ad0caee25507cbb10e00a5eb596ba1274fbbff676ca",
+    "deStand": "63acb4e",
+    "fr": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "offen"
+    },
+    "it": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "offen"
+    }
+  },
+  "jassapps_jassstube": {
+    "deHash": "7684fed0061ee60bd97684d1e75eb98cc90f7c974f99b6e36e63743ca635d91f",
+    "deStand": "6c8509e",
+    "fr": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "offen"
+    },
+    "it": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "offen"
+    }
+  },
+  "jassapps_jasstafel": {
+    "deHash": "fa2e41c151473dea3a5c4824ede1a31aba3bd64f02c31596f155e7e945ba8d88",
+    "deStand": "6c8509e",
+    "fr": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "offen"
+    },
+    "it": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "offen"
+    }
+  },
+  "matsch": {
+    "deHash": "34f09c43ce5ecfbd2869f11b532d812a33c58edcb3f8b5cdbd9c4ef2612caf0d",
+    "deStand": "6c8509e",
+    "fr": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "offen"
+    },
+    "it": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "offen"
+    }
+  },
+  "spielverrat": {
+    "deHash": "3b49904c3f5a472aa8df6850b1e65f437e4649f85059e4c351a3172465d5ccf1",
+    "deStand": "6c8509e",
+    "fr": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "offen"
+    },
+    "it": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "offen"
+    }
+  },
+  "untertrumpfen": {
+    "deHash": "ff23d66d0b5b7b2b356945743d483c185a05cf11640366087d9a27378f192822",
+    "deStand": "6c8509e",
+    "fr": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "offen"
+    },
+    "it": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "offen"
+    }
+  },
+  "variants_chratze": {
+    "deHash": "9378c0fcebef1cfa1769127c8731735a511dbf13dc66afb336c6ba5ee94aee5d",
+    "deStand": "6c8509e",
+    "fr": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "offen"
+    },
+    "it": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "offen"
+    }
+  },
+  "variants_family_coiffeur_schieber": {
+    "deHash": "00f38dc22737dc5478d775f25a544a440598e82f70ee66cd49bde4e7e24e2146",
+    "deStand": "6c8509e",
+    "fr": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "offen"
+    },
+    "it": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "offen"
+    }
+  },
+  "variants_family_einzel_coiffeur": {
+    "deHash": "9ec86543c78f757c50e618ccd4868c0914da61dee5045465a69de806f8ee034d",
+    "deStand": "6c8509e",
+    "fr": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "offen"
+    },
+    "it": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "offen"
+    }
+  },
+  "variants_family_gluecksjass": {
+    "deHash": "f51edaceb473f223eaa8e5e4f3ff1da2b590d96d0a8d5b12b9f3886443cb0b19",
+    "deStand": "259cd77",
+    "fr": {
+      "uebersetzt": "2026-12-20",
+      "lektorat": "offen"
+    },
+    "it": {
+      "uebersetzt": "2026-12-20",
+      "lektorat": "offen"
+    }
+  },
+  "variants_family_guggitaler": {
+    "deHash": "92cfc2f95f5133275384907c9d40a23188ad0552db1730a30832a056afa5107f",
+    "deStand": "259cd77",
+    "fr": {
+      "uebersetzt": "2026-12-20",
+      "lektorat": "offen"
+    },
+    "it": {
+      "uebersetzt": "2026-12-20",
+      "lektorat": "offen"
+    }
+  },
+  "variants_family_hose_abe": {
+    "deHash": "24cca4f8dc61105c17bc53414c9888e267b17c25aaa07d48b9960fe8e5f8666c",
+    "deStand": "6c8509e",
+    "fr": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "offen"
+    },
+    "it": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "offen"
+    }
+  },
+  "variants_learning_bodentrumpf_vier": {
+    "deHash": "4e3180df6104060b4106cfc0c3070272fa050821d2943d62ebef117bddddb80f",
+    "deStand": "259cd77",
+    "fr": {
+      "uebersetzt": "2026-12-20",
+      "lektorat": "offen"
+    },
+    "it": {
+      "uebersetzt": "2026-12-20",
+      "lektorat": "offen"
+    }
+  },
+  "variants_learning_tschau_sepp": {
+    "deHash": "a7f6f01c0e538332295da9284cc272ac296f8d546be6d86a386249857da4a918",
+    "deStand": "6c8509e",
+    "fr": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "offen"
+    },
+    "it": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "offen"
+    }
+  },
+  "variants_molotow": {
+    "deHash": "4b797722d955cd9ea49c348dabd50b9845cdc7f00626c9e9e64d9d022e50fb2a",
+    "deStand": "6c8509e",
+    "fr": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "offen"
+    },
+    "it": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "offen"
+    }
+  },
+  "variants_multi_player_arschloechle": {
+    "deHash": "52a8a5de59bfc15c6555256d497a9af05d20570e2655a063ba4fcca329e7a82d",
+    "deStand": "259cd77",
+    "fr": {
+      "uebersetzt": "2026-12-20",
+      "lektorat": "offen"
+    },
+    "it": {
+      "uebersetzt": "2026-12-20",
+      "lektorat": "offen"
+    }
+  },
+  "variants_multi_player_ramset": {
+    "deHash": "7bd1a3563749c324d4c1304f8b3d4630a1618a72a52ad51aec31e8c202d7c866",
+    "deStand": "259cd77",
+    "fr": {
+      "uebersetzt": "2026-12-20",
+      "lektorat": "offen"
+    },
+    "it": {
+      "uebersetzt": "2026-12-20",
+      "lektorat": "offen"
+    }
+  },
+  "variants_multi_player_rumba": {
+    "deHash": "4b67f53095be1066b16148d57b24497185d233187bbe13bcb012abb570bf850b",
+    "deStand": "259cd77",
+    "fr": {
+      "uebersetzt": "2026-12-20",
+      "lektorat": "offen"
+    },
+    "it": {
+      "uebersetzt": "2026-12-20",
+      "lektorat": "offen"
+    }
+  },
+  "variants_multi_player_zwick_jass": {
+    "deHash": "4dce73d8ff359e25ca555261b601bbca52a5b924832981884e363778b4b7cb95",
+    "deStand": "259cd77",
+    "fr": {
+      "uebersetzt": "2026-12-20",
+      "lektorat": "offen"
+    },
+    "it": {
+      "uebersetzt": "2026-12-20",
+      "lektorat": "offen"
+    }
+  },
+  "variants_specialty_hindersi_drei": {
+    "deHash": "208e9f2886c89c3ebd44e81766c530d905f319f6232f46f40ec058807cd0db14",
+    "deStand": "259cd77",
+    "fr": {
+      "uebersetzt": "2026-12-20",
+      "lektorat": "offen"
+    },
+    "it": {
+      "uebersetzt": "2026-12-20",
+      "lektorat": "offen"
+    }
+  },
+  "variants_specialty_hindersi_vier": {
+    "deHash": "e8b08cb30b38a8c4b8b584bc2de820f14e93738d7b7447ed80ab7d1361664baf",
+    "deStand": "6c8509e",
+    "fr": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "offen"
+    },
+    "it": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "offen"
+    }
+  },
+  "variants_specialty_schaufel_dame": {
+    "deHash": "55e5e698c314befd556a80c1a0ddfd1bd703bf2665f7b47aa72f9314b64d5328",
+    "deStand": "259cd77",
+    "fr": {
+      "uebersetzt": "2026-12-20",
+      "lektorat": "offen"
+    },
+    "it": {
+      "uebersetzt": "2026-12-20",
+      "lektorat": "offen"
+    }
+  },
+  "variants_specialty_stich_differenzler": {
+    "deHash": "8218b5365418e68d5bbb2aaad2ae83b799d7158e8f1dcad9136d36f512674a51",
+    "deStand": "259cd77",
+    "fr": {
+      "uebersetzt": "2026-12-20",
+      "lektorat": "offen"
+    },
+    "it": {
+      "uebersetzt": "2026-12-20",
+      "lektorat": "offen"
+    }
+  },
+  "variants_specialty_zuger_drei": {
+    "deHash": "401e015fb6d0f53b238b7ffc16f0a0e370e844ac5040262a6b0c1813e4c44d69",
+    "deStand": "259cd77",
+    "fr": {
+      "uebersetzt": "2026-12-20",
+      "lektorat": "offen"
+    },
+    "it": {
+      "uebersetzt": "2026-12-20",
+      "lektorat": "offen"
+    }
+  },
+  "variants_strategic_aucho_drei": {
+    "deHash": "7cb6cc92b4b2f25db74950dfa238fa9031de7f84814855ec57170e7f308e9737",
+    "deStand": "6c8509e",
+    "fr": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "offen"
+    },
+    "it": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "offen"
+    }
+  },
+  "variants_strategic_aucho_vier": {
+    "deHash": "25b26a9dbe0611b61fd3761847de4bca8d9065474586e88d65aff368823d7e24",
+    "deStand": "6c8509e",
+    "fr": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "offen"
+    },
+    "it": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "offen"
+    }
+  },
+  "variants_strategic_aucho_zwei": {
+    "deHash": "1a1b65c5510272dc9546afe7c10b694b642e101fa932bca479a74c2c67135e83",
+    "deStand": "6c8509e",
+    "fr": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "offen"
+    },
+    "it": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "offen"
+    }
+  },
+  "variants_strategic_bieder": {
+    "deHash": "cc9ebc0e0eb2cba94c18dc57864ce35e45ff16d6fb3cfcc0927a616c1b7bd956",
+    "deStand": "6c8509e",
+    "fr": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "offen"
+    },
+    "it": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "offen"
+    }
+  },
+  "variants_strategic_bolschewik": {
+    "deHash": "ddbb686ef1e29063f30e91f827c057feaa75fed4593b6ee30e1c075834410081",
+    "deStand": "63acb4e",
+    "fr": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "offen"
+    },
+    "it": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "offen"
+    }
+  },
+  "variants_strategic_differenzler_drei": {
+    "deHash": "dba687ebe16b8bc16a834f291ab5d307867fbeaa4e66e0469529cdd97ba3f46d",
+    "deStand": "6c8509e",
+    "fr": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "offen"
+    },
+    "it": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "offen"
+    }
+  },
+  "variants_strategic_differenzler_offen": {
+    "deHash": "9262b2b18cedc0e88fcc8b1e7b5d02332735218f0be4ea6745464fa514eb65ff",
+    "deStand": "6c8509e",
+    "fr": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "offen"
+    },
+    "it": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "offen"
+    }
+  },
+  "variants_strategic_differenzler_verdeckt": {
+    "deHash": "ef07ed51b1c9c730a0f0e6c6bfb32ce2bd4f71315e2dd538f6272bad66b119cc",
+    "deStand": "6c8509e",
+    "fr": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "offen"
+    },
+    "it": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "offen"
+    }
+  },
+  "variants_strategic_handjass": {
+    "deHash": "d1a5c5f7d44ed34d65abe5462f0f3f41a82fa1508a6394dc8370011b2857b2bc",
+    "deStand": "259cd77",
+    "fr": {
+      "uebersetzt": "2026-12-20",
+      "lektorat": "offen"
+    },
+    "it": {
+      "uebersetzt": "2026-12-20",
+      "lektorat": "offen"
+    }
+  },
+  "variants_strategic_handjass_bessern_drei": {
+    "deHash": "dd585730d88939d54bd2cfb4a723b607f80dda7021fb222819ee06014185fb64",
+    "deStand": "259cd77",
+    "fr": {
+      "uebersetzt": "2026-12-20",
+      "lektorat": "offen"
+    },
+    "it": {
+      "uebersetzt": "2026-12-20",
+      "lektorat": "offen"
+    }
+  },
+  "variants_strategic_handjass_blinder": {
+    "deHash": "4fd8ceec759304ef1ecf480f69384be158f748cfd6c9a9f5ce47887c60aef8c0",
+    "deStand": "6c8509e",
+    "fr": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "offen"
+    },
+    "it": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "offen"
+    }
+  },
+  "variants_strategic_palette_jass": {
+    "deHash": "9b0371168aafc9be30383bb7c8efce9a13834a105d53c067ac7167275ac59821",
+    "deStand": "259cd77",
+    "fr": {
+      "uebersetzt": "2026-12-20",
+      "lektorat": "offen"
+    },
+    "it": {
+      "uebersetzt": "2026-12-20",
+      "lektorat": "offen"
+    }
+  },
+  "variants_strategic_pandur": {
+    "deHash": "0f001bedc68f9f4c20848ea12ed20dbaea2a3c5ed8eeb393316c5a3a3f944d31",
+    "deStand": "6c8509e",
+    "fr": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "offen"
+    },
+    "it": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "offen"
+    }
+  },
+  "variants_strategic_schafhauser": {
+    "deHash": "9d0617563aeb91402afbde6877b6a872d34821198ae652b507b90548e3222de0",
+    "deStand": "259cd77",
+    "fr": {
+      "uebersetzt": "2026-12-20",
+      "lektorat": "offen"
+    },
+    "it": {
+      "uebersetzt": "2026-12-20",
+      "lektorat": "offen"
+    }
+  },
+  "variants_strategic_schellenjass": {
+    "deHash": "4a3cbd7b911f9f5b700b300eb67a7300d4793913260cd1fceb216fb949449ef7",
+    "deStand": "259cd77",
+    "fr": {
+      "uebersetzt": "2026-12-20",
+      "lektorat": "offen"
+    },
+    "it": {
+      "uebersetzt": "2026-12-20",
+      "lektorat": "offen"
+    }
+  },
+  "variants_strategic_sidi_barrani": {
+    "deHash": "8c97aa33c7d62061c186b145b370a84853483af8b038fd464e2d7ace2109fe21",
+    "deStand": "6c8509e",
+    "fr": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "offen"
+    },
+    "it": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "offen"
+    }
+  },
+  "variants_three_player_mittlere": {
+    "deHash": "cc477f00646011f9bada5dd38147835cf2e99ec70fc4283d48a80d0a5d27000a",
+    "deStand": "259cd77",
+    "fr": {
+      "uebersetzt": "2026-12-20",
+      "lektorat": "offen"
+    },
+    "it": {
+      "uebersetzt": "2026-12-20",
+      "lektorat": "offen"
+    }
+  },
+  "variants_traditional_kaiserjass": {
+    "deHash": "b4bb2bb83d552edad9b4ec7fac36f3d8d8663dfcf1e8fa7da0698b216e5d8aad",
+    "deStand": "259cd77",
+    "fr": {
+      "uebersetzt": "2026-12-20",
+      "lektorat": "offen"
+    },
+    "it": {
+      "uebersetzt": "2026-12-20",
+      "lektorat": "offen"
+    }
+  },
+  "variants_two_player_cinq_cents": {
+    "deHash": "b4f2e62b355a44ef4f7327d32e9f1b6fc881238ca96fc42c441113cba0597790",
+    "deStand": "259cd77",
+    "fr": {
+      "uebersetzt": "2026-12-20",
+      "lektorat": "offen"
+    },
+    "it": {
+      "uebersetzt": "2026-12-20",
+      "lektorat": "offen"
+    }
+  },
+  "variants_two_player_handjass_bessern": {
+    "deHash": "29dc9a98f8f8e9a9b0eb79debfec6f63aea8a00099ad2b99244404eec8b21c9e",
+    "deStand": "259cd77",
+    "fr": {
+      "uebersetzt": "2026-12-20",
+      "lektorat": "offen"
+    },
+    "it": {
+      "uebersetzt": "2026-12-20",
+      "lektorat": "offen"
+    }
+  },
+  "variants_two_player_schaggi_haas": {
+    "deHash": "ec896bfffa5945605c94ebd4378f0c1405295fecdf5e94802a4b4b067ae9b848",
+    "deStand": "259cd77",
+    "fr": {
+      "uebersetzt": "2026-12-20",
+      "lektorat": "offen"
+    },
+    "it": {
+      "uebersetzt": "2026-12-20",
+      "lektorat": "offen"
+    }
+  },
+  "variants_two_player_schmaus": {
+    "deHash": "c2eebb4be9870512ad9182113420795a009be27b437f29b9e76ff6bbe4b3590a",
+    "deStand": "259cd77",
+    "fr": {
+      "uebersetzt": "2026-12-20",
+      "lektorat": "offen"
+    },
+    "it": {
+      "uebersetzt": "2026-12-20",
+      "lektorat": "offen"
+    }
+  },
+  "variants_two_player_schnueffler": {
+    "deHash": "fa772685893e5991da226f00e148dc74218cea190f3151e0110d1069ebc03a15",
+    "deStand": "259cd77",
+    "fr": {
+      "uebersetzt": "2026-12-20",
+      "lektorat": "offen"
+    },
+    "it": {
+      "uebersetzt": "2026-12-20",
+      "lektorat": "offen"
+    }
+  },
+  "weis_rules_stock": {
+    "deHash": "9cbc4a28b76319ada77aff3c8386c0b5c69e48fd2ba1e95d0cb44eae9fedb24e",
+    "deStand": "6c8509e",
+    "fr": {
+      "uebersetzt": "2026-12-22",
       "lektorat": "offen"
     },
     "it": {
