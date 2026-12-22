@@ -533,6 +533,33 @@
     },
     "text": "Einzel-Coiffeur is Coiffeur without a partner. Everyone plays all eight contracts themselves and bears every choice alone. That includes the weak hand they park in Eichel.\n\nAt a glance:\n• Players: 3 or 4, each for themselves\n• Cards: 36 Jass cards, 9 per player with four, 12 with three\n• Rounds: everyone plays each of the eight contracts once, which makes 24 rounds with three and 32 with four\n• Aim: the highest total after all eight contracts\n• Special feature: the points count from single to eightfold\n\n## The eight contracts\n\n| Contract | Multiplier |\n|---|---|\n| Eichel | 1 |\n| Rosen | 2 |\n| Schellen | 3 |\n| Schilten | 4 |\n| Obenabe (siehe Begriff \"expressions_obenabe\") | 5 |\n| Undenufe (siehe Begriff \"expressions_undenufe\") | 6 |\n| Joker | 7 |\n| Joker | 8 |\n\nFor a Joker the player chooses trump (siehe Begriff \"expressions_trumpffarbe\") in any suit, Obenabe or Undenufe. According to Dani Müller, the eight contracts are the same as in the \"Coiffeur-Schieber\" (siehe Begriff \"variants_family_coiffeur_schieber\"): four suits, Obenabe, Undenufe and two Jokers. The players set the multipliers before the first round. The chart shows the order of the Coiffeur-Schieber.\n\n## How a round goes\n\n• Choosing works as in the Coiffeur-Schieber. The \"leading hand\" (siehe Begriff \"expressions_vorhand\") chooses a contract they still have open themselves\n• Everyone decides alone and plays against all the others\n• Whoever has chosen \"leads to the first trick\" (siehe Begriff \"ausspiel\")\n\n## Counting and scoring\n\n• Each player has their own column\n• After the round, whoever chose writes their card points times the contract's multiplier in their column\n• Whoever makes 60 points at Undenufe writes 360. The same 60 points in Eichel stay 60\n• At the end the columns are added up. Whoever has the highest total wins\n\nAlso common is Göpf Egg's order with Schilten threefold and Schellen fourfold. The order chosen is a \"table rule\" (siehe Begriff \"regeln_tischregel\")."
   },
+  "variants_learning_bodentrumpf_vier": {
+    "faqs": [
+      {
+        "answer": "Everyone plays for themselves. The bottom card of the stack sets trump. Card points and melds count. After twelve rounds, whoever has the most points wins.",
+        "question": "How do you play Bodentrumpf for four?"
+      },
+      {
+        "answer": "After the cut, the bottom card of the stack shows the trump suit. It lies face up on the table during dealing.",
+        "question": "How is trump decided in Bodentrumpf?"
+      },
+      {
+        "answer": "157: 152 in the cards and 5 for the last trick. Melds come on top.",
+        "question": "How many points does a round of Bodentrumpf have?"
+      },
+      {
+        "answer": "Yes. The bottom card sets trump. So anyone who knows the suits and the card values can join in.",
+        "question": "Is Bodentrumpf suitable for beginners?"
+      }
+    ],
+    "id": "variants_learning_bodentrumpf_vier",
+    "metadata": {
+      "seoDescription": "Bodentrumpf for four: everyone for themselves, the bottom card sets trump, twelve rounds of 157 points each. Ideal for anyone who knows the card values.",
+      "seoTitle": "Bodentrumpf for four: rules, play and scoring | JassWiki",
+      "titel": "Bodentrumpf (4 players)"
+    },
+    "text": "In Bodentrumpf for four (Boden means bottom), the bottom card of the stack takes the hardest decision off everyone's hands: it sets trump. So anyone who knows the suits and the card values can join in straight away.\n\nAt a glance:\n• Players: 4, each for themselves\n• Cards: 36 Jass cards\n• Trump: the bottom card of the stack\n• Aim: the most points after twelve rounds\n• Special feature: the ideal way to start\n\n## The Bodentrumpf\n\n• After the cut (siehe Begriff \"abheben\"), the bottom card of the stack (siehe Begriff \"expressions_stapel\") sets trump (siehe Begriff \"bodentrumpf\")\n• It lies face up on the table during dealing. Robbing (siehe Begriff \"expressions_rauben\") drops out\n• If there is a misdeal (siehe Begriff \"spiel_vergeben\"), the trump suit stays for the new round\n• Every trump beats every card of the other three suits\n\n## How a round goes\n\n• Everyone plays for themselves and takes as many points as their hand (siehe Begriff \"expressions_handkarten\") allows\n• Melds (siehe Begriff \"expressions_weis\") count. They are declared with your own first card\n• After the round, everyone counts the points in their tricks\n• Whoever takes the \"last trick\" (siehe Begriff \"general_scoring_rules\") gets 5 points extra\n\n## Counting and end of the game\n\n• Every round has 157 points: 152 in the cards and 5 for the last trick\n• After twelve rounds the game (siehe Begriff \"expressions_partie\") is over. Whoever has the most points wins"
+  },
   "variants_molotow": {
     "faqs": [
       {
@@ -559,6 +586,87 @@
       "titel": "Molotow"
     },
     "text": "At Molotow, nobody knows at the start which suit will become trump. Trump is set by the first player who lacks the suit led. From then on it applies to everyone.\n\nWhoever collects the fewest points wins. That makes Molotow one of the \"Hindersi variants\" (siehe Begriff \"expressions_hindersi\"), in which you try to take few points. The name goes back to the Russian politician Molotov.\n\nAt a glance:\n• Players: 3 to 6, best with 4 or 5\n• Cards: 36 Jass cards, 9 per player with four\n• Trump: arises only during play\n• Aim: as few points as possible\n• Special feature: melds count in reverse, the last round counts double\n\n## The trump\n\n• The round begins without trump, like Obenabe (siehe Begriff \"expressions_obenabe\")\n• The first player who lacks the suit led makes the suit of the card they play the \"trump suit\" (siehe Begriff \"expressions_trumpffarbe\")\n• This suit stays trump until the end of the round\n• Exactly this moment is tactically tricky\n\n## Melds and marriage, counted in reverse\n\n| What | Counts | For the player |\n|---|---|---|\n| Meld (siehe Begriff \"expressions_weis\") from your own hand | minus | good |\n| Meld that only comes together in the trick | plus | bad |\n| Marriage (siehe Begriff \"weis_rules_stock\") | minus | good |\n\n## How a round goes\n\n• Everyone gets the same number of cards: 12 with three, 9 with four, 6 with six\n• Tricks are won as in ordinary Jass\n• Whoever wins the trick scores its points\n• \"Undertrumping\" (siehe Begriff \"untertrumpfen\") is allowed as soon as you lack the suit led\n\n## End of the game\n\n• The last round of the game counts double\n• How many rounds are played, the players agree beforehand as a \"table rule\" (siehe Begriff \"regeln_tischregel\")\n• Whoever has the fewest points wins\n\nAlso common is a version for four that is scored with marks and zeros, like Mittlere (siehe Begriff \"variants_three_player_mittlere\"). It is described on [pagat.com](https://www.pagat.com/jass/mittlere.html)."
+  },
+  "variants_specialty_hindersi_drei": {
+    "faqs": [
+      {
+        "answer": "Everyone receives 12 cards and tries to make as few card points as possible. After three rounds the lowest receives a mark, the highest a zero.",
+        "question": "How do you play Hindersi for three?"
+      },
+      {
+        "answer": "Three, that is, one go-round.",
+        "question": "How many rounds does a game of Hindersi for three have?"
+      },
+      {
+        "answer": "Then the two others each write 157 points.",
+        "question": "What happens in Hindersi if one player takes all the tricks?"
+      },
+      {
+        "answer": "Whoever has the most marks after the agreed number of games. Usually it is four or eight games.",
+        "question": "Who wins at Hindersi for three?"
+      }
+    ],
+    "id": "variants_specialty_hindersi_drei",
+    "metadata": {
+      "seoDescription": "Hindersi for three: 12 cards per player, take as few points as possible. The lowest scores a mark, the highest gets a zero. How the game goes.",
+      "seoTitle": "Hindersi for three: rules, play and scoring | JassWiki",
+      "titel": "Hindersi (3 players)"
+    },
+    "text": "In Hindersi for three, the ace is a burden: it wins the trick and brings the points along with it. The mark goes to whoever collects the fewest card points.\n\nAt a glance:\n• Players: 3, each for themselves\n• Cards: 12 per player, three times four\n• Trump: the bottom card of the stack\n• Aim: as few card points as possible, and the most marks at the end\n• Special feature: a game lasts three rounds\n\nThe rules of \"Hindersi for four\" (siehe Begriff \"variants_specialty_hindersi_vier\") apply. What both have in common is under Hindersi (siehe Begriff \"expressions_hindersi\").\n\n## Dealing\n\n• For the first round, any player deals everyone three times four cards\n• After that, the next player in the direction of play deals each time\n\n## How a round goes\n\n• The bottom card of the stack sets trump (siehe Begriff \"bodentrumpf\"). Robbing (siehe Begriff \"expressions_rauben\") drops out\n• If there is a misdeal, the trump suit stays for the next round\n• The \"leading hand\" (siehe Begriff \"expressions_vorhand\") leads to the first trick\n• Melds (siehe Begriff \"expressions_weis\") and the marriage (siehe Begriff \"weis_rules_stock\") drop out\n• \"Undertrumping\" (siehe Begriff \"untertrumpfen\") is allowed as soon as you lack the suit led\n• Whoever deliberately fails to follow suit to dodge an expensive trick receives 100 penalty points\n• If one player takes all the tricks, the two others each write 157 points\n\n## Scoring\n\n• After each round, the scorekeeper writes each player's card points in their own column\n• One go-round, that is three rounds, is a game (siehe Begriff \"expressions_partie\")\n• Whoever has the lowest total receives a mark (siehe Begriff \"schreiben\"). Whoever has the highest receives a zero (siehe Begriff \"expressions_nuller\")\n• The player in the middle gets nothing\n\n## End of the game\n\n• How many games are played, the players agree beforehand as a \"table rule\" (siehe Begriff \"regeln_tischregel\"). Usually it is four or eight\n• Whoever has the most marks wins. Each zero cancels a mark"
+  },
+  "variants_specialty_hindersi_vier": {
+    "faqs": [
+      {
+        "answer": "Everyone receives 9 cards and tries to make as few card points as possible. After 4 rounds the two lowest each receive a mark, the two highest each a zero.",
+        "question": "How do you play Hindersi for four?"
+      },
+      {
+        "answer": "Then the three others each write 157 points.",
+        "question": "What happens in Hindersi if one player takes all the tricks?"
+      },
+      {
+        "answer": "In Hindersi melds and the marriage drop out. Only the card points count.",
+        "question": "Do melds and the marriage count in Hindersi?"
+      },
+      {
+        "answer": "Whoever has the most marks after the agreed number of games. Each zero cancels a mark. Usually 4 or 8 games are played.",
+        "question": "Who wins at Hindersi for four?"
+      }
+    ],
+    "id": "variants_specialty_hindersi_vier",
+    "metadata": {
+      "seoDescription": "Hindersi for four: 9 cards per player, take as few points as possible. The two lowest each score a mark, the two highest each get a zero.",
+      "seoTitle": "Hindersi for four: rules, play and scoring | JassWiki",
+      "titel": "Hindersi"
+    },
+    "text": "In Hindersi (backwards), everything counts the other way round: the marks go to the two players with the fewest card points. Getting it completely wrong is right again: if one player takes all the tricks, the three others each write 157 points.\n\nWhat all Hindersi games have in common is under Hindersi (siehe Begriff \"expressions_hindersi\"). With three players, \"Hindersi for three\" (siehe Begriff \"variants_specialty_hindersi_drei\") applies.\n\nAt a glance:\n• Players: 4, each for themselves\n• Cards: 36 Jass cards, 9 per player, three times three\n• Trump: the bottom card of the stack\n• Aim: as few card points as possible, and the most marks at the end\n• Special feature: a game lasts 4 rounds\n\n## Dealing\n\n• For the first round, any player deals everyone three times three cards\n• After that, the next player in the direction of play deals each time\n\n## How a round goes\n\n• The bottom card of the \"stack\" (siehe Begriff \"expressions_stapel\") sets trump (siehe Begriff \"bodentrumpf\"). Robbing (siehe Begriff \"expressions_rauben\") drops out\n• If there is a misdeal, the trump suit stays for the next round\n• The \"leading hand\" (siehe Begriff \"expressions_vorhand\") \"leads to the first trick\" (siehe Begriff \"ausspiel\")\n• Melds (siehe Begriff \"expressions_weis\") and the marriage (siehe Begriff \"weis_rules_stock\") drop out. Only the card points count\n• \"Undertrumping\" (siehe Begriff \"untertrumpfen\") is allowed as soon as you lack the suit led\n• Whoever deliberately fails to follow suit to dodge an expensive trick receives 100 penalty points\n• If one player takes all the tricks, the three others each write 157 points\n\n## Scoring\n\n• After each round, the scorekeeper writes each player's card points in their own column\n• One go-round, that is 4 rounds, is a game (siehe Begriff \"expressions_partie\"). At the end the scorekeeper totals each player's points\n• Whoever has one of the two lowest totals receives a mark (siehe Begriff \"schreiben\")\n• Whoever has one of the two highest totals receives a zero (siehe Begriff \"expressions_nuller\")\n\n## End of the game\n\n• How many games are played, the players agree beforehand as a \"table rule\" (siehe Begriff \"regeln_tischregel\"). Usually it is 4 or 8\n• Whoever has the most marks wins. Each zero cancels a mark"
+  },
+  "variants_specialty_schaufel_dame": {
+    "faqs": [
+      {
+        "answer": "With four, without trump, each for themselves. The card points count. Whoever has the Schaufel-Dame in a trick writes 100 minus points.",
+        "question": "How do you play Schaufel-Dame Jass?"
+      },
+      {
+        "answer": "The Schilten Ober.",
+        "question": "Which card is the Schaufel-Dame in the Swiss German deck?"
+      },
+      {
+        "answer": "Play is without trump. The highest card of the suit led wins the trick.",
+        "question": "Is Schaufel-Dame Jass played with trump?"
+      },
+      {
+        "answer": "Whoever has the most points at the end of the game. How many rounds it lasts, the players agree beforehand.",
+        "question": "Who wins at Schaufel-Dame Jass?"
+      }
+    ],
+    "id": "variants_specialty_schaufel_dame",
+    "metadata": {
+      "seoDescription": "In Schaufel-Dame Jass, four play without trump, each for themselves. One card, the queen of spades, costs 100 points. How to deal, play and score.",
+      "seoTitle": "Schaufel-Dame Jass: rules, play and scoring | JassWiki",
+      "titel": "Schaufel-Dame"
+    },
+    "text": "In Schaufel-Dame Jass, everyone collects points and fears a single card. Whoever has the Schaufel-Dame, the queen of spades, in a trick writes 100 minus points. She is the only lady at the table that nobody wants.\n\nAt a glance:\n• Players: 4, each for themselves\n• Cards: 36 Jass cards, 9 per player\n• Trump: play is without trump\n• Aim: the most points at the end of the game\n• Special feature: the Schaufel-Dame costs 100 points\n\nIn the Swiss German deck, the Schaufel-Dame is the \"Schilten Ober\" (siehe Begriff \"expressions_kartenfarben\").\n\n[[karten: schilten-ober, schilten-koenig, schilten-ass | In the French deck, the Schilten Ober is the Schaufel-Dame, the queen of spades. The king and ace beat it | Schaufel-Dame]]\n\n## Dealing\n\n• For the first round, any player deals everyone nine cards, three times three\n• After that, the next player in the direction of play deals each time\n\n## How a round goes\n\n• Play is without trump (siehe Begriff \"expressions_trumpffarbe\"). The highest card of the suit led wins the trick\n• Whoever has the Schaufel-Dame in a trick writes 100 minus points\n• All other cards count their usual \"card values\" (siehe Begriff \"general_card_values\")\n\n## Getting rid of the queen\n\n• Whoever holds the Schaufel-Dame puts her into a trick someone else takes\n• The king and ace of spades are risky: they beat the queen. Whoever holds one of them easily gets the queen into their own trick\n• Everyone plays so that the queen lands in someone else's trick\n\n## Scoring and end of the game\n\n• After each round, everyone's card points are written down. Whoever has the Schaufel-Dame in a trick receives 100 minus points on top\n• How many rounds a game (siehe Begriff \"expressions_partie\") has, the players agree as a \"table rule\" (siehe Begriff \"regeln_tischregel\") before the first round\n• Whoever has the most points at the end wins"
   },
   "variants_specialty_stich_differenzler": {
     "faqs": [
