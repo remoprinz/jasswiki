@@ -382,3 +382,12 @@ Angleichung im gesiegelten Bestand: `~/Mitte/Texte/jasswiki-glossar-angleichung-
 | seoTitle-Endung | « \| JassWiki » | «\| JassWiki» | gesetzt | wie DE seit 399893f |
 
 Gesiegelte Fassungen: `~/Mitte/Texte/jasswiki-rest-fr-it-begriffe-1-gesiegelt.md`, `-begriffe-2-gesiegelt.md`, `-taktik-gesiegelt.md`, `jasswiki-glossar-angleichung-fr-it-gesiegelt.md`.
+
+## Nachzug d, nach FEILEs Siegel (22.12.26)
+
+| DE | FR | IT | Status | Quelle, Begründung |
+|---|---|---|---|---|
+| Die gemessene Ausnahme (Abschnittskopf) | L'exception en chiffres | L'eccezione in cifre | gesetzt | FEILE 22.12. |
+| hingelegter Matsch, Kontermatsch dabei | «match abattu» / «match dichiarato», Satz im Konditional («s'ils avaient pu faire un pli» / «se avessero potuto fare una presa») | ebenso | gesetzt | FEILE 22.12., kontermatsch |
+| Nell zeigt den Puur an | le nell signale le bour | il Nell segnala il Puur | gesetzt | nell_vor_puur, advanced |
+| Bauern gegen den König (seoTitle Bauernpartei) | paysans contre le roi | contadini contro il re | gesetzt | FEILE 22.12. |

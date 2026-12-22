@@ -403,7 +403,7 @@
     "id": "expressions_bauernpartei",
     "metadata": {
       "seoDescription": "Au Bieter, la « Bauernpartei », ce sont tous ceux qui jouent contre le « König ». Son but est de 1000 points à chaque partie.",
-      "seoTitle": "Bauernpartei au Bieter : Bauern contre König | JassWiki",
+      "seoTitle": "Bauernpartei au Bieter : paysans contre le roi | JassWiki",
       "titel": "Bauernpartei"
     },
     "text": "Au Bieter (siehe Begriff \"variants_strategic_bieder\"), celui qui enchérit le plus devient « König », le roi. Tous les autres sont des « Bauern », des paysans. Ensemble, ils forment la « Bauernpartei ».\n\nLe « König » a choisi lui-même son but : à trois et à cinq au moins 600 points, à quatre au moins 350. En Suisse centrale, à trois, on commence déjà à 500. Les « Bauern » n'ont pas été consultés : leur but est toujours de 1000. En revanche, ils sont plus nombreux. À trois, le « König » a deux « Bauern » contre lui, à quatre, il en a trois. À cinq, il prend un partenaire. On joue alors à trois contre deux. Gagne celui qui atteint son but le premier."
@@ -544,7 +544,7 @@
       "seoTitle": "Hériter à l'Aucho : des traits sans jouer | JassWiki",
       "titel": "Hériter (Erben)"
     },
-    "text": "Au jass, on peut hériter sans que personne ne meure. À l'Aucho (siehe Begriff \"variants_strategic_aucho_vier\") à quatre, le donneur donne neuf cartes à chacun des trois autres, n'en garde aucune et regarde jouer les autres. Si le joueur qui a pris la donne gagne, tous deux reçoivent deux traits chacun : l'un pour le travail, l'autre pour avoir donné. Cela s'appelle hériter, en allemand « erben ».\n\nÀ trois (siehe Begriff \"variants_strategic_aucho_drei\"), le donneur joue aussi. Il n'y a alors rien à hériter."
+    "text": "Au jass, on peut hériter sans que personne ne meure. À l'Aucho (siehe Begriff \"variants_strategic_aucho_vier\") à quatre, le donneur distribue neuf cartes à chacun des trois autres, n'en garde aucune et regarde jouer. Si le joueur qui a pris la donne gagne, tous deux reçoivent deux traits chacun : l'un pour le travail, l'autre pour avoir donné. Cela s'appelle hériter, en allemand « erben ».\n\nÀ trois (siehe Begriff \"variants_strategic_aucho_drei\"), le donneur joue aussi. Il n'y a alors rien à hériter."
   },
   "expressions_fort": {
     "faqs": [
@@ -1362,7 +1362,7 @@
     "metadata": {
       "titel": "Bour troisième, nell quatrième"
     },
-    "text": "« Bour troisième », « nell quatrième », en allemand « Puur zu dritt », « Nell zu viert » : c'est ainsi qu'un jasseur décrit la force de son atout. Le nombre indique combien de cartes de la couleur d'atout il tient en tout, la carte nommée comprise.\n\n## Ce que le nombre indique\n\n| Expression | Cartes de la couleur d'atout en main |\n|---|---|\n| troisième | la carte nommée et 2 autres |\n| quatrième | la carte nommée et 3 autres |\n| cinquième | la carte nommée et 4 autres |\n| sixième | la carte nommée et 5 autres |\n\n« Bour troisième » veut donc dire : le [bour](/begriffe/kartenbezeichnungen/trumpf-bauer/) et deux autres cartes d'atout, trois en tout. « Nell quatrième » veut dire : le [nell](/begriffe/kartenbezeichnungen/nell/) et trois autres, quatre en tout. L'expression ne précise pas quelles sont les autres cartes. On compte la longueur de l'atout. La carte nommée dit jusqu'où il monte.\n\n## À quoi sert ce décompte\n\nIl indique au joueur, avant son choix, la force de son jeu. La règle empirique pour la [couleur d'atout](/ansagen/trumpffarbe/) : avec le bour troisième ou le nell quatrième, on a un atout fort en main.\n\nLes points d'annonce s'obtiennent autrement. Il y a deux sortes d'[annonces](/weis-regeln/weispunkte/) : trois à neuf cartes de la même couleur qui se suivent et quatre cartes de même rang. En comptant ses atouts, on sait ce qu'on peut encore prendre. En annonçant, on pose sur la table une suite dans une couleur ou quatre cartes de même rang.\n\n## Aux enchères\n\nAu [Sidi-Barrani](/varianten/sidi-barrani/), à chacun de ces décomptes correspond une enchère fixe : 60 pour le bour troisième, 80 pour le bour quatrième, 50 pour le nell troisième, 70 pour le nell quatrième. Chaque carte supplémentaire augmente l'enchère de vingt points."
+    "text": "« Bour troisième », « nell quatrième », en allemand « Puur zu dritt », « Nell zu viert » : c'est ainsi qu'un jasseur décrit la force de son atout. Le nombre indique combien de cartes de la couleur d'atout il tient en tout, la carte nommée comprise.\n\n## Ce que le nombre indique\n\n| Expression | Cartes de la couleur d'atout en main |\n|---|---|\n| troisième | la carte nommée et 2 autres |\n| quatrième | la carte nommée et 3 autres |\n| cinquième | la carte nommée et 4 autres |\n| sixième | la carte nommée et 5 autres |\n\n« Bour troisième » veut donc dire : le [bour](/begriffe/kartenbezeichnungen/trumpf-bauer/) et deux autres cartes d'atout, trois en tout. « Nell quatrième » veut dire : le [nell](/begriffe/kartenbezeichnungen/nell/) et trois autres, quatre en tout. L'expression ne précise pas quelles sont les autres cartes. On compte la longueur de l'atout. La carte nommée dit jusqu'où il monte.\n\n## À quoi sert ce décompte\n\nIl indique au joueur, avant son choix, la force de son jeu. La règle empirique pour la [couleur d'atout](/ansagen/trumpffarbe/) : avec le bour troisième ou le nell quatrième, on a un atout fort en main.\n\nLes points d'annonce s'obtiennent autrement. Il y a deux sortes d'[annonces](/weis-regeln/weispunkte/) : trois à neuf cartes de la même couleur qui se suivent et quatre cartes de même rang. En comptant ses atouts, on sait ce qu'on peut encore prendre. En annonçant, on pose sur la table une suite de même couleur ou quatre cartes de même rang.\n\n## Aux enchères\n\nAu [Sidi-Barrani](/varianten/sidi-barrani/), à chacun de ces décomptes correspond une enchère fixe : 60 pour le bour troisième, 80 pour le bour quatrième, 50 pour le nell troisième, 70 pour le nell quatrième. Chaque carte supplémentaire augmente l'enchère de vingt points."
   },
   "expressions_trumpffarbe": {
     "faqs": [
@@ -2567,7 +2567,7 @@
       "seoTitle": "Match à rebours au jass : sens et décompte | JassWiki",
       "titel": "Match à rebours"
     },
-    "text": "Une équipe choisit l'atout et ne fait pas un seul pli. L'autre fait les neuf. C'est le match à rebours, en allemand « Kontermatsch ». Il est rare. Ceux qui l'encaissent en parlent encore plus rarement. Les adversaires le marquent en outre lors d'un «match abattu» (siehe Begriff \"hingelegter_matsch\") s'ils avaient pu faire un pli, ne serait-ce que dans le cas le plus improbable.\n\nEn points, il vaut autant que tout autre match (siehe Begriff \"expressions_matsch\") : 157 plus 100 de prime, soit 257. En traits, il compte double : 2 au lieu de 1."
+    "text": "Une équipe choisit l'atout et ne fait pas un seul pli. L'autre fait les neuf. C'est le match à rebours, en allemand « Kontermatsch ». Il est rare. Ceux qui l'encaissent en parlent encore plus rarement. Les adversaires le marquent aussi en cas de «match abattu» (siehe Begriff \"hingelegter_matsch\"), s'ils pouvaient faire un pli, ne serait-ce que dans le cas le plus improbable.\n\nEn points, il vaut autant que tout autre match (siehe Begriff \"expressions_matsch\") : 157 plus 100 de prime, soit 257. En traits, il compte double : 2 au lieu de 1."
   },
   "liegengelassene_stiche": {
     "faqs": [
@@ -2934,7 +2934,7 @@
         "question": "Que veut dire « tief-höher » au jass ?"
       },
       {
-        "answer": "À son jeu et aux cartes jouées. Un exemple : le preneur tient le six, son partenaire pose le huit, il ne reste que l'as et le sept. Avec trois atouts, le partenaire aurait joué le sept. Le huit était donc haut : le partenaire le tient sec ou tient exactement deux atouts.",
+        "answer": "À son jeu et aux cartes jouées. Un exemple : le preneur tient le six, son partenaire pose le huit, il ne reste que l'as et le sept. Avec trois atouts, le partenaire aurait joué le sept. Le huit était donc haut : le partenaire le tient sec ou en tient exactement deux.",
         "question": "À quoi le preneur voit-il si la carte de son partenaire était haute ou basse ?"
       },
       {
@@ -2957,7 +2957,7 @@
         "question": "Que signifie « Nell vor Puur » ?"
       },
       {
-        "answer": "Pour que le partenaire sache où se trouve le bour. Sans le bour, on ouvre avec un autre atout. Une exception est mesurée : le nell sans le bour et sans l'as, après son propre choix. Il rapporte 3 à 11 points de plus qu'un petit atout.",
+        "answer": "Pour que le partenaire sache où se trouve le bour. Sans le bour, on ouvre avec un autre atout. Une exception ressort des mesures : le nell sans le bour et sans l'as, quand on a soi-même choisi l'atout. Il rapporte 3 à 11 points de plus qu'un petit atout.",
         "question": "Pourquoi joue-t-on le nell avant le bour ?"
       },
       {
@@ -2969,7 +2969,7 @@
     "metadata": {
       "titel": "« Nell vor Puur »"
     },
-    "text": "Définition :\n« Nell vor Puur », le nell avant le bour, est un signal convenu entre partenaires au Chibre. Le bour est l'Under de la couleur d'atout et la carte la plus haute du jeu, le nell est le neuf de la couleur d'atout et la deuxième plus haute. Si le joueur en main les tient tous les deux, il joue d'abord le nell au premier pli.\n\nLe message :\nCelui qui ouvre avec le nell signale le bour. Sans le bour, on commence donc par une autre carte d'atout, le plus souvent haute. Le partenaire sait ainsi où se trouve le bour.\n\nL'exception mesurée :\nSi le joueur en main a choisi lui-même et tient le nell sans le bour et sans l'as, il ouvre avec le nell. Cela rapporte en moyenne 3 à 11 points de plus qu'un petit atout. C'est ce que montre l'étude «Chibrer, choisir, faire tomber les atouts» (siehe Begriff \"schieber_studie_schieben_ansagen_austrumpfen\"). Le partenaire apprend vite la situation : si le nell fait le pli et que le joueur en main continue de faire tomber les atouts avec un autre atout, c'est qu'il lui manque le bour.\n\nPourquoi est-ce important ?\nAinsi, il n'y a pas de surprise. Si l'équipe décide, après avoir fait tomber les atouts une fois, de ne pas rejouer atout, le partenaire peut être sûr que le bour n'est pas chez l'adversaire.\n\nÀ distinguer :\nLe nell et le bour sont exclus de la convention « Hoch-Tief ». Leur ordre au premier pli suit uniquement la règle « Nell vor Puur »."
+    "text": "Définition :\n« Nell vor Puur », le nell avant le bour, est un signal convenu entre partenaires au Chibre. Le bour est l'Under de la couleur d'atout et la carte la plus haute du jeu, le nell est le neuf de la couleur d'atout et la deuxième plus haute. Si le joueur en main les tient tous les deux, il joue d'abord le nell au premier pli.\n\nLe message :\nCelui qui ouvre avec le nell signale le bour. Sans le bour, on commence donc par une autre carte d'atout, le plus souvent haute. Le partenaire sait ainsi où se trouve le bour.\n\nL'exception en chiffres :\nSi le joueur en main a lui-même choisi l'atout et tient le nell sans le bour et sans l'as, il ouvre avec le nell. Le nell rapporte en moyenne 3 à 11 points de plus qu'un petit atout. C'est ce que montre l'étude «Chibrer, choisir, faire tomber les atouts» (siehe Begriff \"schieber_studie_schieben_ansagen_austrumpfen\"). Le partenaire apprend vite la situation : si le nell fait le pli et que le joueur en main continue de faire tomber les atouts avec un autre atout, c'est qu'il lui manque le bour.\n\nPourquoi est-ce important ?\nAinsi, il n'y a pas de surprise. Si l'équipe décide, après avoir fait tomber les atouts une fois, de ne pas rejouer atout, le partenaire peut être sûr que le bour n'est pas chez l'adversaire.\n\nÀ distinguer :\nLe nell et le bour sont exclus de la convention « Hoch-Tief ». Leur ordre au premier pli suit uniquement la règle « Nell vor Puur »."
   },
   "schieber_taktiken_querverwerfen": {
     "faqs": [
@@ -3049,7 +3049,7 @@
     "metadata": {
       "titel": "Défausse au Quer"
     },
-    "text": "Au [Quer](/ansagen/quer/), on part du principe que le preneur, s'il est en main, joue ses premiers plis en [obenabe](/ansagen/obenabe/) ou en [undenufe](/ansagen/undenufe/).\n\nSon partenaire a donc besoin de [« Böcke »](/begriffe/kartenbezeichnungen/bock/) pour la deuxième moitié des plis. Là, c'est l'autre sens qui vaut. Si le preneur a commencé en haut, le partenaire garde les cartes basses, qui prennent en bas. Il se défausse de ce qui ne rapporte rien en bas, par exemple l'as et le roi. Si le preneur a commencé en bas, le partenaire garde les cartes hautes et se défausse de ce qui ne rapporte rien en haut."
+    "text": "Au [Quer](/ansagen/quer/), on part du principe que le preneur, s'il est en main, joue ses premiers plis en [obenabe](/ansagen/obenabe/) ou en [undenufe](/ansagen/undenufe/).\n\nSon partenaire a donc besoin de [« Böcke »](/begriffe/kartenbezeichnungen/bock/) pour la deuxième moitié des plis. Là, on joue dans l'autre sens. Si le preneur a commencé en haut, le partenaire garde les cartes basses, qui prennent en bas. Il se défausse de ce qui ne rapporte rien en bas, par exemple l'as et le roi. Si le preneur a commencé en bas, le partenaire garde les cartes hautes et se défausse de ce qui ne rapporte rien en haut."
   },
   "schieber_taktiken_verwerfen_slalom": {
     "faqs": [
