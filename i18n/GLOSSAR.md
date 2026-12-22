@@ -272,3 +272,18 @@ Prüfliste für die Muttersprachler: `i18n/PRUEFLISTE-FR.md` und `i18n/PRUEFLIST
 | Verwerfen bei Quer | Défausse au Quer | Scarto nel Quer | Vorschlag | wie App «Défausse au Slalom» |
 | französisches Blatt: Ecke, Herz, Kreuz, Schaufel | carreau, cœur, trèfle, pique | quadri, cuori, fiori, picche | gesetzt | App (Eichel = Ecke) |
 | zählt fünffach / sechsfach (Coiffeur) | compte cinq fois / six fois | conta cinque volte / sei volte | Vorschlag | |
+
+## Kultur und Geschichte, erster Teil (22.12.26)
+
+| DE | FR | IT | Status | Quelle, Begründung |
+|---|---|---|---|---|
+| Jasskarten (Artikeltitel) | Cartes de jass | Carte da jass | Vorschlag | |
+| Eichel, Rose, Schelle, Schild (Bild) | gland, rose, grelot, écu | ghianda, rosa, sonaglio, scudo | Vorschlag | Prüfliste |
+| Daus | « Daus » | «Daus» | gesetzt | historisches Wort |
+| Historisches Lexikon der Schweiz | Dictionnaire historique de la Suisse | Dizionario storico della Svizzera | gesetzt | Titel der Ausgaben |
+| Staatsarchiv Nidwalden, Elfergericht, Landsgemeinde | Archives d'État de Nidwald, tribunal des Onze, Landsgemeinde | Archivio di Stato di Nidvaldo, tribunale degli Undici, Landsgemeinde | Vorschlag | |
+| Kaiserspiel, kaisern | jeu du Kaiser, jouer au Kaiser | gioco del Kaiser, giocare al Kaiser | Vorschlag | |
+| Tarock | tarot | tarocco | gesetzt | |
+| Aktivdienst, Wirteverein, Strafgesetzbuch | service actif, Société des cafetiers, Code pénal suisse | servizio attivo, Società degli esercenti, Codice penale svizzero | Vorschlag | |
+| Zahlen mit Tausendertrennung | 80'000 | 80'000 | gesetzt | Schweizer Schreibweise wie DE |
+| Jahrhundert | XVIe siècle | XVI secolo | gesetzt | römisch, darum meldet die Zahlprüfung diese Stellen |

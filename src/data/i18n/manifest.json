@@ -1439,5 +1439,53 @@
       "uebersetzt": "2026-12-22",
       "lektorat": "offen"
     }
+  },
+  "history_origin": {
+    "deHash": "cb5554757f2d20aec984f64fd2033fb466feaa82d18e668db06b81694cb4c4cd",
+    "deStand": "b82d926",
+    "fr": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "offen"
+    },
+    "it": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "offen"
+    }
+  },
+  "history_medieval": {
+    "deHash": "31d413ee9d61dc97ed86d2b952bd740beba46cbbf4102d172217d5815c516026",
+    "deStand": "b82d926",
+    "fr": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "offen"
+    },
+    "it": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "offen"
+    }
+  },
+  "history_industrialization": {
+    "deHash": "703abe2ff9826a3537dfdff0df6c3c35d32e41e0bd43af9ccb48f57e8b1354aa",
+    "deStand": "b82d926",
+    "fr": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "offen"
+    },
+    "it": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "offen"
+    }
+  },
+  "history_swiss_production": {
+    "deHash": "5a13d9fc857d1a35b610950c556ce8a88f65adc7e9606a34eb9df2d616b4fd58",
+    "deStand": "b82d926",
+    "fr": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "offen"
+    },
+    "it": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "offen"
+    }
   }
 }
