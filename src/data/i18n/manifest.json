@@ -1559,5 +1559,53 @@
       "uebersetzt": "2026-12-22",
       "lektorat": "offen"
     }
+  },
+  "history_social_significance": {
+    "deHash": "56b55af6989fb3fe8bf4f5028124b3fcea68710a5bbfed7ccbe87e5fe0f66f25",
+    "deStand": "b82d926",
+    "fr": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "offen"
+    },
+    "it": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "offen"
+    }
+  },
+  "history_unesco": {
+    "deHash": "bb8a199de75a5caea55a9e729c6cb0feae419df2d34d377fba5c25982fc378e3",
+    "deStand": "b82d926",
+    "fr": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "offen"
+    },
+    "it": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "offen"
+    }
+  },
+  "history_unesco_convention": {
+    "deHash": "482679ac0d30cf27d7e8e413590b18a1ca25e991bdf94b96b11db3352235cb91",
+    "deStand": "b82d926",
+    "fr": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "offen"
+    },
+    "it": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "offen"
+    }
+  },
+  "history_etymology_matsch": {
+    "deHash": "e98f99e1bc275f0d8618871487c001e38c534a5fdd436c7597a9876dee582719",
+    "deStand": "b82d926",
+    "fr": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "offen"
+    },
+    "it": {
+      "uebersetzt": "2026-12-22",
+      "lektorat": "offen"
+    }
   }
 }
