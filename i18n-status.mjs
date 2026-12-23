@@ -3,6 +3,7 @@
  * STAND DER ÜBERSETZUNGEN (DOLMETSCHER, Spezifikation Charta).
  * Liest src/data/i18n/manifest.json und vergleicht den Hash jedes Artikels mit dem
  * heutigen deutschen Text. Eine Zeile für den Deployer, mit --liste jeder Artikel.
+ * Zieht eine Sprache früher nach als die anderen, trägt sie ihren eigenen deHash im Spracheintrag; er geht vor.
  * Ende 0: nur Bericht. Mit --streng Ende 1, sobald etwas fehlt oder veraltet ist.
  */
 import crypto from "node:crypto";
@@ -21,7 +22,7 @@ for (const id of Object.keys(de)) {
     if (!eintrag?.[sprache]) {
       zaehler[sprache].fehlt += 1;
       zeilen.push(`${sprache} fehlt ${id}`);
-    } else if (eintrag.deHash !== hash(id) || eintrag[sprache].neu) {
+    } else if ((eintrag[sprache].deHash ?? eintrag.deHash) !== hash(id) || eintrag[sprache].neu) {
       zaehler[sprache].veraltet += 1;
       zeilen.push(`${sprache} veraltet ${id}`);
     }

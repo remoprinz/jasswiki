@@ -1,4 +1,4 @@
-# Glossar DE · EN (DOLMETSCHER), von FEILE gesiegelt (22.12.2026)
+# jasswiki.ch: Glossar Englisch (DE · EN), von FEILE gesiegelt (22.12.2026)
 
 Stand: 22.12.2026 · DOLMETSCHER · Zweig dolmetscher/en, Datei i18n/GLOSSAR-EN.md
 
@@ -310,67 +310,90 @@ Neu als Grundsatz: «in» vor Ansagen und Jassarten, «earns» für Striche. Elf
 | König (Bieter) | the König, mit they/their | |
 | Artikel vor Jassarten | ohne Artikel: «In Schieber», «Schieber is played by 4 players» | |
 
-## Nachtrag aus den Jassarten, Teil 2 (DOLMETSCHER, 22.12.2026, 19 Artikel, wartet auf FEILE)
+## Nachtrag 2: Jassarten Teil 2, Regeln und Spielablauf (DOLMETSCHER, von FEILE gesiegelt 22.12.2026)
 
 | Deutsch | Englisch | Entscheid und Grund |
 |---|---|---|
-| bieten, steigern, Gebot, Meistbietender | bid, bid, highest bidder | englische Kartensprache |
+| bieten, steigern, Gebot, Meistbietender | bid, bid, bid, highest bidder | englische Kartensprache |
 | doppeln, kontern | double, redouble | Bridge-Englisch, kontern einmal in Klammern dahinter |
 | Zielpunkte (Sidi-Barrani) | target points | nach App target |
-| Zehner, Fünfer (Gebot) | tens, fives | Vorschlag, mit Erklärsatz |
-| zu zweit bis zu sechst (Karten einer Farbe) | second, third, fourth, fifth, sixth | wie Puur third |
-| König, Bauern, Bauernpartei, Königspartei (Rollen) | bleiben deutsch | einmal erklärt, they/their |
-| Trumpf machen (Aucho) | make trump | Vorschlag |
+| Zehner, Fünfer (Gebot) | round bid (a multiple of ten), bid ending in 5 | FEILE: «tens, fives» liest sich als Karten |
+| zu zweit bis zu sechst (Karten einer Farbe) | second, third, fourth, fifth, sixth | wie Puur third, einmal erklärt («the card shown plus one more») |
+| Hilfe (Sidi-Barrani) | help bid | FEILE |
+| König, Bauern, Bauernpartei, Königspartei (Rollen) | bleiben deutsch | einmal erklärt (king, peasants, the peasants' team, the king's team), they/their |
+| Trumpf machen (Aucho) | make trump | bestätigt |
 | Kehr, Lukas | Kehr (a turning-up of the stock), Lukas | Namen bleiben |
 | erben | inherit | The dealer inherits. |
-| verzichten, ablegen (Bieter) | give up a round, lay down | Vorschlag |
+| verzichten, ablegen (Bieter) | give up a round, lay down | bestätigt |
+| ablegen (Bessern, Schaggi-Haas) | discard | FEILE |
 | Einsatz, Pot | stake, pot | englische Kartensprache |
-| Leih halten | “Leih halten” | offen |
+| Leih halten | follow suit, known as "Leih halten" | FEILE: entschieden |
 | Doppelkart | double deck | |
 | klopfen, schwimmen, schieben (Hose abe) | knock, swim, push | schieben gibt hier keine Wahl weiter |
 | Mehrling, Paar, Drilling | group, pair, three of a kind | |
 | Ansage (Chratze) | call | |
-
-## Nachtrag aus Regeln und Spielablauf (DOLMETSCHER, 22.12.2026, 32 Artikel, wartet auf FEILE)
-
-| Deutsch | Englisch | Entscheid und Grund |
-|---|---|---|
+| Serienjass | series Jass | FEILE |
 | fehlbarer Spieler | the player at fault | |
 | Karte tauschen (Nichtfarben) | exchange the card | |
 | vorspielen, vorgeben | play out of turn (“vorspielen”, “vorgeben”) | englische Kartensprache |
 | Zusammenwerfen | throwing in (“Zusammenwerfen”) | englische Kartensprache |
 | Rest machen | claim the rest, Ruf “Rest” | wie Bridge «claim» |
 | hingelegter Matsch | laid-down match | App |
-| geklemmt | trapped | Vorschlag |
+| klemmen, geklemmt | hold up, held back | FEILE: Bridge-Begriff, statt «trapped» |
 | Verschlagen | Verschlagen (deliberate revoke) | Name bleibt |
 | sich für den Berg bedanken | claim the Berg with “sich bedanken” | «go out» würde das Partieende behaupten |
-| Kartengrenze | card border | |
+| Kartengrenze | card divide | FEILE: «border» liest sich als Rand der Karte |
 | Spielverlust | loss of the round | |
 | Einspruch erheben, reklamieren | object | |
+| Was gilt, wenn … | What happens if … | FEILE: als Frage und im Suchtext. Als Tabellenkopf bleibt «What applies» |
+| wer die Farbe hat, wer gewinnt | a player who …, the first to …, if you … | FEILE: «Whoever» höchstens einmal je Abschnitt |
 
-## Nachtrag aus Wys, Begriffen, Taktik und Apps (DOLMETSCHER, 22.12.2026, 100 Artikel, wartet auf FEILE)
+## Nachtrag 3: Begriffe, Wys und Punkte, Taktik und Apps (100 Artikel, DOLMETSCHER, von FEILE gesiegelt 22.12.2026)
 
 | Deutsch | Englisch | Entscheid und Grund |
 |---|---|---|
-| Hoch-tief, tief-höher | high-low, low-higher | wie die App, Schweizer Name einmal in Klammern |
-| Hoch-tief-Konvention ruht | the convention is suspended | |
-| blutt | bare | Bridge-Englisch, einmal erklärt («with no other trump») |
+| anziehen | call (Calling) | FEILE: beim ersten Mal «(Swiss German: anziehen), leading a suit you are strong in» |
+| verwerfen, querverwerfen | discard, cross-discard | «throwing off your weakest suit»; Querverwerfen beim ersten Mal erklären |
+| schmieren | smear | «putting a high-scoring card on your partner's trick» |
+| austrumpfen | draw trumps | bestätigt; ausspielen: lead trumps, immer Mehrzahl |
+| hoch-tief, tief-höher | high-low, low-higher | wie die App, Schweizer Name einmal in Klammern |
+| die Konvention ruht | the convention is suspended | |
+| gilt nicht (Nachschmeissen nach dem Schieben) | does not apply | FEILE |
+| obenabe, undenufe als Etikett | (tops-down), (bottoms-up) | FEILE: wie die App. «from the top down» allein im Artikel über das Wort selbst |
+| oben, unten übergeben (Slalom) | hand over at the top, at the bottom | dahinter einmal «(in an Obenabe trick)», «(in an Undenufe trick)» |
+| Bock, Mehrzahl Böcke | Bock, Böcke | «the highest card left in its suit», beim Trumpf «the highest trump still in play» |
+| Puur zu zweit, zu dritt | Puur second, Puur third | je Artikel einmal erklärt («the Puur and one other trump») |
+| blutt | bare; als Karte: singleton (Solokarte) | Bridge-Englisch |
+| frei in einer Farbe | void | einmal erklärt («has no cards of that suit») |
+| Farben ausser Trumpf | side suits | |
+| gewöhnliche Farbe (Wert von Banner, Neuner) | outside the trump suit | FEILE |
+| einstechen | trump in | |
+| laufen lassen (das Nell, das Trumpf-Ass) | let it win, let them win | |
+| Unterzug | underleading, underlead | Name in Klammern |
+| klemmen, geklemmt | hold up, held back | FEILE: gilt auch hier, statt «trapped» |
+| tauchen (Differenzler) | duck | «lose tricks on purpose» |
+| leerer Stich | empty trick | «worth no card points» |
+| schlanker Stich | keep the trick lean | |
+| Stichpunkte, sichere Stiche | trick points, certain tricks | |
+| Trumpf-Bauer, Bauern (Jasskarte) | Puur; Bauern im Bieter: peasants | |
+| Bauernpartei, Königspartei | bleiben deutsch | the peasants' team, the king's team |
+| Ansager | the player who chose trump; ohne Trumpf: the player who chose the contract | in der Studie allein «declarer», dort festgelegt |
 | am Drücker | “am Drücker” (in the driving seat) | Name bleibt |
-| Wand, Brättli, Bock (Mehrzahl Böcke) | Wand, Brättli, Bock (Böcke) | Namen bleiben, je Artikel einmal erklärt |
-| Klemmen | holding up | Bridge-Englisch, geklemmt bleibt trapped |
-| Solokarte | singleton | Bridge-Englisch |
-| Unterzug | underlead | Bridge-Englisch, Name in Klammern |
-| Rauben, Erben | robbing, inheriting | |
-| anziehen, verwerfen, querverwerfen | call a suit, discard, cross-discard | |
-| oben, unten übergeben (Slalom) | hand over at the top, at the bottom | |
+| Berg, Schneider | first to reach half the target; losing with less than half the target | je Artikel einmal erklärt |
+| Kontermatsch | counter-match, a match by the team that did not choose trump | in beiden Strichtabellen gleich |
+| Ziel verfehlen (Nuller, Sack) | miss your target | statt «aim» |
+| einen Härdöpfel schreiben | score a Härdöpfel | |
+| wie viel zählen die Karten | how many points are the cards worth | statt «How do the cards count» |
 | Offensive, Defensive | attack, defence | |
-| tauchen (Differenzler) | duck | Bridge-Englisch |
-| schlanker, dicker Stich | lean, fat trick | Bild bleibt |
-| Farbe (Nebenfarbe) | side suit | wo Trumpf der Gegensatz ist |
-| Ansager nach dem Schieben (Studie) | declarer | nur in der Studie, dort festgelegt |
-| Klassiker (Schieber mit Faktoren) | Classic (Klassiker) | Vorschlag |
-| Abstand (Punkte zum Gegner) | margin | |
+| Passe (Turnier) | Passe, one session of a tournament | |
+| Durchgang (mehrere Partien) | session | «round» bleibt dem Spiel aus neun Stichen |
+| Abstand zum Gegner | margin | |
+| gerechnete Verteilungen | simulated deals | |
 | oberstes, unterstes Fünftel | top fifth, bottom fifth | |
-| Jasstafel-App | Jasstafel app (Jass scoreboard) | Name der Apps |
+| Online-Elo, Tisch-Elo | online Elo, table Elo | kleingeschrieben |
+| Klassiker (Schieber mit Faktoren) | Classic (Klassiker) | bestätigt |
 | Computerfigur | computer character | |
-| Durchgang (Mehrzahl Partien) | session | «round» bleibt dem Spiel aus neun Stichen |
+| Jassarten | Jass variants | |
+| Stand: (Apps) | Information as of … | |
+| Titel mit englischem Kartenwort | English word (Schweizer Wort) | zum Beispiel Undertrumping (Untertrumpfen), Laid-down match (hingelegter Matsch), Open prediction (offene Ansage), Scoring (Schreiben) |
+| Anführungszeichen | “ ”, innen ‘ ’ | auch bei deutschen Buchtiteln; gerade Zeichen allein als Linktext vor der Marke |
