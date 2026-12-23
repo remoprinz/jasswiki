@@ -79,7 +79,7 @@
         "question": "Que se passe-t-il si l'on déclare le but atteint trop tôt ?"
       },
       {
-        "answer": "Oui, si les cartes déjà posées dans ce pli suffisent.",
+        "answer": "Oui. Qui joue un « Bock » le peut, si les points suffisent, cette carte comprise.",
         "question": "Peut-on déclarer le but atteint au milieu d'un pli ?"
       },
       {
@@ -93,7 +93,7 @@
       "seoTitle": "Sich bedanken au jass : quand, comment, la règle | JassWiki",
       "titel": "Déclarer le but atteint (sich bedanken)"
     },
-    "text": "Au jass, ce n'est pas celui qui a assez de points qui gagne. C'est celui qui a assez de points et qui le dit le premier. En allemand, cela s'appelle « sich bedanken », littéralement « remercier ».\n\n## Ce que l'on dit\n\n« Wir bedanken uns » (nous remercions), « Wir haben genug » (nous en avons assez), « Mir sind dusse » (nous sommes dehors) : toute phrase est valable, pourvu que tous comprennent que le but est atteint. Elle prend effet tout de suite, pour le partenaire aussi. On ne peut pas la retirer.\n\n## Quand on peut le faire\n\nÀ tout moment, même quand ce n'est pas son tour et peu importe qui est en train de marquer. C'est aussi possible au milieu d'un pli. Qui joue un «Bock» (siehe Begriff \"expressions_bock\") peut déclarer le but atteint si les cartes déjà posées dans ce pli suffisent. Ce que les autres vont encore jouer ne compte pas.\n\n## Quand on le fait trop tôt\n\nMême s'il ne manque qu'un seul point, la partie est perdue. Une erreur de calcul n'est pas une excuse.\n\nUn cas particulier : les points ne suffisaient que grâce à une carte fautive, jouée par l'adversaire par mégarde. S'il manque des points après la correction, la déclaration n'est pas valable.\n\n## Déclarer le but ou viser le match ?\n\nQui a assez de points peut se taire et viser le match (siehe Begriff \"expressions_matsch\"). C'est courageux. Si entre-temps l'adversaire est le premier à déclarer le but atteint, la partie est perdue.\n\nÀ l'inverse, on n'a pas le droit de gâcher un match à l'adversaire par une déclaration précipitée. Il peut jouer la donne jusqu'au bout et déclarer ensuite le but atteint."
+    "text": "Au jass, ce n'est pas celui qui a assez de points qui gagne. C'est celui qui a assez de points et qui le dit le premier. En allemand, cela s'appelle « sich bedanken », littéralement « remercier ».\n\n## Ce que l'on dit\n\n« Wir bedanken uns » (nous remercions), « Wir haben genug » (nous en avons assez), « Mir sind dusse » (nous sommes dehors) : toute phrase est valable, pourvu que tous comprennent que le but est atteint. Elle prend effet tout de suite, pour le partenaire aussi. On ne peut pas la retirer.\n\n## Quand on peut le faire\n\nÀ tout moment, même quand ce n'est pas son tour et peu importe qui est en train de marquer. C'est aussi possible au milieu d'un pli. Qui joue un «Bock» (siehe Begriff \"expressions_bock\") peut déclarer le but atteint si les points suffisent, cette carte comprise. Ce que les autres vont encore jouer ne compte pas.\n\n## Quand on le fait trop tôt\n\nMême s'il ne manque qu'un seul point, la partie est perdue. Une erreur de calcul n'est pas une excuse.\n\nUn cas particulier : les points ne suffisaient que grâce à une carte fautive, jouée par l'adversaire par mégarde. S'il manque des points après la correction, la déclaration n'est pas valable.\n\n## Déclarer le but ou viser le match ?\n\nQui a assez de points peut se taire et viser le match (siehe Begriff \"expressions_matsch\"). C'est courageux. Si entre-temps l'adversaire est le premier à déclarer le but atteint, la partie est perdue.\n\nÀ l'inverse, on n'a pas le droit de gâcher un match à l'adversaire par une déclaration précipitée. Il peut jouer la donne jusqu'au bout et déclarer ensuite le but atteint."
   },
   "bergpreis": {
     "faqs": [
@@ -380,7 +380,7 @@
         "question": "Qu'est-ce qu'un Banner au jass ?"
       },
       {
-        "answer": "Moyenne. L'as, le roi, l'Ober et l'Under le battent. Lui bat le neuf, le huit, le sept et le six.",
+        "answer": "Moyenne. Dans une couleur ordinaire, l'as, le roi, l'Ober et l'Under le battent, à l'atout aussi le nell. En undenufe, les quatre cartes plus basses le battent.",
         "question": "Quelle est la force du Banner pour prendre les plis ?"
       }
     ],
@@ -390,7 +390,7 @@
       "seoTitle": "Banner au jass : le dix qui vaut 10 points | JassWiki",
       "titel": "Banner"
     },
-    "text": "Le Banner est le dix du jeu suisse alémanique. Il vaut 10 points. Dans une couleur ordinaire, seul l'as rapporte plus, avec 11. Pour prendre les plis, c'est une carte moyenne : l'as, le roi, l'Ober et l'Under sont au-dessus de lui.\n\n[[karten: rosen-banner, schellen-banner, eichel-banner, schilten-banner | Les quatre Banner. Sur chacun flotte un drapeau | Banner]]\n\nIl vaut beaucoup et il est mal protégé : on le met donc de préférence dans un pli qui appartient déjà au partenaire. Cela s'appelle charger, en allemand «schmieren» (siehe Begriff \"expressions_schmieren\"). Dans le jeu français, c'est le dix et il n'a pas de nom particulier."
+    "text": "Le Banner est le dix du jeu suisse alémanique. Il vaut 10 points. Dans une couleur ordinaire, seul l'as rapporte plus, avec 11. Pour prendre les plis, c'est une carte moyenne : l'as, le roi, l'Ober et l'Under sont au-dessus de lui, à l'atout aussi le nell (siehe Begriff \"expressions_nell\"). En undenufe (siehe Begriff \"expressions_undenufe\"), l'ordre est inversé : là, le neuf, le huit, le sept et le six le battent.\n\n[[karten: rosen-banner, schellen-banner, eichel-banner, schilten-banner | Les quatre Banner. Sur chacun flotte un drapeau | Banner]]\n\nIl vaut beaucoup et il est mal protégé : on le met donc de préférence dans un pli qui appartient déjà au partenaire. Cela s'appelle charger, en allemand «schmieren» (siehe Begriff \"expressions_schmieren\"). Dans le jeu français, c'est le dix et il n'a pas de nom particulier."
   },
   "expressions_bauernpartei": {
     "faqs": [
@@ -516,7 +516,7 @@
   "expressions_doppeln_kontern": {
     "faqs": [
       {
-        "answer": "Les adversaires ne croient pas à l'enchère. Au Sidi-Barrani, ce qui se marque à la fin double. Le but en points des cartes reste le même.",
+        "answer": "Les adversaires ne croient pas à l'enchère. Au Sidi-Barrani, les points d'objectif doublent. Le but en points des cartes reste celui de l'enchère.",
         "question": "Que signifie contrer au jass ?"
       },
       {
@@ -530,31 +530,31 @@
     ],
     "id": "expressions_doppeln_kontern",
     "metadata": {
-      "seoDescription": "Au Sidi-Barrani et au Bolschewik, le contre et le surcontre augmentent ce qui se marque. Quand on peut contrer et ce que cela rapporte.",
+      "seoDescription": "Le contre augmente la valeur de l'enchère au Sidi-Barrani et au Bolschewik, le surcontre encore une fois au Sidi-Barrani. Quand et pour quel gain.",
       "seoTitle": "Contre et surcontre au jass : les règles | JassWiki",
       "titel": "Contre et surcontre"
     },
-    "text": "Contrer, en allemand « doppeln », c'est la manière polie de dire : vous n'y arriverez jamais. Surcontrer, en allemand « kontern », c'est la réponse : oh que si.\n\nCe sont les adversaires qui contrent, l'équipe qui a enchéri surcontre. Les deux augmentent ce qui se marque à la fin. Le but en points des cartes reste celui de l'enchère. Si l'équipe qui a enchéri atteint son but, elle marque la valeur augmentée. Si elle le manque, ce sont les adversaires qui la marquent.\n\n## Ce que cela rapporte\n\nAu Sidi-Barrani (siehe Begriff \"variants_strategic_sidi_barrani\"), chaque étape double les points d'objectif. Pour une enchère de 120 :\n\n| | À faire | Points marqués |\n|---|---|---|\n| Enchéri | 120 | 120 |\n| Contré | 120 | 240 |\n| Surcontré | 120 | 480 |\n\nOn s'arrête là : impossible de monter plus haut.\n\nAu Bolschewik (siehe Begriff \"variants_strategic_bolschewik\"), le contre ajoute une nouvelle fois la valeur du match. Un match enchéri compte 1028 points, contré 1542.\n\n## Quand on contre\n\nLe contre met fin aux enchères (siehe Begriff \"bietrunde\"). On joue l'enchère du moment. Chacun des deux adversaires peut contrer jusqu'à ce que le joueur suivant ait enchéri ou dit « fort » (siehe Begriff \"expressions_fort\"). À certaines tables, on peut encore contrer au moment de l'entame. La table en convient avant la partie, comme règle de table (siehe Begriff \"regeln_tischregel\").\n\nLe surcontre (« Kontern ») n'a en commun avec le « Kontermatsch » (siehe Begriff \"kontermatsch\") que le nom allemand."
+    "text": "Contrer, en allemand « doppeln », c'est la manière polie de dire : vous n'y arriverez jamais. Surcontrer, en allemand « kontern », c'est la réponse : oh que si.\n\nCe sont les adversaires qui contrent, l'équipe qui a enchéri surcontre. Les deux augmentent ce qui se marque à la fin. Le but en points des cartes reste celui de l'enchère. Si l'équipe qui a enchéri atteint son but, elle marque la valeur augmentée. Si elle le manque, ce sont les adversaires qui la marquent.\n\n## Ce que cela rapporte\n\nAu Sidi-Barrani (siehe Begriff \"variants_strategic_sidi_barrani\"), chaque étape double les points d'objectif. Pour une enchère de 120 :\n\n| | À faire en points des cartes | Points d'objectif |\n|---|---|---|\n| Enchéri | 120 | 120 |\n| Contré | 120 | 240 |\n| Surcontré | 120 | 480 |\n\nOn s'arrête là : impossible de monter plus haut. Aux points d'objectif s'ajoutent les points des cartes. Chaque équipe marque les siens, ils comptent toujours une fois.\n\nAu Bolschewik (siehe Begriff \"variants_strategic_bolschewik\"), il n'y a que le contre. L'enchère compte alors deux fois. Le match enchéri a ses propres valeurs : 1028 points, contré 1542.\n\n## Quand on contre\n\nLe contre met fin aux enchères (siehe Begriff \"bietrunde\"). On joue l'enchère du moment. Chacun des deux adversaires peut contrer jusqu'à ce que le joueur suivant ait enchéri ou dit « fort » (siehe Begriff \"expressions_fort\"). À certaines tables, on peut encore contrer au moment de l'entame. La table en convient avant la partie, comme règle de table (siehe Begriff \"regeln_tischregel\").\n\nLe surcontre (« Kontern ») n'a en commun avec le « Kontermatsch » (siehe Begriff \"kontermatsch\") que le nom allemand."
   },
   "expressions_erben": {
     "faqs": [
       {
-        "answer": "À l'Aucho à quatre, le donneur reçoit deux traits si le joueur qui a pris la donne gagne. Lui-même ne joue pas.",
+        "answer": "Le donneur marque lui aussi, alors qu'il regarde. À l'Aucho à quatre, il reçoit deux traits si le joueur qui a pris la donne gagne. Au Pandur à quatre, il hérite des points de marque d'une enchère manquée.",
         "question": "Que signifie hériter au jass ?"
       }
     ],
     "id": "expressions_erben",
     "metadata": {
-      "seoDescription": "À l'Aucho à quatre, le donneur ne joue pas. Si le joueur qui a choisi l'atout gagne, le donneur hérite de deux traits.",
-      "seoTitle": "Hériter à l'Aucho : des traits sans jouer | JassWiki",
+      "seoDescription": "Le donneur qui regarde peut hériter : à l'Aucho à quatre de deux traits, au Pandur à quatre des points de marque d'une enchère manquée.",
+      "seoTitle": "Hériter au jass : marquer sans jouer | JassWiki",
       "titel": "Hériter (Erben)"
     },
-    "text": "Au jass, on peut hériter sans que personne ne meure. À l'Aucho (siehe Begriff \"variants_strategic_aucho_vier\") à quatre, le donneur distribue neuf cartes à chacun des trois autres, n'en garde aucune et regarde jouer. Si le joueur qui a pris la donne gagne, tous deux reçoivent deux traits chacun : l'un pour le travail, l'autre pour avoir donné. Cela s'appelle hériter, en allemand « erben ».\n\nÀ trois (siehe Begriff \"variants_strategic_aucho_drei\"), le donneur joue aussi. Il n'y a alors rien à hériter."
+    "text": "Au jass, on peut hériter sans que personne ne meure. À l'Aucho (siehe Begriff \"variants_strategic_aucho_vier\") à quatre, le donneur distribue neuf cartes à chacun des trois autres, n'en garde aucune et regarde jouer. Si le joueur qui a pris la donne gagne, tous deux reçoivent deux traits chacun : l'un pour le travail, l'autre pour avoir donné. Cela s'appelle hériter, en allemand « erben ».\n\nAu Pandur (siehe Begriff \"variants_strategic_pandur\") à quatre, le donneur ne joue pas non plus. Là, il hérite dans le cas inverse : si l'enchérisseur manque son enchère, le donneur marque autant de points de marque que chacun des deux adversaires.\n\nÀ trois, le donneur joue aussi, au Pandur comme à l'«Aucho à trois» (siehe Begriff \"variants_strategic_aucho_drei\"). Il n'y a alors rien à hériter."
   },
   "expressions_fort": {
     "faqs": [
       {
-        "answer": "On se retire des enchères. « Je passe » veut dire la même chose.",
+        "answer": "On se retire des enchères, au Handjass de toute la donne. « Je passe » veut dire la même chose.",
         "question": "Que signifie « fort » au jass ?"
       },
       {
@@ -568,7 +568,7 @@
       "seoTitle": "« Fort » au jass : passer aux enchères | JassWiki",
       "titel": "Fort"
     },
-    "text": "On dit « fort » aux enchères (siehe Begriff \"bietrunde\") quand cela devient trop cher. « Je passe » veut dire la même chose.\n\nSelon la sorte de jass, c'est plus ou moins définitif.\n\n| Sorte de jass | Ce que fait « fort » |\n|---|---|\n| Pandur (siehe Begriff \"variants_strategic_pandur\") | Qui est dehors reste dehors |\n| Sidi-Barrani (siehe Begriff \"variants_strategic_sidi_barrani\") | De même. Le retour dans les enchères, comme règle de table, est aussi répandu |\n| Bieter (siehe Begriff \"variants_strategic_bieder\") | Avant la première enchère, il n'engage à rien. On peut encore entrer dans les enchères dès que quelqu'un enchérit. En Suisse centrale, tout « fort » est définitif |"
+    "text": "On dit « fort » aux enchères (siehe Begriff \"bietrunde\") quand cela devient trop cher. « Je passe » veut dire la même chose. Quelques sortes de jass connaissent aussi « fort » sans enchères.\n\nSon effet et son caractère plus ou moins définitif dépendent de la sorte de jass.\n\n| Sorte de jass | Ce que fait « fort » |\n|---|---|\n| Pandur (siehe Begriff \"variants_strategic_pandur\") | Qui est dehors reste dehors |\n| Sidi-Barrani (siehe Begriff \"variants_strategic_sidi_barrani\") | De même. Le retour dans les enchères, comme règle de table, est aussi répandu |\n| Bieter (siehe Begriff \"variants_strategic_bieder\") | Avant la première enchère, il n'engage à rien. On peut encore entrer dans les enchères dès que quelqu'un enchérit. En Suisse centrale, tout « fort » est définitif |\n| Handjass (siehe Begriff \"variants_strategic_handjass\") | On se retire pour cette donne et on regarde |\n| «Aucho à quatre» (siehe Begriff \"variants_strategic_aucho_vier\") | On renonce à l'atout et au «Kehr» (siehe Begriff \"expressions_kehr\") |\n| Chratze (siehe Begriff \"variants_chratze\") | On se retire. Dès que quelqu'un dit « Chratze », on peut quand même jouer |"
   },
   "expressions_guschti": {
     "faqs": [
@@ -636,11 +636,11 @@
     ],
     "id": "expressions_hindersi",
     "metadata": {
-      "seoDescription": "« Hindersi » désigne les sortes de jass où gagne celui qui fait le moins de points. Lesquelles en font partie et quelle règle y est différente.",
+      "seoDescription": "« Hindersi » : les sortes de jass et les choix où gagne celui qui fait le moins de points. Lesquels en font partie et quelle règle y est différente.",
       "seoTitle": "Hindersi : les jass où le plus petit score gagne | JassWiki",
       "titel": "Hindersi"
     },
-    "text": "« Hindersi » veut dire « à reculons ». On appelle ainsi les sortes de jass où gagne celui qui fait le moins de points ou de plis. Le Molotow (siehe Begriff \"variants_molotow\") et la Misère (siehe Begriff \"expressions_misere\") en font partie.\n\nUn as y est un fardeau : il fait le pli et apporte les points avec lui. On recherche des cartes basses et un voisin qui doit prendre.\n\nUne règle est plus souple que d'habitude. On peut sous-couper (siehe Begriff \"untertrumpfen\") dès qu'on n'a pas la couleur jouée."
+    "text": "« Hindersi » veut dire « à reculons ». On appelle ainsi les sortes de jass et les choix où gagne celui qui fait le moins de points ou de plis. Parmi les sortes de jass, il y a le «Hindersi à quatre» (siehe Begriff \"variants_specialty_hindersi_vier\") et le Molotow (siehe Begriff \"variants_molotow\"). La Misère (siehe Begriff \"expressions_misere\") est un choix, par exemple au Pandur.\n\nUn as y est un fardeau : il fait le pli et apporte les points avec lui. On recherche des cartes basses et un voisin qui doit prendre.\n\nUne règle est plus souple que d'habitude. On peut sous-couper (siehe Begriff \"untertrumpfen\") dès qu'on n'a pas la couleur jouée."
   },
   "expressions_joker": {
     "faqs": [
@@ -723,7 +723,7 @@
   "expressions_kehr": {
     "faqs": [
       {
-        "answer": "Le donneur retourne une à une les cartes du « Lukas » jusqu'à ce que quelqu'un crie « Halt ». La couleur de la carte retournée devient alors atout.",
+        "answer": "Le donneur retourne une à une les cartes du talon jusqu'à ce que quelqu'un crie « Halt ». La couleur de la carte retournée devient alors atout.",
         "question": "Qu'est-ce qu'un « Kehr » à l'Aucho ?"
       },
       {
@@ -737,7 +737,7 @@
       "seoTitle": "Kehr à l'Aucho : carte par carte vers l'atout | JassWiki",
       "titel": "Kehr"
     },
-    "text": "Qui ne veut pas choisir l'atout à l'Aucho (siehe Begriff \"variants_strategic_aucho_vier\") peut demander un « Kehr ». Le donneur retourne alors le «Lukas» (siehe Begriff \"expressions_lukas\"), carte après carte. Si la couleur convient à quelqu'un, il crie « Halt » et prend la donne avec cette couleur comme atout.\n\nOn peut prendre chaque carte retournée, sauf la dernière, en échange du six de la même couleur : c'est le «rauben» (siehe Begriff \"expressions_rauben\").\n\nSi personne ne crie, cela coûte cher à celui qui a demandé le « Kehr » : il marque un «Härdöpfel» (siehe Begriff \"expressions_haerdoepfel\"), ses adversaires chacun un trait."
+    "text": "Qui ne veut pas choisir l'atout à l'Aucho (siehe Begriff \"variants_strategic_aucho_vier\") peut demander un « Kehr ». Le donneur retourne alors carte après carte le talon (siehe Begriff \"expressions_stapel\"), qui s'appelle à quatre «Lukas» (siehe Begriff \"expressions_lukas\"). Si la couleur convient à quelqu'un, il crie « Halt » et prend la donne avec cette couleur comme atout.\n\nOn peut prendre chaque carte retournée, sauf la dernière, en échange du six de la même couleur : c'est le «rauben» (siehe Begriff \"expressions_rauben\").\n\nSi personne ne crie, cela coûte cher à celui qui a demandé le « Kehr » : il marque un «Härdöpfel» (siehe Begriff \"expressions_haerdoepfel\"), ses adversaires chacun un trait."
   },
   "expressions_klemmen": {
     "faqs": [
@@ -799,7 +799,7 @@
   "expressions_lukas": {
     "faqs": [
       {
-        "answer": "Le talon de l'Aucho : neuf cartes qui restent après la distribution.",
+        "answer": "Le talon de l'Aucho à quatre : neuf cartes qui restent après la distribution.",
         "question": "Qu'est-ce que le « Lukas » au jass ?"
       },
       {
@@ -809,7 +809,7 @@
     ],
     "id": "expressions_lukas",
     "metadata": {
-      "seoDescription": "Le « Lukas » est le talon de l'Aucho : neuf cartes que personne n'a. Au « Kehr », on les retourne. En dernier recours, le donneur joue avec.",
+      "seoDescription": "Le « Lukas » est le talon de l'Aucho à quatre : neuf cartes que personne n'a. Au « Kehr », on les retourne. En dernier recours, le donneur joue avec.",
       "seoTitle": "Lukas à l'Aucho : le talon de neuf cartes | JassWiki",
       "titel": "Lukas"
     },
@@ -937,7 +937,7 @@
         "question": "Le nell, est-ce le 9 ou le 10 ?"
       },
       {
-        "answer": "Seulement le bour. L'as d'atout est plus bas que le nell.",
+        "answer": "Dans la plupart des sortes de jass, seulement le bour. L'as d'atout est plus bas que le nell.",
         "question": "Quelle carte bat le nell ?"
       },
       {
@@ -951,7 +951,7 @@
       "seoTitle": "Nell au jass : le neuf d'atout à 14 points | JassWiki",
       "titel": "Nell"
     },
-    "text": "Le nell est le neuf de la couleur d'atout (siehe Begriff \"expressions_trumpffarbe\"). Il vaut 14 points et c'est la deuxième carte la plus haute du jeu. Seul le bour (siehe Begriff \"expressions_trumpf_bauer\") peut le battre. L'as d'atout perd contre le nell.\n\n[[karten: schellen-9! | Le nell quand Schellen est atout : le neuf de Schellen, 14 points | Nell]]\n\nLa promotion vaut pour une donne. Dans les autres couleurs, le neuf vaut 0 point et ne bat que le huit, le sept et le six."
+    "text": "Le nell est le neuf de la couleur d'atout (siehe Begriff \"expressions_trumpffarbe\"). Il vaut 14 points et c'est, dans la plupart des sortes de jass, la deuxième carte la plus haute. Seul le bour (siehe Begriff \"expressions_trumpf_bauer\") peut le battre. L'as d'atout perd contre le nell.\n\nAu Ramset (siehe Begriff \"variants_multi_player_ramset\"), au Zwick (siehe Begriff \"variants_multi_player_zwick_jass\"), au Rumba (siehe Begriff \"variants_multi_player_rumba\") et au Chratze (siehe Begriff \"variants_chratze\"), le neuf d'atout est une carte ordinaire.\n\n[[karten: schellen-9! | Le nell quand Schellen est atout : le neuf de Schellen, 14 points | Nell]]\n\nLa promotion vaut pour une donne. Dans les autres couleurs, le neuf vaut 0 point et ne bat que le huit, le sept et le six."
   },
   "expressions_nuller": {
     "faqs": [
@@ -1066,7 +1066,7 @@
         "question": "Que signifie « rauben » au jass ?"
       },
       {
-        "answer": "Non. Au Handjass à quatre, au Differenzler et au Hindersi, ce n'est pas possible.",
+        "answer": "Non. Il est exclu par exemple au Handjass à quatre, au Differenzler, au Hindersi et au Schafhauser.",
         "question": "Le « rauben » est-il permis dans toutes les sortes de jass ?"
       }
     ],
@@ -1076,7 +1076,7 @@
       "seoTitle": "« Rauben » au jass : le six d'atout s'échange | JassWiki",
       "titel": "Rauben"
     },
-    "text": "Au jass, le « rauben », littéralement « voler », est permis, même devant témoins. On prend sur la table la carte d'atout retournée et on pose une de ses cartes à la place. Le plus souvent, c'est le six d'atout, la carte la plus basse de la couleur.\n\n| Sorte de jass | Qui fait le « rauben » ? |\n|---|---|\n| Schnüffler (siehe Begriff \"variants_two_player_schnueffler\") | Celui qui a le six d'atout, tant qu'il reste des cartes au talon |\n| «Handjass avec Blinder» (siehe Begriff \"variants_strategic_handjass_blinder\") | Celui qui a le six d'atout et participe à la donne |\n| Aucho (siehe Begriff \"variants_strategic_aucho_vier\") | Au «Kehr» (siehe Begriff \"expressions_kehr\"), celui qui a le six de la couleur retournée. À deux, celui qui a le six d'atout |\n| Ramset (siehe Begriff \"variants_multi_player_ramset\") | Le donneur |\n| Chratze (siehe Begriff \"variants_chratze\") | Qui a le six d'atout et joue |\n| «Handjass à quatre» (siehe Begriff \"variants_strategic_handjass\"), Differenzler (siehe Begriff \"variants_strategic_differenzler_offen\"), Hindersi (siehe Begriff \"variants_specialty_hindersi_vier\") | Personne |\n\nDans les autres sortes de jass, on en convient avant la première donne."
+    "text": "Au jass, le « rauben », littéralement « voler », est permis, même devant témoins. On prend sur la table la carte d'atout retournée et on pose une de ses cartes à la place. Le plus souvent, c'est le six d'atout, la carte la plus basse de la couleur.\n\n| Sorte de jass | Qui fait le « rauben » ? |\n|---|---|\n| Schnüffler (siehe Begriff \"variants_two_player_schnueffler\") | Celui qui a le six d'atout, tant qu'il reste des cartes au talon |\n| «Handjass avec Blinder» (siehe Begriff \"variants_strategic_handjass_blinder\") | Celui qui a le six d'atout et participe à la donne |\n| «Handjass à deux» (siehe Begriff \"variants_two_player_handjass_bessern\") | Celui qui a le six d'atout |\n| Schaggi-Haas (siehe Begriff \"variants_two_player_schaggi_haas\") | Celui qui a le six d'atout, au plus tard avant sa première carte |\n| Schmaus (siehe Begriff \"variants_two_player_schmaus\") | Celui qui a le six d'atout, avant chacune de ses entames |\n| Aucho (siehe Begriff \"variants_strategic_aucho_vier\") | Au «Kehr» (siehe Begriff \"expressions_kehr\"), celui qui a le six de la couleur retournée. À deux, celui qui a le six d'atout |\n| Ramset (siehe Begriff \"variants_multi_player_ramset\") | Le donneur |\n| Chratze (siehe Begriff \"variants_chratze\") | Celui qui a le six d'atout et participe à la donne |\n| Bieter (siehe Begriff \"variants_strategic_bieder\") | Dans la deuxième donne, personne : la carte d'atout appartient au donneur |\n| «Handjass à quatre» (siehe Begriff \"variants_strategic_handjass\"), «Handjass à trois avec Bessern» (siehe Begriff \"variants_strategic_handjass_bessern_drei\") | Personne |\n| Differenzler (siehe Begriff \"variants_strategic_differenzler_offen\"), Schafhauser (siehe Begriff \"variants_strategic_schafhauser\"), «Bodentrumpf à quatre» (siehe Begriff \"variants_learning_bodentrumpf_vier\") | Personne |\n| «Hindersi à quatre» (siehe Begriff \"variants_specialty_hindersi_vier\"), «Hindersi à trois» (siehe Begriff \"variants_specialty_hindersi_drei\") | Personne |"
   },
   "expressions_rest": {
     "faqs": [
@@ -1346,7 +1346,7 @@
   "expressions_trumpf_bauer": {
     "faqs": [
       {
-        "answer": "L'Under de la couleur d'atout. C'est la plus haute carte et il vaut 20 points.",
+        "answer": "L'Under de la couleur d'atout. Dans la plupart des sortes de jass, c'est la plus haute carte et il vaut 20 points.",
         "question": "Qu'est-ce que le bour au jass ?"
       },
       {
@@ -1360,7 +1360,7 @@
       "seoTitle": "Le bour (Puur) : la plus haute carte au jass | JassWiki",
       "titel": "Bour (Trumpf-Bauer)"
     },
-    "text": "Le bour est l'Under de la couleur d'atout, en suisse allemand Puur, Buur ou « Trumpf-Bauer », dans le jeu français le valet d'atout. Il bat toutes les autres cartes et vaut 20 points. Quand une autre couleur est atout, le même Under ne vaut plus que 2 points. Tout dépend de l'endroit où l'on a besoin de lui.\n\n[[karten: schilten-under! | Le bour quand Schilten est atout : l'Under de Schilten, 20 points | Bour]]\n\n## Le privilège du bour\n\nQuand atout est entamé, tous ceux qui en ont doivent en fournir. Le bour est l'exception : celui qui n'a plus que lui comme atout peut le garder et jouer n'importe quelle carte. Le plus souvent, les adversaires devinent ainsi où il se trouve.\n\nAu Trio (siehe Begriff \"expressions_trio\"), il y a une restriction : dans les plis en obenabe et en undenufe, le bour est un Under ordinaire et il faut le fournir."
+    "text": "Le bour est l'Under de la couleur d'atout, en suisse allemand Puur, Buur ou « Trumpf-Bauer », dans le jeu français le valet d'atout. Dans la plupart des sortes de jass, il bat toutes les autres cartes et vaut 20 points. Quand une autre couleur est atout, le même Under ne vaut plus que 2 points. Tout dépend de l'endroit où l'on a besoin de lui.\n\nAu Ramset (siehe Begriff \"variants_multi_player_ramset\"), au Zwick (siehe Begriff \"variants_multi_player_zwick_jass\"), au Rumba (siehe Begriff \"variants_multi_player_rumba\") et au Chratze (siehe Begriff \"variants_chratze\"), l'as d'atout est tout en haut. L'Under d'atout y est une carte ordinaire.\n\n[[karten: schilten-under! | Le bour quand Schilten est atout : l'Under de Schilten, 20 points | Bour]]\n\n## Le privilège du bour\n\nQuand atout est entamé, tous ceux qui en ont doivent en fournir. Le bour est l'exception : celui qui n'a plus que lui comme atout peut le garder et jouer n'importe quelle carte. Le plus souvent, les adversaires devinent ainsi où il se trouve.\n\nAu Trio (siehe Begriff \"expressions_trio\"), il y a une restriction : dans les plis en obenabe et en undenufe, le bour est un Under ordinaire et il faut le fournir."
   },
   "expressions_trumpf_bauer_kombinationen": {
     "faqs": [
@@ -2470,7 +2470,7 @@
       "seoTitle": "Appli ardoise de jass : marquer Chibre, Coiffeur | JassWiki",
       "titel": "Ardoise de jass"
     },
-    "text": "Une appli d'ardoise de jass marque (siehe Begriff \"schreiben\") les points à la table, fait les totaux et affiche le score. Dans les App Stores, plusieurs applis de fournisseurs différents portent le nom « Jasstafel ». État : novembre 2026.\n\n## Aperçu des applis d'ardoise de jass\n\n| Appli | Fournisseur | Plateformes | Variantes |\n|---|---|---|---|\n| JassGuru | Jassverband Schweiz | Navigateur, iPhone, Android | Chibre |\n| Schweizer Jasstafel, sur Android « Jasstafel » | Simon Steinmann | iPhone, Android | Chibre, Coiffeur, Molotow |\n| Jasstafel by NiceApps | NiceApps GmbH | iPhone, Android | Chibre |\n| Jasstafel | Sandro Meier | iPhone | Chibre, Coiffeur, Differenzler |\n| Jasstafel Pro | Yannick Mueller | iPhone | Chibre, Coiffeur, Molotow, Differenzler |\n| Jasstafel Pro by NiceApps | NiceApps GmbH | iPhone | Chibre |\n| Molotow | Lukas Egli | iPhone, Android | Molotow |\n| [Jasstafel de wyys.ch](https://wyys.ch/werkzeuge/jasstafel) | wyys.ch | Navigateur | Chibre, Coiffeur |\n\nLes indications proviennent des fournisseurs et des App Stores.\n\n## L'ardoise de la Fédération\n\nL'ardoise de JassGuru (siehe Begriff \"jassapps_jassguru\") est celle de la Fédération Suisse de Jass. Elle marque les points, les traits, le « Berg » et la victoire. Chaque partie est enregistrée : le groupe de jass en tire ses statistiques et son classement.\n\n## Ce que certaines applis offrent en plus\n\n- La Schweizer Jasstafel de Simon Steinmann est open source et gère plusieurs profils par ardoise\n- Jasstafel Pro de Yannick Mueller propose aussi des ardoises pour le Canasta et le Tichu et exporte les statistiques de jeu\n- Molotow de Lukas Egli vérifie que les plis totalisent 157 points"
+    "text": "Une appli d'ardoise de jass marque (siehe Begriff \"schreiben\") les points à la table, fait les totaux et affiche le score. Dans les App Stores, plusieurs applis de fournisseurs différents portent le nom « Jasstafel ». État : novembre 2026.\n\n## Aperçu des applis d'ardoise de jass\n\n| Appli | Fournisseur | Plateformes | Variantes |\n|---|---|---|---|\n| JassGuru | Jassverband Schweiz | Navigateur, iPhone, Android | Chibre, Coiffeur |\n| Schweizer Jasstafel, sur Android « Jasstafel » | Simon Steinmann | iPhone, Android | Chibre, Coiffeur, Molotow |\n| Jasstafel by NiceApps | NiceApps GmbH | iPhone, Android | Chibre |\n| Jasstafel | Sandro Meier | iPhone | Chibre, Coiffeur, Differenzler |\n| Jasstafel Pro | Yannick Mueller | iPhone | Chibre, Coiffeur, Molotow, Differenzler |\n| Jasstafel Pro by NiceApps | NiceApps GmbH | iPhone | Chibre |\n| Molotow | Lukas Egli | iPhone, Android | Molotow |\n| [Jasstafel de wyys.ch](https://wyys.ch/werkzeuge/jasstafel) | wyys.ch | Navigateur | Chibre, Coiffeur |\n\nLes indications proviennent des fournisseurs et des App Stores.\n\n## L'ardoise de la Fédération\n\nL'ardoise de JassGuru (siehe Begriff \"jassapps_jassguru\") est celle de la Fédération Suisse de Jass. Elle marque les points, les traits, le « Berg » et la victoire. Chaque partie est enregistrée : le groupe de jass en tire ses statistiques et son classement.\n\n## Ce que certaines applis offrent en plus\n\n- La Schweizer Jasstafel de Simon Steinmann est open source et gère plusieurs profils par ardoise\n- Jasstafel Pro de Yannick Mueller propose aussi des ardoises pour le Canasta et le Tichu et exporte les statistiques de jeu\n- Molotow de Lukas Egli vérifie que les plis totalisent 157 points"
   },
   "jassapps_swissjass": {
     "faqs": [

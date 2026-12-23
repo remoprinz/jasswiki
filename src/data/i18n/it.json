@@ -79,7 +79,7 @@
         "question": "Che cosa succede se si dichiara l'obiettivo raggiunto troppo presto?"
       },
       {
-        "answer": "Sì, se bastano le carte già sul tavolo in questa presa.",
+        "answer": "Sì. Chi gioca un «Bock» può farlo, se i punti bastano, compresa questa carta.",
         "question": "Si può dichiarare l'obiettivo raggiunto a metà presa?"
       },
       {
@@ -93,7 +93,7 @@
       "seoTitle": "Sich bedanken nel jass: quando, come, la regola | JassWiki",
       "titel": "Dichiarare l'obiettivo raggiunto (sich bedanken)"
     },
-    "text": "Nel jass non vince chi ha abbastanza punti. Vince chi ha abbastanza punti e lo dice per primo. In tedesco si dice «sich bedanken», letteralmente «ringraziare».\n\n## Che cosa si dice\n\n«Wir bedanken uns» (ringraziamo), «Wir haben genug» (ne abbiamo abbastanza), «Mir sind dusse» (siamo fuori): è valida ogni frase che tutti capiscono come dichiarazione dell'obiettivo raggiunto. Ha effetto subito, anche per il partner. Non la si può ritirare.\n\n## Quando lo si può fare\n\nIn qualsiasi momento, anche se non è il proprio turno e chiunque stia segnando. Si può farlo anche a metà presa. Chi gioca un «Bock» (siehe Begriff \"expressions_bock\") può dichiarare l'obiettivo raggiunto se bastano le carte già sul tavolo in questa presa. Quello che gli altri devono ancora giocare non conta.\n\n## Chi lo fa troppo presto\n\nSe manca anche un solo punto, la partita è persa. Un errore di calcolo non è una scusa.\n\nUn caso particolare: i punti bastavano solo grazie a una carta sbagliata, giocata dall'avversario per svista. Se dopo la correzione mancano punti, la dichiarazione non è valida.\n\n## Dichiarare o puntare al match?\n\nChi ha abbastanza punti può tacere e puntare al match (siehe Begriff \"expressions_matsch\"). Ci vuole coraggio. Se nel frattempo l'avversario dichiara per primo di aver raggiunto l'obiettivo, la partita è persa.\n\nAl contrario, non si può rovinare un match all'avversario con una dichiarazione affrettata. Lui può giocare la mano fino alla fine e poi dichiarare l'obiettivo raggiunto."
+    "text": "Nel jass non vince chi ha abbastanza punti. Vince chi ha abbastanza punti e lo dice per primo. In tedesco si dice «sich bedanken», letteralmente «ringraziare».\n\n## Che cosa si dice\n\n«Wir bedanken uns» (ringraziamo), «Wir haben genug» (ne abbiamo abbastanza), «Mir sind dusse» (siamo fuori): è valida ogni frase che tutti capiscono come dichiarazione dell'obiettivo raggiunto. Ha effetto subito, anche per il partner. Non la si può ritirare.\n\n## Quando lo si può fare\n\nIn qualsiasi momento, anche se non è il proprio turno e chiunque stia segnando. Si può farlo anche a metà presa. Chi gioca un «Bock» (siehe Begriff \"expressions_bock\") può dichiarare l'obiettivo raggiunto se i punti bastano, compresa questa carta. Quello che gli altri devono ancora giocare non conta.\n\n## Chi lo fa troppo presto\n\nSe manca anche un solo punto, la partita è persa. Un errore di calcolo non è una scusa.\n\nUn caso particolare: i punti bastavano solo grazie a una carta sbagliata, giocata dall'avversario per svista. Se dopo la correzione mancano punti, la dichiarazione non è valida.\n\n## Dichiarare o puntare al match?\n\nChi ha abbastanza punti può tacere e puntare al match (siehe Begriff \"expressions_matsch\"). Ci vuole coraggio. Se nel frattempo l'avversario dichiara per primo di aver raggiunto l'obiettivo, la partita è persa.\n\nAl contrario, non si può rovinare un match all'avversario con una dichiarazione affrettata. Lui può giocare la mano fino alla fine e poi dichiarare l'obiettivo raggiunto."
   },
   "bergpreis": {
     "faqs": [
@@ -380,7 +380,7 @@
         "question": "Che cos'è un Banner nel jass?"
       },
       {
-        "answer": "Di media forza. L'asso, il re, l'Ober e l'Under lo battono. Lui batte il nove, l'otto, il sette e il sei.",
+        "answer": "Di media forza. In un seme normale lo battono l'asso, il re, l'Ober e l'Under, a briscola anche il Nell. In Undenufe lo battono le quattro carte più basse.",
         "question": "Quanto è forte il Banner per fare le prese?"
       }
     ],
@@ -390,7 +390,7 @@
       "seoTitle": "Banner nel jass: il dieci che vale 10 punti | JassWiki",
       "titel": "Banner"
     },
-    "text": "Il Banner è il dieci delle carte svizzero-tedesche. Vale 10 punti. In un seme normale solo l'asso porta di più, con 11. Per fare le prese è di media forza: l'asso, il re, l'Ober e l'Under stanno sopra di lui.\n\n[[karten: rosen-banner, schellen-banner, eichel-banner, schilten-banner | I quattro Banner. Su ognuno sventola una bandiera | Banner]]\n\nVale molto ed è poco protetto: per questo lo si mette preferibilmente in una presa che appartiene già al partner. Questo si chiama caricare, in tedesco «schmieren» (siehe Begriff \"expressions_schmieren\"). Nelle carte francesi è il dieci e non ha un nome particolare."
+    "text": "Il Banner è il dieci delle carte svizzero-tedesche. Vale 10 punti. In un seme normale solo l'asso porta di più, con 11. Per fare le prese è di media forza: l'asso, il re, l'Ober e l'Under stanno sopra di lui, a briscola anche il Nell (siehe Begriff \"expressions_nell\"). In Undenufe (siehe Begriff \"expressions_undenufe\") l'ordine è rovesciato: lì lo battono il nove, l'otto, il sette e il sei.\n\n[[karten: rosen-banner, schellen-banner, eichel-banner, schilten-banner | I quattro Banner. Su ognuno sventola una bandiera | Banner]]\n\nVale molto ed è poco protetto: per questo lo si mette preferibilmente in una presa che appartiene già al partner. Questo si chiama caricare, in tedesco «schmieren» (siehe Begriff \"expressions_schmieren\"). Nelle carte francesi è il dieci e non ha un nome particolare."
   },
   "expressions_bauernpartei": {
     "faqs": [
@@ -516,7 +516,7 @@
   "expressions_doppeln_kontern": {
     "faqs": [
       {
-        "answer": "Gli avversari non credono all'offerta. Nel Sidi-Barrani ciò che si segna alla fine raddoppia. L'obiettivo in punti delle carte resta lo stesso.",
+        "answer": "Gli avversari non credono all'offerta. Nel Sidi-Barrani raddoppiano i punti obiettivo. L'obiettivo in punti delle carte resta quello dell'offerta.",
         "question": "Che cosa significa contrare nel jass?"
       },
       {
@@ -530,31 +530,31 @@
     ],
     "id": "expressions_doppeln_kontern",
     "metadata": {
-      "seoDescription": "Nel Sidi-Barrani e nel Bolschewik contro e surcontro aumentano ciò che si segna. Quando si può contrare e quanto rende.",
+      "seoDescription": "Il contro aumenta il valore dell'offerta nel Sidi-Barrani e nel Bolschewik, il surcontro ancora una volta nel Sidi-Barrani. Quando si può e quanto rende.",
       "seoTitle": "Contro e surcontro nel jass: le regole | JassWiki",
       "titel": "Contro e surcontro"
     },
-    "text": "Contrare, in tedesco «doppeln», è il modo cortese di dire: non ce la farete mai. Surcontrare, in tedesco «kontern», è la risposta: e invece sì.\n\nContrano gli avversari, surcontra la squadra che ha offerto. Entrambi aumentano ciò che si segna alla fine. L'obiettivo in punti delle carte resta quello dell'offerta. Se la squadra che ha offerto raggiunge l'obiettivo, segna il valore aumentato. Se lo manca, quel valore lo segnano gli avversari.\n\n## Quanto rende\n\nNel Sidi-Barrani (siehe Begriff \"variants_strategic_sidi_barrani\") ogni passo raddoppia i punti obiettivo. Per un'offerta di 120:\n\n| | Da fare | Punti segnati |\n|---|---|---|\n| Offerto | 120 | 120 |\n| Contrato | 120 | 240 |\n| Surcontrato | 120 | 480 |\n\nLì ci si ferma: più in alto non si va.\n\nNel Bolschewik (siehe Begriff \"variants_strategic_bolschewik\") il contro aggiunge un'altra volta il valore del match. Un match offerto vale 1028 punti, contrato 1542.\n\n## Quando si contra\n\nIl contro chiude le offerte (siehe Begriff \"bietrunde\"). Si gioca l'offerta del momento. Ognuno dei due avversari può contrare finché il giocatore successivo non ha offerto o detto «fort» (siehe Begriff \"expressions_fort\"). In alcuni tavoli si può ancora contrare quando esce la prima carta. Il tavolo lo stabilisce prima della partita, come regola del tavolo (siehe Begriff \"regeln_tischregel\").\n\nCon il «Kontermatsch» (siehe Begriff \"kontermatsch\") il surcontro («Kontern») ha in comune solo il nome tedesco."
+    "text": "Contrare, in tedesco «doppeln», è il modo cortese di dire: non ce la farete mai. Surcontrare, in tedesco «kontern», è la risposta: e invece sì.\n\nContrano gli avversari, surcontra la squadra che ha offerto. Entrambi aumentano ciò che si segna alla fine. L'obiettivo in punti delle carte resta quello dell'offerta. Se la squadra che ha offerto raggiunge l'obiettivo, segna il valore aumentato. Se lo manca, quel valore lo segnano gli avversari.\n\n## Quanto rende\n\nNel Sidi-Barrani (siehe Begriff \"variants_strategic_sidi_barrani\") ogni passo raddoppia i punti obiettivo. Per un'offerta di 120:\n\n| | Da fare in punti delle carte | Punti obiettivo |\n|---|---|---|\n| Offerto | 120 | 120 |\n| Contrato | 120 | 240 |\n| Surcontrato | 120 | 480 |\n\nLì ci si ferma: più in alto non si va. Ai punti obiettivo si aggiungono i punti delle carte. Ogni squadra segna i propri, contano sempre una volta.\n\nNel Bolschewik (siehe Begriff \"variants_strategic_bolschewik\") c'è solo il contro. L'offerta conta allora due volte. Il match offerto ha valori propri: 1028 punti, contrato 1542.\n\n## Quando si contra\n\nIl contro chiude le offerte (siehe Begriff \"bietrunde\"). Si gioca l'offerta del momento. Ognuno dei due avversari può contrare finché il giocatore successivo non ha offerto o detto «fort» (siehe Begriff \"expressions_fort\"). In alcuni tavoli si può ancora contrare quando esce la prima carta. Il tavolo lo stabilisce prima della partita, come regola del tavolo (siehe Begriff \"regeln_tischregel\").\n\nCon il «Kontermatsch» (siehe Begriff \"kontermatsch\") il surcontro («Kontern») ha in comune solo il nome tedesco."
   },
   "expressions_erben": {
     "faqs": [
       {
-        "answer": "Nell'Aucho in quattro il mazziere riceve due segni se vince il giocatore che ha preso il gioco. Lui non gioca.",
+        "answer": "Il mazziere segna anche se sta a guardare. Nell'Aucho in quattro riceve due segni se vince il giocatore che ha preso il gioco. Nel Pandur in quattro eredita i punti di lavagna di un'offerta mancata.",
         "question": "Che cosa significa ereditare nel jass?"
       }
     ],
     "id": "expressions_erben",
     "metadata": {
-      "seoDescription": "Nell'Aucho in quattro il mazziere non gioca. Se vince il giocatore che ha scelto la briscola, il mazziere eredita due segni.",
-      "seoTitle": "Ereditare nell'Aucho: segni per aver guardato | JassWiki",
+      "seoDescription": "Il mazziere che sta a guardare può ereditare: nell'Aucho in quattro due segni, nel Pandur in quattro i punti di lavagna di un'offerta mancata.",
+      "seoTitle": "Ereditare nel jass: premio per chi guarda | JassWiki",
       "titel": "Ereditare (Erben)"
     },
-    "text": "Nel jass si può ereditare senza che muoia nessuno. Nell'Aucho (siehe Begriff \"variants_strategic_aucho_vier\") in quattro il mazziere distribuisce nove carte a ciascuno degli altri tre, non ne tiene nessuna e resta a guardare. Se vince il giocatore che ha preso il gioco, entrambi ricevono due segni ciascuno: l'uno per il lavoro, l'altro per aver dato le carte. Questo si chiama ereditare, in tedesco «erben».\n\nIn tre (siehe Begriff \"variants_strategic_aucho_drei\") gioca anche il mazziere. Allora non c'è niente da ereditare."
+    "text": "Nel jass si può ereditare senza che muoia nessuno. Nell'Aucho (siehe Begriff \"variants_strategic_aucho_vier\") in quattro il mazziere distribuisce nove carte a ciascuno degli altri tre, non ne tiene nessuna e resta a guardare. Se vince il giocatore che ha preso il gioco, entrambi ricevono due segni ciascuno: l'uno per il lavoro, l'altro per aver dato le carte. Questo si chiama ereditare, in tedesco «erben».\n\nAnche nel Pandur (siehe Begriff \"variants_strategic_pandur\") in quattro il mazziere sta fuori. Lì eredita nel caso contrario: se chi offre manca la sua offerta, il mazziere segna tanti punti di lavagna quanti ciascuno dei due avversari.\n\nIn tre gioca anche il mazziere, nel Pandur come nell'«Aucho in tre» (siehe Begriff \"variants_strategic_aucho_drei\"). Allora non c'è niente da ereditare."
   },
   "expressions_fort": {
     "faqs": [
       {
-        "answer": "Si esce dalle offerte. «Passo» vuol dire lo stesso.",
+        "answer": "Si esce dalle offerte, nell'Handjass da tutta la mano. «Passo» vuol dire lo stesso.",
         "question": "Che cosa significa «fort» nel jass?"
       },
       {
@@ -568,7 +568,7 @@
       "seoTitle": "«Fort» nel jass: come si passa nelle offerte | JassWiki",
       "titel": "Fort"
     },
-    "text": "«Fort» si dice nelle offerte (siehe Begriff \"bietrunde\") quando diventa troppo caro. «Passo» vuol dire lo stesso.\n\nQuanto sia definitivo dipende dal tipo di jass.\n\n| Tipo di jass | Che effetto ha «fort» |\n|---|---|\n| Pandur (siehe Begriff \"variants_strategic_pandur\") | Chi è fuori resta fuori |\n| Sidi-Barrani (siehe Begriff \"variants_strategic_sidi_barrani\") | Lo stesso. È diffuso anche, come regola del tavolo, il rientro nelle offerte |\n| Bieter (siehe Begriff \"variants_strategic_bieder\") | Prima della prima offerta non vincola. Si può ancora entrare nelle offerte appena qualcuno offre. Nella Svizzera centrale ogni «fort» è definitivo |"
+    "text": "«Fort» si dice nelle offerte (siehe Begriff \"bietrunde\") quando diventa troppo caro. «Passo» vuol dire lo stesso. Alcuni tipi di jass conoscono «fort» anche senza offerte.\n\nChe effetto abbia e quanto sia definitivo dipende dal tipo di jass.\n\n| Tipo di jass | Che effetto ha «fort» |\n|---|---|\n| Pandur (siehe Begriff \"variants_strategic_pandur\") | Chi è fuori resta fuori |\n| Sidi-Barrani (siehe Begriff \"variants_strategic_sidi_barrani\") | Lo stesso. È diffuso anche, come regola del tavolo, il rientro nelle offerte |\n| Bieter (siehe Begriff \"variants_strategic_bieder\") | Prima della prima offerta non vincola. Si può ancora entrare nelle offerte appena qualcuno offre. Nella Svizzera centrale ogni «fort» è definitivo |\n| Handjass (siehe Begriff \"variants_strategic_handjass\") | Ci si ritira per questa mano e si sta a guardare |\n| «Aucho in quattro» (siehe Begriff \"variants_strategic_aucho_vier\") | Si rinuncia alla briscola e al «Kehr» (siehe Begriff \"expressions_kehr\") |\n| Chratze (siehe Begriff \"variants_chratze\") | Ci si ritira. Appena qualcuno dice «Chratze», si può comunque giocare |"
   },
   "expressions_guschti": {
     "faqs": [
@@ -636,11 +636,11 @@
     ],
     "id": "expressions_hindersi",
     "metadata": {
-      "seoDescription": "«Hindersi» si chiamano i tipi di jass in cui vince chi fa meno punti. Quali ne fanno parte e quale regola cambia.",
+      "seoDescription": "«Hindersi» si chiamano i tipi di jass e le scelte in cui vince chi fa meno punti. Quali ne fanno parte e quale regola cambia.",
       "seoTitle": "Hindersi: i tipi di jass in cui vince chi fa meno | JassWiki",
       "titel": "Hindersi"
     },
-    "text": "«Hindersi» significa «all'indietro». Così si chiamano i tipi di jass in cui vince chi fa meno punti o meno prese. Ne fanno parte il Molotow (siehe Begriff \"variants_molotow\") e la Misère (siehe Begriff \"expressions_misere\").\n\nQui un asso è un peso: fa la presa e porta subito con sé i punti. Servono carte basse e un vicino che deve prendere.\n\nUna regola è più elastica del solito. Per giocare una briscola più bassa, l'«Untertrumpfen» (siehe Begriff \"untertrumpfen\"), basta non avere il seme giocato."
+    "text": "«Hindersi» significa «all'indietro». Così si chiamano i tipi di jass e le scelte in cui vince chi fa meno punti o meno prese. Tra i tipi di jass ci sono l'«Hindersi in quattro» (siehe Begriff \"variants_specialty_hindersi_vier\") e il Molotow (siehe Begriff \"variants_molotow\"). La Misère (siehe Begriff \"expressions_misere\") è una scelta, per esempio nel Pandur.\n\nQui un asso è un peso: fa la presa e porta subito con sé i punti. Servono carte basse e un vicino che deve prendere.\n\nUna regola è più elastica del solito. Per giocare una briscola più bassa, l'«Untertrumpfen» (siehe Begriff \"untertrumpfen\"), basta non avere il seme giocato."
   },
   "expressions_joker": {
     "faqs": [
@@ -723,7 +723,7 @@
   "expressions_kehr": {
     "faqs": [
       {
-        "answer": "Il mazziere scopre una a una le carte del «Lukas» finché qualcuno non grida «Halt». Il seme della carta scoperta diventa allora briscola.",
+        "answer": "Il mazziere scopre una a una le carte del tallone finché qualcuno non grida «Halt». Il seme della carta scoperta diventa allora briscola.",
         "question": "Che cos'è un «Kehr» nell'Aucho?"
       },
       {
@@ -737,7 +737,7 @@
       "seoTitle": "Kehr nell'Aucho: carta per carta alla briscola | JassWiki",
       "titel": "Kehr"
     },
-    "text": "Chi nell'Aucho (siehe Begriff \"variants_strategic_aucho_vier\") non vuole scegliere la briscola può chiedere un «Kehr». Il mazziere scopre allora il «Lukas» (siehe Begriff \"expressions_lukas\"), carta dopo carta. Se il seme va bene a qualcuno, questi grida «Halt» e prende il gioco con quel seme come briscola.\n\nOgni carta scoperta, tranne l'ultima, si può prendere in cambio del sei dello stesso seme: è il «rauben» (siehe Begriff \"expressions_rauben\").\n\nSe nessuno grida, costa caro a chi ha chiesto il «Kehr»: segna un «Härdöpfel» (siehe Begriff \"expressions_haerdoepfel\"), i suoi avversari un segno ciascuno."
+    "text": "Chi nell'Aucho (siehe Begriff \"variants_strategic_aucho_vier\") non vuole scegliere la briscola può chiedere un «Kehr». Il mazziere scopre allora carta dopo carta il tallone (siehe Begriff \"expressions_stapel\"), che in quattro si chiama «Lukas» (siehe Begriff \"expressions_lukas\"). Se il seme va bene a qualcuno, questi grida «Halt» e prende il gioco con quel seme come briscola.\n\nOgni carta scoperta, tranne l'ultima, si può prendere in cambio del sei dello stesso seme: è il «rauben» (siehe Begriff \"expressions_rauben\").\n\nSe nessuno grida, costa caro a chi ha chiesto il «Kehr»: segna un «Härdöpfel» (siehe Begriff \"expressions_haerdoepfel\"), i suoi avversari un segno ciascuno."
   },
   "expressions_klemmen": {
     "faqs": [
@@ -799,7 +799,7 @@
   "expressions_lukas": {
     "faqs": [
       {
-        "answer": "Il tallone dell'Aucho: nove carte che restano dopo la distribuzione.",
+        "answer": "Il tallone dell'Aucho in quattro: nove carte che restano dopo la distribuzione.",
         "question": "Che cos'è il «Lukas» nel jass?"
       },
       {
@@ -809,7 +809,7 @@
     ],
     "id": "expressions_lukas",
     "metadata": {
-      "seoDescription": "Il «Lukas» è il tallone dell'Aucho: nove carte che nessuno ha. Nel «Kehr» vengono scoperte. In caso di necessità il mazziere gioca con quelle.",
+      "seoDescription": "Il «Lukas» è il tallone dell'Aucho in quattro: nove carte che nessuno ha. Nel «Kehr» vengono scoperte. In caso di necessità il mazziere gioca con quelle.",
       "seoTitle": "Lukas nell'Aucho: il tallone di nove carte | JassWiki",
       "titel": "Lukas"
     },
@@ -937,7 +937,7 @@
         "question": "Il Nell è il 9 o il 10?"
       },
       {
-        "answer": "Solo il Puur. L'asso di briscola è più basso del Nell.",
+        "answer": "Nella maggior parte dei tipi di jass solo il Puur. L'asso di briscola è più basso del Nell.",
         "question": "Quale carta batte il Nell?"
       },
       {
@@ -951,7 +951,7 @@
       "seoTitle": "Nell nel jass: il nove di briscola da 14 punti | JassWiki",
       "titel": "Nell"
     },
-    "text": "Il Nell è il nove del seme di briscola (siehe Begriff \"expressions_trumpffarbe\"). Vale 14 punti ed è la seconda carta più alta del gioco. Solo il Puur (siehe Begriff \"expressions_trumpf_bauer\") può batterlo. L'asso di briscola perde contro il Nell.\n\n[[karten: schellen-9! | Il Nell con briscola Schellen: il nove di Schellen, 14 punti | Nell]]\n\nLa promozione vale per una mano. Negli altri semi il nove vale 0 punti e batte solo l'otto, il sette e il sei."
+    "text": "Il Nell è il nove del seme di briscola (siehe Begriff \"expressions_trumpffarbe\"). Vale 14 punti e nella maggior parte dei tipi di jass è la seconda carta più alta. Solo il Puur (siehe Begriff \"expressions_trumpf_bauer\") può batterlo. L'asso di briscola perde contro il Nell.\n\nNel Ramset (siehe Begriff \"variants_multi_player_ramset\"), nello Zwick (siehe Begriff \"variants_multi_player_zwick_jass\"), nel Rumba (siehe Begriff \"variants_multi_player_rumba\") e nel Chratze (siehe Begriff \"variants_chratze\") il nove di briscola è una carta normale.\n\n[[karten: schellen-9! | Il Nell con briscola Schellen: il nove di Schellen, 14 punti | Nell]]\n\nLa promozione vale per una mano. Negli altri semi il nove vale 0 punti e batte solo l'otto, il sette e il sei."
   },
   "expressions_nuller": {
     "faqs": [
@@ -1066,7 +1066,7 @@
         "question": "Che cosa significa «rauben» nel jass?"
       },
       {
-        "answer": "No. Nell'Handjass in quattro, nel Differenzler e nell'Hindersi non si può.",
+        "answer": "No. È escluso per esempio nell'Handjass in quattro, nel Differenzler, nell'Hindersi e nello Schafhauser.",
         "question": "Si può fare il «rauben» in ogni tipo di jass?"
       }
     ],
@@ -1076,7 +1076,7 @@
       "seoTitle": "«Rauben»: il sei di briscola fa lo scambio | JassWiki",
       "titel": "Rauben"
     },
-    "text": "Nel jass il «rauben», letteralmente «rubare», è permesso, perfino davanti a testimoni. Si prende dal tavolo la carta di briscola scoperta e al suo posto si mette una carta propria. Di solito è il sei di briscola, la carta più bassa del seme.\n\n| Tipo di jass | Chi fa il «rauben»? |\n|---|---|\n| Schnüffler (siehe Begriff \"variants_two_player_schnueffler\") | Chi ha il sei di briscola, finché ci sono carte nel tallone |\n| «Handjass con Blinder» (siehe Begriff \"variants_strategic_handjass_blinder\") | Chi ha il sei di briscola e partecipa alla mano |\n| Aucho (siehe Begriff \"variants_strategic_aucho_vier\") | Nel «Kehr» (siehe Begriff \"expressions_kehr\"), chi ha il sei del seme scoperto. In due, chi ha il sei di briscola |\n| Ramset (siehe Begriff \"variants_multi_player_ramset\") | Il mazziere |\n| Chratze (siehe Begriff \"variants_chratze\") | Chi ha il sei di briscola e gioca |\n| «Handjass in quattro» (siehe Begriff \"variants_strategic_handjass\"), Differenzler (siehe Begriff \"variants_strategic_differenzler_offen\"), Hindersi (siehe Begriff \"variants_specialty_hindersi_vier\") | Nessuno |\n\nNegli altri tipi di jass ci si accorda prima di cominciare la prima mano."
+    "text": "Nel jass il «rauben», letteralmente «rubare», è permesso, perfino davanti a testimoni. Si prende dal tavolo la carta di briscola scoperta e al suo posto si mette una carta propria. Di solito è il sei di briscola, la carta più bassa del seme.\n\n| Tipo di jass | Chi fa il «rauben»? |\n|---|---|\n| Schnüffler (siehe Begriff \"variants_two_player_schnueffler\") | Chi ha il sei di briscola, finché ci sono carte nel tallone |\n| «Handjass con Blinder» (siehe Begriff \"variants_strategic_handjass_blinder\") | Chi ha il sei di briscola e partecipa alla mano |\n| «Handjass in due» (siehe Begriff \"variants_two_player_handjass_bessern\") | Chi ha il sei di briscola |\n| Schaggi-Haas (siehe Begriff \"variants_two_player_schaggi_haas\") | Chi ha il sei di briscola, al più tardi prima della sua prima carta |\n| Schmaus (siehe Begriff \"variants_two_player_schmaus\") | Chi ha il sei di briscola, prima di ogni sua uscita |\n| Aucho (siehe Begriff \"variants_strategic_aucho_vier\") | Nel «Kehr» (siehe Begriff \"expressions_kehr\"), chi ha il sei del seme scoperto. In due, chi ha il sei di briscola |\n| Ramset (siehe Begriff \"variants_multi_player_ramset\") | Il mazziere |\n| Chratze (siehe Begriff \"variants_chratze\") | Chi ha il sei di briscola e partecipa alla mano |\n| Bieter (siehe Begriff \"variants_strategic_bieder\") | Nella seconda mano nessuno: la carta di briscola è del mazziere |\n| «Handjass in quattro» (siehe Begriff \"variants_strategic_handjass\"), «Handjass in tre con Bessern» (siehe Begriff \"variants_strategic_handjass_bessern_drei\") | Nessuno |\n| Differenzler (siehe Begriff \"variants_strategic_differenzler_offen\"), Schafhauser (siehe Begriff \"variants_strategic_schafhauser\"), «Bodentrumpf in quattro» (siehe Begriff \"variants_learning_bodentrumpf_vier\") | Nessuno |\n| «Hindersi in quattro» (siehe Begriff \"variants_specialty_hindersi_vier\"), «Hindersi in tre» (siehe Begriff \"variants_specialty_hindersi_drei\") | Nessuno |"
   },
   "expressions_rest": {
     "faqs": [
@@ -1346,7 +1346,7 @@
   "expressions_trumpf_bauer": {
     "faqs": [
       {
-        "answer": "L'Under del seme di briscola. È la carta più alta e vale 20 punti.",
+        "answer": "L'Under del seme di briscola. Nella maggior parte dei tipi di jass è la carta più alta e vale 20 punti.",
         "question": "Che cos'è il Puur nel jass?"
       },
       {
@@ -1360,7 +1360,7 @@
       "seoTitle": "Il Puur: la carta più alta nel jass | JassWiki",
       "titel": "Puur (Trumpf-Bauer)"
     },
-    "text": "Il Puur è l'Under del seme di briscola, detto anche Buur o «Trumpf-Bauer», nelle carte francesi il fante di briscola. Batte qualsiasi altra carta e vale 20 punti. Quando la briscola è un altro seme, lo stesso Under vale solo 2 punti. Tutto dipende da dove c'è bisogno di lui.\n\n[[karten: schilten-under! | Il Puur con briscola Schilten: l'Under di Schilten, 20 punti | Puur]]\n\n## Il privilegio del Puur\n\nQuando si esce a briscola, chi ha briscole deve rispondere a briscola. Il Puur è l'eccezione: chi non ha altre briscole può tenerlo e giocare una carta qualsiasi. Di solito gli avversari capiscono così dove si trova.\n\nC'è una limitazione nel Trio (siehe Begriff \"expressions_trio\"): nelle prese in Obenabe e in Undenufe il Puur è un Under normale e bisogna giocarlo."
+    "text": "Il Puur è l'Under del seme di briscola, detto anche Buur o «Trumpf-Bauer», nelle carte francesi il fante di briscola. Nella maggior parte dei tipi di jass batte qualsiasi altra carta e vale 20 punti. Quando la briscola è un altro seme, lo stesso Under vale solo 2 punti. Tutto dipende da dove c'è bisogno di lui.\n\nNel Ramset (siehe Begriff \"variants_multi_player_ramset\"), nello Zwick (siehe Begriff \"variants_multi_player_zwick_jass\"), nel Rumba (siehe Begriff \"variants_multi_player_rumba\") e nel Chratze (siehe Begriff \"variants_chratze\") in cima sta l'asso di briscola. Lì l'Under di briscola è una carta normale.\n\n[[karten: schilten-under! | Il Puur con briscola Schilten: l'Under di Schilten, 20 punti | Puur]]\n\n## Il privilegio del Puur\n\nQuando si esce a briscola, chi ha briscole deve rispondere a briscola. Il Puur è l'eccezione: chi non ha altre briscole può tenerlo e giocare una carta qualsiasi. Di solito gli avversari capiscono così dove si trova.\n\nC'è una limitazione nel Trio (siehe Begriff \"expressions_trio\"): nelle prese in Obenabe e in Undenufe il Puur è un Under normale e bisogna giocarlo."
   },
   "expressions_trumpf_bauer_kombinationen": {
     "faqs": [
@@ -2470,7 +2470,7 @@
       "seoTitle": "App lavagna del jass: segnare Schieber, Coiffeur | JassWiki",
       "titel": "Lavagna del jass"
     },
-    "text": "Un'app lavagna del jass segna (siehe Begriff \"schreiben\") i punti al tavolo, fa i totali e mostra il punteggio. Negli App Store più app di fornitori diversi portano il nome «Jasstafel». Stato: novembre 2026.\n\n## Panoramica delle app lavagna del jass\n\n| App | Fornitore | Piattaforme | Varianti |\n|---|---|---|---|\n| JassGuru | Jassverband Schweiz | Browser, iPhone, Android | Schieber |\n| Schweizer Jasstafel, su Android «Jasstafel» | Simon Steinmann | iPhone, Android | Schieber, Coiffeur, Molotow |\n| Jasstafel by NiceApps | NiceApps GmbH | iPhone, Android | Schieber |\n| Jasstafel | Sandro Meier | iPhone | Schieber, Coiffeur, Differenzler |\n| Jasstafel Pro | Yannick Mueller | iPhone | Schieber, Coiffeur, Molotow, Differenzler |\n| Jasstafel Pro by NiceApps | NiceApps GmbH | iPhone | Schieber |\n| Molotow | Lukas Egli | iPhone, Android | Molotow |\n| [Jasstafel di wyys.ch](https://wyys.ch/werkzeuge/jasstafel) | wyys.ch | Browser | Schieber, Coiffeur |\n\nLe indicazioni provengono dai fornitori e dagli App Store.\n\n## La lavagna della Federazione\n\nLa lavagna di JassGuru (siehe Begriff \"jassapps_jassguru\") è quella della Federazione Svizzera di Jass. Segna punti, segni, «Berg» e vittoria. Ogni partita viene salvata: ne nascono statistiche e classifica per il gruppo di jass.\n\n## Che cosa offrono in più alcune app\n\n- La Schweizer Jasstafel di Simon Steinmann è open source e gestisce più profili per lavagna\n- Jasstafel Pro di Yannick Mueller offre anche lavagne per Canasta e Tichu ed esporta le statistiche di gioco\n- Molotow di Lukas Egli verifica che le prese facciano in tutto 157 punti"
+    "text": "Un'app lavagna del jass segna (siehe Begriff \"schreiben\") i punti al tavolo, fa i totali e mostra il punteggio. Negli App Store più app di fornitori diversi portano il nome «Jasstafel». Stato: novembre 2026.\n\n## Panoramica delle app lavagna del jass\n\n| App | Fornitore | Piattaforme | Varianti |\n|---|---|---|---|\n| JassGuru | Jassverband Schweiz | Browser, iPhone, Android | Schieber, Coiffeur |\n| Schweizer Jasstafel, su Android «Jasstafel» | Simon Steinmann | iPhone, Android | Schieber, Coiffeur, Molotow |\n| Jasstafel by NiceApps | NiceApps GmbH | iPhone, Android | Schieber |\n| Jasstafel | Sandro Meier | iPhone | Schieber, Coiffeur, Differenzler |\n| Jasstafel Pro | Yannick Mueller | iPhone | Schieber, Coiffeur, Molotow, Differenzler |\n| Jasstafel Pro by NiceApps | NiceApps GmbH | iPhone | Schieber |\n| Molotow | Lukas Egli | iPhone, Android | Molotow |\n| [Jasstafel di wyys.ch](https://wyys.ch/werkzeuge/jasstafel) | wyys.ch | Browser | Schieber, Coiffeur |\n\nLe indicazioni provengono dai fornitori e dagli App Store.\n\n## La lavagna della Federazione\n\nLa lavagna di JassGuru (siehe Begriff \"jassapps_jassguru\") è quella della Federazione Svizzera di Jass. Segna punti, segni, «Berg» e vittoria. Ogni partita viene salvata: ne nascono statistiche e classifica per il gruppo di jass.\n\n## Che cosa offrono in più alcune app\n\n- La Schweizer Jasstafel di Simon Steinmann è open source e gestisce più profili per lavagna\n- Jasstafel Pro di Yannick Mueller offre anche lavagne per Canasta e Tichu ed esporta le statistiche di gioco\n- Molotow di Lukas Egli verifica che le prese facciano in tutto 157 punti"
   },
   "jassapps_swissjass": {
     "faqs": [
