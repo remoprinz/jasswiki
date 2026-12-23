@@ -1,8 +1,8 @@
 {
   "_hash": "sha256 von jq -c '.[id] | {text, faqs}' auf src/data/jass-content-v2.json zum Zeitpunkt der Übersetzung. Weicht der heutige Hash ab, ist die Übersetzung veraltet.",
   "bietrunde": {
-    "deHash": "f4ce21a97a5ad5624e01aca70659eaafc52bf69c0fc3225998c9ac1635c68e72",
-    "deStand": "63acb4e",
+    "deHash": "2425a07152e1997770969ec7b10bd7ce8947bab05d3565defd69672c9c0ae0bd",
+    "deStand": "703b2c2",
     "fr": {
       "uebersetzt": "2026-12-22",
       "lektorat": "offen"
@@ -19,8 +19,8 @@
     }
   },
   "expressions_doppeln_kontern": {
-    "deHash": "c39f729ca93bda21a37d287bab4f1f212cda03d14f7228b510c77d5030d5fc70",
-    "deStand": "6c8509e",
+    "deHash": "8b92e0b67fd17a35de3c12f109a2d3a933fb95a1fe0701d3a31c06dfa9be74c8",
+    "deStand": "703b2c2",
     "fr": {
       "uebersetzt": "2026-12-22",
       "lektorat": "offen"
@@ -37,8 +37,8 @@
     }
   },
   "expressions_fort": {
-    "deHash": "8bc42cf1f5b2c292a9d341ae3ac9b54cf9f8a9ee65b052632171b33bf2962c05",
-    "deStand": "6c8509e",
+    "deHash": "66267dc17566a5d86ac54ee000312030623e1b834bdc5ec06db58aed0e688dbf",
+    "deStand": "703b2c2",
     "fr": {
       "uebersetzt": "2026-12-22",
       "lektorat": "offen"
@@ -72,8 +72,8 @@
     }
   },
   "expressions_trio": {
-    "deHash": "f411149179c1769211a3c1201492815e7168ae0083eee44ad75049bf841079b3",
-    "deStand": "6c8509e",
+    "deHash": "abbcc4694b0d827bea21948bcabfc21d4fd78702ce494d87b4d331df16a19896",
+    "deStand": "703b2c2",
     "fr": {
       "uebersetzt": "2026-12-22",
       "lektorat": "offen"
@@ -176,8 +176,8 @@
     }
   },
   "jassapps_jassguru": {
-    "deHash": "4530daf0c82ca6e5c6173b547cda951b87dad8e03da8dedf16c3603871584cdc",
-    "deStand": "fa07757",
+    "deHash": "0e861fa849705f440bbd97364dee5b3cb1d23820ee307a0f9d9f41a3169eba09",
+    "deStand": "703b2c2",
     "fr": {
       "uebersetzt": "2026-12-22",
       "lektorat": "offen"
@@ -211,8 +211,8 @@
     }
   },
   "jassapps_jasstafel": {
-    "deHash": "fa2e41c151473dea3a5c4824ede1a31aba3bd64f02c31596f155e7e945ba8d88",
-    "deStand": "6c8509e",
+    "deHash": "af60c1b596b081559fec54cdbf4fc240bf2150987ab602c2f7eb67893dcc8593",
+    "deStand": "703b2c2",
     "fr": {
       "uebersetzt": "2026-12-22",
       "lektorat": "offen"
@@ -229,8 +229,8 @@
     }
   },
   "matsch": {
-    "deHash": "34f09c43ce5ecfbd2869f11b532d812a33c58edcb3f8b5cdbd9c4ef2612caf0d",
-    "deStand": "6c8509e",
+    "deHash": "0e38ae265fdce2f93e29086cf18f77382ada3175fc3f7922622999b902536040",
+    "deStand": "703b2c2",
     "fr": {
       "uebersetzt": "2026-12-22",
       "lektorat": "offen"
@@ -264,8 +264,8 @@
     }
   },
   "untertrumpfen": {
-    "deHash": "ff23d66d0b5b7b2b356945743d483c185a05cf11640366087d9a27378f192822",
-    "deStand": "6c8509e",
+    "deHash": "4350a6aecbd52c6894f2070dff4c722526aa7d25e1e540d153fa460010a32359",
+    "deStand": "703b2c2",
     "fr": {
       "uebersetzt": "2026-12-22",
       "lektorat": "offen"
@@ -282,8 +282,8 @@
     }
   },
   "variants_chratze": {
-    "deHash": "9378c0fcebef1cfa1769127c8731735a511dbf13dc66afb336c6ba5ee94aee5d",
-    "deStand": "6c8509e",
+    "deHash": "e6ab27227294dd74877f1387e9e995c55c437a7598100ee98f1a3ffacf5902a0",
+    "deStand": "703b2c2",
     "fr": {
       "uebersetzt": "2026-12-22",
       "lektorat": "offen"
@@ -436,14 +436,14 @@
     }
   },
   "variants_multi_player_arschloechle": {
-    "deHash": "52a8a5de59bfc15c6555256d497a9af05d20570e2655a063ba4fcca329e7a82d",
-    "deStand": "259cd77",
+    "deHash": "af0dca5f7cf2f9c87bcdba9a46fb0f310f1202bdd9052a9741b03d9ba4ceadad",
+    "deStand": "703b2c2",
     "fr": {
-      "uebersetzt": "2026-12-20",
+      "uebersetzt": "2026-12-22",
       "lektorat": "offen"
     },
     "it": {
-      "uebersetzt": "2026-12-20",
+      "uebersetzt": "2026-12-22",
       "lektorat": "offen"
     },
     "en": {
@@ -624,8 +624,8 @@
     }
   },
   "variants_strategic_aucho_zwei": {
-    "deHash": "1a1b65c5510272dc9546afe7c10b694b642e101fa932bca479a74c2c67135e83",
-    "deStand": "6c8509e",
+    "deHash": "4c8e35dbded23829368155811a34915644c7a22532d2229973854798598daa1e",
+    "deStand": "703b2c2",
     "fr": {
       "uebersetzt": "2026-12-22",
       "lektorat": "offen"
@@ -812,14 +812,14 @@
     }
   },
   "variants_strategic_schafhauser": {
-    "deHash": "9d0617563aeb91402afbde6877b6a872d34821198ae652b507b90548e3222de0",
-    "deStand": "259cd77",
+    "deHash": "cf5efae93a88ca615035074e3fafc30101f0d8fe321565a66adc1dac5d4e4c97",
+    "deStand": "703b2c2",
     "fr": {
-      "uebersetzt": "2026-12-20",
+      "uebersetzt": "2026-12-22",
       "lektorat": "offen"
     },
     "it": {
-      "uebersetzt": "2026-12-20",
+      "uebersetzt": "2026-12-22",
       "lektorat": "offen"
     },
     "en": {
@@ -847,8 +847,8 @@
     }
   },
   "variants_strategic_sidi_barrani": {
-    "deHash": "8c97aa33c7d62061c186b145b370a84853483af8b038fd464e2d7ace2109fe21",
-    "deStand": "6c8509e",
+    "deHash": "5c0eec83a6f576a5b0c408e817bfa789fc734e3c5bd3060efa1775be7a200319",
+    "deStand": "703b2c2",
     "fr": {
       "uebersetzt": "2026-12-22",
       "lektorat": "offen"
@@ -882,14 +882,14 @@
     }
   },
   "variants_traditional_kaiserjass": {
-    "deHash": "b4bb2bb83d552edad9b4ec7fac36f3d8d8663dfcf1e8fa7da0698b216e5d8aad",
-    "deStand": "259cd77",
+    "deHash": "4d9e1f773927d74bae1957d7306a095db0ab5791c3c178e10a671265fe7d6378",
+    "deStand": "703b2c2",
     "fr": {
-      "uebersetzt": "2026-12-20",
+      "uebersetzt": "2026-12-22",
       "lektorat": "offen"
     },
     "it": {
-      "uebersetzt": "2026-12-20",
+      "uebersetzt": "2026-12-22",
       "lektorat": "offen"
     },
     "en": {
@@ -1308,8 +1308,8 @@
     }
   },
   "regeln_offizielle_jassregeln": {
-    "deHash": "b9011451584c20facc2dd49a95b1d4a5ca5af3fcbbc43730cc562d542a2ddc7c",
-    "deStand": "b82d926",
+    "deHash": "1205b73ce2d937024d1187643f1dfa6c7aab2c1e789a606b11347008ea54fd87",
+    "deStand": "703b2c2",
     "fr": {
       "uebersetzt": "2026-12-22",
       "lektorat": "offen"
@@ -1377,8 +1377,8 @@
     }
   },
   "ausspiel": {
-    "deHash": "899dd2e76030cf3a5a308e2471f5d5f940cc83a5d4ba802b49a2b5c53bc57105",
-    "deStand": "b82d926",
+    "deHash": "d52c4aa366791ff325f82d0265780be2cbb33231b52aa5b8f55fd6af12215587",
+    "deStand": "703b2c2",
     "fr": {
       "uebersetzt": "2026-12-22",
       "lektorat": "offen"
@@ -1395,8 +1395,8 @@
     }
   },
   "bodentrumpf": {
-    "deHash": "3720f8fc7c1122092ac4e5cff08734a43223d06d62acde0cb81d2e693fd09777",
-    "deStand": "b82d926",
+    "deHash": "729b04b04bd56e6eaf9b634b9fed9677cc90ff6e75c69e685ffd134239f75d80",
+    "deStand": "703b2c2",
     "fr": {
       "uebersetzt": "2026-12-22",
       "lektorat": "offen"
@@ -1549,8 +1549,8 @@
     }
   },
   "general_scoring_rules": {
-    "deHash": "6d6cb0b0f05af5a977f31c00a71faa2d2c438340800c121d4fcbeafa2e7fb39a",
-    "deStand": "b82d926",
+    "deHash": "5df95e45bec782545b65e3a1b8c6a9d224db0cadeb451f16e88a830bb359503e",
+    "deStand": "703b2c2",
     "fr": {
       "uebersetzt": "2026-12-22",
       "lektorat": "offen"
@@ -1720,8 +1720,8 @@
     }
   },
   "weis_rules_kreuzweis": {
-    "deHash": "c26a57f83b24bc50d782a187f569f1d88778bdb11605cd3f90fd9d6caaa117e3",
-    "deStand": "66dd1ae",
+    "deHash": "50859baa26fa803af454bb6792cf0186e869f317aa2849f8233e45fcaf7c868b",
+    "deStand": "703b2c2",
     "fr": {
       "uebersetzt": "2026-12-22",
       "lektorat": "offen"
@@ -1738,8 +1738,8 @@
     }
   },
   "expressions_haerdoepfel": {
-    "deHash": "c6a0bad36987d4411388eaf0476835ba285acf44cec404203795d9c6c76b0880",
-    "deStand": "b82d926",
+    "deHash": "ede333dd4ae81f9868070c693a0d8e858252a63fa72de06e0a7518f1fa19a7ed",
+    "deStand": "703b2c2",
     "fr": {
       "uebersetzt": "2026-12-22",
       "lektorat": "offen"
@@ -1773,8 +1773,8 @@
     }
   },
   "expressions_minuspunkte": {
-    "deHash": "01cdeccc4592b635b8eb41a40006ebcf54664b844f555da949d3674717ff5304",
-    "deStand": "b82d926",
+    "deHash": "0ad14e942058ff70efe7a17f133c73a9a96608644bb03805d96ffdedb09779fc",
+    "deStand": "703b2c2",
     "fr": {
       "uebersetzt": "2026-12-22",
       "lektorat": "offen"
@@ -1791,8 +1791,8 @@
     }
   },
   "expressions_nuller": {
-    "deHash": "cdc4cdae291aedeafffb86f00ba4e6649657f4ded653a0c148aba0e5dfe23177",
-    "deStand": "66dd1ae",
+    "deHash": "4ce6d7aed69dcfb7ede96dd88ebcec7a1617a520296eeb16ff58aa8ab6f316d0",
+    "deStand": "703b2c2",
     "fr": {
       "uebersetzt": "2026-12-22",
       "lektorat": "offen"
@@ -1843,8 +1843,8 @@
     }
   },
   "expressions_sack": {
-    "deHash": "360058c94e01e4f73aa17aeffdffe4a7e016a6f70519bdcc7cfb19c1a28e622c",
-    "deStand": "b82d926",
+    "deHash": "1ee9ce18a85f32389665f1079f0d0f757a8cdba2df8536a1d71a145ca4b71926",
+    "deStand": "703b2c2",
     "fr": {
       "uebersetzt": "2026-12-22",
       "lektorat": "offen"
@@ -1929,8 +1929,8 @@
     }
   },
   "expressions_mitte": {
-    "deHash": "cb384bc9055a467f3c496447c9cfef9871bf2a5c46ef6a377a4907bc3e198f45",
-    "deStand": "b82d926",
+    "deHash": "b1408779db6c736573930f2ff0cccfd1f8a23c522ff7affa8cad95f22484500d",
+    "deStand": "703b2c2",
     "fr": {
       "uebersetzt": "2026-12-22",
       "lektorat": "offen"
@@ -2132,8 +2132,8 @@
     }
   },
   "jass_ki": {
-    "deHash": "307b89171580fd846a1a5fd1bd466d1a287a165a2e3887a5dabdddbbad75c544",
-    "deStand": "fa07757",
+    "deHash": "d996041c7f459e9dad60fc993a99753bb9460b274cf2340deb484c47b679c1c4",
+    "deStand": "703b2c2",
     "fr": {
       "uebersetzt": "2026-12-22",
       "lektorat": "offen"
@@ -2294,8 +2294,8 @@
     }
   },
   "bedanken": {
-    "deHash": "cdcda49a3c7ee17e5b91148d107653b2eb974ff9e34475170152774f88abe04c",
-    "deStand": "1eee344",
+    "deHash": "21e69507520f5b78f9d9a5a67fe4431c94074ba009edd13b543a2cfb75ced37d",
+    "deStand": "703b2c2",
     "fr": {
       "uebersetzt": "2026-12-22",
       "lektorat": "offen"
@@ -2346,8 +2346,8 @@
     }
   },
   "expressions_banner": {
-    "deHash": "ec651a24d3775581b187daa8a7a12f6011d72a4f2ffefc0796129b6ecd8efd2a",
-    "deStand": "1eee344",
+    "deHash": "5b76901ccbb2d8a4d29a6ac11bdf918e82fc81ab2c5ff5c66bb9bb9559d07cc1",
+    "deStand": "703b2c2",
     "fr": {
       "uebersetzt": "2026-12-22",
       "lektorat": "offen"
@@ -2483,8 +2483,8 @@
     }
   },
   "expressions_erben": {
-    "deHash": "1e617a3a81e851f59cd51a270957e2bded0f26af464582c917cf9c99dc43dd7d",
-    "deStand": "8190af0",
+    "deHash": "a62d1adcbee0432dfcc0f992c3e681cea07fec14f646299a3ea31bf7f39722ba",
+    "deStand": "703b2c2",
     "fr": {
       "uebersetzt": "2026-12-22",
       "lektorat": "offen"
@@ -2518,8 +2518,8 @@
     }
   },
   "expressions_hindersi": {
-    "deHash": "74a283201951680726abf8f264352740fd78c8bfb5ad16c8b390836c2d933334",
-    "deStand": "1eee344",
+    "deHash": "14290a09f26dbf08316d0456815dc983c66a4893cd8bc97204e5e6769128f885",
+    "deStand": "703b2c2",
     "fr": {
       "uebersetzt": "2026-12-22",
       "lektorat": "offen"
@@ -2553,8 +2553,8 @@
     }
   },
   "expressions_kehr": {
-    "deHash": "a429ea98ba2de2bff443ec0798eee4d6c440cb256400c33eef86586be44cb6c6",
-    "deStand": "1eee344",
+    "deHash": "4be423e93623523209030c934bd7e6c56e7c2939733bddb0c4076739f6fef57f",
+    "deStand": "703b2c2",
     "fr": {
       "uebersetzt": "2026-12-22",
       "lektorat": "offen"
@@ -2605,8 +2605,8 @@
     }
   },
   "expressions_lukas": {
-    "deHash": "1441bc552528cb66d0d54ef8aa0ad050eb10bd8a336bacb9b92ffe3901acddf5",
-    "deStand": "1eee344",
+    "deHash": "4e57a763d92f3f67b76744688d46d9f16042d70c74bc5c826685855c1d9cd24b",
+    "deStand": "703b2c2",
     "fr": {
       "uebersetzt": "2026-12-22",
       "lektorat": "offen"
@@ -2623,8 +2623,8 @@
     }
   },
   "expressions_nell": {
-    "deHash": "90e05399d4265ca47dfde74e3a8a05d2f702c35f46fb6c86f3174de7f6a7bcab",
-    "deStand": "1eee344",
+    "deHash": "01f0685d4f81d3bfa460a6927c1c49f31f47ddbad36fc706e87302b555583713",
+    "deStand": "703b2c2",
     "fr": {
       "uebersetzt": "2026-12-22",
       "lektorat": "offen"
@@ -2675,8 +2675,8 @@
     }
   },
   "expressions_rauben": {
-    "deHash": "8914ca2d10f407f63f03d8b27b8de49fc799874a3b9290ba571b2ba5fe0b8065",
-    "deStand": "1eee344",
+    "deHash": "55cb083b3fe0df982d52cca214cd060466659ffd31a645559fcf36cf4fcde610",
+    "deStand": "703b2c2",
     "fr": {
       "uebersetzt": "2026-12-22",
       "lektorat": "offen"
@@ -2880,8 +2880,8 @@
     }
   },
   "expressions_trumpf_bauer": {
-    "deHash": "7bdf070f9d229b7069762027bf681b558a8678e7b0fb52ab372f10df218373c7",
-    "deStand": "1eee344",
+    "deHash": "2eccff84fdb985bb5ab5c74398073b34bbca63fc2afe57e13166fc2819572607",
+    "deStand": "703b2c2",
     "fr": {
       "uebersetzt": "2026-12-22",
       "lektorat": "offen"
@@ -3102,8 +3102,8 @@
     }
   },
   "expressions_nachschmeissen": {
-    "deHash": "067f8463488209a6612ac0a69dc96cce313f127caf43357a0445d3392eb2f336",
-    "deStand": "66dd1ae",
+    "deHash": "a0e7c7cf1604a96768f4aad44de71440a6f5838aeac16a82494d8fa98b0f5eee",
+    "deStand": "703b2c2",
     "fr": {
       "uebersetzt": "2026-12-22",
       "lektorat": "offen"
@@ -3154,8 +3154,8 @@
     }
   },
   "schieber_taktiken_hoch_tief": {
-    "deHash": "e3c9d9237f1c00edf02e22ae2f3e96ca26cae12472a4e657263c23decfd7b461",
-    "deStand": "fa07757",
+    "deHash": "5bbe2c484c3cde490d7b268074bb3bde412fcd275bd248fe99a81176f8601108",
+    "deStand": "703b2c2",
     "fr": {
       "uebersetzt": "2026-12-22",
       "lektorat": "offen"
@@ -3189,8 +3189,8 @@
     }
   },
   "schieber_taktiken_scoring": {
-    "deHash": "6d9976f9b67a5d64a3c58a2639babe38a4f6395286983429ea0ad1c83e35400f",
-    "deStand": "1eee344",
+    "deHash": "0a2ad01a94dda2bf8f1bb80f76096a6179f77e332f317359d2f04af34b00cf46",
+    "deStand": "703b2c2",
     "fr": {
       "uebersetzt": "2026-12-22",
       "lektorat": "offen"
@@ -3207,8 +3207,8 @@
     }
   },
   "schieber_taktiken_verwerfen": {
-    "deHash": "57547e71d9378cea5f54b8c2d3697b624977a6d9393957d6c7a85ffc2ea45b90",
-    "deStand": "1eee344",
+    "deHash": "fb60f7b6d9f511c11b54728fe8a9932f62127554238b995c366ab9c54cd238d4",
+    "deStand": "703b2c2",
     "fr": {
       "uebersetzt": "2026-12-22",
       "lektorat": "offen"
@@ -3259,8 +3259,8 @@
     }
   },
   "schieber_taktiken_nell_vor_puur": {
-    "deHash": "f39b1826f919e0421dbb90c69cf5f111bf34395b1cd95a182001026ae4db2ce6",
-    "deStand": "f3135e6",
+    "deHash": "52adcf7289311350b8cdbb70073a87caa131797748ee834ce28199a92f9fe2be",
+    "deStand": "703b2c2",
     "fr": {
       "uebersetzt": "2026-12-22",
       "lektorat": "offen"
@@ -3277,8 +3277,8 @@
     }
   },
   "schieber_taktiken_austrumpfen": {
-    "deHash": "9af377139be126d959fd969a7e6e0e1f77bb92f35b94ff0b43fc60943eee4116",
-    "deStand": "1eee344",
+    "deHash": "ee9a011aeaacf698b55abe296cd8d007eaef3afb465e49619cf8d97eeac55c9b",
+    "deStand": "703b2c2",
     "fr": {
       "uebersetzt": "2026-12-22",
       "lektorat": "offen"
@@ -3295,8 +3295,8 @@
     }
   },
   "schieber_studie_schieben_ansagen_austrumpfen": {
-    "deHash": "167dd440ed402833011a20ffa6e4ef59ace7c29ae47b2571e05152e6559671bb",
-    "deStand": "fa07757",
+    "deHash": "34e606b2cbe0ef2e7fd8b823c7770ad937bcb5819e523b95a3cfe9416e1c56eb",
+    "deStand": "703b2c2",
     "fr": {
       "uebersetzt": "2026-12-22",
       "lektorat": "offen"
@@ -3347,8 +3347,8 @@
     }
   },
   "jassapps_jassch": {
-    "deHash": "26fe2447bc82358b67245e70318cc81394c4dda723c59419b913210aadd40883",
-    "deStand": "8190af0",
+    "deHash": "0a8c20da8979c2577fa927fcb2adaafd426cb286668b2cd86c7eb419cedc4f00",
+    "deStand": "703b2c2",
     "fr": {
       "uebersetzt": "2026-12-22",
       "lektorat": "offen"
