@@ -1746,6 +1746,25 @@
     },
     "text": "In Aucho for four, the dealer deals to everyone except themselves. Other Jass variants have dealing rules of their own too.\n\n| Jass variant | What is different about the deal |\n|---|---|\n| \"Zwick Jass\" (siehe Begriff \"variants_multi_player_zwick_jass\") | The player who cuts may schlecken (siehe Begriff \"expressions_schlecken\"), literally “lick”: look at up to five cards from the bottom and keep the good ones |\n| \"Aucho for four\" (siehe Begriff \"variants_strategic_aucho_vier\") | The dealer deals nine cards each to the other three and none to themselves. The rest is called the Lukas (siehe Begriff \"expressions_lukas\") |\n| Ramset (siehe Begriff \"variants_multi_player_ramset\") | Everyone gets five cards. With up to five players, there is also a Blinder (siehe Begriff \"expressions_blinder\"), a blind hand, on the table |\n| \"Handjass for three\" (siehe Begriff \"variants_strategic_handjass_bessern_drei\") | Everyone gets nine cards plus three face down, for Bessern (siehe Begriff \"expressions_bessern\"), improving the hand |\n\nThe start is the same everywhere: first the cards are \"shuffled\" (siehe Begriff \"mischen\"), then \"cut\" (siehe Begriff \"abheben\")."
   },
+  "general_european_context": {
+    "faqs": [
+      {
+        "question": "Which card games is Jass related to?",
+        "answer": "To Klaverjassen in the Netherlands, Belote in France, Klaberjass in Germany and others. In all of them the jack of trumps with 20 points is the highest card, followed by the nine of trumps with 14."
+      },
+      {
+        "question": "What is the difference between Jass and Belote?",
+        "answer": "Jass has 36 cards and 157 points, Belote 32 cards and 162 points. In Belote, a player who does not have the suit led must trump, unless their partner is winning the trick. In Jass you may."
+      }
+    ],
+    "id": "general_european_context",
+    "metadata": {
+      "seoDescription": "Belote in France, Klaverjassen in the Netherlands, Klaberjass in Germany: what the relatives of Jass have in common and where they count differently.",
+      "seoTitle": "Belote, Klaverjassen and Jass: the relatives | JassWiki",
+      "titel": "Relatives of Jass"
+    },
+    "text": "In Amsterdam, Klaverjassen players like nothing better than to win a trick with the Boer or the Nel. The Boer is the jack of trumps and counts 20 points, the Nel is the nine of trumps and counts 14. To a Jass player, that sounds familiar.\n\n## How to recognise the relatives\n\nThe Puur and the Nell, the jack and the nine of trumps, are the family trait. Wherever these two stand at the top with 20 and 14 points, a relative is at the table:\n\n- **Netherlands:** Klaverjassen\n- **France:** Belote and Coinche\n- **Germany:** Klaberjass\n- **Hungary:** Alsós\n- **Cyprus:** Pilotta\n- **Saudi Arabia and Kuwait:** Baloot\n- **USA:** Clabber\n\nThe family originated in the Netherlands. It was also from there that \"Jass came to Switzerland\" (siehe Begriff \"history_origin\"). Clabber has travelled the furthest: it is played in Evansville, Indiana.\n\n## Where the counting differs\n\nJass has 36 cards. Belote and Klaverjassen leave out the sixes and manage with 32. With a trump suit, the six counts nothing, so either way there are 152 points in the cards. The last trick makes the difference: in Jass it is worth 5 points, in Belote and Klaverjassen 10. Our total comes to 157, theirs to 162.\n\nThe king and Ober (queen) of the trump suit, our marriage (siehe Begriff \"weis_rules_stock\") (Stöck), are worth 20 in both of those games too. In France players say “Belote” and “Rebelote”, in the Netherlands “Stuk”.\n\n## Where you have to trump\n\nIn Belote, a player who does not have the suit led must trump, unless their partner is winning the trick. In Jass you may. Whether you should have, you find out after the round.\n\n## Jass is played next door too\n\nJass itself has also made it across the border. Liechtenstein plays with Swiss German cards, Vorarlberg with Herz, Schellen, Laub and Eichel (hearts, bells, leaves and acorns).\n\n## Sources\n\n- John McLeod: [Jass Group](https://www.pagat.com/jass/), [Belote](https://www.pagat.com/jass/belote.html), [Klaverjassen](https://www.pagat.com/jass/klaverjassen.html) and [Swiss Jass](https://www.pagat.com/jass/swjass.html), pagat.com."
+  },
   "general_game_end": {
     "faqs": [
       {
@@ -1918,6 +1937,296 @@
       "titel": "Laid-down match (hingelegter Matsch)"
     },
     "text": "Some hands play themselves. If the player who chose trump has nine certain tricks in hand, they lay their cards face up on the table and say “hingelegt!” (laid down). The round is over and the match (siehe Begriff \"expressions_matsch\") (Matsch), all nine tricks, is made.\n\nAll nine must be certain. If an opponent could take a trick even in the most unlikely case, the opponents score a counter-match (siehe Begriff \"kontermatsch\") (Kontermatsch). Before the grand gesture, it pays to look twice."
+  },
+  "history_etymology": {
+    "faqs": [
+      {
+        "question": "What does the word Jass mean?",
+        "answer": "Jack. In Dutch card games, “jas” is the jack, the highest trump. In Switzerland the name passed to the whole game."
+      },
+      {
+        "question": "Where does the word Nell come from?",
+        "answer": "From Dutch, where “nel” means the nine of trumps. According to the Idiotikon, it very probably goes back to “manille”, the second-highest trump in the game of ombre."
+      }
+    ],
+    "id": "history_etymology",
+    "metadata": {
+      "seoDescription": "Jass is named after the jack: in Dutch, “jas” is the highest trump. The word Nell is Dutch too. With an old rhyme for remembering the order.",
+      "seoTitle": "Jass: meaning and origin of the word | JassWiki",
+      "titel": "Where does the word Jass come from?"
+    },
+    "text": "Jass is named after the jack. In Dutch card games, “jas” is the jack, the highest trump. Swiss mercenaries probably brought both the game and the word home from Holland. The Duden, the standard German dictionary, and the Schweizerisches Idiotikon, the dictionary of Swiss German, agree on this.\n\n## From Jas to Puur\n\nIn Switzerland the name passed from the card to the whole game. The card itself is now called the Puur (siehe Begriff \"expressions_trumpf_bauer\"). That is Swiss German for Bauer, the German word for both a farmer and the jack. So the jack gave the game its name and got the same one back in return.\n\nIn \"Kaiser\" (siehe Begriff \"variants_traditional_kaiserjass\"), the Under (jack) of the trump suit has a name of its own too. According to the Idiotikon, it is called “Jos” there.\n\n## The Nell and its second place\n\nThe Nell (siehe Begriff \"expressions_nell\") is an immigrant too: “nel” is the Dutch word for the nine of trumps. According to the Idiotikon, it very probably goes back to “manille”, the second-highest trump in the game of ombre. The Nell has defended its second place across every border.\n\nIf you find the order hard to remember, learn the rhyme recorded in the Idiotikon. In modern spelling:\n\n> Der Puur sticht s Nell und s Nell sticht s Ass, wo s guet und schnell hergoht im Jass. (The Puur beats the Nell and the Nell beats the ace, wherever Jass goes well and at a good pace.)\n\n## Without evidence: “iocus” and “jaser”\n\nYou often read that the word comes from the Latin “iocus” (joke) or the French “jaser” (to chat). There is indeed plenty of joking and chatting at the Jass table. But neither the Duden nor the Idiotikon mentions either origin.\n\n## Sources\n\n- [Schweizerisches Idiotikon](https://archive.org/details/schweizerischesi03antiuoft), volume III, columns 69 and 70, “Jass”, column 514, “chaisere”, and [volume IV](https://archive.org/details/schweizerischesi04antiuoft), column 715, “Nell”.\n- Duden, [Jass](https://www.duden.de/rechtschreibung/Jass)."
+  },
+  "history_etymology_matsch": {
+    "faqs": [
+      {
+        "question": "What does “en Matsch mache” mean in Jass?",
+        "answer": "In Swiss German card games, “en Matsch mache” means taking all the tricks of a round. In Schieber there is usually a bonus of 100 points for it (except at tournaments)."
+      },
+      {
+        "question": "Where does the term “Matsch” come from?",
+        "answer": "According to Michael Koller, the term is based on the Italian adjective “marcio” (rotten, decayed, putrid). It was possibly borrowed from the players' jargon of Italian workers in the 19th century."
+      },
+      {
+        "question": "Why do people today often write “Match” instead of “Matsch”?",
+        "answer": "From the 1930s, the English spelling “Match” gained ground (anglicisation), partly through sporting terms such as “Match” and “Matchball” (match point)."
+      },
+      {
+        "question": "Which sources does the guest article name?",
+        "answer": "Among others, the Schweizerisches Idiotikon (“Matsch”), the Duden (“Matsch”), Wikipedia (“Schneider (Kartenspiel)”), the NZZ (10 February 1918 and 15 July 1949) and Kluge (2011, “Matsch”)."
+      }
+    ],
+    "id": "history_etymology_matsch",
+    "metadata": {
+      "seoDescription": "Where Matsch comes from: all the tricks of a round, usually a bonus of 100 points, and the trail of the word back to the Italian “marcio”. With sources.",
+      "seoTitle": "Matsch in Jass: meaning and origin of the word | JassWiki",
+      "titel": "Etymology of the term Matsch"
+    },
+    "text": "In Swiss German card games, “en Matsch mache” means taking all the tricks of a round. In the most widely played Jass, Schieber for four, the team that takes all nine tricks usually receives a bonus of 100 points, except at tournaments.\n \nThe term has undergone interesting changes. It is based on the Italian adjective marcio, meaning rotten, decayed, putrid. It was possibly borrowed into German and Swiss German from the players' jargon of Italian workers in the second half of the 19th century (cf. Tschingg). Other routes are conceivable, such as the gaming rooms of high society or Austrian rule in northern Italy. First used in the form Martsch, later shortened to Matsch, the term originally meant losing all the tricks of a round. So Matsch was synonymous with failure, matsch si or werde (fare marcio) meant to be lost or destroyed, en Matsch mache more generally to suffer a blow of fate. In the sense of dare marcio, players also spoke of “giving the others the Matsch”. Similarly, in German and Austrian card games losing players are im Matsch. Once they have lost, they are Matsch. The second meaning of the word, a mushy, soft mass, usually in the sense of wet earth or slush, derives from the onomatopoeic word mantschen and is similar in meaning. How far the German stem played into the players' term Matsch can no longer be determined.\n \nProbably in the first half of the 20th century, the term underwent a double transformation in German-speaking Switzerland: a shift in meaning and an anglicisation, which may be linked. Matsch was increasingly used in today's meaning, that is, in the sense of winning all the tricks of a round. The Matsch was now a victorious event that players sought for themselves. Even so, both meanings existed side by side for decades. As late as 1949, for example, an advertisement reads: “The cheroot will taste so excellent that you will quite forget you have just been made Match.” From around the 1930s, as in this example, the term was increasingly written in the English form Match, which evokes sporting contests, games and, through terms such as Matchball (match point), victory. This spelling, soon used by the majority, is also evidence of the spread of English sports and of the rise of English as the global lingua franca.\n \nIn today's Swiss Jass world, most people write Match, for example at most Jass tournaments, on state television and even in “Puur Näll Ass”, the semi-official Swiss Jass rules by the one and only Jass guru Göpf Egg (may he play Jass in peace). The Wikipedia article on Jass, cobbled together by many authors, unsurprisingly contains both spellings, and with the many small groups and clubs that still write Matsch, whether by chance, out of stubbornness or in the knowledge of the Italian root, Swiss federalism is alive and well in the language of Jass too.\n\nMichael Koller\n \nSources / notes:\n- https://digital.idiotikon.ch/p/lem/152669, “Matsch”.\n- https://www.duden.de/rechtschreibung/Matsch, “Matsch”.\n- de.wikipedia.org, “Schneider (Kartenspiel)”\n- NZZ, 10 February 1918 and 15 July 1949.\n- Kluge 2011, “Matsch”."
+  },
+  "history_first_mention": {
+    "faqs": [
+      {
+        "question": "When was Jass first mentioned?",
+        "answer": "In 1796, in Siblingen in the canton of Schaffhausen. Farmers had to answer to the council on a charge of gambling addiction. Their game was already called “Jassen” then."
+      },
+      {
+        "question": "Where does Jass come from?",
+        "answer": "From Holland, according to the Historical Dictionary of Switzerland. Mercenaries brought it to Switzerland."
+      }
+    ],
+    "id": "history_first_mention",
+    "metadata": {
+      "seoDescription": "In 1796 farmers from Siblingen stand before the council over a game “which is called Jassen”. It is the oldest known record of Jass.",
+      "seoTitle": "Oldest record of Jass: Siblingen 1796 | JassWiki",
+      "titel": "The first written mention"
+    },
+    "text": "It was the church, of all things, that gave Jass its oldest reference: a complaint. In 1796 farmers from Siblingen in the canton of Schaffhausen have to answer to the council. The charge: gambling addiction. They admit that “at that time, by night, when they were together, they played for a glass of wine, to pass the time, a game which is called Jassen”. Night, wine and cards: that is what a Jass evening still looks like today.\n\nWhat matters is the relative clause. “Which is called Jassen”, in the original “welches man das Jassen nenne”: that is how you explain a word to the council when it is already doing the rounds in the village. To this day, no older record of it is known.\n\n## With the mercenaries from Holland\n\nAccording to the historian Peter F. Kopp, Jass comes from Holland and reached Switzerland with mercenaries. The name contains the Dutch “jas”, the jack in card games. In German the jack is called Bauer, which means farmer. So in Siblingen, farmers stood before the council over a game with a farmer in its name. At the Jass table he is called the Puur (siehe Begriff \"expressions_trumpf_bauer\") and is the highest trump.\n\n## Bans since 1367\n\nAccording to Kopp, the first mention of card playing in Europe is a ban: Bern, 1367. Ten years later the Dominican Johannes von Rheinfelden described \"a new card game\" (siehe Begriff \"history_medieval\"). Many bans followed. They could be enforced only in the Protestant cantons, for a time and after a fashion. In the 18th century they fell out of use. Word of this evidently travelled slowly to Siblingen.\n\n## Over 50 sets of rules and a pious hope\n\nIn the 19th century, according to Kopp, Jass became the most popular card game in Switzerland, with over 50 different sets of rules. In 1891 \"a whole book\" (siehe Begriff \"history_koch_1891\") about it appeared in St. Gallen. In it, Heinrich Koch writes that it would be “an unforgivable insult to the reader” to explain that Jass is played with 36 cards. Ninety-five years earlier, the council still needed the word explained. Koch wants to collect all the rules in a handbook, “approved by church and state”. A pious hope.\n\nWe do not know how the complaint from Siblingen ended. Nor, sadly, who won the glass of wine.\n\n## Sources\n\n- Council records of the city of Schaffhausen, 1796. Wording as given by the Museum zu Allerheiligen Schaffhausen, exhibition “Lust auf ein Spiel?”.\n- A pastor's complaint: [schweizerjass.ch](https://schweizerjass.ch/geschichte-der-spielkarten/).\n- On the word “jas”: Schweizerisches Idiotikon, volume III, article “Jass”.\n- Peter F. Kopp: [Kartenspiele](https://hls-dhs-dss.ch/de/articles/027460/), Historisches Lexikon der Schweiz.\n- Heinrich Koch: [Der Jass. Freunden und Feinden des edeln Spiels gewidmet](https://doi.org/10.3931/e-rara-84819), St. Gallen 1891, pages 2 and 51."
+  },
+  "history_industrialization": {
+    "faqs": [
+      {
+        "question": "Since when has Jass been played in French-speaking Switzerland?",
+        "answer": "It took hold shortly before and during the First World War. Jass is still missing from an 1890 list of card games in Neuchâtel."
+      },
+      {
+        "question": "What is a Zurzach-Jasser?",
+        "answer": "An expert. In the Zurich region this was the name for someone who understands Jass “from the ground up”. The fairs in Zurzach were once the place to meet especially skilled players."
+      }
+    ],
+    "id": "history_industrialization",
+    "metadata": {
+      "seoDescription": "By about 1850 Jass had displaced almost all other card games around Zurich. French-speaking Switzerland followed around the First World War.",
+      "seoTitle": "How Jass conquered Switzerland | JassWiki",
+      "titel": "How Jass conquered Switzerland"
+    },
+    "text": "In 1796, the council in Schaffhausen still had to have Jass explained to it. Around a hundred years later, according to the Schweizerisches Idiotikon, the dictionary of Swiss German, the game had “by and by almost entirely displaced all other card games”.\n\n## The east first\n\nIn the east it went quickly. Around Zurich, Jass had displaced almost all other card games by about 1850. Even the game of Kaiser, which neighbours had played above all on winter evenings, had to make way for it.\n\nZurzach enjoyed a good reputation. At the big fairs there you met players of such skill that long afterwards an expert in the Zurich region was still called a Zurzach-Jasser: someone who understands Jass “from the ground up”.\n\n## The west takes its time\n\nJass is missing from an 1890 list of card games in Neuchâtel. It won over French-speaking Switzerland only shortly before and during the First World War. On active service there was plenty of border and plenty of time.\n\n## A revolution over 36 cards\n\nIn 1891 Heinrich Koch sees a people bound to Jass “with every fibre of its heart”. If anyone tried to ban the game, a revolution would break out. The French one would be “mere child's play” by comparison. The only thing to compare would be the uproar in Munich “when a litre of beer goes up by one pfennig”. Koch's \"Jass book\" (siehe Begriff \"history_koch_1891\") is satire. It shows how far Jass had come: you could make jokes about it and everyone understood them.\n\n## First the Jass rules, then the Criminal Code\n\nEvery region swore by its own rules. So in 1936 the innkeepers' association published a “Schweizerisches Jass-Reglement” (Swiss Jass Rules). The Federal Office of Culture credits it with having brought “peace and order” to the Jass-playing Swiss. The Swiss Criminal Code did not come into force until 1942. The country knew what was more urgent.\n\n## Sources\n\n- [Schweizerisches Idiotikon](https://archive.org/details/schweizerischesi03antiuoft), volume III, columns 69 and 70, “Jass” and “Zurzach-Jasser”, column 514, “chaisere”.\n- [Geschichte der Spielkarten](https://schweizerjass.ch/geschichte-der-spielkarten/), schweizerjass.ch (Zurich around 1850, Neuchâtel 1890, active service).\n- Heinrich Koch: [Der Jass](https://doi.org/10.3931/e-rara-84819), St. Gallen 1891, page 20.\n- [Jassen](https://www.lebendige-traditionen.ch/de/jassen), Living Traditions of Switzerland, Federal Office of Culture (rules of 1936)."
+  },
+  "history_koch_1891": {
+    "faqs": [
+      {
+        "question": "What is “Der Jass” by Heinrich Koch?",
+        "answer": "A satirical book about Jass, published in St. Gallen in 1891, 53 pages with 47 illustrations. It is freely accessible on e-rara."
+      },
+      {
+        "question": "What did Heinrich Koch demand from the Federal Council?",
+        "answer": "Among other things, a handbook of the art of Jass, a Jass exam for recruits, a federal Jass festival every two years and a federal Jass master in Basel. Little of it was meant seriously."
+      }
+    ],
+    "id": "history_koch_1891",
+    "metadata": {
+      "seoDescription": "In 1891 Heinrich Koch asks the Federal Council for a federal Jass master, a Jass festival and a Jass exam for recruits: the satire “Der Jass”.",
+      "seoTitle": "Heinrich Koch's Jass book of 1891 | JassWiki",
+      "titel": "Heinrich Koch's Jass book of 1891"
+    },
+    "text": "Recruits take an exam in Jass. Anyone who fails may not vote for a year. That is what Heinrich Koch wants in 1891, in a twelve-point petition to the Federal Council, the Swiss government. In it he also demands a federal Jass master based in Basel and a federal Jass festival every two years. The President of the Confederation is to present the Jass king with “the golden medal of merit”. Clubs without Jass in their statutes are to be dissolved “immediately”.\n\nThe petition stands at the end of a book: “Der Jass. Freunden und Feinden des edeln Spiels gewidmet” (Jass. Dedicated to friends and enemies of the noble game), 53 pages with 47 illustrations, drawn and published by J. Stauffacher in St. Gallen. Little of it is meant seriously. At the Jass table, much of it still holds true.\n\n## Quarrels with jugs and litre bottles\n\nJass unites the Swiss people more and more, writes Koch. Even so, there are often quarrels, with some cases even “proven with jugs, glasses and litre bottles”. This is due solely to the “uncertainty of the laws of Jass”. Here “Stöck, Stich, Wise” (marriage, trick, melds) applies, there “Stich, Stöck, Wise”. And inns differ too: “at the Adler undertrumping is allowed, at the Bären it is forbidden”. Koch asks anxiously: “Must it come to bloody civil war on this account?”\n\nYou will find today's rule under \"undertrumping\" (siehe Begriff \"untertrumpfen\"). The Federal Council has not yet replied.\n\n## Chess players under suspicion\n\nIn Jass, the Bauer, meaning both farmer and jack, is “the last and highest authority”. Koch finds this “truly republican, truly of the people, good and Swiss”. Chess, on the other hand, puts “callow errand boys, domestic animals and buildings above the Bauer”, which is also the German word for the pawn. All of them have to sacrifice themselves for a ponderous king. So he advises the security authorities “to keep a watchful eye on chess clubs and friends of chess”.\n\nKoch wants the Confederation to confiscate the French cards. It is also “improper for youths to be playing with hearts already”.\n\n## Two Jass players you still meet today\n\nThe choleric type slams his trumps on the table: “How the glasses jump and the bottles wobble!” The phlegmatic type sits beside him. “He neither eats nor drinks, he neither whistles nor sings, he neither curses nor chatters, he only smokes.” According to Koch he wins far more than he loses. When he comes home late at night, he explains to his wife: “Du, Alti, sie hend mi weder emol müese verhalte do im Sterne hine.” (You know, old girl, they just had to keep me there at the Sternen again.)\n\n## The Nell climbs the career ladder\n\nWhen its suit is not trump, the nine counts nothing. When it becomes trump, the nine “climbs the career ladder at tremendous speed and moves up to the second-highest position”. All that is known of it is “that it is very rich”. Because in office it “remains the same intellectual ‘Null’ (zero) as before”, it is now called the Nell (siehe Begriff \"expressions_nell\").\n\n## Jass as a cure for toothache\n\nSteffenhannes is on his way to the dentist with toothache. At the Hirschen he drinks another half litre to give himself “Guraschi” (courage). There he is invited to join a game of Jass. He loses and the pain grows. Before the last round, the others need ten more points, he needs 179. Then he picks up four Unders, worth 200 points. He jumps off his chair, his head bandage flies to the floor and the toothache is gone. He goes home “and leaves the doctor to his own devices”.\n\n![Two wood engravings: on the left Steffenhannes with a bandaged cheek, on the right the same man laughing with four Unders](/bilder/geschichte/koch-1891-steffenhannes.webp \"Steffenhannes out of luck and in luck, drawn by J. Stauffacher\")\n\n## Women Jass players in 1891\n\nWomen sit down to Jass “now and then”, in threes or fours, writes Koch. Brave landladies join the men. He mocks here too, then exclaims: “Hats off to such Swiss women!” A little later he recommends the “Schellenunderkleid” for the daughter's ball, a pun on the Under of Schellen (bells) and the petticoat (Unterkleid).\n\n## Koch's demands and where they stand today\n\nAccording to the Historical Dictionary of Switzerland, Swiss Jass championships have been held since 1969.\n\n| Koch demands in 1891 | Today |\n|---|---|\n| A handbook with all Jass variants, laws and sayings, “approved by church and state” | The JassWiki with over 200 articles. Church approval is still missing. |\n| A federal Jass festival every two years | The first JassMasters took place in Zurich on 31 October 2026. |\n| “Jassological seminars” at the universities | The University of Applied Sciences and Arts Northwestern Switzerland conducts research on the \"Jass AI\" (siehe Begriff \"jass_ki\"). |\n| Jass in arithmetic lessons | The Jassverband Schweiz is setting up a Jass school. |\n| A federal Jass master in Basel | The position is vacant. |\n\n## Source\n\nHeinrich Koch: [Der Jass. Freunden und Feinden des edeln Spiels gewidmet](https://doi.org/10.3931/e-rara-84819), St. Gallen 1891. Zentralbibliothek Zürich, freely accessible on e-rara."
+  },
+  "history_linguistics": {
+    "faqs": [
+      {
+        "question": "What is Zebedäus-Jass?",
+        "answer": "Kreuz-Jass for three players. Nine cards lie face up on the table and belong to the silent Zebedee. The three players take turns as his partner."
+      },
+      {
+        "question": "What is a critical Jass?",
+        "answer": "One player chooses trump and plays alone against all the others. That player must make at least as many points as all the opponents together."
+      }
+    ],
+    "id": "history_linguistics",
+    "metadata": {
+      "seoDescription": "Whoever invites others to play Jass loses: what the Schweizerisches Idiotikon noted at the Jass table over 100 years ago, from Zebedee to Hindersi.",
+      "seoTitle": "Old Jass words: Zebedee and stable hands | JassWiki",
+      "titel": "Old Jass words"
+    },
+    "text": "Whoever invites others to play Jass loses. So says a folk belief that the Schweizerisches Idiotikon recorded over a hundred years ago. The dictionary of Swiss German kept its ears open at the Jass table in other ways too.\n\n## Zebedäus-Jass\n\nIf Kreuz-Jass (Jass with partners) is one player short, Zebedee steps in. Nine cards lie face up on the table, and that is his hand. The three others partner him in turn. The name comes from the Bible: the sons and the wife of Zebedee appear in the Gospel of Matthew, he himself stays silent. For some, the ideal partner.\n\n## Zurzach-Jasser\n\nIn the Zurich region, this was the name for someone who understands Jass “from the ground up”. The big fairs were held in Zurzach, and that is where you met the skilled players.\n\n## Stallknechte-Jass\n\nIn Handjass (siehe Begriff \"variants_strategic_handjass\") everyone plays for themselves. Kreuz-Jass and critical Jass were considered finer and more difficult. So scoffers called Handjass “Stallknechte-Jass”, stable hands' Jass.\n\n## Critical Jass\n\nOne player chooses trump and takes on all the others alone. That player must make at least as many points as all the opponents together. So it gets critical from the very first card.\n\n## Hindersi-Jass\n\nThe player with the fewest points wins. The Idiotikon already knew it, and Jass is still played \"hindersi\" (siehe Begriff \"expressions_hindersi\"), backwards, to this day.\n\n## Schellen-Jass\n\nIt is “entirely forgotten”, the Idiotikon reports. Yet there is still a Schellenjass (siehe Begriff \"variants_strategic_schellenjass\") today. Even a dictionary can declare the game over too soon.\n\n## Source\n\n[Schweizerisches Idiotikon](https://archive.org/details/schweizerischesi03antiuoft), volume III, columns 69 and 70."
+  },
+  "history_medieval": {
+    "faqs": [
+      {
+        "question": "When did the first playing cards come to Europe?",
+        "answer": "In the 14th century. In 1377 Johannes von Rheinfelden in Freiburg im Breisgau describes a new card game, the “ludus cartularum”."
+      },
+      {
+        "question": "How old are the oldest surviving Jass cards of Central Switzerland?",
+        "answer": "They date from the 16th century. In 2011 the State Archives of Nidwalden found an almost complete deck in the binding of court records from 1528 to 1535."
+      },
+      {
+        "question": "Did playing cards in the 16th century already have the suits of the Swiss German deck?",
+        "answer": "Yes. The cards from Stans show Schilten, Rosen, Eichel and Schellen. They are of the “Basel type”, and some of the Schilten cards bear the coat of arms of Basel."
+      },
+      {
+        "question": "How long has Jass existed?",
+        "answer": "Jass is first documented in writing in 1796. The cards it is played with are older."
+      }
+    ],
+    "id": "history_medieval",
+    "metadata": {
+      "seoDescription": "In the State Archives of Nidwalden, a 16th-century deck of cards was hidden in the binding of court records, with Schilten, Rosen, Eichel and Schellen.",
+      "seoTitle": "Early playing cards: the find in Stans | JassWiki",
+      "titel": "Early playing cards in Europe"
+    },
+    "text": "Playing cards came to Europe in the 14th century. In 1377 the Dominican Johannes von Rheinfelden in Freiburg im Breisgau describes a new game, the “ludus cartularum”. The first mentions of card games in Switzerland date from the same time. Jass itself is \"not documented until 1796\" (siehe Begriff \"history_first_mention\"). Its cards are older: the four suits of the Swiss German deck were already on the table in Central Switzerland in the 16th century.\n\n## The find in Stans\n\nIn 2011 a conservator at the State Archives of Nidwalden found an almost complete deck of cards from the 16th century. The cards were hidden in the covers of a volume of records of the Nidwalden Court of Eleven (Elfergericht), with judgments from 1528 to 1535. Paper was expensive, so bookbinders reinforced their bindings with old paper. Here it was discarded playing cards. They probably went into the cover when the book was bound in the first half of the 16th century, or perhaps not until it was rebound later, in the early 17th century at the latest.\n\nAt a glance:\n• Place: State Archives of Nidwalden in Stans, in the oldest records of a Nidwalden cantonal authority\n• Age: 16th century\n• Type: “Basel type”. At that time Basel printed playing cards in large numbers and sold them throughout the German-speaking world.\n• Suits: Schilten, Rosen, Eichel and Schellen, the suits of today's \"Swiss German deck\" (siehe Begriff \"expressions_kartenfarben\")\n• Pictures: The State Archives' photographs show the king on his throne, standing figures and the Banner (the ten).\n• Special feature: Some of the Schilten cards show the coat of arms of Basel.\n\nThe State Archives call the cards Jass cards. They were played with long before the first Jass. But their suits are the ones German-speaking Switzerland still plays Jass with today.\n\n## Permitted games in Nidwalden\n\nIn 1572 the Nidwalden Landsgemeinde, the open-air assembly of citizens, expressly permitted three card games: “Trogen, Muntern and Keyssern”. “Trogen”, also “Troggen”, is a tarot game. According to the State Archives, this is the oldest mention of tarot in Switzerland. “Keyssern” lives on in \"Kaiserjass\" (siehe Begriff \"variants_traditional_kaiserjass\"). In Nidwalden it is still played at annual championships.\n\nAll other card games remained forbidden. For centuries the authorities tried to curb card playing. The State Archives see an irony of history in this: the oldest surviving playing cards of Central Switzerland were reinforcing court records, of all things.\n\n## Source\n\nStaatsarchiv Nidwalden: [Seltener Fund im Staatsarchiv: Jasskarten aus dem 16. Jahrhundert](https://www.nw.ch/archiv/6478), press release of 10 May 2011, with three photographs of the cards."
+  },
+  "history_origin": {
+    "faqs": [
+      {
+        "question": "Does Jass come from Switzerland?",
+        "answer": "No, from the Netherlands. Swiss mercenaries in Dutch service probably brought it home in the 18th century."
+      },
+      {
+        "question": "What did people play in Switzerland before Jass?",
+        "answer": "In Central Switzerland the game of Kaiser, and also tarot, which is documented from 1572 on. Jass has pushed both back to a few areas."
+      }
+    ],
+    "id": "history_origin",
+    "metadata": {
+      "seoDescription": "Jass comes from the Netherlands. Mercenaries probably brought it to Switzerland, or perhaps merchants travelling up the Rhine. What the words reveal.",
+      "seoTitle": "Where does Jass come from? From Holland | JassWiki",
+      "titel": "Where does Jass come from?"
+    },
+    "text": "The Swiss national game is an import. Jass comes from the Netherlands. Swiss mercenaries in Dutch service probably brought it home. That is the view of the Historical Dictionary of Switzerland, the Duden (the standard German dictionary) and the Schweizerisches Idiotikon (the dictionary of Swiss German). It presumably happened in the last third of the 18th century.\n\n## The trail of the words\n\nThe best evidence is on the tip of the tongue. In Dutch, “jas” is the jack in card games and “nel” the nine of trumps. Both words came along for the journey. In Flanders the nine counted 14 points, exactly like our Nell (siehe Begriff \"expressions_nell\"). There were also two ways of playing there which, according to the Idiotikon, correspond to our Kreuz-Jass and our Schmaus-Jass. What happened to the jack and its name is told under \"Where does the word Jass come from?\" (siehe Begriff \"history_etymology\").\n\n## Or up the Rhine after all?\n\nThe Idiotikon leaves a second possibility open. The game and its name were also known along the Rhine. Both could therefore have “wandered up the Rhine along the old trade route”. Merchants, then, instead of mercenaries. Neither of the two routes can be proven. Nobody has yet found a customs receipt for Jass.\n\n## What was on the table before Jass\n\nBy then, cards had long been played in Switzerland. In Central Switzerland, people played Kaiser (emperor), where the Under \"beats the king to this day\" (siehe Begriff \"variants_traditional_kaiserjass\"). Tarot is documented from 1572 on. Jass has pushed both back to a few areas. Kaiser is now played mainly in Nidwalden, tarot in Visperterminen and the Surselva.\n\nJass first appears in writing in 1796, and straight away \"before the council\" (siehe Begriff \"history_first_mention\").\n\n## Sources\n\n- Peter F. Kopp: [Kartenspiele](https://hls-dhs-dss.ch/de/articles/027460/), Historisches Lexikon der Schweiz.\n- [Schweizerisches Idiotikon](https://archive.org/details/schweizerischesi03antiuoft), volume III, columns 69 and 70, “Jass”, and [volume IV](https://archive.org/details/schweizerischesi04antiuoft), column 715, “Nell”.\n- Duden, [Jass](https://www.duden.de/rechtschreibung/Jass).\n- [Geschichte der Spielkarten](https://schweizerjass.ch/geschichte-der-spielkarten/), schweizerjass.ch."
+  },
+  "history_ramstein_reglement": {
+    "faqs": [
+      {
+        "question": "When were the Jass rules by Ramstein and Philipona published?",
+        "answer": "The first edition appeared in March 1895 in German and French. In July 1901 a new edition followed in Fribourg."
+      },
+      {
+        "question": "Which Jass variants do the rules by Ramstein and Philipona describe?",
+        "answer": "Five, according to the 1901 edition: ordinary Jass, Kreuz-Jass, Königs-Jass, Zuger-Jass and Schmaus-Jass."
+      }
+    ],
+    "id": "history_ramstein_reglement",
+    "metadata": {
+      "seoDescription": "Five Jass variants, four rules and the question of the four Nells: the Jass rules by J. N. Ramstein and Leo Philipona, published in March 1895.",
+      "seoTitle": "Jass rules of 1895: Ramstein and Philipona | JassWiki",
+      "titel": "Jass rules of 1895"
+    },
+    "text": "“Our chart has won its place in the sun and today adorns most of the inns in Switzerland.” That is what J. N. Ramstein and Leo Philipona wrote about their own Jass rules in 1901. Self-praise was evidently within the rules.\n\n## Two editions\n\nThe first edition appeared in March 1895, in German and French. In July 1901 a new one followed in Fribourg, with some additions. According to the preface, a “group of the most experienced Jass players from the various cantons of Switzerland” had studied the rules thoroughly. The rules are among the oldest in the country. Printed Jass rules existed in Zurich as early as 1891.\n\n## The question of the four Nells\n\nIn 1891 Heinrich Koch complains in his \"Jass book\" (siehe Begriff \"history_koch_1891\"): “In X four Nells are melded, in Y they count for nothing.” Ten years later Ramstein and Philipona report victory: “We are happy to be able to state that the question of the 4 Nells has been definitively won and that they are now declared in all Jass games.” It has stayed that way: today, four nines are worth 150 points as a meld (siehe Begriff \"expressions_weis\") (Wys).\n\n## Five Jass variants\n\nThe rules describe ordinary Jass, “everyone for themselves”, plus Kreuz-Jass, Königs-Jass, Zuger-Jass and Schmaus-Jass.\n\n## Four rules for the table\n\n1. “Jass should be played among friends without any quarrel and in such a way that no word is spoken that could reveal anything about the game.”\n2. “Persons watching the game must observe the strictest silence.”\n3. “Good manners require that one does not try to look at one's neighbour's cards.”\n4. “It is forbidden to look through the opposing team's cards.”\n\nWith these, the publishers wanted to prevent “any quarrel among the players”. In 1936 the innkeepers' association published new rules. The reason: quarrels about the rules.\n\n## Sources\n\n- André Stutz: [Das älteste Jassreglement der Schweiz](https://www.edjv.ch/Das_aelteste_Jassreglement_der_Schweiz.pdf), Eidgenössischer Differenzler-Jass-Verband, based on “Alli Trümpf”, 1994. The preface, Jass variants and rules are quoted there from the 1901 edition.\n- [Schweizerisches Idiotikon](https://archive.org/details/schweizerischesi03antiuoft), volume III, column 69, “Jass”, with the reference to the Zurich rules of 1891.\n- Heinrich Koch: [Der Jass](https://doi.org/10.3931/e-rara-84819), St. Gallen 1891, page 51.\n- [Jassen](https://www.lebendige-traditionen.ch/de/jassen), Living Traditions of Switzerland, Federal Office of Culture (rules of 1936)."
+  },
+  "history_social_significance": {
+    "faqs": [
+      {
+        "question": "How many people play Jass in Switzerland?",
+        "answer": "The Federal Office of Culture estimates that three million people play regularly."
+      },
+      {
+        "question": "What is the Parlamentsjass?",
+        "answer": "A Jass tournament for members of the Swiss federal parliament. Partners are drawn by lot, so political opponents play in the same team."
+      }
+    ],
+    "id": "history_social_significance",
+    "metadata": {
+      "seoDescription": "Around three million people play Jass regularly, the Federal Office of Culture estimates. In parliament, on television and on the train, with two decks.",
+      "seoTitle": "Who plays Jass in Switzerland? Three million | JassWiki",
+      "titel": "Who plays Jass in Switzerland?"
+    },
+    "text": "“The infant-school pupil as much as the grammar-school boy, the federal councillor as much as the parish beadle, the university professor as much as the common schoolmaster, the millionaire as much as the street sweeper”: this is how Heinrich Koch lists the Jass players in 1891, in short “everyone in our dear Switzerland who wears trousers”. The Federal Office of Culture has added to the list: “Whether grandfather or granddaughter, farmer or bishop, midwife or mayor”, at the card table “all are equal”. The trousers have since become optional.\n\n## Three million\n\nThe Federal Office estimates that three million people in Switzerland play Jass regularly. Jass is on its \"list of living traditions\" (siehe Begriff \"history_unesco\"). According to the office, it is played at the regulars' table, in a warm living room and on the train.\n\n## In parliament\n\nAt the parliamentary Jass tournament (Parlamentsjass), political opponents play in the same team. Partners are drawn by lot. “It is the best event of the parliamentary year,” says National Councillor Damien Cottier. National Councillor Jacqueline Badran was the first woman to win, in 2020. Her verdict: “Jass is 70 per cent luck.” In 2026 a stand-in scored the most points.\n\n## On television\n\nSwiss television has been playing Jass since 1968, today in \"Samschtig-Jass\" (siehe Begriff \"samschtig_jass\"). The Federal Office counts the show among the oldest entertainment programmes in the German-speaking world that are still running. To this day, all it needs is a table and 36 cards.\n\n## One country, two decks\n\nSwitzerland plays Jass with two card designs, and the border runs \"right through German-speaking Switzerland\" (siehe Begriff \"expressions_kartenfarben\"). In Zurich there are Schilten (shields) on the table, in Bern spades. At the Parlamentsjass there are special cards with both designs for tables that cannot agree. A compromise on 36 cards: that is how Bern governs.\n\n## Sources\n\n- Heinrich Koch: [Der Jass](https://doi.org/10.3931/e-rara-84819), St. Gallen 1891, page 16.\n- [Jassen](https://www.lebendige-traditionen.ch/de/jassen), Living Traditions of Switzerland, Federal Office of Culture, detailed description of March 2024.\n- SRF 1: [Parlamentsjass](https://www.srf.ch/radio-srf-1/parlamentsjass-das-ist-der-beste-anlass-des-parlamentarischen-jahres), 11 March 2026."
+  },
+  "history_swiss_production": {
+    "faqs": [
+      {
+        "question": "Who drew the Swiss German Jass cards?",
+        "answer": "The figures go back to Jakob Peyer. He drew them around 1880 in Hasle near Burgdorf. Müller printed them double-headed from the 1920s."
+      },
+      {
+        "question": "Where are Jass cards printed today?",
+        "answer": "Müller's cards have come from Belgium since 1999. According to the supplier, the cards from schweizerjass.ch are made in Switzerland."
+      }
+    ],
+    "id": "history_swiss_production",
+    "metadata": {
+      "seoDescription": "Varnish in a bucket, pigs on the aces and smuggling into France: the story of the Swiss card makers, from Basel via Mümliswil to Schaffhausen.",
+      "seoTitle": "Swiss card makers: playing cards since 1424 | JassWiki",
+      "titel": "Swiss card makers"
+    },
+    "text": "The secret of Swiss Jass cards was in a bucket. Heinrich Müller ran the card factory in Schaffhausen. He mixed the varnish at home and carried it to the factory himself. The varnish gave the cards their shine and made them glide. In 1928 Müller sold 80'000 dozen decks of cards, almost a million.\n\n## Basel prints first\n\nThe first Swiss city of playing cards was Basel. In 1424 the Saffron Guild admitted the card maker Mathis. In 1457 the painter Jakob Lips paid part of his admission fee in kind: five dozen decks of cards.\n\nWe know many of these cards precisely because they had outlived their use. Bookbinders reinforced their covers with old sheets. In Stans too, \"cards came to light\" (siehe Begriff \"history_medieval\") this way.\n\n## Mümliswil, Solothurn, Schaffhausen\n\nIn the 18th century the trade moved to the canton of Solothurn. Mümliswil supplied cards to Eastern Switzerland and as far away as the Black Forest. In Schaffhausen, David Hurter printed his first cards shortly before 1800. In 1828 Johann Bernhard Zündel set up a workshop there. Like Jass, he had come home from Dutch service.\n\nIn 1830 Johannes Müller, aged 16, began his apprenticeship with Zündel. In 1838 the former apprentice bought the factory, which by then stood in Diessenhofen. His son moved to Schaffhausen in 1876. Around 1890 Müller had a virtual monopoly in Switzerland.\n\n## The Hasle crime story\n\nThe figures of the Swiss German deck go back to Jakob Peyer. He drew them around 1880 in a factory in Hasle near Burgdorf. His Schilten ace and his Eichel ace bore pigs' heads, his Schellen ace two pigs with a pipe.\n\nThe factory made headlines for something else. New owners printed French cards under the name of a French company and smuggled them into France. In 1886 two French officials searched the factory without being authorised to do so. The case went to court, and the owners were sent to prison. In 1889 Müller took over the factory. In the 1920s he printed Peyer's figures double-headed. That is basically how the cards still look today. The pigs are gone.\n\n## And today\n\nIn 1999 Müller's production passed to an international group, and the cards are now printed in Belgium. In 2017 Jens Riedweg redrew the Swiss German design for [schweizerjass.ch](https://schweizerjass.ch/). According to the supplier, these cards are made in Switzerland.\n\n## Source\n\n[Geschichte der Spielkarten](https://schweizerjass.ch/geschichte-der-spielkarten/), schweizerjass.ch, based on Ruedi Manser: “Schweizer Jasskarten vom 19. bis 21. Jahrhundert”."
+  },
+  "history_unesco": {
+    "faqs": [
+      {
+        "question": "Is Jass UNESCO cultural heritage?",
+        "answer": "No. It is on the list of living traditions in Switzerland, which the Federal Office of Culture keeps with the cantons. The basis for this list is a UNESCO convention."
+      },
+      {
+        "question": "Since when has Jass been on the list of living traditions?",
+        "answer": "The selection was adopted on 5 September 2011. The list has been online with texts and pictures since 2012."
+      }
+    ],
+    "id": "history_unesco",
+    "metadata": {
+      "seoDescription": "Jass is on the list of living traditions in Switzerland, next to the Basel Carnival and Swiss wrestling. How it got there and what that means.",
+      "seoTitle": "Jass as a living tradition | JassWiki",
+      "titel": "Jass on the list of living traditions"
+    },
+    "text": "Jass is on the same list as the Basel Carnival and Schwingen, Swiss wrestling: the list of living traditions in Switzerland. The Federal Office of Culture keeps it together with the cantons.\n\n## How Jass got onto the list\n\nIn 2008 Switzerland joined the \"UNESCO Convention for the Safeguarding of the Intangible Cultural Heritage\" (siehe Begriff \"history_unesco_convention\"). In doing so it undertook to record its traditions. The selection was adopted on 5 September 2011. Most traditions are listed under one or more cantons, “Jassen” under “CH”, for Switzerland. The game belongs to everyone. The list has been online with texts and pictures since 2012.\n\n## What the entry means\n\nWith this entry, the Confederation puts on record that Jass is part of the living culture of Switzerland. The list lays down no rules, and nobody has to play Jass. It is a Swiss list. Jass is not on any UNESCO list.\n\nThe Federal Office describes the game with affection. Jass cards, it says, are “charged with the magic scent of cosy company”, at the regulars' table or at home “when it is raining cats and dogs outside”. Anyone who has ever held an old deck from a Swiss pub knows that scent.\n\n## Sources\n\n- [Jassen](https://www.lebendige-traditionen.ch/de/jassen), Living Traditions of Switzerland, Federal Office of Culture.\n- [Final selection](https://www.lebendige-traditionen.ch/dam/en/sd-web/gKVWtgAPsq2q/finalisierte_auswahlfuerdielistederlebendigentraditionenindersch.pdf) for the list, 5 September 2011."
+  },
+  "history_unesco_convention": {
+    "faqs": [
+      {
+        "question": "What does the UNESCO convention have to do with Jass?",
+        "answer": "A state that joins the convention of 2003 keeps an inventory of its living traditions. Switzerland joined in 2008. Jass is on its list too."
+      }
+    ],
+    "id": "history_unesco_convention",
+    "metadata": {
+      "seoDescription": "The UNESCO convention of 2003 covers intangible cultural heritage. Why Switzerland has recorded its traditions ever since and why Jass is among them.",
+      "seoTitle": "The UNESCO convention and Jass | JassWiki",
+      "titel": "The UNESCO convention and Jass"
+    },
+    "text": "A castle stands even when nobody is looking. A Schieber, the most common form of Jass, needs four people to sit down. For everything that lives only as long as someone does it, UNESCO adopted a convention of its own in 2003.\n\n## Castles here, customs there\n\nThe convention of 1972 covers world heritage, the kind you can visit. The convention of 17 October 2003 covers intangible cultural heritage: stories, music and theatre, customs and festivals, knowledge about nature, old crafts. It has been in force since 20 April 2006.\n\n## How Jass came into it\n\nA state that joins draws up an inventory of its own traditions and keeps it up to date. Switzerland joined in 2008. This is how the \"list of living traditions\" (siehe Begriff \"history_unesco\") came about, with 228 entries today. One of them is called “Jassen”. The current version of its text dates from March 2024.\n\nIn any case, it is others who keep the tradition alive. The Federal Office of Culture estimates that three million people in Switzerland play Jass regularly. No castle has that many people looking after it.\n\n## Sources\n\n- [Convention for the Safeguarding of the Intangible Cultural Heritage](https://ich.unesco.org/en/convention), UNESCO, Paris 2003, articles 2 and 12.\n- [Living Traditions of Switzerland](https://www.lebendige-traditionen.ch/de), Federal Office of Culture."
+  },
+  "jass_elo_meta": {
+    "faqs": [
+      {
+        "question": "What is Jass Elo?",
+        "answer": "Jass Elo is an Elo-based rating system for Schieber that shows a player's individual skill, regardless of partner and opponents, in one constantly updated figure. It was developed by the Jassverband Schweiz and is used on jassguru.ch. There, the figure from games at a real table is called table Elo."
+      },
+      {
+        "question": "How does Jass Elo differ from chess Elo?",
+        "answer": "Instead of a win or a loss, Jass Elo uses the difference in marks as a continuous measure of performance. It has a wider scale of 1000 with a starting rating of 100 and includes the pairing of partners in the starting value through their combined Elo points."
+      },
+      {
+        "question": "What does the K-factor mean in Jass Elo?",
+        "answer": "The K-factor determines how fast the rating adjusts per game. Jass Elo uses a fixed K-factor of 32 for the team's change. Since each player gets half, this effectively corresponds to a K-factor of 16 per player."
+      },
+      {
+        "question": "How is my personal Jass Elo calculated?",
+        "answer": "From how far the actual difference in marks deviates from the expected one, weighted by the K-factor. The two partners split the change in the team rating equally, and the sum of all changes in a game is always zero."
+      },
+      {
+        "question": "Why is the starting rating 100 and the scale 1000?",
+        "answer": "In Schieber, luck plays a greater part and skill levels lie closer together than in chess. The wide scale of 1000 pulls the differences clearly apart, while the starting rating of 100 keeps them easy to read."
+      }
+    ],
+    "id": "jass_elo_meta",
+    "metadata": {
+      "seoDescription": "Jass Elo by the Jassverband Schweiz measures skill in Schieber regardless of partner and opponents, using the difference in marks. The start is 100.",
+      "seoTitle": "Jass Elo: measuring skill in Schieber | JassWiki",
+      "titel": "Jass Elo"
+    },
+    "text": "Jass Elo is an Elo-based rating system for [Schieber](/schieber/), the most common form of Jass. It shows a player's individual skill regardless of their partner and opponents. Instead of just a win or a loss, it uses the [difference in marks](/begriffe/punktebegriffe/strich/) (Swiss German: Striche) as a finer measure of performance. It was developed by the Jassverband Schweiz (JVS), the Swiss Jass association, and is used on jassguru.ch. There, the figure from games at a real table is called table Elo.\n\n## Why a rating system?\n\nIn Schieber, a player's chances of winning depend heavily on the partner and opponents they are drawn with. Conventional lists of marks and points record results, but say nothing about individual skill. The Elo system closes this gap. It comes from chess and is now used in many sports and e-sports leagues:\n\n- Before every game, there is an expectation of how many points a team should score, based on past results.\n- After the game, the actual performance is measured.\n- A player who does better than expected gains rating points. A player who falls short loses them.\n\nThe result is a constantly updated figure, an objective indicator of skill that does not depend on partner or opponents.\n\n## The problem\n\nCumulative rankings are valuable, but they do not answer the central question: how strong is an individual player really, right now?\n\nSchieber is a team game: your partner's hand plays its part. Besides the luck of the cards, the draw is the decisive factor. Partners of different strength and uneven pairings distort the picture. A rating system must therefore cancel out the partner's influence and correct for expectations.\n\nThen there is the inertia of cumulative figures: with a large set of data, a single game hardly changes the overall record, a strong player is practically impossible to catch and current form stays invisible. Jass Elo rates every game afresh in relation to the expectation. That makes short-term form visible without losing long-term stability.\n\n## Comparison with chess\n\nThe Elo system comes from chess and measures skill by a simple result (win, loss, draw). A game of Jass provides more information: the [difference in marks](/begriffe/punktebegriffe/strich/) from the [Berg](/regeln/bergpreis/) (first to reach half the target), the win, the [match](/begriffe/punktebegriffe/matsch/) (all nine tricks), the counter-match (a match by the team that did not choose trump) and [Schneider](/regeln/punktezaehlung/schneider/) (losing with less than half the target). Jass Elo adopts the basic idea of Elo but extends it: instead of a win or a loss, what counts is the share of marks earned (continuous, taking into account how one-sided a game was), and the pairing of partners enters the starting value through their combined Elo points.\n\n## Parameters\n\n| Parameter | Value |\n|---|---|\n| K-factor | 32 |\n| Scale S | 1000 |\n| Starting rating | 100 |\n\nThe wide scale S = 1000 reflects the fact that luck plays a greater part in Schieber and the ratings lie closer together. It makes the differences larger. For the same reason, the starting rating is 100 (not 1000), so that the differences stay easy to grasp. The K-factor determines how fast the rating adjusts. It was introduced by FIDE in 1970 with the value 32 (in chess it is graded: 40 for young, 20 for normal and 10 for experienced players). In Jass, this grading is not needed because new teams are formed all the time. A fixed K-factor of 32 from the first game keeps the ranking dynamic and at the same time rewards consistency.\n\n## Formulas\n\nTeam rating as the mean of both partners:\n\n$$R_{\\text{Team}} = \\frac{R_1 + R_2}{2}$$\n\nExpected value for team A:\n\n$$E_A = \\frac{1}{1 + 10^{(R_B - R_A)/1000}}$$\n\nExpected and actual difference in marks:\n\n$$\\text{Expected diff.} = (2E_A - 1)\\cdot \\text{TotalMarks} \\qquad \\text{Actual diff.} = \\text{Marks}_A - \\text{Marks}_B$$\n\nDeviation and performance of team A:\n\n$$\\text{Deviation} = \\text{Actual diff.} - \\text{Expected diff.} \\qquad S_A = \\max\\left(0,\\ \\min\\left(1,\\ 0.5 + \\frac{\\text{Deviation}}{2 \\times 7}\\right)\\right)$$\n\nRating update (team and players):\n\n$$\\Delta_A = K\\,(S_A - E_A), \\qquad \\Delta_B = -\\Delta_A, \\qquad \\Delta_{\\text{Player}} = \\frac{\\Delta_{\\text{Team}}}{2}, \\qquad K = 32$$\n\nThe highest possible win is assumed to be 7:0 (1 mark for the Berg, 2 for the win, 2 for a match and 2 for Schneider). Larger differences in marks per game are negligible. That is why maxDiff = 7 serves as the maximum expected difference in marks, and the result is limited to the range from 0 to 1.\n\nThe 32 refers to the change in the team rating. Since each player gets half of the team's change, the effective change per player corresponds to a K-factor of 16. Example: if team A gets a change of +8, both players of team A get +4 points each, both players of team B −4 each.\n\n## Properties\n\n- Zero-sum: the sum of all rating changes in a game is 0.\n- Continuous reward and penalty: the deviation from the expected value determines the size of the change.\n- Fair to teams: stronger teams lose points when they underperform, weaker ones gain when they overperform.\n- Responsive and steady at once: the K-factor reacts to individual games but rewards long-term consistency.\n- An intuitive scale and a global measure of skill that can be compared across groups.\n\n## In practice\n\nNew players start at 100. The data consist of team line-ups, marks and time stamps. All games are processed in chronological order. The results are stored per player, independently of the group, and mirrored in Jass groups and tournaments.\n\n**Live example:** you can see a real group ranking with Jass Elo on [jassguru.ch](https://jassguru.ch/view/group/Tz0wgIHMTlhvTtFastiJ/).\n\n## Examples\n\n- The favourite wins narrowly ($S_A \\approx E_A$): small changes.\n- The underdog exceeds the expectation ($S_A \\gg E_A$): clear gains for the underdog team.\n- Equal marks, for example 3:3 ($S_A = 0.5$): the favoured team loses slightly, the underdog gains slightly.\n\n## Uses\n\nGroup statistics (comparable even with changing partners and opponents), tournaments (a second objective ranking, like gross and net scoring in golf, or pure Elo tournaments), all-time rankings over many years, fairness in online formats and objective individual ratings in leagues and groups.\n\n## Outlook: extension to points\n\nMany tournaments and online formats are played on points instead of marks. Jass Elo can be transferred directly if the result is expressed in the same way as a deviation formula:\n\n$$\\text{Deviation} = (\\text{Points}_A - \\text{Points}_B) - (2E_A - 1)\\cdot \\text{TargetPoints}$$\n\n$$S_A = \\max\\left(0,\\ \\min\\left(1,\\ 0.5 + \\frac{\\text{Deviation}}{2 \\times \\text{TargetPoints}}\\right)\\right)$$\n\nTargetPoints is the target score per game (for example 2000 or 5000). This neutralises multipliers and different targets. Since jassguru.ch records both marks and points, the K-factor can also be calibrated for each set of rules from the spread of $S - E$:\n\n$$K_{\\text{Rule}} = K_{\\text{Ref}} \\cdot \\frac{\\sigma_{\\text{Ref}}}{\\sigma_{\\text{Rule}}}$$\n\nHere, $\\sigma$ is the empirical standard deviation of $S - E$ and the marks model is the reference. The result is a universal Jass Elo that suits tournaments on marks and on points equally well.\n\n## Rating tiers\n\nOn jassguru.ch, symbolic tiers complement the rating. They are 5 points apart for table Elo and 10 points apart for the online Elo of the Arena. The Jassstudent (Jass student) begins at 100 on both ladders, the starting rating. The tiers:\n\n| Table Elo | Online Elo (Arena) | Tier |\n|---|---|---|\n| ≥ 150 | ≥ 200 | Göpf Egg 👼 |\n| ≥ 145 | ≥ 190 | Jassgott 🔱 |\n| ≥ 140 | ≥ 180 | Jasskönig 👑 |\n| ≥ 135 | ≥ 170 | Grossmeister 🏆 |\n| ≥ 130 | ≥ 160 | Jasser mit Auszeichnung 🎖️ |\n| ≥ 125 | ≥ 150 | Diamantjasser II 💎 |\n| ≥ 120 | ≥ 140 | Diamantjasser I 💍 |\n| ≥ 115 | ≥ 130 | Goldjasser 🥇 |\n| ≥ 110 | ≥ 120 | Silberjasser 🥈 |\n| ≥ 105 | ≥ 110 | Bronzejasser 🥉 |\n| ≥ 100 | ≥ 100 | Jassstudent (start) 👨‍🎓 |\n| ≥ 95 | ≥ 90 | Kleeblatt vierblättrig 🍀 |\n| ≥ 90 | ≥ 80 | Kleeblatt dreiblättrig ☘️ |\n| ≥ 85 | ≥ 70 | Sprössling 🌱 |\n| ≥ 80 | ≥ 60 | Hahn 🐓 |\n| ≥ 75 | ≥ 50 | Huhn 🐔 |\n| ≥ 70 | ≥ 40 | Küken 🐥 |\n| ≥ 65 | ≥ 30 | Chlaus 🎅 |\n| ≥ 60 | ≥ 20 | Chäs 🧀 |\n| ≥ 55 | ≥ 10 | Ente 🦆 |\n| ≥ 50 | ≥ 0 | Gurke 🥒 |\n| < 50 | < 0 | Just Egg 🥚 |\n\n## Sources\n\n- Elo-Zahl, Wikipedia\n- FIDE Handbook: Rating Regulations (2023)\n- Arpad E. Elo (1978): The Rating of Chessplayers, Past and Present. Arco Publishing.\n- Mark E. Glickman (1999): Parameter estimation in large dynamic paired comparison experiments. Journal of the Royal Statistical Society, Series C, 48(3), 377 to 394.\n- Mark E. Glickman (1995): The Glicko System. Boston University."
   },
   "jass_ki": {
     "faqs": [
@@ -2475,6 +2784,37 @@
       "titel": "Claiming the rest"
     },
     "text": "If all the remaining tricks are certain, you can cut the round short. You say “Rest” and lay your cards face up: this is claiming the rest, “Rest machen” in Swiss German. This also applies if you can only take the tricks together with your partner.\n\nIf the claim is wrong, all the remaining tricks go to the opponents. It is enough that one of them could in theory still take a trick, for example with a card they have \"held back\" (siehe Begriff \"expressions_klemmen\").\n\nIf the player who chose trump is sure of all nine tricks even before the first one, that is a \"laid-down match\" (siehe Begriff \"hingelegter_matsch\"). In that case the penalty is even higher."
+  },
+  "samschtig_jass": {
+    "faqs": [
+      {
+        "question": "What is played in Samschtig-Jass?",
+        "answer": "Differenzler, over three rounds."
+      },
+      {
+        "question": "When is Samschtig-Jass on?",
+        "answer": "On Saturdays at 18:40 on SRF 1."
+      },
+      {
+        "question": "Who plays in Samschtig-Jass?",
+        "answer": "One celebrity, two players from the public and one person on the telephone."
+      },
+      {
+        "question": "Can you play Samschtig-Jass online?",
+        "answer": "The show's Jass variant is Differenzler. Several Jass apps offer Differenzler online. You can play Schieber online on JassGuru, the app of the Jassverband Schweiz."
+      },
+      {
+        "question": "How long has Samschtig-Jass existed?",
+        "answer": "According to SRF, Kurt Felix invented the show in 1967. The 1000th show was broadcast on 4 January 2025."
+      }
+    ],
+    "id": "samschtig_jass",
+    "metadata": {
+      "seoDescription": "Samschtig-Jass on SRF: the game is Differenzler over three rounds. Who plays, how the show began and where to play Differenzler and Schieber online.",
+      "seoTitle": "Samschtig-Jass: the Swiss TV show and its game | JassWiki",
+      "titel": "Samschtig-Jass"
+    },
+    "text": "Samschtig-Jass (Saturday Jass) is the Jass show of the Swiss television broadcaster SRF. At the TV table, the game is Differenzler. The show airs on Saturdays at 18:40 on SRF 1.\n\nAt a glance:\n• Channel: SRF 1, Saturday, 18:40\n• Jass variant: Differenzler, three rounds\n• At the table: one celebrity, two players from the public and one person on the telephone\n• Prize: the Jass cup and the title of Jass king or Jass queen\n• Presenter: Fabienne Gyr, since early 2020\n• Referee: Jörg Abderhalden, since 2018\n\n## What is played in Samschtig-Jass\n\nThe game is Differenzler (siehe Begriff \"variants_strategic_differenzler\"). Everyone plays for themselves and predicts before the round how many card points they will make. The score is the difference between prediction and result. A show consists of three rounds. Swiss German and French cards are used in turn.\n\n## History\n\nAccording to SRF, Kurt Felix invented the show in 1967. In 1968 it was called “Stöck-Wys-Stich”, with Kurt Felix as presenter and Göpf Egg as referee. Ernst Marti and Dani Müller later served as referees. The 1000th show was broadcast on 4 January 2025. SRF calls Samschtig-Jass the oldest entertainment show in Europe that is still on air.\n\n## Donnschtig-Jass\n\nIn SRF's Donnschtig-Jass (Thursday Jass), two towns or villages compete against each other. They play five rounds of Differenzler. The one with fewer difference points becomes the next venue.\n\n## Playing Samschtig-Jass online\n\nIf you want to join the show by telephone, register with SRF. If you want to play the show's Jass variant online, you will find Differenzler on several platforms. They are listed in the [Online Jass](/jassapps/online-jass/) overview.\n\nYou can play Schieber (siehe Begriff \"general_schieber\"), the most common Jass variant in Switzerland, online in the Arena of JassGuru (siehe Begriff \"jassapps_jassguru\"), even as a guest. The \"Jass AI\" (siehe Begriff \"jass_ki\") AlphaJass plays as your partner and as your opponents. All the ways to play are on the [Play Jass online](https://jassguru.ch/online-jassen/) page on jassguru.ch.\n\n## Sources\n\n- SRF: programme page “Samschtig-Jass”, srf.ch, accessed on 22 November 2026\n- SRF: programme page “Donnschtig-Jass”, srf.ch, accessed on 22 November 2026\n- SRF, Hallo SRF: articles on the 1000th show, on taking part and on the Jass cards used in the show, srf.ch, accessed on 22 November 2026"
   },
   "schieber_studie_schieben_ansagen_austrumpfen": {
     "faqs": [],
