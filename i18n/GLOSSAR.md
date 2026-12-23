@@ -399,3 +399,13 @@ Gesiegelte Fassungen: `~/Mitte/Texte/jasswiki-rest-fr-it-begriffe-1-gesiegelt.md
 | AlphaJass (zurzeit Albis 001) | AlphaJass (actuellement Albis 001) | AlphaJass (attualmente Albis 001) | gesetzt | höchstens einmal je Text oder FAQ, davor «est» / «è» |
 | gleichnamiges Forschungsprojekt | projet de recherche du même nom | progetto di ricerca omonimo | Vorschlag | |
 | der Prototyp, der ältere Jassbot der App | le prototype, l'ancien bot de jass de l'appli | il prototipo, il vecchio bot di jass dell'app | gesetzt | wie die Studie |
+
+## Nach FEILEs Siegel der Funde 7 bis 9 (23.12.26)
+
+| DE | FR | IT | Status | Quelle, Begründung |
+|---|---|---|---|---|
+| mitspielen (Spiel um den Pot) | participer | partecipare | gesetzt | FEILE 23.12.; «jouer» / «giocare» bleiben fürs Legen einer Karte |
+| die Farbe läuft durch | débloquer la couleur | sbloccare il seme | gesetzt | FEILE 23.12., Ausdruck der Kartenspieler |
+| «Weg», «Metcho» (Chratze) | « Weg » (parti), « Metcho » (je viens) | «Weg» (via), «Metcho» (vengo anch'io) | gesetzt | Übersetzung bei der ersten Nennung im Text |
+| chratzen | dire « Chratze » | dire «Chratze» | gesetzt | FEILE 23.12. |
+| die Karten geben | distribuer | distribuire | gesetzt | FR «distribuer», wo «donne» als Hauptwort gelesen würde |
