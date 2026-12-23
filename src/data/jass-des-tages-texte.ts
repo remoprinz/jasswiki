@@ -11,7 +11,7 @@ export const JDT_TEXTE = {
   einleitung: [
     'Der Jass des Tages ist eine tägliche Jassaufgabe auf jassguru.ch. Jeden Tag liegt ein neues Blatt: dieselben neun Karten für alle und ein Ziel.',
     'Das erste Blatt erschien am 14. August 2026. Seither sind es mehr als {anzahl}.',
-    'Um 19 Uhr löst ein Jasscoach das Blatt im Video, auch auf dem YouTube-Kanal @jassdestages.',
+    'Gleich nach dem Spielen zeigt ein Jasscoach die Lösung im Video. Die Videos stehen auch auf dem YouTube-Kanal @jassdestages.',
   ],
   // Satz 2 ohne Zahl, falls gestern.json beim Bauen schweigt.
   einleitungOhneZahl: 'Das erste Blatt erschien am 14. August 2026.',
@@ -40,7 +40,7 @@ export const JDT_TEXTE = {
     },
     {
       question: 'Wann erscheint das neue Blatt?',
-      answer: 'Ab Mitternacht liegt das neue Blatt. Die Lösung folgt um 19 Uhr als Video.',
+      answer: 'Jeden Tag um Mitternacht. Das Lösungsvideo erscheint zusammen mit dem Blatt.',
     },
     {
       question: 'Wie lange dauert ein Blatt?',
