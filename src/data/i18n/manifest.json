@@ -32,7 +32,8 @@
     "en": {
       "uebersetzt": "2026-12-22",
       "lektorat": "freigegeben",
-      "freigabe": "FEILE-Siegel 2026-12-22, ohne Lektor von aussen"
+      "freigabe": "FEILE-Siegel 2026-12-22, ohne Lektor von aussen",
+      "deHash": "8b92e0b67fd17a35de3c12f109a2d3a933fb95a1fe0701d3a31c06dfa9be74c8"
     }
   },
   "expressions_fort": {
@@ -49,7 +50,8 @@
     "en": {
       "uebersetzt": "2026-12-22",
       "lektorat": "freigegeben",
-      "freigabe": "FEILE-Siegel 2026-12-22, ohne Lektor von aussen"
+      "freigabe": "FEILE-Siegel 2026-12-22, ohne Lektor von aussen",
+      "deHash": "66267dc17566a5d86ac54ee000312030623e1b834bdc5ec06db58aed0e688dbf"
     }
   },
   "expressions_leih_halten": {
@@ -223,7 +225,7 @@
       "uebersetzt": "2026-12-22",
       "lektorat": "freigegeben",
       "freigabe": "FEILE-Siegel 2026-12-22, ohne Lektor von aussen",
-      "deHash": "16576e151e41f89587c571a4b610125085547bb5d9d51f19b621c95e3fcecd21"
+      "deHash": "af60c1b596b081559fec54cdbf4fc240bf2150987ab602c2f7eb67893dcc8593"
     }
   },
   "matsch": {
@@ -2295,7 +2297,8 @@
     "en": {
       "uebersetzt": "2026-12-22",
       "lektorat": "freigegeben",
-      "freigabe": "FEILE-Siegel 2026-12-22, ohne Lektor von aussen"
+      "freigabe": "FEILE-Siegel 2026-12-22, ohne Lektor von aussen",
+      "deHash": "21e69507520f5b78f9d9a5a67fe4431c94074ba009edd13b543a2cfb75ced37d"
     }
   },
   "expressions_ablupf": {
@@ -2346,7 +2349,8 @@
     "en": {
       "uebersetzt": "2026-12-22",
       "lektorat": "freigegeben",
-      "freigabe": "FEILE-Siegel 2026-12-22, ohne Lektor von aussen"
+      "freigabe": "FEILE-Siegel 2026-12-22, ohne Lektor von aussen",
+      "deHash": "5b76901ccbb2d8a4d29a6ac11bdf918e82fc81ab2c5ff5c66bb9bb9559d07cc1"
     }
   },
   "expressions_bauernpartei": {
@@ -2482,7 +2486,8 @@
     "en": {
       "uebersetzt": "2026-12-22",
       "lektorat": "freigegeben",
-      "freigabe": "FEILE-Siegel 2026-12-22, ohne Lektor von aussen"
+      "freigabe": "FEILE-Siegel 2026-12-22, ohne Lektor von aussen",
+      "deHash": "a62d1adcbee0432dfcc0f992c3e681cea07fec14f646299a3ea31bf7f39722ba"
     }
   },
   "expressions_handkarten": {
@@ -2516,7 +2521,8 @@
     "en": {
       "uebersetzt": "2026-12-22",
       "lektorat": "freigegeben",
-      "freigabe": "FEILE-Siegel 2026-12-22, ohne Lektor von aussen"
+      "freigabe": "FEILE-Siegel 2026-12-22, ohne Lektor von aussen",
+      "deHash": "14290a09f26dbf08316d0456815dc983c66a4893cd8bc97204e5e6769128f885"
     }
   },
   "expressions_joker": {
@@ -2550,7 +2556,8 @@
     "en": {
       "uebersetzt": "2026-12-22",
       "lektorat": "freigegeben",
-      "freigabe": "FEILE-Siegel 2026-12-22, ohne Lektor von aussen"
+      "freigabe": "FEILE-Siegel 2026-12-22, ohne Lektor von aussen",
+      "deHash": "4be423e93623523209030c934bd7e6c56e7c2939733bddb0c4076739f6fef57f"
     }
   },
   "expressions_klemmen": {
@@ -2601,7 +2608,8 @@
     "en": {
       "uebersetzt": "2026-12-22",
       "lektorat": "freigegeben",
-      "freigabe": "FEILE-Siegel 2026-12-22, ohne Lektor von aussen"
+      "freigabe": "FEILE-Siegel 2026-12-22, ohne Lektor von aussen",
+      "deHash": "4e57a763d92f3f67b76744688d46d9f16042d70c74bc5c826685855c1d9cd24b"
     }
   },
   "expressions_nell": {
@@ -2618,7 +2626,8 @@
     "en": {
       "uebersetzt": "2026-12-22",
       "lektorat": "freigegeben",
-      "freigabe": "FEILE-Siegel 2026-12-22, ohne Lektor von aussen"
+      "freigabe": "FEILE-Siegel 2026-12-22, ohne Lektor von aussen",
+      "deHash": "01f0685d4f81d3bfa460a6927c1c49f31f47ddbad36fc706e87302b555583713"
     }
   },
   "expressions_partie": {
@@ -2669,7 +2678,8 @@
     "en": {
       "uebersetzt": "2026-12-22",
       "lektorat": "freigegeben",
-      "freigabe": "FEILE-Siegel 2026-12-22, ohne Lektor von aussen"
+      "freigabe": "FEILE-Siegel 2026-12-22, ohne Lektor von aussen",
+      "deHash": "55cb083b3fe0df982d52cca214cd060466659ffd31a645559fcf36cf4fcde610"
     }
   },
   "expressions_rest": {
@@ -2873,7 +2883,8 @@
     "en": {
       "uebersetzt": "2026-12-22",
       "lektorat": "freigegeben",
-      "freigabe": "FEILE-Siegel 2026-12-22, ohne Lektor von aussen"
+      "freigabe": "FEILE-Siegel 2026-12-22, ohne Lektor von aussen",
+      "deHash": "2eccff84fdb985bb5ab5c74398073b34bbca63fc2afe57e13166fc2819572607"
     }
   },
   "expressions_trumpf_bauer_kombinationen": {

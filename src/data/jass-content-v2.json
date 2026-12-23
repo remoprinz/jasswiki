@@ -263,7 +263,7 @@
   },
   "bedanken": {
     "id": "bedanken",
-    "text": "Beim Jassen gewinnt nicht, wer genug Punkte hat. Es gewinnt, wer genug Punkte hat und es zuerst sagt. Das heisst Bedanken.\n\n## Was man sagt\n\n«Wir bedanken uns», «Wir haben genug», «Mir sind dusse»: Es gilt jeder Satz, den alle als Bedanken verstehen. Er gilt sofort und auch für den Partner. Zurücknehmen lässt er sich nicht.\n\n## Wann man es darf\n\nJederzeit, auch wenn man nicht an der Reihe ist und egal, wer gerade schreibt. Mitten im Stich geht es ebenfalls. Wer einen Bock (siehe Begriff \"expressions_bock\") spielt, darf sich bedanken, wenn die Karten reichen, die in diesem Stich schon liegen. Was die anderen noch spielen werden, zählt nicht mit.\n\n## Wer zu früh dran ist\n\nFehlt auch nur ein Punkt, ist die Partie verloren. Ein Rechenfehler ist keine Entschuldigung.\n\nEin Sonderfall: Die Punkte reichten nur dank einer Karte, die der Gegner aus Versehen falsch gespielt hat. Fehlen nach der Korrektur Punkte, ist das Bedanken ungültig.\n\n## Bedanken oder Matsch?\n\nWer genug hat, darf schweigen und auf einen Matsch (siehe Begriff \"expressions_matsch\") spielen. Das ist mutig. Bedankt sich der Gegner in der Zwischenzeit zuerst, ist die Partie weg.\n\nUmgekehrt darf man dem Gegner einen Matsch nicht mit einem schnellen Bedanken verderben. Er darf die Runde zu Ende spielen und sich danach bedanken.",
+    "text": "Beim Jassen gewinnt nicht, wer genug Punkte hat. Es gewinnt, wer genug Punkte hat und es zuerst sagt. Das heisst Bedanken.\n\n## Was man sagt\n\n«Wir bedanken uns», «Wir haben genug», «Mir sind dusse»: Es gilt jeder Satz, den alle als Bedanken verstehen. Er gilt sofort und auch für den Partner. Zurücknehmen lässt er sich nicht.\n\n## Wann man es darf\n\nJederzeit, auch wenn man nicht an der Reihe ist und egal, wer gerade schreibt. Mitten im Stich geht es ebenfalls. Wer einen Bock (siehe Begriff \"expressions_bock\") spielt, darf sich bedanken, wenn die Punkte bis und mit dieser Karte genügen. Was die anderen noch spielen werden, zählt nicht mit.\n\n## Wer zu früh dran ist\n\nFehlt auch nur ein Punkt, ist die Partie verloren. Ein Rechenfehler ist keine Entschuldigung.\n\nEin Sonderfall: Die Punkte reichten nur dank einer Karte, die der Gegner aus Versehen falsch gespielt hat. Fehlen nach der Korrektur Punkte, ist das Bedanken ungültig.\n\n## Bedanken oder Matsch?\n\nWer genug hat, darf schweigen und auf einen Matsch (siehe Begriff \"expressions_matsch\") spielen. Das ist mutig. Bedankt sich der Gegner in der Zwischenzeit zuerst, ist die Partie weg.\n\nUmgekehrt darf man dem Gegner einen Matsch nicht mit einem schnellen Bedanken verderben. Er darf die Runde zu Ende spielen und sich danach bedanken.",
     "metadata": {
       "id": "bedanken_meta",
       "category": {
@@ -286,7 +286,7 @@
       "difficulty": 2,
       "taxonomy_tier": 3,
       "datePublished": "2025-11-22",
-      "dateModified": "2026-12-13",
+      "dateModified": "2026-12-23",
       "seoTitle": "Bedanken beim Jassen: wann, wie, was gilt | JassWiki",
       "seoDescription": "Wer das Ziel erreicht hat, muss sich bedanken, erst dann ist die Partie gewonnen. Wer es zu früh tut, verliert. Die Regeln im Einzelnen."
     },
@@ -301,7 +301,7 @@
       },
       {
         "question": "Kann man sich mitten im Stich bedanken?",
-        "answer": "Ja, wenn die Karten reichen, die in diesem Stich schon liegen."
+        "answer": "Ja. Wer einen Bock spielt, darf es, wenn die Punkte bis und mit dieser Karte genügen."
       },
       {
         "question": "Gilt das Bedanken auch für den Partner?",
@@ -496,7 +496,7 @@
   },
   "expressions_banner": {
     "id": "expressions_banner",
-    "text": "Das Banner ist der Zehner im Deutschschweizer Blatt. Es zählt 10 Punkte, mehr bringt in einer gewöhnlichen Farbe nur das Ass mit 11. Beim Stechen ist es Mittelmass: Ass, König, Ober und Under stehen über ihm.\n\n[[karten: rosen-banner, schellen-banner, eichel-banner, schilten-banner | Die vier Banner. Auf jedem weht eine Fahne | Banner]]\n\nViel wert und schlecht geschützt: Darum legt man das Banner am liebsten in einen Stich, der dem Partner schon gehört. Das heisst Schmieren (siehe Begriff \"expressions_schmieren\"). Im französischen Blatt ist es die Zehn, dort hat sie keinen eigenen Namen.",
+    "text": "Das Banner ist der Zehner im Deutschschweizer Blatt. Es zählt 10 Punkte, mehr bringt in einer gewöhnlichen Farbe nur das Ass mit 11. Beim Stechen ist es Mittelmass: Ass, König, Ober und Under stehen über ihm, im Trumpf auch das Nell (siehe Begriff \"expressions_nell\"). Beim Undenufe (siehe Begriff \"expressions_undenufe\") läuft die Reihe umgekehrt: Dort stechen es Neuner, Achter, Siebner und Sechser.\n\n[[karten: rosen-banner, schellen-banner, eichel-banner, schilten-banner | Die vier Banner. Auf jedem weht eine Fahne | Banner]]\n\nViel wert und schlecht geschützt: Darum legt man das Banner am liebsten in einen Stich, der dem Partner schon gehört. Das heisst Schmieren (siehe Begriff \"expressions_schmieren\"). Im französischen Blatt ist es die Zehn, dort hat sie keinen eigenen Namen.",
     "metadata": {
       "id": "expressions_banner_meta",
       "category": {
@@ -516,7 +516,7 @@
       "difficulty": 2,
       "taxonomy_tier": 3,
       "datePublished": "2025-11-22",
-      "dateModified": "2026-12-22",
+      "dateModified": "2026-12-23",
       "seoDescription": "Das Banner ist der Zehner im Deutschschweizer Blatt: 10 Punkte wert und beim Stechen nur Mittelmass. Darum legt man es gern in einen Stich des Partners.",
       "seoTitle": "Banner beim Jassen: der Zehner mit 10 Punkten | JassWiki"
     },
@@ -527,7 +527,7 @@
       },
       {
         "question": "Wie stark ist das Banner im Stechen?",
-        "answer": "Mittel. Ass, König, Ober und Under stechen es, es selbst sticht Neuner, Achter, Siebner und Sechser."
+        "answer": "Mittel. In einer gewöhnlichen Farbe stechen es Ass, König, Ober und Under, im Trumpf auch das Nell. Beim Undenufe stechen es die vier tieferen Karten."
       }
     ],
     "see_also": [
@@ -821,7 +821,7 @@
   },
   "expressions_erben": {
     "id": "expressions_erben",
-    "text": "Beim Jassen kann man erben, ohne dass jemand stirbt. Beim Aucho (siehe Begriff \"variants_strategic_aucho_vier\") zu viert gibt der Geber den drei anderen je neun Karten, behält selbst keine und schaut dem Spiel zu. Gewinnt der Spieler, der das Spiel übernommen hat, bekommen beide je zwei Striche: der eine für die Arbeit, der andere für das Geben. Das heisst Erben.\n\nZu dritt (siehe Begriff \"variants_strategic_aucho_drei\") spielt der Geber selbst mit. Dann gibt es nichts zu erben.",
+    "text": "Beim Jassen kann man erben, ohne dass jemand stirbt. Beim Aucho (siehe Begriff \"variants_strategic_aucho_vier\") zu viert gibt der Geber den drei anderen je neun Karten, behält selbst keine und schaut dem Spiel zu. Gewinnt der Spieler, der das Spiel übernommen hat, bekommen beide je zwei Striche: der eine für die Arbeit, der andere für das Geben. Das heisst Erben.\n\nBeim Pandur (siehe Begriff \"variants_strategic_pandur\") zu viert setzt der Geber ebenfalls aus. Dort erbt er im umgekehrten Fall: Verfehlt der Bietende sein Gebot, schreibt der Geber gleich viele Schreibpunkte wie jeder der beiden Gegner.\n\nZu dritt spielt der Geber selbst mit, beim Pandur wie im «Aucho zu dritt» (siehe Begriff \"variants_strategic_aucho_drei\"). Dann gibt es nichts zu erben.",
     "metadata": {
       "id": "expressions_erben_meta",
       "category": {
@@ -840,14 +840,14 @@
       "difficulty": 2,
       "taxonomy_tier": 3,
       "datePublished": "2025-11-22",
-      "dateModified": "2026-12-22",
-      "seoTitle": "Erben beim Aucho: Striche fürs Zuschauen | JassWiki",
-      "seoDescription": "Beim Aucho zu viert spielt der Geber nicht mit. Gewinnt der Spieler, der Trumpf gemacht hat, erbt der Geber zwei Striche."
+      "dateModified": "2026-12-23",
+      "seoTitle": "Erben beim Jassen: Lohn fürs Zuschauen | JassWiki",
+      "seoDescription": "Wer gibt und zuschaut, kann erben: beim Aucho zu viert zwei Striche, beim Pandur zu viert die Schreibpunkte eines verfehlten Gebots."
     },
     "faqs": [
       {
         "question": "Was bedeutet Erben beim Jassen?",
-        "answer": "Beim Aucho zu viert bekommt der Geber zwei Striche, wenn der Spieler gewinnt, der das Spiel übernommen hat. Selber spielt er nicht mit."
+        "answer": "Der Geber schreibt mit, obwohl er zuschaut. Beim Aucho zu viert bekommt er zwei Striche, wenn der Spieler gewinnt, der das Spiel übernommen hat. Beim Pandur zu viert erbt er die Schreibpunkte eines verfehlten Gebots."
       }
     ],
     "see_also": [
@@ -858,7 +858,7 @@
   },
   "expressions_fort": {
     "id": "expressions_fort",
-    "text": "«Fort» sagt man beim Bieten (siehe Begriff \"bietrunde\"), wenn es einem zu teuer wird. «Ich passe» heisst dasselbe.\n\nWie endgültig das ist, hängt von der Jassart ab.\n\n| Jassart | Was «fort» bewirkt |\n|---|---|\n| Pandur (siehe Begriff \"variants_strategic_pandur\") | Wer draussen ist, bleibt draussen |\n| Sidi-Barrani (siehe Begriff \"variants_strategic_sidi_barrani\") | Ebenso. Verbreitet ist auch der Wiedereinstieg als Tischregel |\n| Bieter (siehe Begriff \"variants_strategic_bieder\") | Vor dem ersten Gebot bindet es nicht. Man darf noch einsteigen, sobald jemand bietet. In der Innerschweiz ist jedes «fort» endgültig |",
+    "text": "«Fort» sagt man beim Bieten (siehe Begriff \"bietrunde\"), wenn es einem zu teuer wird. «Ich passe» heisst dasselbe. Einige Jassarten kennen «fort» auch ohne Bieten.\n\nWas es bewirkt und wie endgültig es ist, hängt von der Jassart ab.\n\n| Jassart | Was «fort» bewirkt |\n|---|---|\n| Pandur (siehe Begriff \"variants_strategic_pandur\") | Wer draussen ist, bleibt draussen |\n| Sidi-Barrani (siehe Begriff \"variants_strategic_sidi_barrani\") | Ebenso. Verbreitet ist auch der Wiedereinstieg als Tischregel |\n| Bieter (siehe Begriff \"variants_strategic_bieder\") | Vor dem ersten Gebot bindet es nicht. Man darf noch einsteigen, sobald jemand bietet. In der Innerschweiz ist jedes «fort» endgültig |\n| Handjass (siehe Begriff \"variants_strategic_handjass\") | Man steigt für dieses Spiel aus und schaut zu |\n| «Aucho zu viert» (siehe Begriff \"variants_strategic_aucho_vier\") | Man verzichtet auf Trumpf und Kehr (siehe Begriff \"expressions_kehr\") |\n| Chratze (siehe Begriff \"variants_chratze\") | Man steigt aus. Sobald einer chratzt, darf man doch noch mitspielen |",
     "metadata": {
       "id": "expressions_fort_meta",
       "category": {
@@ -879,14 +879,14 @@
       "difficulty": 2,
       "taxonomy_tier": 3,
       "datePublished": "2025-11-22",
-      "dateModified": "2026-12-22",
+      "dateModified": "2026-12-23",
       "seoTitle": "Fort beim Jassen: so passt man beim Bieten | JassWiki",
       "seoDescription": "Mit «fort» steigt man beim Bieten aus. Beim Pandur und beim Sidi-Barrani endgültig, beim Bieter erst, wenn schon ein Gebot da ist."
     },
     "faqs": [
       {
         "question": "Was bedeutet «fort» beim Jassen?",
-        "answer": "Man steigt beim Bieten aus. «Ich passe» heisst dasselbe."
+        "answer": "Man steigt beim Bieten aus, beim Handjass aus dem ganzen Spiel. «Ich passe» heisst dasselbe."
       },
       {
         "question": "Darf man nach «fort» noch einmal bieten?",
@@ -1032,7 +1032,7 @@
   },
   "expressions_hindersi": {
     "id": "expressions_hindersi",
-    "text": "Hindersi heisst rückwärts. So nennt man Jassarten, bei denen gewinnt, wer am wenigsten Punkte oder Stiche macht. Dazu gehören Molotow (siehe Begriff \"variants_molotow\") und Misère (siehe Begriff \"expressions_misere\").\n\nEin Ass ist hier eine Last: Es macht den Stich und bringt die Punkte gleich mit. Gefragt sind tiefe Karten und ein Nachbar, der stechen muss.\n\nEine Regel ist grosszügiger als sonst. Untertrumpfen (siehe Begriff \"untertrumpfen\") darf man bereits, wenn man die ausgespielte Farbe nicht hat.",
+    "text": "Hindersi heisst rückwärts. So nennt man Jassarten und Ansagen, bei denen gewinnt, wer am wenigsten Punkte oder Stiche macht. Zu den Jassarten gehören der «Hindersi zu viert» (siehe Begriff \"variants_specialty_hindersi_vier\") und der Molotow (siehe Begriff \"variants_molotow\"). Die Misère (siehe Begriff \"expressions_misere\") ist eine Ansage, etwa beim Pandur.\n\nEin Ass ist hier eine Last: Es macht den Stich und bringt die Punkte gleich mit. Gefragt sind tiefe Karten und ein Nachbar, der stechen muss.\n\nEine Regel ist grosszügiger als sonst. Untertrumpfen (siehe Begriff \"untertrumpfen\") darf man bereits, wenn man die ausgespielte Farbe nicht hat.",
     "metadata": {
       "id": "expressions_hindersi_meta",
       "category": {
@@ -1051,8 +1051,8 @@
       "difficulty": 2,
       "taxonomy_tier": 3,
       "datePublished": "2025-11-22",
-      "dateModified": "2026-12-22",
-      "seoDescription": "Hindersi heissen Jassarten, bei denen gewinnt, wer am wenigsten Punkte macht. Welche dazugehören und welche Regel dort anders ist.",
+      "dateModified": "2026-12-23",
+      "seoDescription": "Hindersi heissen Jassarten und Ansagen, bei denen gewinnt, wer am wenigsten Punkte macht. Welche dazugehören und welche Regel dort anders ist.",
       "seoTitle": "Hindersi: Jassarten, bei denen wenig gewinnt | JassWiki"
     },
     "faqs": [
@@ -1219,7 +1219,7 @@
   },
   "expressions_kehr": {
     "id": "expressions_kehr",
-    "text": "Wer beim Aucho (siehe Begriff \"variants_strategic_aucho_vier\") keinen Trumpf machen will, kann einen Kehr verlangen. Der Geber deckt dann den Lukas (siehe Begriff \"expressions_lukas\") auf, Karte um Karte. Passt jemandem die Farbe, ruft er «Halt» und übernimmt das Spiel mit dieser Farbe als Trumpf.\n\nJede aufgedeckte Karte ausser der letzten darf man mit dem Sechser derselben Farbe rauben (siehe Begriff \"expressions_rauben\").\n\nRuft niemand, wird es für den teuer, der den Kehr verlangt hat: Er schreibt einen Härdöpfel (siehe Begriff \"expressions_haerdoepfel\"), seine Gegner je einen Strich.",
+    "text": "Wer beim Aucho (siehe Begriff \"variants_strategic_aucho_vier\") keinen Trumpf machen will, kann einen Kehr verlangen. Der Geber deckt dann Karte um Karte den Stock (siehe Begriff \"expressions_stapel\") auf, der zu viert Lukas (siehe Begriff \"expressions_lukas\") heisst. Passt jemandem die Farbe, ruft er «Halt» und übernimmt das Spiel mit dieser Farbe als Trumpf.\n\nJede aufgedeckte Karte ausser der letzten darf man mit dem Sechser derselben Farbe rauben (siehe Begriff \"expressions_rauben\").\n\nRuft niemand, wird es für den teuer, der den Kehr verlangt hat: Er schreibt einen Härdöpfel (siehe Begriff \"expressions_haerdoepfel\"), seine Gegner je einen Strich.",
     "metadata": {
       "id": "expressions_kehr_meta",
       "category": {
@@ -1238,14 +1238,14 @@
       "difficulty": 2,
       "taxonomy_tier": 3,
       "datePublished": "2025-11-22",
-      "dateModified": "2026-12-13",
+      "dateModified": "2026-12-23",
       "seoTitle": "Kehr beim Aucho: Karte um Karte zum Trumpf | JassWiki",
       "seoDescription": "Beim Aucho kann man einen Kehr verlangen. Der Geber deckt Karte um Karte auf, bis jemand Halt ruft. Was passiert, wenn niemand ruft."
     },
     "faqs": [
       {
         "question": "Was ist ein Kehr beim Aucho?",
-        "answer": "Der Geber deckt die Karten des Lukas einzeln auf, bis jemand «Halt» ruft. Diese Farbe ist dann Trumpf."
+        "answer": "Der Geber deckt die Karten des Stocks einzeln auf, bis jemand «Halt» ruft. Diese Farbe ist dann Trumpf."
       },
       {
         "question": "Was passiert, wenn beim Kehr niemand übernimmt?",
@@ -1408,14 +1408,14 @@
       "difficulty": 2,
       "taxonomy_tier": 3,
       "datePublished": "2025-11-22",
-      "dateModified": "2026-12-22",
-      "seoDescription": "Der Lukas ist der Stock beim Aucho: neun Karten, die niemand hat. Beim Kehr werden sie aufgedeckt, im Notfall spielt der Geber damit.",
+      "dateModified": "2026-12-23",
+      "seoDescription": "Der Lukas ist der Stock beim Aucho zu viert: neun Karten, die niemand hat. Beim Kehr werden sie aufgedeckt, im Notfall spielt der Geber damit.",
       "seoTitle": "Lukas beim Aucho: der Stock mit neun Karten | JassWiki"
     },
     "faqs": [
       {
         "question": "Was ist der Lukas beim Jassen?",
-        "answer": "Der Stock beim Aucho: neun Karten, die nach dem Geben übrig bleiben."
+        "answer": "Der Stock beim Aucho zu viert: neun Karten, die nach dem Geben übrig bleiben."
       },
       {
         "question": "Was bringt ein Spiel mit dem Lukas?",
@@ -1632,7 +1632,7 @@
   },
   "expressions_nell": {
     "id": "expressions_nell",
-    "text": "Das Nell ist der Neuner der Trumpffarbe (siehe Begriff \"expressions_trumpffarbe\"). Es zählt 14 Punkte und ist die zweithöchste Karte im Spiel. Stechen kann es allein der Puur (siehe Begriff \"expressions_trumpf_bauer\"). Das Trumpf-Ass verliert gegen das Nell.\n\n[[karten: schellen-9! | Das Nell bei Trumpf Schellen: der Schellen-Neuner, 14 Punkte | Nell]]\n\nDie Beförderung gilt für ein Spiel. In den anderen Farben zählt der Neuner 0 Punkte und sticht nur Achter, Siebner und Sechser.",
+    "text": "Das Nell ist der Neuner der Trumpffarbe (siehe Begriff \"expressions_trumpffarbe\"). Es zählt 14 Punkte und ist in den meisten Jassarten die zweithöchste Karte. Stechen kann es allein der Puur (siehe Begriff \"expressions_trumpf_bauer\"). Das Trumpf-Ass verliert gegen das Nell.\n\nBeim Ramset (siehe Begriff \"variants_multi_player_ramset\"), beim Zwick-Jass (siehe Begriff \"variants_multi_player_zwick_jass\"), beim Rumba (siehe Begriff \"variants_multi_player_rumba\") und beim Chratze (siehe Begriff \"variants_chratze\") ist der Trumpf-Neuner eine gewöhnliche Karte.\n\n[[karten: schellen-9! | Das Nell bei Trumpf Schellen: der Schellen-Neuner, 14 Punkte | Nell]]\n\nDie Beförderung gilt für ein Spiel. In den anderen Farben zählt der Neuner 0 Punkte und sticht nur Achter, Siebner und Sechser.",
     "metadata": {
       "id": "expressions_nell_meta",
       "category": {
@@ -1652,7 +1652,7 @@
       "difficulty": 2,
       "taxonomy_tier": 1,
       "datePublished": "2025-11-22",
-      "dateModified": "2026-12-22",
+      "dateModified": "2026-12-23",
       "seoDescription": "Das Nell ist der Neuner der Trumpffarbe: zweithöchste Karte, 14 Punkte. Es sticht sogar das Trumpf-Ass.",
       "seoTitle": "Nell beim Jassen: Trumpf-Neuner mit 14 Punkten | JassWiki"
     },
@@ -1669,7 +1669,7 @@
       },
       {
         "question": "Welche Karte sticht das Nell?",
-        "answer": "Nur der Puur. Das Trumpf-Ass ist tiefer als das Nell."
+        "answer": "In den meisten Jassarten nur der Puur. Das Trumpf-Ass ist tiefer als das Nell."
       },
       {
         "question": "Gibt es beim Obenabe ein Nell?",
@@ -1925,7 +1925,7 @@
   },
   "expressions_rauben": {
     "id": "expressions_rauben",
-    "text": "Beim Jassen ist Rauben erlaubt, sogar vor Zeugen. Man nimmt die offene Trumpfkarte vom Tisch und legt dafür eine eigene hin. Meist ist das der Trumpf-Sechser, die tiefste Karte der Farbe.\n\n| Jassart | Wer raubt? |\n|---|---|\n| Schnüffler (siehe Begriff \"variants_two_player_schnueffler\") | Wer den Trumpf-Sechser hat, solange noch Karten im Stock sind |\n| «Handjass mit Blindem» (siehe Begriff \"variants_strategic_handjass_blinder\") | Wer den Trumpf-Sechser hat und mitspielt |\n| Aucho (siehe Begriff \"variants_strategic_aucho_vier\") | Beim Kehr (siehe Begriff \"expressions_kehr\"), wer den Sechser der aufgedeckten Farbe hat. Zu zweit, wer den Trumpf-Sechser hat |\n| Ramset (siehe Begriff \"variants_multi_player_ramset\") | Der Geber |\n| Chratze (siehe Begriff \"variants_chratze\") | Wer den Trumpf-Sechser hat und mitspielt |\n| «Handjass zu viert» (siehe Begriff \"variants_strategic_handjass\"), Differenzler (siehe Begriff \"variants_strategic_differenzler_offen\"), Hindersi (siehe Begriff \"variants_specialty_hindersi_vier\") | Niemand |\n\nIn den anderen Jassarten klärt man es vor dem ersten Spiel.",
+    "text": "Beim Jassen ist Rauben erlaubt, sogar vor Zeugen. Man nimmt die offene Trumpfkarte vom Tisch und legt dafür eine eigene hin. Meist ist das der Trumpf-Sechser, die tiefste Karte der Farbe.\n\n| Jassart | Wer raubt? |\n|---|---|\n| Schnüffler (siehe Begriff \"variants_two_player_schnueffler\") | Wer den Trumpf-Sechser hat, solange noch Karten im Stock sind |\n| «Handjass mit Blindem» (siehe Begriff \"variants_strategic_handjass_blinder\") | Wer den Trumpf-Sechser hat und mitspielt |\n| «Handjass zu zweit» (siehe Begriff \"variants_two_player_handjass_bessern\") | Wer den Trumpf-Sechser hat |\n| Schaggi-Haas (siehe Begriff \"variants_two_player_schaggi_haas\") | Wer den Trumpf-Sechser hat, spätestens vor seiner ersten Karte |\n| Schmaus (siehe Begriff \"variants_two_player_schmaus\") | Wer den Trumpf-Sechser hat, vor jedem eigenen Ausspiel |\n| Aucho (siehe Begriff \"variants_strategic_aucho_vier\") | Beim Kehr (siehe Begriff \"expressions_kehr\"), wer den Sechser der aufgedeckten Farbe hat. Zu zweit, wer den Trumpf-Sechser hat |\n| Ramset (siehe Begriff \"variants_multi_player_ramset\") | Der Geber |\n| Chratze (siehe Begriff \"variants_chratze\") | Wer den Trumpf-Sechser hat und mitspielt |\n| Bieter (siehe Begriff \"variants_strategic_bieder\") | Im zweiten Spiel niemand: Die Trumpfkarte gehört dem Geber |\n| «Handjass zu viert» (siehe Begriff \"variants_strategic_handjass\"), «Handjass zu dritt mit Bessern» (siehe Begriff \"variants_strategic_handjass_bessern_drei\") | Niemand |\n| Differenzler (siehe Begriff \"variants_strategic_differenzler_offen\"), Schafhauser (siehe Begriff \"variants_strategic_schafhauser\"), «Bodentrumpf zu viert» (siehe Begriff \"variants_learning_bodentrumpf_vier\") | Niemand |\n| «Hindersi zu viert» (siehe Begriff \"variants_specialty_hindersi_vier\"), «Hindersi zu dritt» (siehe Begriff \"variants_specialty_hindersi_drei\") | Niemand |",
     "metadata": {
       "id": "expressions_rauben_meta",
       "category": {
@@ -1944,7 +1944,7 @@
       "difficulty": 2,
       "taxonomy_tier": 3,
       "datePublished": "2025-11-22",
-      "dateModified": "2026-12-22",
+      "dateModified": "2026-12-23",
       "seoTitle": "Rauben beim Jassen: der Trumpf-Sechser tauscht | JassWiki",
       "seoDescription": "Rauben heisst: Man tauscht eine eigene Karte gegen die offene Trumpfkarte, meist den Trumpf-Sechser. In welcher Jassart das geht."
     },
@@ -1955,7 +1955,7 @@
       },
       {
         "question": "Darf man in jeder Jassart rauben?",
-        "answer": "Nein. Beim Handjass zu viert, beim Differenzler und beim Hindersi geht es nicht."
+        "answer": "Nein. Ausgeschlossen ist es zum Beispiel beim Handjass zu viert, beim Differenzler, beim Hindersi und beim Schafhauser."
       }
     ],
     "see_also": [
@@ -2570,7 +2570,7 @@
   },
   "expressions_trumpf_bauer": {
     "id": "expressions_trumpf_bauer",
-    "text": "Der Puur ist der Under der Trumpffarbe, auch Buur, Trumpf-Bauer oder im französischen Blatt Trumpf-Bube. Er sticht jede andere Karte und zählt 20 Punkte. Ist eine andere Farbe Trumpf, zählt derselbe Under noch 2 Punkte. Es kommt eben darauf an, wo man gerade gebraucht wird.\n\n[[karten: schilten-under! | Der Puur bei Trumpf Schilten: der Schilten-Under, 20 Punkte | Puur]]\n\n## Das Vorrecht des Puurs\n\nWird Trumpf ausgespielt, muss jeder Trumpf geben, der einen hat. Der Puur ist die Ausnahme: Wer nur noch ihn hält, darf ihn behalten und eine beliebige Karte spielen. Die Gegner merken daran meistens, wo er sitzt.\n\nEine Einschränkung gibt es beim Trio (siehe Begriff \"expressions_trio\"): In den Stichen obenabe und undenufe ist der Puur ein gewöhnlicher Under und muss mit.",
+    "text": "Der Puur ist der Under der Trumpffarbe, auch Buur, Trumpf-Bauer oder im französischen Blatt Trumpf-Bube. Er sticht in den meisten Jassarten jede andere Karte und zählt 20 Punkte. Ist eine andere Farbe Trumpf, zählt derselbe Under noch 2 Punkte. Es kommt eben darauf an, wo man gerade gebraucht wird.\n\nBeim Ramset (siehe Begriff \"variants_multi_player_ramset\"), beim Zwick-Jass (siehe Begriff \"variants_multi_player_zwick_jass\"), beim Rumba (siehe Begriff \"variants_multi_player_rumba\") und beim Chratze (siehe Begriff \"variants_chratze\") steht das Trumpf-Ass zuoberst. Dort ist der Trumpf-Under eine gewöhnliche Karte.\n\n[[karten: schilten-under! | Der Puur bei Trumpf Schilten: der Schilten-Under, 20 Punkte | Puur]]\n\n## Das Vorrecht des Puurs\n\nWird Trumpf ausgespielt, muss jeder Trumpf geben, der einen hat. Der Puur ist die Ausnahme: Wer nur noch ihn hält, darf ihn behalten und eine beliebige Karte spielen. Die Gegner merken daran meistens, wo er sitzt.\n\nEine Einschränkung gibt es beim Trio (siehe Begriff \"expressions_trio\"): In den Stichen obenabe und undenufe ist der Puur ein gewöhnlicher Under und muss mit.",
     "metadata": {
       "id": "expressions_trumpf_bauer_meta",
       "category": {
@@ -2591,14 +2591,14 @@
       "difficulty": 2,
       "taxonomy_tier": 3,
       "datePublished": "2025-11-22",
-      "dateModified": "2026-12-13",
+      "dateModified": "2026-12-23",
       "seoTitle": "Trumpf-Bauer (Puur): höchste Karte beim Jassen | JassWiki",
       "seoDescription": "Der Puur ist der Under der Trumpffarbe: höchste Karte, 20 Punkte und die einzige, die man bei ausgespieltem Trumpf in der Hand behalten darf."
     },
     "faqs": [
       {
         "question": "Was ist der Puur beim Jassen?",
-        "answer": "Der Under der Trumpffarbe. Er ist die höchste Karte und zählt 20 Punkte."
+        "answer": "Der Under der Trumpffarbe. In den meisten Jassarten ist er die höchste Karte und zählt 20 Punkte."
       },
       {
         "question": "Muss man den Puur spielen, wenn Trumpf ausgespielt wird?",
@@ -4637,7 +4637,7 @@
   },
   "jassapps_jasstafel": {
     "id": "jassapps_jasstafel",
-    "text": "Eine Jasstafel-App schreibt (siehe Begriff \"schreiben\") am Tisch die Punkte, rechnet zusammen und zeigt den Stand. In den App Stores tragen mehrere Apps verschiedener Anbieter den Namen «Jasstafel». Stand: November 2026.\n\n## Jasstafel-Apps im Überblick\n\n| App | Anbieter | Plattformen | Jassarten |\n|---|---|---|---|\n| JassGuru | Jassverband Schweiz | Browser, iPhone, Android | Schieber |\n| Schweizer Jasstafel, auf Android «Jasstafel» | Simon Steinmann | iPhone, Android | Schieber, Coiffeur, Molotow |\n| Jasstafel by NiceApps | NiceApps GmbH | iPhone, Android | Schieber |\n| Jasstafel | Sandro Meier | iPhone | Schieber, Coiffeur, Differenzler |\n| Jasstafel Pro | Yannick Mueller | iPhone | Schieber, Coiffeur, Molotow, Differenzler |\n| Jasstafel Pro by NiceApps | NiceApps GmbH | iPhone | Schieber |\n| Molotow | Lukas Egli | iPhone, Android | Molotow |\n| [Jasstafel von wyys.ch](https://wyys.ch/werkzeuge/jasstafel) | wyys.ch | Browser | Schieber, Coiffeur |\n\nDie Angaben stammen von den Anbietern und aus den App Stores.\n\n## Die Jasstafel des Verbands\n\nDie Jasstafel von JassGuru (siehe Begriff \"jassapps_jassguru\") ist die Tafel des Jassverbands Schweiz. Sie schreibt Punkte, Striche, Berg und Sieg. Jede Partie bleibt gespeichert, daraus entstehen Statistik und Rangliste für die Jassgruppe.\n\n## Was einzelne Apps dazu bieten\n\n- Die Schweizer Jasstafel von Simon Steinmann ist quelloffen und führt mehrere Profile je Tafel\n- Jasstafel Pro von Yannick Mueller führt auch Tafeln für Canasta und Tichu und exportiert Spielstatistiken\n- Molotow von Lukas Egli prüft, ob die Stiche zusammen 157 Punkte ergeben",
+    "text": "Eine Jasstafel-App schreibt (siehe Begriff \"schreiben\") am Tisch die Punkte, rechnet zusammen und zeigt den Stand. In den App Stores tragen mehrere Apps verschiedener Anbieter den Namen «Jasstafel». Stand: November 2026.\n\n## Jasstafel-Apps im Überblick\n\n| App | Anbieter | Plattformen | Jassarten |\n|---|---|---|---|\n| JassGuru | Jassverband Schweiz | Browser, iPhone, Android | Schieber, Coiffeur |\n| Schweizer Jasstafel, auf Android «Jasstafel» | Simon Steinmann | iPhone, Android | Schieber, Coiffeur, Molotow |\n| Jasstafel by NiceApps | NiceApps GmbH | iPhone, Android | Schieber |\n| Jasstafel | Sandro Meier | iPhone | Schieber, Coiffeur, Differenzler |\n| Jasstafel Pro | Yannick Mueller | iPhone | Schieber, Coiffeur, Molotow, Differenzler |\n| Jasstafel Pro by NiceApps | NiceApps GmbH | iPhone | Schieber |\n| Molotow | Lukas Egli | iPhone, Android | Molotow |\n| [Jasstafel von wyys.ch](https://wyys.ch/werkzeuge/jasstafel) | wyys.ch | Browser | Schieber, Coiffeur |\n\nDie Angaben stammen von den Anbietern und aus den App Stores.\n\n## Die Jasstafel des Verbands\n\nDie Jasstafel von JassGuru (siehe Begriff \"jassapps_jassguru\") ist die Tafel des Jassverbands Schweiz. Sie schreibt Punkte, Striche, Berg und Sieg. Jede Partie bleibt gespeichert, daraus entstehen Statistik und Rangliste für die Jassgruppe.\n\n## Was einzelne Apps dazu bieten\n\n- Die Schweizer Jasstafel von Simon Steinmann ist quelloffen und führt mehrere Profile je Tafel\n- Jasstafel Pro von Yannick Mueller führt auch Tafeln für Canasta und Tichu und exportiert Spielstatistiken\n- Molotow von Lukas Egli prüft, ob die Stiche zusammen 157 Punkte ergeben",
     "metadata": {
       "id": "jassapps_jasstafel_meta",
       "category": {
@@ -4664,7 +4664,7 @@
       "difficulty": 1,
       "taxonomy_tier": 3,
       "datePublished": "2025-11-22",
-      "dateModified": "2026-12-22",
+      "dateModified": "2026-12-23",
       "titel": "Jasstafel-Apps",
       "seoTitle": "Jasstafel-App für Schieber und Coiffeur | JassWiki",
       "seoDescription": "Jasstafel-Apps schreiben am Tisch die Punkte. Die Übersicht für iPhone, Android und Browser: JassGuru, Schweizer Jasstafel, Jasstafel Pro und weitere.",
@@ -10340,7 +10340,7 @@
   },
   "expressions_doppeln_kontern": {
     "id": "expressions_doppeln_kontern",
-    "text": "Doppeln ist die höfliche Art zu sagen: Das schafft ihr nie. Kontern ist die Antwort: Doch.\n\nGedoppelt wird von den Gegnern, gekontert vom Team, das geboten hat. Beides erhöht, was am Schluss geschrieben wird. Das Ziel in Kartenpunkten bleibt, wie es geboten wurde. Erreicht das bietende Team sein Ziel, schreibt es den erhöhten Wert. Verfehlt es das Ziel, schreiben ihn die Gegner.\n\n## Was es bringt\n\nBeim Sidi-Barrani (siehe Begriff \"variants_strategic_sidi_barrani\") verdoppelt jeder Schritt die Zielpunkte. Ein Gebot von 120:\n\n| | Zu holen | Geschrieben werden |\n|---|---|---|\n| Geboten | 120 | 120 |\n| Gedoppelt | 120 | 240 |\n| Gekontert | 120 | 480 |\n\nDanach ist Schluss, höher geht es nicht.\n\nBeim Bolschewik (siehe Begriff \"variants_strategic_bolschewik\") legt das Doppeln den Wert des Matschs noch einmal dazu. Ein gebotener Matsch zählt 1028 Punkte, gedoppelt 1542.\n\n## Wann man doppelt\n\nDas Doppeln beendet das Bieten (siehe Begriff \"bietrunde\"). Gespielt wird das Gebot, das gerade steht. Doppeln darf jeder der beiden Gegner, bis der nächste Spieler geboten oder «fort» (siehe Begriff \"expressions_fort\") gesagt hat. In manchen Runden darf man noch doppeln, wenn die erste Karte ausgespielt wird. Das macht die Runde als Tischregel (siehe Begriff \"regeln_tischregel\") vor der Partie ab.\n\nMit dem Kontermatsch (siehe Begriff \"kontermatsch\") hat das Kontern nur den Namen gemeinsam.",
+    "text": "Doppeln ist die höfliche Art zu sagen: Das schafft ihr nie. Kontern ist die Antwort: Doch.\n\nGedoppelt wird von den Gegnern, gekontert vom Team, das geboten hat. Beides erhöht, was am Schluss geschrieben wird. Das Ziel in Kartenpunkten bleibt, wie es geboten wurde. Erreicht das bietende Team sein Ziel, schreibt es den erhöhten Wert. Verfehlt es das Ziel, schreiben ihn die Gegner.\n\n## Was es bringt\n\nBeim Sidi-Barrani (siehe Begriff \"variants_strategic_sidi_barrani\") verdoppelt jeder Schritt die Zielpunkte. Ein Gebot von 120:\n\n| | Zu holen in Kartenpunkten | Zielpunkte |\n|---|---|---|\n| Geboten | 120 | 120 |\n| Gedoppelt | 120 | 240 |\n| Gekontert | 120 | 480 |\n\nDanach ist Schluss, höher geht es nicht. Zu den Zielpunkten kommen die Kartenpunkte. Jedes Team schreibt die eigenen, sie zählen immer einfach.\n\nBeim Bolschewik (siehe Begriff \"variants_strategic_bolschewik\") gibt es nur das Doppeln. Das Gebot zählt dann zweimal. Der gebotene Matsch hat seine eigenen Werte: 1028 Punkte, gedoppelt 1542.\n\n## Wann man doppelt\n\nDas Doppeln beendet das Bieten (siehe Begriff \"bietrunde\"). Gespielt wird das Gebot, das gerade steht. Doppeln darf jeder der beiden Gegner, bis der nächste Spieler geboten oder «fort» (siehe Begriff \"expressions_fort\") gesagt hat. In manchen Runden darf man noch doppeln, wenn die erste Karte ausgespielt wird. Das macht die Runde als Tischregel (siehe Begriff \"regeln_tischregel\") vor der Partie ab.\n\nMit dem Kontermatsch (siehe Begriff \"kontermatsch\") hat das Kontern nur den Namen gemeinsam.",
     "metadata": {
       "id": "expressions_doppeln_kontern_meta",
       "category": {
@@ -10363,14 +10363,14 @@
       "difficulty": 2,
       "taxonomy_tier": 3,
       "datePublished": "2026-08-15",
-      "dateModified": "2026-12-22",
+      "dateModified": "2026-12-23",
       "seoTitle": "Doppeln und Kontern beim Jassen: die Regeln | JassWiki",
-      "seoDescription": "Doppeln und Kontern erhöhen beim Sidi-Barrani und beim Bolschewik, was geschrieben wird. Wann man es darf und was es bringt."
+      "seoDescription": "Doppeln erhöht beim Sidi-Barrani und beim Bolschewik den Wert des Gebots, Kontern beim Sidi-Barrani noch einmal. Wann man es darf und was es bringt."
     },
     "faqs": [
       {
         "question": "Was bedeutet Doppeln beim Jassen?",
-        "answer": "Die Gegner trauen dem Gebot nicht. Was am Schluss geschrieben wird, verdoppelt sich beim Sidi-Barrani, das Ziel in Kartenpunkten bleibt."
+        "answer": "Die Gegner trauen dem Gebot nicht. Beim Sidi-Barrani verdoppeln sich die Zielpunkte. Das Ziel in Kartenpunkten bleibt, wie es geboten wurde."
       },
       {
         "question": "Was ist Kontern?",

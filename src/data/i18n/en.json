@@ -80,7 +80,7 @@
       },
       {
         "question": "Can you go out in the middle of a trick?",
-        "answer": "Yes, if the cards already played to that trick are enough."
+        "answer": "Yes. A player who plays a Bock may go out if the points up to and including that card are enough."
       },
       {
         "question": "Does going out apply to your partner too?",
@@ -93,7 +93,7 @@
       "seoTitle": "Going out in Jass (Bedanken): when and how | JassWiki",
       "titel": "Going out (Bedanken)"
     },
-    "text": "In Jass, going out means saying that your team has enough points to win. Having the points is only half the job: the winner is the team that has them and says so first. In Swiss German this is called “sich bedanken”, to say thank you.\n\n## What you say\n\n“Wir bedanken uns” (we say thank you), “Wir haben genug” (we have enough), “Mir sind dusse” (we are out): any phrase counts, as long as everyone understands it as going out. It takes effect at once, for your partner too. It cannot be taken back.\n\n## When you may go out\n\nAt any time, even when it is not your turn and no matter who is keeping score. That includes the middle of a trick. When you play a Bock (siehe Begriff \"expressions_bock\"), the highest card left in its suit, you may go out if the cards already played to this trick are enough. What the others have yet to play does not count.\n\n## If you go out too early\n\nIf you are even one point short, the game is lost. A mistake in adding up is no excuse.\n\nOne special case: you had enough points only because an opponent played the wrong card by mistake. If you are short of points once this has been corrected, going out is invalid.\n\n## Go out or play for a match?\n\nA team with enough points may keep quiet and play for a match (siehe Begriff \"expressions_matsch\") (Swiss German: Matsch), all nine tricks. That is brave. If the opponents go out first, the game is gone.\n\nConversely, you may not spoil the opponents' match by quickly going out. They may play the round to the end and go out after that."
+    "text": "In Jass, going out means saying that your team has enough points to win. Having the points is only half the job: the winner is the team that has them and says so first. In Swiss German this is called “sich bedanken”, to say thank you.\n\n## What you say\n\n“Wir bedanken uns” (we say thank you), “Wir haben genug” (we have enough), “Mir sind dusse” (we are out): any phrase counts, as long as everyone understands it as going out. It takes effect at once, for your partner too. It cannot be taken back.\n\n## When you may go out\n\nAt any time, even when it is not your turn and no matter who is keeping score. That includes the middle of a trick. When you play a Bock (siehe Begriff \"expressions_bock\"), the highest card left in its suit, you may go out if the points up to and including this card are enough. What the others have yet to play does not count.\n\n## If you go out too early\n\nIf you are even one point short, the game is lost. A mistake in adding up is no excuse.\n\nOne special case: you had enough points only because an opponent played the wrong card by mistake. If you are short of points once this has been corrected, going out is invalid.\n\n## Go out or play for a match?\n\nA team with enough points may keep quiet and play for a match (siehe Begriff \"expressions_matsch\") (Swiss German: Matsch), all nine tricks. That is brave. If the opponents go out first, the game is gone.\n\nConversely, you may not spoil the opponents' match by quickly going out. They may play the round to the end and go out after that."
   },
   "bergpreis": {
     "faqs": [
@@ -381,7 +381,7 @@
       },
       {
         "question": "How strong is the Banner at winning tricks?",
-        "answer": "Average. The ace, king, Ober and Under beat it. It beats the nine, eight, seven and six."
+        "answer": "Average. In an ordinary suit, the ace, king, Ober and Under beat it, in trumps the Nell as well. In Undenufe, the four lower cards beat it."
       }
     ],
     "id": "expressions_banner",
@@ -390,7 +390,7 @@
       "seoTitle": "Banner in Jass: the ten, worth 10 points | JassWiki",
       "titel": "Banner"
     },
-    "text": "The Banner is the ten in the Swiss German deck. It counts 10 points. Outside the trump suit, only the ace counts more, with 11. At winning tricks it is only average: the ace, king, Ober and Under rank above it.\n\n[[karten: rosen-banner, schellen-banner, eichel-banner, schilten-banner | The four Banners. A flag flies on each one | Banner]]\n\nIt is worth a lot and poorly protected. That is why players prefer to put the Banner on a trick that already belongs to their partner. This is called smearing (siehe Begriff \"expressions_schmieren\") (Swiss German: schmieren). In the French deck it is simply the ten, without a name of its own."
+    "text": "The Banner is the ten in the Swiss German deck. It counts 10 points. Outside the trump suit, only the ace counts more, with 11. At winning tricks it is only average: the ace, king, Ober and Under rank above it, and in trumps so does the Nell (siehe Begriff \"expressions_nell\"). In Undenufe (siehe Begriff \"expressions_undenufe\"), the order runs the other way: there the nine, eight, seven and six beat it.\n\n[[karten: rosen-banner, schellen-banner, eichel-banner, schilten-banner | The four Banners. A flag flies on each one | Banner]]\n\nIt is worth a lot and poorly protected. That is why players prefer to put the Banner on a trick that already belongs to their partner. This is called smearing (siehe Begriff \"expressions_schmieren\") (Swiss German: schmieren). In the French deck it is simply the ten, without a name of its own."
   },
   "expressions_bauernpartei": {
     "faqs": [
@@ -517,7 +517,7 @@
     "faqs": [
       {
         "question": "What does doubling mean in Jass?",
-        "answer": "Doubling means that the opponents do not trust the bid. In Sidi-Barrani, it doubles what the bid scores at the end. The target in card points stays the same."
+        "answer": "Doubling means that the opponents do not trust the bid. In Sidi-Barrani, it doubles the target points. The target in card points stays as it was bid."
       },
       {
         "question": "What is redoubling (Kontern) in Jass?",
@@ -530,32 +530,32 @@
     ],
     "id": "expressions_doppeln_kontern",
     "metadata": {
-      "seoDescription": "In Sidi-Barrani and in Bolschewik, doubling and redoubling (Kontern) raise what is scored. When you may do it and what it is worth.",
+      "seoDescription": "In Sidi-Barrani and Bolschewik, doubling raises the value of the bid. In Sidi-Barrani, redoubling (Kontern) raises it again. When you may do it.",
       "seoTitle": "Doubling and redoubling in Jass: the rules | JassWiki",
       "titel": "Doubling and redoubling (Doppeln, Kontern)"
     },
-    "text": "Doubling, Doppeln in Swiss German, means raising the value of your opponents' bid. It is the polite way of saying: you will never make it. Redoubling, Kontern, is the answer: oh yes, we will.\n\nThe opponents double, and the team that made the bid redoubles. Both raise what is scored at the end. The target in card points stays as it was bid. If the bidding team reaches its target, it scores the raised value. If it misses the target, the opponents score that value.\n\n## What it is worth\n\nIn Sidi-Barrani (siehe Begriff \"variants_strategic_sidi_barrani\"), each step doubles the target points, that is, what the bid scores at the end. Take a bid of 120:\n\n| | Points to take | Scored for the bid |\n|---|---|---|\n| Bid | 120 | 120 |\n| Doubled | 120 | 240 |\n| Redoubled | 120 | 480 |\n\nThat is the limit: it goes no higher.\n\nIn Bolschewik (siehe Begriff \"variants_strategic_bolschewik\"), you can bid a match (Swiss German: Matsch), that is, all the tricks. Doubling adds its value once more: a match that was bid counts 1028 points, or 1542 if doubled.\n\n## When you may double\n\nDoubling ends the bidding (siehe Begriff \"bietrunde\"). The bid that currently stands is played. Either of the two opponents may double until the next player has bid or said \"fort\" (siehe Begriff \"expressions_fort\") (gone). At some tables you may still double when the first card is led. The table agrees on this before the game as a \"house rule\" (siehe Begriff \"regeln_tischregel\").\n\nKontern shares only its name with the Kontermatsch, the counter-match (siehe Begriff \"kontermatsch\")."
+    "text": "Doubling, Doppeln in Swiss German, means raising the value of your opponents' bid. It is the polite way of saying: you will never make it. Redoubling, Kontern, is the answer: oh yes, we will.\n\nThe opponents double, and the team that made the bid redoubles. Both raise what is scored at the end. The target in card points stays as it was bid. If the bidding team reaches its target, it scores the raised value. If it misses the target, the opponents score that value.\n\n## What it is worth\n\nIn Sidi-Barrani (siehe Begriff \"variants_strategic_sidi_barrani\"), each step doubles the target points, that is, what the bid scores at the end. Take a bid of 120:\n\n| | Card points needed | Target points |\n|---|---|---|\n| Bid | 120 | 120 |\n| Doubled | 120 | 240 |\n| Redoubled | 120 | 480 |\n\nThat is the limit: it goes no higher. The card points come on top of the target points. Each team scores its own, and they are never doubled.\n\nIn Bolschewik (siehe Begriff \"variants_strategic_bolschewik\"), there is only doubling. A doubled bid counts twice. A bid for a match (Swiss German: Matsch), that is, all the tricks, has values of its own: 1028 points, or 1542 if doubled.\n\n## When you may double\n\nDoubling ends the bidding (siehe Begriff \"bietrunde\"). The bid that currently stands is played. Either of the two opponents may double until the next player has bid or said \"fort\" (siehe Begriff \"expressions_fort\") (gone). At some tables you may still double when the first card is led. The table agrees on this before the game as a \"house rule\" (siehe Begriff \"regeln_tischregel\").\n\nKontern shares only its name with the Kontermatsch, the counter-match (siehe Begriff \"kontermatsch\")."
   },
   "expressions_erben": {
     "faqs": [
       {
         "question": "What does inheriting (Erben) mean in Jass?",
-        "answer": "In Aucho for four, the dealer sits out and still gets two marks if the player who took on the round wins."
+        "answer": "The dealer scores while only watching. In Aucho for four, they get two marks if the player who took on the round wins. In Pandur for four, they inherit the game points of a failed bid."
       }
     ],
     "id": "expressions_erben",
     "metadata": {
-      "seoDescription": "In Aucho for four, the dealer sits out. If the player who made trump wins, the dealer inherits two marks.",
-      "seoTitle": "Inheriting in Aucho (Erben): marks for watching | JassWiki",
+      "seoDescription": "A dealer who sits out can inherit: two marks in Aucho for four, the game points of a failed bid in Pandur for four.",
+      "seoTitle": "Inheriting in Jass (Erben): paid for watching | JassWiki",
       "titel": "Inheriting (Erben)"
     },
-    "text": "In Jass you can inherit without anyone dying: the dealer earns marks (Swiss German: Striche) for a round they only watched. In Aucho (siehe Begriff \"variants_strategic_aucho_vier\") for four, the dealer gives the other three nine cards each, keeps none and watches. If the player who took on the round wins, that player gets two marks for the work, and the dealer gets two for the dealing. This is called Erben, inheriting.\n\nIn \"Aucho for three\" (siehe Begriff \"variants_strategic_aucho_drei\"), the dealer plays too. Then there is nothing to inherit."
+    "text": "In Jass you can inherit without anyone dying: the dealer earns marks (Swiss German: Striche) for a round they only watched. In Aucho (siehe Begriff \"variants_strategic_aucho_vier\") for four, the dealer gives the other three nine cards each, keeps none and watches. If the player who took on the round wins, that player gets two marks for the work, and the dealer gets two for the dealing. This is called Erben, inheriting.\n\nIn Pandur (siehe Begriff \"variants_strategic_pandur\") for four, the dealer sits out as well. There they inherit in the opposite case: if the bidder misses their bid, the dealer scores as many game points as each of the two opponents.\n\nWith three players, the dealer plays too, in Pandur as in \"Aucho for three\" (siehe Begriff \"variants_strategic_aucho_drei\"). Then there is nothing to inherit."
   },
   "expressions_fort": {
     "faqs": [
       {
         "question": "What does “fort” mean in Jass?",
-        "answer": "You drop out of the bidding. “Ich passe” (I pass) means the same."
+        "answer": "You drop out of the bidding or, in Handjass, out of the whole round. “Ich passe” (I pass) means the same."
       },
       {
         "question": "Can you bid again after saying “fort”?",
@@ -568,7 +568,7 @@
       "seoTitle": "Fort in Jass: dropping out of the bidding | JassWiki",
       "titel": "Fort"
     },
-    "text": "“Fort” (gone) is what you say to drop out of the bidding (siehe Begriff \"bietrunde\") when it gets too expensive for you. “Ich passe” (I pass) means the same.\n\nHow final it is depends on the Jass variant.\n\n| Jass variant | What “fort” does |\n|---|---|\n| Pandur (siehe Begriff \"variants_strategic_pandur\") | Once you are out, you stay out |\n| Sidi-Barrani (siehe Begriff \"variants_strategic_sidi_barrani\") | Likewise. Coming back in is also common as a house rule |\n| Bieter (siehe Begriff \"variants_strategic_bieder\") | Before the first bid it is not binding. You may still come in as soon as someone bids. In Central Switzerland, every “fort” is final |"
+    "text": "“Fort” (gone) is what you say to drop out of the bidding (siehe Begriff \"bietrunde\") when it gets too expensive for you. “Ich passe” (I pass) means the same. Some Jass variants use “fort” without any bidding.\n\nWhat it does and how final it is depends on the Jass variant.\n\n| Jass variant | What “fort” does |\n|---|---|\n| Pandur (siehe Begriff \"variants_strategic_pandur\") | Once you are out, you stay out |\n| Sidi-Barrani (siehe Begriff \"variants_strategic_sidi_barrani\") | Likewise. Coming back in is also common as a house rule |\n| Bieter (siehe Begriff \"variants_strategic_bieder\") | Before the first bid it is not binding. You may still come in as soon as someone bids. In Central Switzerland, every “fort” is final |\n| Handjass (siehe Begriff \"variants_strategic_handjass\") | You drop out of this round and watch |\n| \"Aucho for four\" (siehe Begriff \"variants_strategic_aucho_vier\") | You neither make trump nor ask for a Kehr (siehe Begriff \"expressions_kehr\") |\n| Chratze (siehe Begriff \"variants_chratze\") | You drop out. As soon as someone calls “Chratze”, you may still join in |"
   },
   "expressions_guschti": {
     "faqs": [
@@ -636,11 +636,11 @@
     ],
     "id": "expressions_hindersi",
     "metadata": {
-      "seoDescription": "Hindersi (backwards) is the name for Jass variants in which the fewest points win. Which games it covers and which rule is different.",
+      "seoDescription": "Hindersi (backwards) is the name for Jass variants and contracts in which the fewest points win. Which ones it covers and which rule is different.",
       "seoTitle": "Hindersi in Jass: when the fewest points win | JassWiki",
       "titel": "Hindersi"
     },
-    "text": "Hindersi, Swiss German for backwards, is the name for Jass variants in which the player with the fewest points or tricks wins. They include Molotow (siehe Begriff \"variants_molotow\") and Misère (siehe Begriff \"expressions_misere\").\n\nAn ace is a burden here: it wins the trick and brings its own points with it. You want low cards and a neighbour who has to win the trick.\n\nOne rule is more generous than usual. You may undertrump (siehe Begriff \"untertrumpfen\"), that is, play a lower trump under a higher one, as soon as you have none of the suit led."
+    "text": "Hindersi, Swiss German for backwards, is the name for Jass variants and contracts in which the player with the fewest points or tricks wins. The variants include \"Hindersi for four\" (siehe Begriff \"variants_specialty_hindersi_vier\") and Molotow (siehe Begriff \"variants_molotow\"). Misère (siehe Begriff \"expressions_misere\") is a contract, for example in Pandur.\n\nAn ace is a burden here: it wins the trick and brings its own points with it. You want low cards and a neighbour who has to win the trick.\n\nOne rule is more generous than usual. You may undertrump (siehe Begriff \"untertrumpfen\"), that is, play a lower trump under a higher one, as soon as you have none of the suit led."
   },
   "expressions_joker": {
     "faqs": [
@@ -724,7 +724,7 @@
     "faqs": [
       {
         "question": "What is a Kehr in Aucho?",
-        "answer": "The dealer turns up the stock, called the Lukas, card by card until someone calls “Halt” (stop). The suit of that card is then trump."
+        "answer": "The dealer turns up the stock card by card until someone calls “Halt” (stop). The suit of that card is then trump."
       },
       {
         "question": "What happens if nobody takes on the round in a Kehr?",
@@ -737,7 +737,7 @@
       "seoTitle": "Kehr in Aucho: card by card to a trump suit | JassWiki",
       "titel": "Kehr"
     },
-    "text": "In Aucho (siehe Begriff \"variants_strategic_aucho_vier\"), a Kehr means turning up the stock card by card to find a trump suit. A player who does not want to make trump can ask for one. The dealer then turns up the nine cards of the Lukas (siehe Begriff \"expressions_lukas\"), as this stock is called. If someone likes the suit that comes up, they call “Halt” (stop) and take on the round with that suit as trump.\n\nAny turned-up card except the last may be robbed (siehe Begriff \"expressions_rauben\"), that is, swapped for the six of the same suit.\n\nIf nobody calls, it gets expensive for the player who asked for the Kehr: they score a Härdöpfel (siehe Begriff \"expressions_haerdoepfel\") (potato), a zero that cancels a mark, and their opponents score a mark each."
+    "text": "In Aucho (siehe Begriff \"variants_strategic_aucho_vier\"), a Kehr means turning up the stock card by card to find a trump suit. A player who does not want to make trump can ask for a Kehr. The dealer then turns up the stock (siehe Begriff \"expressions_stapel\"), which is called the Lukas (siehe Begriff \"expressions_lukas\") when four play. If someone likes the suit that comes up, they call “Halt” (stop) and take on the round with that suit as trump.\n\nAny turned-up card except the last may be robbed (siehe Begriff \"expressions_rauben\"), that is, swapped for the six of the same suit.\n\nIf nobody calls, it gets expensive for the player who asked for the Kehr: they score a Härdöpfel (siehe Begriff \"expressions_haerdoepfel\") (potato), a zero that cancels a mark, and their opponents score a mark each."
   },
   "expressions_klemmen": {
     "faqs": [
@@ -800,7 +800,7 @@
     "faqs": [
       {
         "question": "What is the Lukas in Jass?",
-        "answer": "The stock in Aucho: the nine cards left over after the deal."
+        "answer": "The stock in Aucho for four: the nine cards left over after the deal."
       },
       {
         "question": "What do you score for a round with the Lukas?",
@@ -809,7 +809,7 @@
     ],
     "id": "expressions_lukas",
     "metadata": {
-      "seoDescription": "The Lukas is the stock in Aucho: nine cards that nobody holds. In a Kehr they are turned up, and if need be the dealer plays with them.",
+      "seoDescription": "The Lukas is the stock in Aucho for four: nine cards that nobody holds. In a Kehr they are turned up, and if need be the dealer plays with them.",
       "seoTitle": "Lukas in Aucho: the stock of nine cards | JassWiki",
       "titel": "Lukas"
     },
@@ -938,7 +938,7 @@
       },
       {
         "question": "Which card beats the Nell?",
-        "answer": "Only the Puur, the Under of trumps. The ace of trumps ranks below the Nell."
+        "answer": "In most Jass variants, only the Puur, the Under of trumps. The ace of trumps ranks below the Nell."
       },
       {
         "question": "Is there a Nell in Obenabe?",
@@ -951,7 +951,7 @@
       "seoTitle": "Nell in Jass: the nine of trumps, 14 points | JassWiki",
       "titel": "Nell"
     },
-    "text": "The Nell is the nine of the \"trump suit\" (siehe Begriff \"expressions_trumpffarbe\"). It counts 14 points and is the second-highest card in the game. Only the Puur (siehe Begriff \"expressions_trumpf_bauer\"), the Under of trumps, can beat it. The ace of trumps loses to the Nell.\n\n[[karten: schellen-9! | The Nell with Schellen as trump: the nine of Schellen, 14 points | Nell]]\n\nThe promotion lasts for one round. In the other suits, the nine counts 0 points and beats only the eight, seven and six."
+    "text": "The Nell is the nine of the \"trump suit\" (siehe Begriff \"expressions_trumpffarbe\"). It counts 14 points and is the second-highest card in most Jass variants. Only the Puur (siehe Begriff \"expressions_trumpf_bauer\"), the Under of trumps, can beat it. The ace of trumps loses to the Nell.\n\nIn Ramset (siehe Begriff \"variants_multi_player_ramset\"), \"Zwick Jass\" (siehe Begriff \"variants_multi_player_zwick_jass\"), Rumba (siehe Begriff \"variants_multi_player_rumba\") and Chratze (siehe Begriff \"variants_chratze\"), the nine of trumps is an ordinary card.\n\n[[karten: schellen-9! | The Nell with Schellen as trump: the nine of Schellen, 14 points | Nell]]\n\nThe promotion lasts for one round. In the other suits, the nine counts 0 points and beats only the eight, seven and six."
   },
   "expressions_nuller": {
     "faqs": [
@@ -1067,7 +1067,7 @@
       },
       {
         "question": "Can you rob in every Jass variant?",
-        "answer": "No. It is not possible in Handjass for four, Differenzler or Hindersi."
+        "answer": "No. It is ruled out in Handjass for four, Differenzler, Hindersi and Schafhauser, for example."
       }
     ],
     "id": "expressions_rauben",
@@ -1076,7 +1076,7 @@
       "seoTitle": "Robbing in Jass (Rauben): swap the six of trumps | JassWiki",
       "titel": "Robbing (Rauben)"
     },
-    "text": "Robbing (Swiss German: rauben) means taking the face-up trump card from the table and putting down one of your own cards in its place. Usually that is the six of trumps, the lowest card of the suit. In Jass, this kind of robbery is allowed, even in front of witnesses.\n\n| Jass variant | Who may rob? |\n|---|---|\n| Schnüffler (siehe Begriff \"variants_two_player_schnueffler\") | The player with the six of trumps, while there are still cards in the stock |\n| \"Handjass with the Blinder\" (siehe Begriff \"variants_strategic_handjass_blinder\") | The player with the six of trumps, if they are playing the round |\n| Aucho (siehe Begriff \"variants_strategic_aucho_vier\") | In a Kehr (siehe Begriff \"expressions_kehr\"), when the stock is turned up card by card, the player with the six of the suit shown. With two players, the player with the six of trumps |\n| Ramset (siehe Begriff \"variants_multi_player_ramset\") | The dealer |\n| \"Handjass for four\" (siehe Begriff \"variants_strategic_handjass\"), Differenzler (siehe Begriff \"variants_strategic_differenzler_offen\"), Hindersi (siehe Begriff \"variants_specialty_hindersi_vier\") | Nobody |\n\nIn the other Jass variants, the table settles this before the first round."
+    "text": "Robbing (Swiss German: rauben) means taking the face-up trump card from the table and putting down one of your own cards in its place. Usually that is the six of trumps, the lowest card of the suit. In Jass, this kind of robbery is allowed, even in front of witnesses.\n\n| Jass variant | Who may rob? |\n|---|---|\n| Schnüffler (siehe Begriff \"variants_two_player_schnueffler\") | The player with the six of trumps, while there are still cards in the stock |\n| \"Handjass with the Blinder\" (siehe Begriff \"variants_strategic_handjass_blinder\") | The player with the six of trumps, if they are playing the round |\n| \"Handjass for two\" (siehe Begriff \"variants_two_player_handjass_bessern\") | The player with the six of trumps |\n| Schaggi-Haas (siehe Begriff \"variants_two_player_schaggi_haas\") | The player with the six of trumps, at the latest before playing their first card |\n| Schmaus (siehe Begriff \"variants_two_player_schmaus\") | The player with the six of trumps, before any lead of their own |\n| Aucho (siehe Begriff \"variants_strategic_aucho_vier\") | In a Kehr (siehe Begriff \"expressions_kehr\"), when the stock is turned up card by card, the player with the six of the suit shown. With two players, the player with the six of trumps |\n| Ramset (siehe Begriff \"variants_multi_player_ramset\") | The dealer |\n| Chratze (siehe Begriff \"variants_chratze\") | The player with the six of trumps, if they are playing the round |\n| Bieter (siehe Begriff \"variants_strategic_bieder\") | Nobody in the second round: the trump card belongs to the dealer |\n| \"Handjass for four\" (siehe Begriff \"variants_strategic_handjass\"), \"Handjass for three with Bessern\" (siehe Begriff \"variants_strategic_handjass_bessern_drei\") | Nobody |\n| Differenzler (siehe Begriff \"variants_strategic_differenzler_offen\"), Schafhauser (siehe Begriff \"variants_strategic_schafhauser\"), \"Bodentrumpf for four\" (siehe Begriff \"variants_learning_bodentrumpf_vier\") | Nobody |\n| \"Hindersi for four\" (siehe Begriff \"variants_specialty_hindersi_vier\"), \"Hindersi for three\" (siehe Begriff \"variants_specialty_hindersi_drei\") | Nobody |"
   },
   "expressions_rest": {
     "faqs": [
@@ -1347,7 +1347,7 @@
     "faqs": [
       {
         "question": "What is the Puur in Jass?",
-        "answer": "The Under of the trump suit, in the French deck the jack of trumps. It is the highest card and counts 20 points."
+        "answer": "The Under of the trump suit, in the French deck the jack of trumps. In most Jass variants it is the highest card and counts 20 points."
       },
       {
         "question": "Do you have to play the Puur when trump is led?",
@@ -1360,7 +1360,7 @@
       "seoTitle": "Puur in Jass: the highest card, 20 points | JassWiki",
       "titel": "Puur (Trumpf-Bauer)"
     },
-    "text": "The Puur is the Under of the trump suit, in the French deck the jack of trumps. It is also called Buur or Trumpf-Bauer. It beats every other card and counts 20 points. If another suit is trump, the same Under counts only 2 points. It all depends on where you are needed.\n\n[[karten: schilten-under! | The Puur with Schilten as trump: the Schilten Under, 20 points | Puur]]\n\n## The Puur's privilege\n\nIf trump is led, everyone who has a trump must play one. The Puur is the exception: if it is the only trump you have left, you may keep it and play any card. That usually tells the opponents where it is.\n\nThere is one restriction, in Trio (siehe Begriff \"expressions_trio\"): in the tricks played as Obenabe (tops-down) and Undenufe (bottoms-up), the Puur is an ordinary Under and has to follow suit."
+    "text": "The Puur is the Under of the trump suit, in the French deck the jack of trumps. It is also called Buur or Trumpf-Bauer. In most Jass variants it beats every other card and counts 20 points. If another suit is trump, the same Under counts only 2 points. It all depends on where you are needed.\n\nIn Ramset (siehe Begriff \"variants_multi_player_ramset\"), \"Zwick Jass\" (siehe Begriff \"variants_multi_player_zwick_jass\"), Rumba (siehe Begriff \"variants_multi_player_rumba\") and Chratze (siehe Begriff \"variants_chratze\"), the ace of trumps is at the top. There the Under of trumps is an ordinary card.\n\n[[karten: schilten-under! | The Puur with Schilten as trump: the Schilten Under, 20 points | Puur]]\n\n## The Puur's privilege\n\nIf trump is led, everyone who has a trump must play one. The Puur is the exception: if it is the only trump you have left, you may keep it and play any card. That usually tells the opponents where it is.\n\nThere is one restriction, in Trio (siehe Begriff \"expressions_trio\"): in the tricks played as Obenabe (tops-down) and Undenufe (bottoms-up), the Puur is an ordinary Under and has to follow suit."
   },
   "expressions_trumpf_bauer_kombinationen": {
     "faqs": [
@@ -2161,7 +2161,7 @@
       "seoTitle": "Jasstafel apps: scoring Schieber and Coiffeur | JassWiki",
       "titel": "Jasstafel (scoreboard)"
     },
-    "text": "A Jasstafel app (Jasstafel: Jass scoreboard) records (siehe Begriff \"schreiben\") the points at the table, adds them up and shows the score. In the app stores, several apps from different providers are called “Jasstafel”. Information as of November 2026.\n\n## Jasstafel apps at a glance\n\n| App | Provider | Platforms | Jass variants |\n|---|---|---|---|\n| JassGuru | Jassverband Schweiz | Browser, iPhone, Android | Schieber |\n| Schweizer Jasstafel, on Android “Jasstafel” | Simon Steinmann | iPhone, Android | Schieber, Coiffeur, Molotow |\n| Jasstafel by NiceApps | NiceApps GmbH | iPhone, Android | Schieber |\n| Jasstafel | Sandro Meier | iPhone | Schieber, Coiffeur, Differenzler |\n| Jasstafel Pro | Yannick Mueller | iPhone | Schieber, Coiffeur, Molotow, Differenzler |\n| Jasstafel Pro by NiceApps | NiceApps GmbH | iPhone | Schieber |\n| Molotow | Lukas Egli | iPhone, Android | Molotow |\n| [Jasstafel by wyys.ch](https://wyys.ch/werkzeuge/jasstafel) | wyys.ch | Browser | Schieber, Coiffeur |\n\nThe details come from the providers and the app stores.\n\n## The association's scoreboard\n\nThe scoreboard in JassGuru (siehe Begriff \"jassapps_jassguru\") is the scoreboard of the Jassverband Schweiz, the Swiss Jass association. It records points, marks (Striche), the Berg (first to reach half the target) and the win. Every game is saved and feeds the statistics and rankings for your Jass group.\n\n## Extras in individual apps\n\n- The Schweizer Jasstafel by Simon Steinmann is open source and keeps several profiles per scoreboard\n- Jasstafel Pro by Yannick Mueller also has scoreboards for Canasta and Tichu and exports game statistics\n- Molotow by Lukas Egli checks whether the tricks add up to 157 points"
+    "text": "A Jasstafel app (Jasstafel: Jass scoreboard) records (siehe Begriff \"schreiben\") the points at the table, adds them up and shows the score. In the app stores, several apps from different providers are called “Jasstafel”. Information as of November 2026.\n\n## Jasstafel apps at a glance\n\n| App | Provider | Platforms | Jass variants |\n|---|---|---|---|\n| JassGuru | Jassverband Schweiz | Browser, iPhone, Android | Schieber, Coiffeur |\n| Schweizer Jasstafel, on Android “Jasstafel” | Simon Steinmann | iPhone, Android | Schieber, Coiffeur, Molotow |\n| Jasstafel by NiceApps | NiceApps GmbH | iPhone, Android | Schieber |\n| Jasstafel | Sandro Meier | iPhone | Schieber, Coiffeur, Differenzler |\n| Jasstafel Pro | Yannick Mueller | iPhone | Schieber, Coiffeur, Molotow, Differenzler |\n| Jasstafel Pro by NiceApps | NiceApps GmbH | iPhone | Schieber |\n| Molotow | Lukas Egli | iPhone, Android | Molotow |\n| [Jasstafel by wyys.ch](https://wyys.ch/werkzeuge/jasstafel) | wyys.ch | Browser | Schieber, Coiffeur |\n\nThe details come from the providers and the app stores.\n\n## The association's scoreboard\n\nThe scoreboard in JassGuru (siehe Begriff \"jassapps_jassguru\") is the scoreboard of the Jassverband Schweiz, the Swiss Jass association. It records points, marks (Striche), the Berg (first to reach half the target) and the win. Every game is saved and feeds the statistics and rankings for your Jass group.\n\n## Extras in individual apps\n\n- The Schweizer Jasstafel by Simon Steinmann is open source and keeps several profiles per scoreboard\n- Jasstafel Pro by Yannick Mueller also has scoreboards for Canasta and Tichu and exports game statistics\n- Molotow by Lukas Egli checks whether the tricks add up to 157 points"
   },
   "jassapps_swissjass": {
     "faqs": [
