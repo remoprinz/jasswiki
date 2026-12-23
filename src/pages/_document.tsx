@@ -70,7 +70,7 @@ const JASSWIKI_SCHEMA = {
         {
           "@type": "Thing",
           "name": "Molotow",
-          "description": "Jass-Variante mit Trumpfbestimmung durch Farbverrat",
+          "description": "Den Trumpf macht bei dieser Jassart der Erste, dem die ausgespielte Farbe fehlt.",
           "sameAs": "https://www.wikidata.org/wiki/Q137738837"
         },
         {
