@@ -2152,7 +2152,7 @@
     }
   },
   "jass_ki": {
-    "deHash": "d996041c7f459e9dad60fc993a99753bb9460b274cf2340deb484c47b679c1c4",
+    "deHash": "6be0d8a390bfc4c605e09cd4555d4fa36f5697d37d91ccc8cbd460fca52002cc",
     "deStand": "703b2c2",
     "fr": {
       "uebersetzt": "2026-12-22",
@@ -2166,7 +2166,7 @@
       "uebersetzt": "2026-12-22",
       "lektorat": "freigegeben",
       "freigabe": "FEILE-Siegel 2026-12-22, ohne Lektor von aussen",
-      "deHash": "d996041c7f459e9dad60fc993a99753bb9460b274cf2340deb484c47b679c1c4"
+      "deHash": "6be0d8a390bfc4c605e09cd4555d4fa36f5697d37d91ccc8cbd460fca52002cc"
     }
   },
   "history_etymology": {
@@ -2357,7 +2357,7 @@
     }
   },
   "jass_elo_meta": {
-    "deHash": "85fc9561290d77ecda9c5fc9c242f92b2324dc5e8a617bc620dd8ba4cbed0a09",
+    "deHash": "631e940723d50fc851e737481fd28267c5827fcca97e878abe901acb3fc9b070",
     "deStand": "b82d926",
     "fr": {
       "uebersetzt": "2026-12-22",
@@ -3375,7 +3375,7 @@
     }
   },
   "schieber_studie_schieben_ansagen_austrumpfen": {
-    "deHash": "34e606b2cbe0ef2e7fd8b823c7770ad937bcb5819e523b95a3cfe9416e1c56eb",
+    "deHash": "7ac0edb56f273d93da44adb2aa238df333d4826d4bbf0cbe1206aa8bf8b03a82",
     "deStand": "703b2c2",
     "fr": {
       "uebersetzt": "2026-12-22",
@@ -3389,7 +3389,7 @@
       "uebersetzt": "2026-12-22",
       "lektorat": "freigegeben",
       "freigabe": "FEILE-Siegel 2026-12-22, ohne Lektor von aussen",
-      "deHash": "34e606b2cbe0ef2e7fd8b823c7770ad937bcb5819e523b95a3cfe9416e1c56eb"
+      "deHash": "7ac0edb56f273d93da44adb2aa238df333d4826d4bbf0cbe1206aa8bf8b03a82"
     }
   },
   "differenzler_taktik": {
