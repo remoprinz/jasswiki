@@ -141,7 +141,7 @@
     }
   },
   "general_schieber": {
-    "deHash": "2f641a56fc1c78e965713e2b19f6f74ff9eead20f8af0797d51aa500822d69b6",
+    "deHash": "fa2ba8940ec3c0fbe80ac8b482b96080a56a8806d7a7afb9c1eaddd6713a48db",
     "deStand": "fa07757",
     "fr": {
       "uebersetzt": "2026-12-22",
@@ -155,7 +155,7 @@
       "uebersetzt": "2026-12-22",
       "lektorat": "freigegeben",
       "freigabe": "FEILE-Siegel 2026-12-22, ohne Lektor von aussen",
-      "deHash": "2f641a56fc1c78e965713e2b19f6f74ff9eead20f8af0797d51aa500822d69b6"
+      "deHash": "fa2ba8940ec3c0fbe80ac8b482b96080a56a8806d7a7afb9c1eaddd6713a48db"
     }
   },
   "jassapps_jass_fuer_windows": {
@@ -176,7 +176,7 @@
     }
   },
   "jassapps_jassguru": {
-    "deHash": "48dabf111d57d855b5961a17d7a21c7bd943805adadf83cd112cb87f05530e19",
+    "deHash": "9006d72dab44a066062b503b0cae8d778713cde5b54c47d9591ce86f54f0792c",
     "deStand": "703b2c2",
     "fr": {
       "uebersetzt": "2026-12-22",
@@ -190,7 +190,7 @@
       "uebersetzt": "2026-12-22",
       "lektorat": "freigegeben",
       "freigabe": "FEILE-Siegel 2026-12-22, ohne Lektor von aussen",
-      "deHash": "48dabf111d57d855b5961a17d7a21c7bd943805adadf83cd112cb87f05530e19"
+      "deHash": "9006d72dab44a066062b503b0cae8d778713cde5b54c47d9591ce86f54f0792c"
     }
   },
   "jassapps_jassstube": {
@@ -351,7 +351,7 @@
     }
   },
   "variants_family_guggitaler": {
-    "deHash": "e8d6673ddb0d82af1b291853d5871b6803c2bd40a36abc48bddc075ee6d3dcf4",
+    "deHash": "da3f9007d30eb7ecdbd22780b452585740e4e86c8ffc6e7fdd96dc9b242925ae",
     "deStand": "259cd77",
     "fr": {
       "uebersetzt": "2026-12-20",
@@ -402,7 +402,7 @@
     }
   },
   "variants_learning_tschau_sepp": {
-    "deHash": "1640caa60a25f4424567b3e8fc53351a29934478630d6fc272dfb4a3d0e143c9",
+    "deHash": "95ea9dfcfc92252d455bc50865240a0a8cdaac2263a8a081755677906ba21beb",
     "deStand": "6c8509e",
     "fr": {
       "uebersetzt": "2026-12-22",
@@ -471,7 +471,7 @@
     }
   },
   "variants_multi_player_rumba": {
-    "deHash": "67112d95c2248a208b7c5f3bb6ca9505d020a69dd44ca3e16db15549754cd643",
+    "deHash": "7d4c005e92ad8542aa0750b4569d27e0adfbf7878c9e93217f24c04b2bdb522d",
     "deStand": "259cd77",
     "fr": {
       "uebersetzt": "2026-12-20",
@@ -488,7 +488,7 @@
     }
   },
   "variants_multi_player_zwick_jass": {
-    "deHash": "ed211b9f47f2e04a787b90ec02a9f835ab4d1f397da699345ac47c1e243fb3fc",
+    "deHash": "c124f41462f7a85192a13bb952b83086c08de1d6c03d33762ef6b25b12f4e830",
     "deStand": "259cd77",
     "fr": {
       "uebersetzt": "2026-12-20",
@@ -539,7 +539,7 @@
     }
   },
   "variants_specialty_schaufel_dame": {
-    "deHash": "6c02fad34f53d558d58f9413e8356cd1d4fc977d01839b366a39953fac221a27",
+    "deHash": "cc0355777dd1f3efde7ea8a18ec693d7b41d221a864aa47978f558616dac949c",
     "deStand": "259cd77",
     "fr": {
       "uebersetzt": "2026-12-20",
@@ -573,7 +573,7 @@
     }
   },
   "variants_specialty_zuger_drei": {
-    "deHash": "dc6a9526b6cdd76a5b3bcf0c17e6998a3d2c98f5e88f07e764023d8d2df4f56d",
+    "deHash": "245f41c4ff61b11f2ab2e861378ed9d1f408ace3502813b5e7c5aa97e91e218a",
     "deStand": "259cd77",
     "fr": {
       "uebersetzt": "2026-12-20",
@@ -607,7 +607,7 @@
     }
   },
   "variants_strategic_aucho_vier": {
-    "deHash": "50efe13c292e556b2c54724ad62ebe575a5d8ce23aa253752d6c583ab936360d",
+    "deHash": "3ba8d8cb76b86b89380a376b9e67a4b0b6453ce475e903e0bbd03dace4a3f4e5",
     "deStand": "6c8509e",
     "fr": {
       "uebersetzt": "2026-12-22",
@@ -642,7 +642,7 @@
     }
   },
   "variants_strategic_bieder": {
-    "deHash": "0d8f10c44dd74c2fd9220ac0410e23077244eb3c3bb92829fd7411b716fa062b",
+    "deHash": "52ef2c9e66ae129663d0185094f86f34fd3334d8e9370aeacdb9a23ba48f28fd",
     "deStand": "6c8509e",
     "fr": {
       "uebersetzt": "2026-12-22",
@@ -693,7 +693,7 @@
     }
   },
   "variants_strategic_differenzler_offen": {
-    "deHash": "660acd00cde6dd6f6ec3f22ec5f97b8f88225df2e870a50bc00079cadf1c6767",
+    "deHash": "646f6762bf93394942f1c4e0f649f602a7533b2e8d6a3656f4164c04df149416",
     "deStand": "6c8509e",
     "fr": {
       "uebersetzt": "2026-12-22",
@@ -710,7 +710,7 @@
     }
   },
   "variants_strategic_differenzler_verdeckt": {
-    "deHash": "15c228bbc422f540dd36f8e4ba3d67dcef7a8b4460aeeec902f0068ef7a7ded4",
+    "deHash": "cfcb610fbe080dbaf068935147193276c135e6d8df65a8ce381232132f69d1aa",
     "deStand": "6c8509e",
     "fr": {
       "uebersetzt": "2026-12-22",
@@ -727,7 +727,7 @@
     }
   },
   "variants_strategic_handjass": {
-    "deHash": "82205c932e6063f4bc8283c758d286431f6ca0ce9a287162e2a7e909cccfff6c",
+    "deHash": "4d719a8b55f26156f12997b3c40b136e2c3502ebfd146551e023e468087433e9",
     "deStand": "259cd77",
     "fr": {
       "uebersetzt": "2026-12-20",
@@ -744,7 +744,7 @@
     }
   },
   "variants_strategic_handjass_bessern_drei": {
-    "deHash": "538a3d1379178b8716b8c2077faedb40dab8f9ffc4ceb778c583e50f66c019e0",
+    "deHash": "7ed76e4a2bd4e96b43202e4b278bc6b06bae1c80e460ebf0b3a55709428c813f",
     "deStand": "259cd77",
     "fr": {
       "uebersetzt": "2026-12-20",
@@ -917,7 +917,7 @@
     }
   },
   "variants_two_player_handjass_bessern": {
-    "deHash": "8a356ec1903ac1dd719291278c2b6943049b657be8f3a06a92fa9cbd3383e669",
+    "deHash": "3bc2448b185d684fca14b75416582510977d78a00f092183b338e5fc9d579ed0",
     "deStand": "259cd77",
     "fr": {
       "uebersetzt": "2026-12-20",
@@ -1206,7 +1206,7 @@
     }
   },
   "general_dealing_methods": {
-    "deHash": "fd1456db35e43ee99f55aecc372191dc67f4f47669a0c96907ae37514c0d6cc8",
+    "deHash": "4939509c37ac5ad87fa8f271a149e85ae7a80825c2c01e3656684c84eed78b14",
     "deStand": "b82d926",
     "fr": {
       "uebersetzt": "2026-12-22",
@@ -1240,7 +1240,7 @@
     }
   },
   "general_geography_regions": {
-    "deHash": "f37f2ccb3c14260b8c94a7d3fd42ef2447fd2d203685dcdba148299e35ef62dc",
+    "deHash": "2fdc6b40daa8c72a32db5cbbc9df829e90588906a6332efedfa7fbd669758afc",
     "deStand": "b82d926",
     "fr": {
       "uebersetzt": "2026-12-22",
@@ -1377,7 +1377,7 @@
     }
   },
   "ausspiel": {
-    "deHash": "917ea0d710c841a9473deade0487b706ff65d68582b5cd7d0381c5bd9d9925f5",
+    "deHash": "2d0e84d98a0e9f79effe041bb9975bdffb84dc6172f81b462aa190e4fb97e664",
     "deStand": "703b2c2",
     "fr": {
       "uebersetzt": "2026-12-22",
@@ -1391,7 +1391,7 @@
       "uebersetzt": "2026-12-23",
       "lektorat": "freigegeben",
       "freigabe": "FEILE-Siegel 2026-12-23, ohne Lektor von aussen",
-      "deHash": "917ea0d710c841a9473deade0487b706ff65d68582b5cd7d0381c5bd9d9925f5"
+      "deHash": "2d0e84d98a0e9f79effe041bb9975bdffb84dc6172f81b462aa190e4fb97e664"
     }
   },
   "bodentrumpf": {
@@ -1413,7 +1413,7 @@
     }
   },
   "trumpfansage": {
-    "deHash": "2b0d27f396ea71a3bb2f34090b083aba85650de1dcb8ed7eff9f0179a63d6750",
+    "deHash": "cb6bd93657be702f34ba64b3e7b8a921b9ab1138fc935d9b46c2e9805640e54c",
     "deStand": "b82d926",
     "fr": {
       "uebersetzt": "2026-12-22",
@@ -1447,7 +1447,7 @@
     }
   },
   "general_game_end": {
-    "deHash": "f41098b9670ab12415d864b84e8f2c1d405e2ba36a7d03bcb382c810a2d5f21d",
+    "deHash": "33fa9a93dc09b9793c348088976019c369a5ed7006486094de17ad5e2cef409d",
     "deStand": "b82d926",
     "fr": {
       "uebersetzt": "2026-12-22",
@@ -1498,7 +1498,7 @@
     }
   },
   "spielverlust": {
-    "deHash": "f4064964db2873b4627c75767076c7c0021d323bda82f755ee1a8990aabfb951",
+    "deHash": "8685ae3d84294ea6aba4a1606fd1e4f0bb03acd65b418275fe034f1ec38b4731",
     "deStand": "66dd1ae",
     "fr": {
       "uebersetzt": "2026-12-22",
@@ -1998,7 +1998,7 @@
     }
   },
   "expressions_trumpffarbe": {
-    "deHash": "89d303dd2095fac23fea0ee3a01d69f8d1328182622e9f2a4b1fe9302a0952f8",
+    "deHash": "8ece80b228dddb0c9ebec56c3c42be069737953a89dfcbc6c0ee1307d313742d",
     "deStand": "b82d926",
     "fr": {
       "uebersetzt": "2026-12-22",
@@ -2117,7 +2117,7 @@
     }
   },
   "expressions_kartenfarben": {
-    "deHash": "4b80f597dc1d66d157de70c765e28a931a49e61252e764b8f353e0a93058871f",
+    "deHash": "f3a9f0e5f747ce59ad47c52f7c96bdec9b0dc770cf2e64ce877c72bdf867c76a",
     "deStand": "66dd1ae",
     "fr": {
       "uebersetzt": "2026-12-22",
@@ -2134,7 +2134,7 @@
     }
   },
   "jassen_lernen": {
-    "deHash": "4d14ee08c08657af2babccb0369cef7c87d44a1ac88fca4745dea275ccda486d",
+    "deHash": "2dce3f19ab564aa69d9bb4b8e240b8a3725d8717a2b53fc8506572cb54631c56",
     "deStand": "fa07757",
     "fr": {
       "uebersetzt": "2026-12-22",
@@ -2148,7 +2148,7 @@
       "uebersetzt": "2026-12-22",
       "lektorat": "freigegeben",
       "freigabe": "FEILE-Siegel 2026-12-22, ohne Lektor von aussen",
-      "deHash": "4d14ee08c08657af2babccb0369cef7c87d44a1ac88fca4745dea275ccda486d"
+      "deHash": "2dce3f19ab564aa69d9bb4b8e240b8a3725d8717a2b53fc8506572cb54631c56"
     }
   },
   "jass_ki": {
@@ -2289,7 +2289,7 @@
     }
   },
   "history_etymology_matsch": {
-    "deHash": "8c1c88e83e96ed13a31271f58836afe8879b9c3d7ce1995653867483a45e317d",
+    "deHash": "f7edc001bd0845f4dc8d0e076090fb0671c93e3b6beca57d987e8ae9361279c5",
     "deStand": "66dd1ae",
     "fr": {
       "uebersetzt": "2026-12-22",
@@ -3234,7 +3234,7 @@
     }
   },
   "schieber_taktiken_hoch_tief": {
-    "deHash": "5b471e6aa999fc70efb5095847bf2176aebf2da3ee545bf337c1a89e2c4d2ac9",
+    "deHash": "b049c69624bb17871a0fabd4129d5c2ab7ffcf8d89a830ebc00f9f194affb789",
     "deStand": "703b2c2",
     "fr": {
       "uebersetzt": "2026-12-22",
@@ -3248,11 +3248,11 @@
       "uebersetzt": "2026-12-22",
       "lektorat": "freigegeben",
       "freigabe": "FEILE-Siegel 2026-12-22, ohne Lektor von aussen",
-      "deHash": "5b471e6aa999fc70efb5095847bf2176aebf2da3ee545bf337c1a89e2c4d2ac9"
+      "deHash": "b049c69624bb17871a0fabd4129d5c2ab7ffcf8d89a830ebc00f9f194affb789"
     }
   },
   "schieber_taktiken_querverwerfen": {
-    "deHash": "b8d6996dfd2c41025ab64f7a9c79ac251ddcb0100c9e29bed8b5f71bcb4df5eb",
+    "deHash": "ff0ca8e701ce982aa958eba2736ebfe53b835810b15859e5cdc909fddff5f253",
     "deStand": "1eee344",
     "fr": {
       "uebersetzt": "2026-12-22",
@@ -3322,7 +3322,7 @@
     }
   },
   "schieber_taktiken_verwerfen_slalom": {
-    "deHash": "9a4f9dc4fdeb89b4ca8ec5ca02ec7ff7e97a7bcee9e63f700551c5db458b0fc6",
+    "deHash": "78974de036c70662281b0970abfde7c0b3038a7eb0a3acc7ca36cea937422418",
     "deStand": "8190af0",
     "fr": {
       "uebersetzt": "2026-12-22",
@@ -3357,7 +3357,7 @@
     }
   },
   "schieber_taktiken_austrumpfen": {
-    "deHash": "066ec61e6a87f10a74f711cb5f77053559d4405ea09270b11d4f410be705ddc9",
+    "deHash": "9ded315f0a5f3028ee39a60d89b9c2b860740d4091d52a3e3abf3935381e9066",
     "deStand": "703b2c2",
     "fr": {
       "uebersetzt": "2026-12-22",
@@ -3371,7 +3371,7 @@
       "uebersetzt": "2026-12-22",
       "lektorat": "freigegeben",
       "freigabe": "FEILE-Siegel 2026-12-22, ohne Lektor von aussen",
-      "deHash": "066ec61e6a87f10a74f711cb5f77053559d4405ea09270b11d4f410be705ddc9"
+      "deHash": "9ded315f0a5f3028ee39a60d89b9c2b860740d4091d52a3e3abf3935381e9066"
     }
   },
   "schieber_studie_schieben_ansagen_austrumpfen": {
@@ -3410,7 +3410,7 @@
     }
   },
   "variants_strategic_differenzler": {
-    "deHash": "977bb1dbfdb21ad6bab453a3ce06fc3c8d460b97f72a8c09abbd1bfc23f6aa5f",
+    "deHash": "dd304fa7dd0e8f817513758529429643db69cf027321d8cc0bdd1f17ec79c774",
     "deStand": "1eee344",
     "fr": {
       "uebersetzt": "2026-12-22",
