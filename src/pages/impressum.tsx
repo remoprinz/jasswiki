@@ -39,11 +39,6 @@ const ImpressumPage = () => {
         <p className="mb-4 text-black">
           Fragen und Korrekturen: <a href="mailto:remo@jasswiki.ch" className="text-[#274823] underline hover:text-[#ff0000]">remo@jasswiki.ch</a>
         </p>
-        <p className="mb-4 text-black">
-          An den Inhalten arbeitet Fabian Cadonau von{' '}
-          <a href="https://trumpf-as.ch" target="_blank" rel="noopener noreferrer" className="text-[#274823] underline hover:text-[#ff0000]">Trumpf-As.ch</a>{' '}
-          mit.
-        </p>
 
         <h2 className="text-2xl font-semibold mb-3 !text-[#ff0000] mt-8">Anerkennung</h2>
         <p className="mb-4 text-black">
