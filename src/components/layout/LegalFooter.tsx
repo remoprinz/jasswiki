@@ -18,7 +18,8 @@ const JassenLinks = ({ className }: { className: string }) => (
 );
 
 // Pflichtlinks auf jeder Seite, in der Sprache der Seite (RICHTSCHNUR 27.12.2026). Aussehen KELLE 1: leiser als die Zeile
-// darüber, Unterstrich bei Hover und Fokus, Tippfläche 44 hoch. Der Punkt hängt am Link davor und bleibt am Zeilenende.
+// darüber, Unterstrich bei Hover und Fokus, Tippfläche 44 hoch, Zeilen 34 auseinander.
+// Der Punkt (20 breit) steht vor jedem Link und ragt am Zeilenanfang links hinaus, dort schneidet ihn die Liste ab.
 const RECHTSSEITEN = [
   { href: '/datenschutz/', wort: 'fuss.datenschutz' },
   { href: '/impressum/', wort: 'fuss.impressum' },
@@ -28,13 +29,13 @@ const RECHTSSEITEN = [
 const RechtsLinks = ({ className }: { className: string }) => {
   const { t } = useRahmen();
   return (
-    <ul className={`flex flex-wrap gap-x-2 font-inter text-[#c2c2c2] ${className}`}>
-      {RECHTSSEITEN.map(({ href, wort }, i) => (
-        <li key={href} className="flex items-center gap-x-2 whitespace-nowrap">
+    <ul className={`flex flex-wrap overflow-hidden py-[5px] font-inter text-[#c2c2c2] ${className}`}>
+      {RECHTSSEITEN.map(({ href, wort }) => (
+        <li key={href} className="-my-[5px] -ml-5 mr-5 flex items-center whitespace-nowrap">
+          <span aria-hidden="true" className="w-5 text-center">·</span>
           <a href={href} className="inline-flex min-h-[44px] items-center hover:underline focus-visible:underline">
             {t(wort)}
           </a>
-          {i < RECHTSSEITEN.length - 1 && <span aria-hidden="true">·</span>}
         </li>
       ))}
     </ul>
