@@ -176,21 +176,21 @@
     }
   },
   "jassapps_jassguru": {
-    "deHash": "48dabf111d57d855b5961a17d7a21c7bd943805adadf83cd112cb87f05530e19",
-    "deStand": "703b2c2",
+    "deHash": "bf0252bf715a1555497fbd033c1350474c9ccc3e5175b0ea6e6d581c2ff6eaad",
+    "deStand": "ad4bf0b",
     "fr": {
-      "uebersetzt": "2026-12-22",
+      "uebersetzt": "2026-12-27",
       "lektorat": "offen"
     },
     "it": {
-      "uebersetzt": "2026-12-22",
+      "uebersetzt": "2026-12-27",
       "lektorat": "offen"
     },
     "en": {
-      "uebersetzt": "2026-12-22",
+      "uebersetzt": "2026-12-27",
       "lektorat": "freigegeben",
       "freigabe": "FEILE-Siegel 2026-12-22, ohne Lektor von aussen",
-      "deHash": "48dabf111d57d855b5961a17d7a21c7bd943805adadf83cd112cb87f05530e19"
+      "deHash": "bf0252bf715a1555497fbd033c1350474c9ccc3e5175b0ea6e6d581c2ff6eaad"
     }
   },
   "jassapps_jassstube": {
@@ -211,21 +211,21 @@
     }
   },
   "jassapps_jasstafel": {
-    "deHash": "af60c1b596b081559fec54cdbf4fc240bf2150987ab602c2f7eb67893dcc8593",
-    "deStand": "703b2c2",
+    "deHash": "026bb19ace643c841845ab2b9ad8c7a7796457ec146c8fd797fb3a82ebf674b4",
+    "deStand": "ad4bf0b",
     "fr": {
-      "uebersetzt": "2026-12-22",
+      "uebersetzt": "2026-12-27",
       "lektorat": "offen"
     },
     "it": {
-      "uebersetzt": "2026-12-22",
+      "uebersetzt": "2026-12-27",
       "lektorat": "offen"
     },
     "en": {
-      "uebersetzt": "2026-12-22",
+      "uebersetzt": "2026-12-27",
       "lektorat": "freigegeben",
       "freigabe": "FEILE-Siegel 2026-12-22, ohne Lektor von aussen",
-      "deHash": "af60c1b596b081559fec54cdbf4fc240bf2150987ab602c2f7eb67893dcc8593"
+      "deHash": "026bb19ace643c841845ab2b9ad8c7a7796457ec146c8fd797fb3a82ebf674b4"
     }
   },
   "matsch": {
@@ -300,18 +300,18 @@
     }
   },
   "variants_family_coiffeur_schieber": {
-    "deHash": "eb41a5165fa1f68295fe415ea58808d347da4a2e6eb9fd8d79838509ce462766",
-    "deStand": "57e5abc",
+    "deHash": "80bfca854a7f8cc8f785c6c7b48e16ae96188b9e99ce216c5b566d19f628791c",
+    "deStand": "ad4bf0b",
     "fr": {
-      "uebersetzt": "2026-12-22",
+      "uebersetzt": "2026-12-27",
       "lektorat": "offen"
     },
     "it": {
-      "uebersetzt": "2026-12-22",
+      "uebersetzt": "2026-12-27",
       "lektorat": "offen"
     },
     "en": {
-      "uebersetzt": "2026-12-22",
+      "uebersetzt": "2026-12-27",
       "lektorat": "freigegeben",
       "freigabe": "FEILE-Siegel 2026-12-22, ohne Lektor von aussen"
     }
@@ -2134,21 +2134,21 @@
     }
   },
   "jassen_lernen": {
-    "deHash": "4d14ee08c08657af2babccb0369cef7c87d44a1ac88fca4745dea275ccda486d",
-    "deStand": "fa07757",
+    "deHash": "9ac41ff3697ee0d0f200c0806cbd9a5340815057403a9b2ccdb8c7cd7ce967cc",
+    "deStand": "ad4bf0b",
     "fr": {
-      "uebersetzt": "2026-12-22",
+      "uebersetzt": "2026-12-27",
       "lektorat": "offen"
     },
     "it": {
-      "uebersetzt": "2026-12-22",
+      "uebersetzt": "2026-12-27",
       "lektorat": "offen"
     },
     "en": {
-      "uebersetzt": "2026-12-22",
+      "uebersetzt": "2026-12-27",
       "lektorat": "freigegeben",
       "freigabe": "FEILE-Siegel 2026-12-22, ohne Lektor von aussen",
-      "deHash": "4d14ee08c08657af2babccb0369cef7c87d44a1ac88fca4745dea275ccda486d"
+      "deHash": "9ac41ff3697ee0d0f200c0806cbd9a5340815057403a9b2ccdb8c7cd7ce967cc"
     }
   },
   "jass_ki": {
