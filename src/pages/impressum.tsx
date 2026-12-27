@@ -3,6 +3,9 @@ import { useEffect } from 'react';
 import { LexikonLayout } from '@/components/layout/LexikonLayout';
 import { SeoHead } from '@/components/layout/SeoHead';
 
+/** Tag des Livegangs, beim Deploy setzen. */
+const STAND = '[Datum des Livegangs]';
+
 const ImpressumPage = () => {
   const breadcrumbItems = [
     { name: 'Start', href: '/' },
@@ -27,77 +30,50 @@ const ImpressumPage = () => {
         description="Impressum und Kontaktinformationen von JassWiki"
       />
       <LexikonLayout breadcrumbItems={breadcrumbItems}>
-        <h1 className="text-3xl font-bold mb-6 text-white">Impressum</h1>
+        <h1 className="text-3xl font-bold mb-6 !text-[#ff0000]">Impressum</h1>
         
-        <h2 className="text-2xl font-semibold mb-3 text-white mt-8">Betreiber</h2>
-        <p className="mb-4 text-gray-300">
-          <strong>JassWiki.ch</strong> wird betrieben von:
+        <p className="mb-4 text-black">
+          JassWiki ist eine Initiative des{' '}
+          <a href="https://jassverband.ch" target="_blank" rel="noopener noreferrer" className="text-[#274823] underline hover:text-[#ff0000]">Jassverbands Schweiz</a>.
         </p>
-        <p className="mb-4 text-gray-300">
-          <strong>Remo Prinz</strong><br />
-          Zürich, Schweiz
-        </p>
-        <p className="mb-4 text-gray-300">
-          E-Mail: <a href="mailto:remo@jasswiki.ch" className="text-green-400 hover:text-green-300 underline">remo@jasswiki.ch</a><br />
-          Website: <a href="https://jasswiki.ch" target="_blank" rel="noopener noreferrer" className="text-green-400 hover:text-green-300 underline">JassWiki.ch</a>
+        <p className="mb-4 text-black">
+          Fragen und Korrekturen: <a href="mailto:remo@jasswiki.ch" className="text-[#274823] underline hover:text-[#ff0000]">remo@jasswiki.ch</a>
         </p>
 
-        <h2 className="text-2xl font-semibold mb-3 text-white mt-8">Inhaltliche Verantwortung</h2>
-        <p className="mb-4 text-gray-300">
-          Die Inhalte von JassWiki.ch werden gemeinsam erstellt und gepflegt von:
-        </p>
-        <ul className="list-disc list-inside mb-4 text-gray-300 space-y-2">
-          <li>
-            <strong>Remo Prinz</strong>, Betreiber von <a href="https://jassguru.ch" target="_blank" rel="noopener noreferrer" className="text-green-400 hover:text-green-300 underline">JassGuru.ch</a>
-          </li>
-          <li>
-            <strong>Fabian Cadonau</strong>, Betreiber von <a href="https://trumpf-as.ch" target="_blank" rel="noopener noreferrer" className="text-green-400 hover:text-green-300 underline">Trumpf-As.ch</a>
-          </li>
-        </ul>
-
-        <h2 className="text-2xl font-semibold mb-3 text-white mt-8">Anerkennung</h2>
-        <p className="mb-4 text-gray-300">
+        <h2 className="text-2xl font-semibold mb-3 !text-[#ff0000] mt-8">Anerkennung</h2>
+        <p className="mb-4 text-black">
           Jassen ist vom Bundesamt für Kultur (BAK) als{' '}
-          <a href="https://www.lebendige-traditionen.ch/de/jassen" target="_blank" rel="noopener noreferrer" className="text-green-400 hover:text-green-300 underline">
+          <a href="https://www.lebendige-traditionen.ch/de/jassen" target="_blank" rel="noopener noreferrer" className="text-[#274823] underline hover:text-[#ff0000]">
             lebendige Tradition der Schweiz
           </a>{' '}
           anerkannt. JassWiki führt das offizielle Logo «Lebendige Traditionen» mit Genehmigung des BAK.
         </p>
 
-        <h2 className="text-2xl font-semibold mb-3 text-white mt-8">Haftungsausschluss</h2>
-        <p className="mb-4 text-gray-300">
+        <h2 className="text-2xl font-semibold mb-3 !text-[#ff0000] mt-8">Haftungsausschluss</h2>
+        <p className="mb-4 text-black">
           <strong>Inhalt:</strong> Die Inhalte dieser Webseite wurden mit grösster Sorgfalt erstellt. 
           Für die Richtigkeit, Vollständigkeit und Aktualität der Inhalte können wir jedoch keine Gewähr übernehmen.
         </p>
-        <p className="mb-4 text-gray-300">
+        <p className="mb-4 text-black">
           <strong>Links:</strong> Unser Angebot enthält Links zu externen Webseiten Dritter, auf deren Inhalte wir keinen Einfluss haben. 
           Für die Inhalte der verlinkten Seiten ist stets der jeweilige Anbieter oder Betreiber der Seiten verantwortlich.
         </p>
 
-        <h2 className="text-2xl font-semibold mb-3 text-white mt-8">Urheberrecht und Quellen</h2>
-        <p className="mb-4 text-gray-300">
+        <h2 className="text-2xl font-semibold mb-3 !text-[#ff0000] mt-8">Urheberrecht und Quellen</h2>
+        <p className="mb-4 text-black">
           JassWiki.ch ist eine <strong>gemeinnützige Wissensdatenbank</strong> zum Schweizer Jass. 
           Die Inhalte basieren auf verschiedenen öffentlichen Quellen, Regelbüchern, historischen Dokumenten und Expertenwissen.
         </p>
-        <p className="mb-4 text-gray-300">
-          Wo immer möglich, werden Quellen angegeben (siehe <Link href="/quellen" className="text-green-400 hover:text-green-300 underline">Quellenverzeichnis</Link>). 
+        <p className="mb-4 text-black">
+          Wo immer möglich, werden Quellen angegeben (siehe <Link href="/quellen" className="text-[#274823] underline hover:text-[#ff0000]">Quellenverzeichnis</Link>). 
           Die redaktionelle Zusammenstellung, Strukturierung und Aufbereitung der Inhalte auf JassWiki.ch ist urheberrechtlich geschützt.
         </p>
-        <p className="mb-4 text-gray-300">
+        <p className="mb-4 text-black">
           Die Inhalte von JassWiki.ch dienen der Dokumentation und Weitergabe von Jass-Wissen als Teil des kulturellen Erbes der Schweiz. 
           Eine nichtkommerzielle Nutzung zu Bildungszwecken ist ausdrücklich erwünscht.
         </p>
 
-        <h2 className="text-2xl font-semibold mb-3 text-white mt-8">Kontakt</h2>
-        <p className="mb-4 text-gray-300">
-          Bei Fragen, Anregungen oder Korrekturen zu den Inhalten von JassWiki.ch kannst du uns gerne kontaktieren:
-        </p>
-        <p className="mb-4 text-gray-300">
-          E-Mail: <a href="mailto:remo@jasswiki.ch" className="text-green-400 hover:text-green-300 underline">remo@jasswiki.ch</a><br />
-          Website: <a href="https://jasswiki.ch" target="_blank" rel="noopener noreferrer" className="text-green-400 hover:text-green-300 underline">JassWiki.ch</a>
-        </p>
-
-        <p className="mt-8 text-sm text-gray-500">Stand: Dezember 2025</p>
+        <p className="mt-8 text-sm text-[#6b6b6b]">Stand: {STAND}</p>
       </LexikonLayout>
     </>
   );
