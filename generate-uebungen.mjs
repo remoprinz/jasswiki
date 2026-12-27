@@ -69,10 +69,9 @@ const ZUORDNUNG = {
   schieber_taktiken_verwerfen: { thema: 'Verwerfen', rubrik: 'Verwerfen', fest: '2026-10-30', seite: 'verwerfen', anker: 'Blätter zum Verwerfen üben' },
   schieber_taktiken_anziehen: { thema: 'Anziehen', rubrik: 'Anziehen', fest: '2026-10-09', seite: 'anziehen', anker: 'Blätter zum Anziehen üben' },
   expressions_schmieren: { thema: 'Schmieren', rubrik: 'Schmieren', fest: '2026-10-18', seite: 'schmieren', anker: 'Blätter zum Schmieren üben' },
-  // Klemmen (SCHIRI 24.11.2026): Die Blätter der Rubrik Klemmen laufen alle vor der Video-Maschine.
-  // Fest ist darum 16.11. (Rubrik Anziehen, mit Film): Du hältst das Eichel-Ass zurück, spielst im
-  // 3. Stich den Ober («Spiele nicht das Ass») und holst im 4. Stich mit dem Ass den König.
-  expressions_klemmen: { thema: 'Klemmen', rubrik: 'Klemmen', fest: '2026-11-16', seite: 'klemmen', anker: 'Blätter zum Klemmen üben' },
+  // Klemmen (SCHIRI 27.12.2026): 17.12., Rubrik Klemmen, mit Film. Im 4. Stich bleibt das Rosen-Ass in der
+  // Hand, weil rechts noch Trumpf sitzt. Ersetzt 16.11.: DOK-DOC fand dort keinen ehrlichen Weg zum Matsch.
+  expressions_klemmen: { thema: 'Klemmen', rubrik: 'Klemmen', fest: '2026-12-17', seite: 'klemmen', anker: 'Blätter zum Klemmen üben' },
   // Nachschmeissen: kein Blatt mit Film zeigt den Regelfall aus Sicht des Spielers (Stand 24.11.2026).
   // Bis ein Lehrfilm dazu entsteht, zeigt der Block das neueste Blatt der Rubrik.
   expressions_nachschmeissen: { thema: 'Nachschmeissen', rubrik: 'Nachschmeissen', seite: 'nachschmeissen', anker: 'Blätter zum Nachschmeissen üben' },
