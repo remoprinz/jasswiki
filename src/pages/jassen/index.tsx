@@ -30,6 +30,11 @@ const FAQS = [
     question: 'Wie geht Jassen?',
     answer: 'Vier Personen bilden zwei Teams (die Partner sitzen sich gegenüber) und erhalten je 9 der 36 Karten. Eine Farbe wird zum Trumpf bestimmt. Der Reihe nach spielt jede Person eine Karte. Wer die ausgespielte Farbe hat, muss sie spielen. Mit einem Trumpf darf man jederzeit abstechen. Den Stich gewinnt die höchste Trumpfkarte. Liegt kein Trumpf im Stich, gewinnt die höchste Karte der ausgespielten Farbe. Wer den Stich macht, spielt die nächste Karte aus. Gezählt werden die Kartenpunkte der gewonnenen Stiche, 157 pro Runde. Die häufigste Variante ist der Schieber.',
   },
+  // 1c. Lernen (Remo 27.12.2026)
+  {
+    question: 'Wo kann man jassen lernen?',
+    answer: 'Online in der Jassschule von JassGuru, der App des Jassverbands Schweiz: elf Lektionen von den Karten bis zum ersten ganzen Spiel. Der Weg in sechs Schritten steht hier im JassWiki unter «Jassen lernen».',
+  },
   // 2. Wie funktioniert die beliebteste Variante?
   {
     question: 'Wie geht Schieber?',
