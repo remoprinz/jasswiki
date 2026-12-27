@@ -90,7 +90,7 @@
     }
   },
   "expressions_weis": {
-    "deHash": "55b8c3c226d06604794fb3c8dc5dd468c9058907bd013ac15834a83db3db86b6",
+    "deHash": "50122338836789680ef16477671f0f9fa9533a7734bc545e20bda38ae3b18481",
     "deStand": "57e5abc",
     "fr": {
       "uebersetzt": "2026-12-22",
@@ -141,7 +141,7 @@
     }
   },
   "general_schieber": {
-    "deHash": "2f641a56fc1c78e965713e2b19f6f74ff9eead20f8af0797d51aa500822d69b6",
+    "deHash": "6b533392ca701d88b09b369287d33d49e40a61f0a70e38ba2dd2e9189f5faf43",
     "deStand": "fa07757",
     "fr": {
       "uebersetzt": "2026-12-22",
@@ -155,7 +155,7 @@
       "uebersetzt": "2026-12-22",
       "lektorat": "freigegeben",
       "freigabe": "FEILE-Siegel 2026-12-22, ohne Lektor von aussen",
-      "deHash": "2f641a56fc1c78e965713e2b19f6f74ff9eead20f8af0797d51aa500822d69b6"
+      "deHash": "6b533392ca701d88b09b369287d33d49e40a61f0a70e38ba2dd2e9189f5faf43"
     }
   },
   "jassapps_jass_fuer_windows": {
@@ -985,7 +985,7 @@
     }
   },
   "weis_rules_stock": {
-    "deHash": "1aaf2f9847fd0aeeea7e1b700b71ac7e5e31d8cc7067eeb3729b689989ece311",
+    "deHash": "b71188cb99ad903159b157ec9af11cb5d93977fd569f9d548983ee72f760ea5e",
     "deStand": "57e5abc",
     "fr": {
       "uebersetzt": "2026-12-22",
@@ -1002,7 +1002,7 @@
     }
   },
   "ausmachregel": {
-    "deHash": "176d5118703ce08673919748de61ea4e63f0ca499c44b782f637cb7fbabb524a",
+    "deHash": "5319ad8761bb6b9cc1d4e5c88f924c2893f7f919e4c1a64cfd146953f7187d77",
     "deStand": "1eee344",
     "fr": {
       "uebersetzt": "2026-12-22",
@@ -1532,7 +1532,7 @@
     }
   },
   "regeln_tischregel": {
-    "deHash": "7e4e109c84e0b4686183d5984eecea3f80b51ecf2855e21bfa415a4ee73a5519",
+    "deHash": "9e1feaf3a78deaea66914758ecfa852ec45cb3dd79b577a61e102138be5c7f00",
     "deStand": "b82d926",
     "fr": {
       "uebersetzt": "2026-12-22",
@@ -2134,7 +2134,7 @@
     }
   },
   "jassen_lernen": {
-    "deHash": "8ef07867898f143d16615297e1f9c4a9779ec16a31152ec6689fb19a5d04aef6",
+    "deHash": "25060233f6ebd793c961cd3675168d82921bec7f83ad19b7c44ef7dd5a06672e",
     "deStand": "ad4bf0b",
     "fr": {
       "uebersetzt": "2026-12-27",
@@ -2148,7 +2148,7 @@
       "uebersetzt": "2026-12-27",
       "lektorat": "freigegeben",
       "freigabe": "FEILE-Siegel 2026-12-22, ohne Lektor von aussen",
-      "deHash": "8ef07867898f143d16615297e1f9c4a9779ec16a31152ec6689fb19a5d04aef6"
+      "deHash": "25060233f6ebd793c961cd3675168d82921bec7f83ad19b7c44ef7dd5a06672e"
     }
   },
   "jass_ki": {
@@ -2909,7 +2909,7 @@
     }
   },
   "expressions_stich": {
-    "deHash": "a739d17bb8a199bdcfb63acf751c2746e1fa28e2b53f051b0cb2752bfdbf772a",
+    "deHash": "179ac7012a7a2044b696c6ab2a4d3718481087bac99a648980fa6cbbe9c2de81",
     "deStand": "1eee344",
     "fr": {
       "uebersetzt": "2026-12-22",
