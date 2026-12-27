@@ -4706,7 +4706,7 @@
   },
   "jassapps_swissjass": {
     "id": "jassapps_swissjass",
-    "text": "SwissJass+ ist eine Jass-App von Sweetware für iPhone, iPad und Android. Man jasst gegen den Computer, über WLAN oder Bluetooth und online mit anderen. Stand: November 2026.\n\n## Jassarten\n\n- Schieber (siehe Begriff \"general_schieber\"): einfach, doppelt, Obenabe und Undenufe, Slalom. Trumpf-Faktoren, Wys und Zielpunkte lassen sich einstellen\n- Coiffeur (siehe Begriff \"variants_family_coiffeur_schieber\")\n- Differenzler (siehe Begriff \"variants_strategic_differenzler\"), die Zahl der Runden ist wählbar\n\nGespielt wird mit französischen oder Deutschschweizer Karten.\n\n## Funktionen\n\n- Online jassen mit anderen, auch in einem Raum mit Passwort\n- Spiele über WLAN oder Bluetooth\n- Lernmodus\n- Sprachen: Deutsch, Englisch, Französisch\n\n## Auf einen Blick\n\n| Merkmal | Angabe |\n|---|---|\n| Anbieter | Sweetware |\n| Plattformen | iPhone, iPad, Android |\n| Jassarten | Schieber, Coiffeur, Differenzler |\n| Gegner | Computer, Mitspieler über WLAN und Bluetooth, Mitspieler online |\n| Zu finden | App Store, Google Play |\n\nAlle Angebote zum Online-Jassen stehen in der Übersicht [Online-Jass](/jassapps/online-jass/).",
+    "text": "SwissJass+ ist eine Jass-App von Sweetware für iPhone, iPad, Mac und Android. Man jasst gegen den Computer, über WLAN oder Bluetooth und online mit anderen. Stand: November 2026.\n\n## Jassarten\n\n- Schieber (siehe Begriff \"general_schieber\"): einfach, doppelt, Obenabe und Undenufe, Slalom. Trumpf-Faktoren, Wys und Zielpunkte lassen sich einstellen\n- Coiffeur (siehe Begriff \"variants_family_coiffeur_schieber\")\n- Differenzler (siehe Begriff \"variants_strategic_differenzler\"), die Zahl der Runden ist wählbar\n\nGespielt wird mit französischen oder Deutschschweizer Karten.\n\n## Funktionen\n\n- Online jassen mit anderen, auch in einem Raum mit Passwort\n- Spiele über WLAN oder Bluetooth\n- Lernmodus\n- Sprachen: Deutsch, Englisch, Französisch\n\n## Auf einen Blick\n\n| Merkmal | Angabe |\n|---|---|\n| Anbieter | Sweetware |\n| Plattformen | iPhone, iPad, Android |\n| Jassarten | Schieber, Coiffeur, Differenzler |\n| Gegner | Computer, Mitspieler über WLAN und Bluetooth, Mitspieler online |\n| Zu finden | App Store, Google Play |\n\nAlle Angebote zum Online-Jassen stehen in der Übersicht [Online-Jass](/jassapps/online-jass/).",
     "metadata": {
       "id": "jassapps_swissjass_meta",
       "category": {
@@ -4740,6 +4740,7 @@
         "plattformen": [
           "iPhone",
           "iPad",
+          "Mac",
           "Android"
         ],
         "zweck": "Gegen den Computer, über WLAN oder Bluetooth und online",
@@ -4753,7 +4754,7 @@
     "faqs": [
       {
         "question": "Was ist SwissJass+?",
-        "answer": "SwissJass+ ist eine Jass-App von Sweetware für iPhone, iPad und Android."
+        "answer": "SwissJass+ ist eine Jass-App von Sweetware für iPhone, iPad, Mac und Android."
       },
       {
         "question": "Welche Jassarten bietet SwissJass+?",
@@ -10780,7 +10781,7 @@
         "plattformen": [
           "Browser"
         ],
-        "zweck": "Schieber und Coiffeur im Browser mit drei Computerspielern",
+        "zweck": "Schieber, Coiffeur und Differenzler im Browser, gegen drei Computerspieler oder zu viert",
         "url": "https://jassstube.ch/"
       }
     },

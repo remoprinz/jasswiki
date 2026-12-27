@@ -141,7 +141,7 @@ const AnsagenLeitartikel: NextPage = () => {
             </h2>
             <div className="grid gap-4 sm:gap-5">
               {[
-                { slug: 'misere', name: 'Misère', desc: 'Ziel ist, möglichst keine Punkte zu machen.' },
+                { slug: 'misere', name: 'Misère', desc: 'Ziel ist, keinen einzigen Stich zu machen.' },
                 { slug: 'mitte', name: 'Mitte (Tännli)', desc: 'ohne Trumpf, das Banner (Zehner) ist die höchste Karte.' },
                 { slug: 'obenabe', name: 'Obenabe', desc: 'ohne Trumpf, die höchste Karte (Ass) sticht.' },
                 { slug: 'quer', name: 'Quer', desc: 'ein Teil der Stiche Obenabe, der andere Undenufe.' },

@@ -56,7 +56,7 @@
         {
           "kapitel": "Punktezählung",
           "adresse": "/regeln/punktezaehlung/",
-          "frage": "Wie viele Punkte gibt ein Spiel?",
+          "frage": "Wie viele Punkte gibt eine Runde?",
           "artikel": [
             "general_scoring_rules",
             "expressions_matsch",

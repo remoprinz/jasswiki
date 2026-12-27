@@ -220,7 +220,7 @@ export const JASS_TAXONOMY: TaxonomyCategory[] = [
           { name: 'Guschti', description: 'Variante von Quer: zuerst vier Stiche Obenabe, dann fünf Undenufe (Punkte wie Obenabe)', link: '/ansagen/quer/', instanceOf: WIKIDATA.JASS_CONTRACT },
           { name: 'Mary', description: 'Variante von Quer: zuerst vier Stiche Undenufe, dann fünf Obenabe (Punkte wie Undenufe)', link: '/ansagen/quer/', instanceOf: WIKIDATA.JASS_CONTRACT },
           { name: 'Trio (3×3)', description: '3 Stiche Trumpf, 3 Obenabe, 3 Undenufe', wikidataId: 'Q137739256', link: '/ansagen/trio-3-3/', instanceOf: WIKIDATA.JASS_CONTRACT },
-          { name: 'Misère', description: 'Die Teams wollen möglichst jeden Stich abgeben', wikidataId: 'Q137739257', link: '/ansagen/misere/', instanceOf: WIKIDATA.JASS_CONTRACT },
+          { name: 'Misère', description: 'Wer ansagt, will keinen einzigen Stich machen', wikidataId: 'Q137739257', link: '/ansagen/misere/', instanceOf: WIKIDATA.JASS_CONTRACT },
           { name: 'Tutti', description: 'Coiffeur-Spielart: Obenabe mit Puur und Nell als höchste Karten, oder mit wechselndem Trumpf', link: '/ansagen/tutti/', instanceOf: WIKIDATA.JASS_CONTRACT },
         ],
       },

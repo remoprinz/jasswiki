@@ -339,7 +339,7 @@ const JassenPage: NextPage = () => {
                 <li><Link href="/ansagen/slalom-zickzack/" className="text-[#ff0000] hover:underline font-medium">Slalom</Link>: Von Stich zu Stich abwechselnd Obenabe und Undenufe.</li>
                 <li><Link href="/ansagen/quer/" className="text-[#ff0000] hover:underline font-medium">Quer</Link>: Die neun Stiche werden geteilt, ein Teil nach Obenabe, der andere nach Undenufe. Feste Formen sind Guschti und Mary.</li>
                 <li><Link href="/ansagen/trio-3-3/" className="text-[#ff0000] hover:underline font-medium">Trio</Link>: 3 Stiche Trumpf, 3 Stiche Obenabe, 3 Stiche Undenufe. Die Reihenfolge ist frei wählbar.</li>
-                <li><Link href="/ansagen/misere/" className="text-[#ff0000] hover:underline font-medium">Misère</Link>: Ziel ist, möglichst jeden Stich abzugeben.</li>
+                <li><Link href="/ansagen/misere/" className="text-[#ff0000] hover:underline font-medium">Misère</Link>: Ziel ist, keinen einzigen Stich zu machen.</li>
               </ul>
               <p>
                 <Link href="/ansagen/" className="inline-flex items-center text-[#ff0000] font-medium hover:underline">
