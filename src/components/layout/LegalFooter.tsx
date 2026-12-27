@@ -1,4 +1,5 @@
 import { JassWikiLogo } from './JassWikiLogo';
+import { useRahmen } from '@/lib/rahmen';
 
 // Sichtbare Brücke zur Schwesterseite: jasswiki erklärt die Regeln,
 // jassguru.ch ist der Ort zum Spielen und Üben (Remo 07.10.2026).
@@ -15,6 +16,30 @@ const JassenLinks = ({ className }: { className: string }) => (
     </a>
   </p>
 );
+
+// Pflichtlinks auf jeder Seite, in der Sprache der Seite (RICHTSCHNUR 27.12.2026). Aussehen KELLE 1: leiser als die Zeile
+// darüber, Unterstrich bei Hover und Fokus, Tippfläche 44 hoch. Der Punkt hängt am Link davor und bleibt am Zeilenende.
+const RECHTSSEITEN = [
+  { href: '/datenschutz/', wort: 'fuss.datenschutz' },
+  { href: '/impressum/', wort: 'fuss.impressum' },
+  { href: '/nutzungsbedingungen/', wort: 'fuss.nutzungsbedingungen' },
+] as const;
+
+const RechtsLinks = ({ className }: { className: string }) => {
+  const { t } = useRahmen();
+  return (
+    <ul className={`flex flex-wrap gap-x-2 font-inter text-[#c2c2c2] ${className}`}>
+      {RECHTSSEITEN.map(({ href, wort }, i) => (
+        <li key={href} className="flex items-center gap-x-2 whitespace-nowrap">
+          <a href={href} className="inline-flex min-h-[44px] items-center hover:underline focus-visible:underline">
+            {t(wort)}
+          </a>
+          {i < RECHTSSEITEN.length - 1 && <span aria-hidden="true">·</span>}
+        </li>
+      ))}
+    </ul>
+  );
+};
 
 export const LegalFooter = () => {
   return (
@@ -60,6 +85,7 @@ export const LegalFooter = () => {
           </div>
 
           <JassenLinks className="mt-5 text-[14px] leading-[1.55]" />
+          <RechtsLinks className="text-[14px] leading-[1.55]" />
 
           <div className="mt-6 flex items-center justify-between gap-3">
             <p className="text-[13px] leading-[1.5] font-inter text-white/40">
@@ -120,6 +146,7 @@ export const LegalFooter = () => {
             </div>
 
             <JassenLinks className="mt-6 text-[15px] leading-[1.6]" />
+            <RechtsLinks className="text-[15px] leading-[1.6]" />
 
             <div className="mt-8 flex items-center justify-between">
               <p className="text-[13px] leading-[1.54] font-inter text-white/40">

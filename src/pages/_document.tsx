@@ -254,6 +254,7 @@ class MyDocument extends Document {
     return (
       <Html lang={lang}>
         <Head>
+          <link rel="preload" href="/fonts/Inter/Inter-latin.woff2" as="font" type="font/woff2" crossOrigin="anonymous" />
           {/* Bestehende Meta-Tags */}
           <meta name="application-name" content="jasswiki.ch" />
           <meta name="apple-mobile-web-app-capable" content="yes" />

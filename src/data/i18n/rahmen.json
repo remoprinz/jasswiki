@@ -24,7 +24,10 @@
       "teilen.knopf": "Teilen",
       "teilen.kopiert": "Kopiert",
       "teilen.titel": "Artikel teilen",
-      "teilen.link_kopiert": "Link kopiert"
+      "teilen.link_kopiert": "Link kopiert",
+      "fuss.datenschutz": "Datenschutz",
+      "fuss.impressum": "Impressum",
+      "fuss.nutzungsbedingungen": "Nutzungsbedingungen"
     },
     "gliederung": {
       "Jassen": "Jassen",
@@ -85,7 +88,10 @@
       "teilen.knopf": "Partager",
       "teilen.kopiert": "Copié",
       "teilen.titel": "Partager l'article",
-      "teilen.link_kopiert": "Lien copié"
+      "teilen.link_kopiert": "Lien copié",
+      "fuss.datenschutz": "Protection des données",
+      "fuss.impressum": "Mentions légales",
+      "fuss.nutzungsbedingungen": "Conditions d'utilisation"
     },
     "gliederung": {
       "Jassen": "Jass",
@@ -146,7 +152,10 @@
       "teilen.knopf": "Condividi",
       "teilen.kopiert": "Copiato",
       "teilen.titel": "Condividi l'articolo",
-      "teilen.link_kopiert": "Link copiato"
+      "teilen.link_kopiert": "Link copiato",
+      "fuss.datenschutz": "Protezione dei dati",
+      "fuss.impressum": "Impressum",
+      "fuss.nutzungsbedingungen": "Condizioni d'uso"
     },
     "gliederung": {
       "Jassen": "Jass",
@@ -207,7 +216,10 @@
       "teilen.knopf": "Share",
       "teilen.kopiert": "Copied",
       "teilen.titel": "Share article",
-      "teilen.link_kopiert": "Link copied"
+      "teilen.link_kopiert": "Link copied",
+      "fuss.datenschutz": "Privacy",
+      "fuss.impressum": "Legal notice",
+      "fuss.nutzungsbedingungen": "Terms of use"
     },
     "gliederung": {
       "Jassen": "Jass",
