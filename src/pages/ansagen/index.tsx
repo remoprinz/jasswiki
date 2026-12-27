@@ -28,7 +28,7 @@ const FAQS = [
   },
   {
     question: 'Was ist beim Coiffeur eine Ansage?',
-    answer: 'Beim Coiffeur muss jede mögliche Ansage im Verlauf der Partie genau einmal gespielt und damit «abgehakt» werden.',
+    answer: 'Beim Coiffeur muss jede mögliche Ansage im Verlauf des Spiels genau einmal gespielt und damit «abgehakt» werden.',
   },
 ];
 
@@ -90,7 +90,7 @@ const AnsagenLeitartikel: NextPage = () => {
               <p>
                 Beim{' '}
                 <Link href="/varianten/coiffeur/" className="text-[#ff0000] hover:underline">Coiffeur</Link>{' '}
-                ist es normal, dass die meisten Ansagen im Verlauf einer Partie «abgehakt» werden, also jede genau einmal gespielt wird.
+                ist es normal, dass die meisten Ansagen im Verlauf eines Spiels «abgehakt» werden, also jede genau einmal gespielt wird.
               </p>
             </div>
           </header>

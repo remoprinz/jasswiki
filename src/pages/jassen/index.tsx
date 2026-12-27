@@ -253,7 +253,7 @@ const JassenPage: NextPage = () => {
             <ul className="font-inter text-[15px] text-[#5f5b53] leading-[1.7] space-y-2 mb-6 list-disc pl-5">
               <li><Link href="/varianten/tschau-sepp/" className="text-[#ff0000] hover:underline font-medium">Tschau Sepp</Link>: Das Schweizer Mau-Mau mit Jasskarten. Ideal zum Einstieg.</li>
               <li><Link href="/varianten/chratze/" className="text-[#ff0000] hover:underline font-medium">Chratze</Link>: Schnelles Topfspiel mit 4 Karten je Spieler.</li>
-              <li><Link href="/varianten/guggitaler/" className="text-[#ff0000] hover:underline font-medium">Guggitaler</Link>: Serienjass ohne Trumpf. Fünf Spiele, in jedem gilt ein anderes Ziel.</li>
+              <li><Link href="/varianten/guggitaler/" className="text-[#ff0000] hover:underline font-medium">Guggitaler</Link>: Serienjass ohne Trumpf. Fünf Runden, in jeder gilt ein anderes Ziel.</li>
             </ul>
 
             <p>

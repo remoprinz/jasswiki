@@ -178,7 +178,7 @@ const TaktikenStrategienPage: NextPage = () => {
               Die wichtigsten Taktiken
             </h2>
             <p className="font-inter text-[15px] text-[#5f5b53] leading-[1.7] mb-6">
-              Fünf Konventionen tauchen in fast jeder Partie auf. Wer sie kennt, versteht, was der Partner mit seinen Karten sagt.
+              Fünf Konventionen tauchen in fast jedem Spiel auf. Wer sie kennt, versteht, was der Partner mit seinen Karten sagt.
             </p>
             <ul className="font-inter text-[15px] text-[#5f5b53] leading-[1.7] space-y-3 list-disc pl-5">
               <li>

@@ -122,7 +122,7 @@ export const KARTENSYSTEME: JassKartensystem[] = [
   {
     system: 'fr',
     label: 'Französische Karten',
-    hint: 'Kreuz, Herz, Ecke, Schaufel, westlich der Brünig-Napf-Reuss-Linie gebräuchlich',
+    hint: 'Ecke, Herz, Kreuz, Schaufel, westlich der Brünig-Napf-Reuss-Linie gebräuchlich',
     farben: buildFarben(SUITS_FR, 'fr', RANKS_FR),
   },
 ];

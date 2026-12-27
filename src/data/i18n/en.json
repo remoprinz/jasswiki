@@ -1013,7 +1013,7 @@
   "expressions_partie": {
     "faqs": [
       {
-        "question": "What is the difference between a round (Spiel) and a game (Partie) in Jass?",
+        "question": "What is the difference between a round (Runde) and a game (Spiel) in Jass?",
         "answer": "A round lasts nine tricks. A game runs over several rounds until a team has reached the target, in Schieber often 1000 or 2500 points."
       }
     ],
@@ -1023,7 +1023,7 @@
       "seoTitle": "Game and round in Jass: the difference | JassWiki",
       "titel": "Game (Partie)"
     },
-    "text": "A game (Swiss German: Partie) is made up of several rounds and runs until a team has reached the agreed target. In Schieber, that is often 1000 or 2500 points. A single round (Swiss German: Spiel) lasts nine tricks.\n\nThe only thing you can win is the game. A team that loses three rounds and then makes a match (siehe Begriff \"expressions_matsch\") (Swiss German: Matsch), all nine tricks, is back in it. A team that has reached the target still has to \"go out\" (siehe Begriff \"bedanken\"), that is, say so (Swiss German: sich bedanken). Only then is it over."
+    "text": "A game (Swiss German: Spiel) is made up of several rounds and runs until a team has reached the agreed target. In Schieber, that is often 1000 or 2500 points. A single round (Swiss German: Runde) lasts nine tricks.\n\nThe only thing you can win is the game. A team that loses three rounds and then makes a match (siehe Begriff \"expressions_matsch\") (Swiss German: Matsch), all nine tricks, is back in it. A team that has reached the target still has to \"go out\" (siehe Begriff \"bedanken\"), that is, say so (Swiss German: sich bedanken). Only then is it over."
   },
   "expressions_passe": {
     "faqs": [

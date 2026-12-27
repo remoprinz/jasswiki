@@ -151,7 +151,7 @@ export const JASS_TAXONOMY: TaxonomyCategory[] = [
         name: 'B) Königsspiele (Asymmetrisch)',
         description: 'Ein «König» gegen die «Bauernpartei».',
         items: [
-          { name: 'Pandur', description: '24 Karten, streng nach Regeln: Ein Fehler kostet das laufende Spiel', wikidataId: 'Q1125719', link: '/varianten/pandur/', subclassOf: WIKIDATA.JASS },
+          { name: 'Pandur', description: '24 Karten, streng nach Regeln: Ein Fehler kostet die laufende Runde', wikidataId: 'Q1125719', link: '/varianten/pandur/', subclassOf: WIKIDATA.JASS },
           { name: 'Bieter', description: '36 Karten, ein König gegen die Bauernpartei', wikidataId: 'Q137738835', link: '/varianten/bieter/', subclassOf: WIKIDATA.JASS },
           { name: 'Aucho', description: '«Erben»-Prinzip: Geber erhält Partner-Punkte', wikidataId: 'Q137739254', link: '/varianten/aucho-4-spieler/', subclassOf: WIKIDATA.JASS },
           { name: 'Schafhauser', description: 'Kein Bieten, Solospieler durch Karten bestimmt', wikidataId: 'Q137738841', link: '/varianten/schafhauser-3-spieler/', subclassOf: WIKIDATA.JASS },
@@ -177,7 +177,7 @@ export const JASS_TAXONOMY: TaxonomyCategory[] = [
         name: 'E) Sondervarianten',
         items: [
           { name: 'Chratze', description: 'Pot-Mechanik, nur 4 Karten', wikidataId: 'Q137738836', link: '/varianten/chratze/', subclassOf: WIKIDATA.JASS },
-          { name: 'Guggitaler', description: 'Serienjass ohne Trumpf, fünf Spiele mit je eigenem Ziel', wikidataId: 'Q137738902', link: '/varianten/guggitaler/', subclassOf: WIKIDATA.JASS },
+          { name: 'Guggitaler', description: 'Serienjass ohne Trumpf, fünf Runden mit je eigenem Ziel', wikidataId: 'Q137738902', link: '/varianten/guggitaler/', subclassOf: WIKIDATA.JASS },
           { name: 'Tschau Sepp', description: 'Ablegespiel (Mau-Mau), Lernvariante', wikidataId: 'Q137738840', link: '/varianten/tschau-sepp/', subclassOf: WIKIDATA.JASS },
           { name: 'Zwick-Jass', description: 'Mit «Schlecken» (Karten vom Stapel)', wikidataId: 'Q137738903', link: '/varianten/zwick/', subclassOf: WIKIDATA.JASS },
           { name: 'Zuger', description: 'Geber pausiert, erhält 10 Punkte pauschal', wikidataId: 'Q137738842', link: '/varianten/zuger/', subclassOf: WIKIDATA.JASS },
