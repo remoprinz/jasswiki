@@ -397,7 +397,7 @@ const JassenPage: NextPage = () => {
                   <tbody className="text-[#5f5b53]">
                     <tr className="border-b border-[#f0eee7]"><td className="py-2 pr-4"><Link href="/weis-regeln/weispunkte/" className="text-[#ff0000] hover:underline">Vier gleiche</Link> (6, 7, 8, Banner, Ober, König, Ass)</td><td className="py-2 text-right">100</td></tr>
                     <tr className="border-b border-[#f0eee7]"><td className="py-2 pr-4">Vier Nell (9er)</td><td className="py-2 text-right">150</td></tr>
-                    <tr><td className="py-2 pr-4">Vier Puur (Under)</td><td className="py-2 text-right">200</td></tr>
+                    <tr><td className="py-2 pr-4">Vier Puuren (Under)</td><td className="py-2 text-right">200</td></tr>
                   </tbody>
                 </table>
               </div>

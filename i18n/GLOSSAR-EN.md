@@ -113,7 +113,7 @@ Englisch prüfen wir selbst (Remo 22.12.2026), darum steht hier zu jedem Wort de
 | Dreiblatt, Vierblatt … Neunblatt | three in a row, four in a row … nine in a row | «Three in a row» … «Nine in a row» | sequence of three … | App | Three in a row scores 20 points. |
 | vom Ass, vom König (Wys) | to the ace, to the king | «to the Ace» | | App, klein im Fliesstext | Three in a row to the ace beats three in a row to the king. |
 | vier Gleiche | four of a kind | Four of a kind | four of a kind | gleich | Four of a kind scores 100. |
-| vier Puur, vier Nell | four Puurs, four Nells | Four Puurs, Four Nells | four unders | App | Four Puurs score 200. |
+| vier Puuren, vier Nell | four Puurs, four Nells | Four Puurs, Four Nells | four unders | App | Four Puurs score 200. |
 | Stöck | marriage (Swiss German: Stöck) | marriage | Stöck | App, siehe «App gegen Auftrag». Artikeltitel «Stöck: the marriage» | The marriage is the king and Ober of trumps in the same hand. |
 | König und Ober der Trumpffarbe | king and Ober of trumps | «king and queen of trumps» | king and ober of trumps | Wiki und pagat nennen das deutsche Blatt. Im französischen Blatt king and queen | |
 | «Stöck» (Ruf), «Stöck, Wys, Stich» | “Stöck”, “Stöck, Wys, Stich” (marriage, meld, trick) | | Stöck | Ruf und Spruch bleiben deutsch, Übersetzung einmal dahinter | |

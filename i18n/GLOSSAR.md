@@ -17,7 +17,7 @@ Quelle «Haus» = bereits so auf jassverband.ch (News, Wörterbücher).
 | vier Gleiche | carré | quattro uguali | Vorschlag, IT offen | FR «carré» gängig. IT beschreibend |
 | Puur (Trumpf-Under) | bour | Puur | gesetzt | FEILE 20.12.: FR «bour» klein wie in der Romandie, IT «Puur» wie App |
 | Nell (Trumpf-Neun) | nell | Nell | gesetzt | FEILE 20.12.: FR klein, IT «Nell» wie App |
-| vier Puur / vier Nell | quatre bours / quatre nells | quattro puur / quattro nell | wie oben | |
+| vier Puuren / vier Nell | quatre bours / quatre nells | quattro puur / quattro nell | wie oben | |
 | Stöck | Stöck | Stöck | offen | Eigenname, deutsch belassen |
 | Kreuzweis | Kreuzweis | Kreuzweis | offen | deutsch belassen |
 | Under, Ober, Banner | Under, Ober, Banner | Under, Ober, Banner | Vorschlag | Kartennamen des deutschen Blatts bleiben. FR-Blatt: valet, dame, dix |
