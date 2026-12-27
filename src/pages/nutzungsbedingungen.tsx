@@ -3,6 +3,9 @@ import { useEffect } from 'react';
 import { LexikonLayout } from '@/components/layout/LexikonLayout';
 import { SeoHead } from '@/components/layout/SeoHead';
 
+/** Tag des Livegangs, beim Deploy setzen. */
+const STAND = '[Datum des Livegangs]';
+
 const NutzungsbedingungenPage = () => {
   const breadcrumbItems = [
     { name: 'Start', href: '/' },
@@ -35,10 +38,9 @@ const NutzungsbedingungenPage = () => {
 
         <h2 className="text-2xl font-semibold mb-3 !text-[#ff0000] mt-8">1. Anbieter</h2>
         <p className="mb-4 text-black">
-          JassWiki.ch wird betrieben wie im{' '}
-          <Link href="/impressum" className="text-[#274823] underline hover:text-[#ff0000]">Impressum</Link>{' '}
-          angegeben. JassWiki ist eine Initiative des Jassverbands Schweiz (JVS) und die
-          offizielle Wissensquelle rund um das Schweizer Nationalspiel Jass.
+          JassWiki ist eine Initiative des Jassverbands Schweiz (JVS) und die offizielle
+          Wissensquelle rund um das Schweizer Nationalspiel Jass. Anbieter von JassWiki.ch ist
+          Remo Prinz, Zürich.
         </p>
 
         <h2 className="text-2xl font-semibold mb-3 !text-[#ff0000] mt-8">2. Leistung</h2>
@@ -70,8 +72,9 @@ const NutzungsbedingungenPage = () => {
         <h2 className="text-2xl font-semibold mb-3 !text-[#ff0000] mt-8">5. Inhalte und Lizenz</h2>
         <p className="mb-4 text-black">
           Die Wissensinhalte von JassWiki stehen unter der Lizenz{' '}
-          <strong>CC BY-SA 4.0</strong>. Eine Weiterverwendung ist bei Namensnennung
-          («JassWiki / Jassverband Schweiz») und unter gleichen Lizenzbedingungen zulässig.
+          <strong>CC BY-SA 4.0</strong>. Die Lizenz erteilt der Anbieter (Ziffer 1). Weitere
+          Autorinnen und Autoren erteilen sie für ihre Beiträge selbst. Eine Weiterverwendung ist bei
+          Namensnennung («JassWiki (jasswiki.ch), Jassverband Schweiz») und unter gleichen Lizenzbedingungen zulässig.
           Logos, Marken und das Design bleiben geschützt. Quellen werden, wo möglich, im{' '}
           <Link href="/quellen" className="text-[#274823] underline hover:text-[#ff0000]">Quellenverzeichnis</Link>{' '}
           angegeben.
@@ -79,7 +82,8 @@ const NutzungsbedingungenPage = () => {
 
         <h2 className="text-2xl font-semibold mb-3 !text-[#ff0000] mt-8">6. Zulässige Nutzung</h2>
         <p className="mb-4 text-black">
-          Die Nutzung erfolgt zu Informations- und Bildungszwecken. Untersagt sind insbesondere
+          JassWiki dient der Information und Bildung. Für die Weiterverwendung der Inhalte gilt
+          Ziffer 5. Untersagt sind insbesondere
           missbräuchliche, automatisierte Überlastung des Dienstes, das Umgehen technischer
           Schutzmassnahmen sowie eine Nutzung, die geltendem Recht widerspricht.
         </p>
@@ -109,7 +113,7 @@ const NutzungsbedingungenPage = () => {
           Website: <a href="https://jasswiki.ch" target="_blank" rel="noopener noreferrer" className="text-[#274823] underline hover:text-[#ff0000]">JassWiki.ch</a>
         </p>
 
-        <p className="mt-8 text-sm text-[#6b6b6b]">Stand: Juni 2026</p>
+        <p className="mt-8 text-sm text-[#6b6b6b]">Stand: {STAND}</p>
       </LexikonLayout>
     </>
   );

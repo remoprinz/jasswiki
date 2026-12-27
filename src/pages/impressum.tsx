@@ -70,7 +70,8 @@ const ImpressumPage = () => {
         </p>
         <p className="mb-4 text-black">
           Die Inhalte von JassWiki.ch dienen der Dokumentation und Weitergabe von Jass-Wissen als Teil des kulturellen Erbes der Schweiz. 
-          Eine nichtkommerzielle Nutzung zu Bildungszwecken ist ausdrücklich erwünscht.
+          Für die Wissensinhalte gilt die Lizenz CC BY-SA 4.0. Die Einzelheiten stehen in den{' '}
+          <Link href="/nutzungsbedingungen" className="text-[#274823] underline hover:text-[#ff0000]">Nutzungsbedingungen</Link>.
         </p>
 
         <p className="mt-8 text-sm text-[#6b6b6b]">Stand: {STAND}</p>
