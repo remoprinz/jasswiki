@@ -72,7 +72,7 @@ const ZUORDNUNG = {
   // Klemmen (SCHIRI 27.12.2026): 17.12., Rubrik Klemmen, mit Film. Im 4. Stich bleibt das Rosen-Ass in der
   // Hand, weil rechts noch Trumpf sitzt. Ersetzt 16.11.: DOK-DOC fand dort keinen ehrlichen Weg zum Matsch.
   expressions_klemmen: { thema: 'Klemmen', rubrik: 'Klemmen', fest: '2026-12-17', seite: 'klemmen', anker: 'Blätter zum Klemmen üben',
-    satz: 'Das Rosen-Ass bleibt im vierten Stich in der Hand, denn der Gegner rechts hat noch Trümpfe. Zwei Stiche später wird es doch gestochen. Gelohnt hat sich das Klemmen trotzdem: Wäre das Ass schon im vierten Stich gefallen, wären die 31 Punkte ausser Reichweite gewesen.' },
+    satz: 'Das Rosen-Ass bleibt im vierten Stich in der Hand, denn der Gegner rechts hat noch Trümpfe. Zwei Stiche später wird es doch gestochen. Gelohnt hat sich das Klemmen trotzdem: Mit dem Ass im vierten Stich hätten die Gegner den Matsch gemacht.' },
   // Nachschmeissen: kein Blatt mit Film zeigt den Regelfall aus Sicht des Spielers (Stand 24.11.2026).
   // Bis ein Lehrfilm dazu entsteht, zeigt der Block das neueste Blatt der Rubrik.
   expressions_nachschmeissen: { thema: 'Nachschmeissen', rubrik: 'Nachschmeissen', seite: 'nachschmeissen', anker: 'Blätter zum Nachschmeissen üben' },
