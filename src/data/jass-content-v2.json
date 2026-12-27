@@ -263,7 +263,7 @@
   },
   "bedanken": {
     "id": "bedanken",
-    "text": "Beim Jassen gewinnt nicht, wer genug Punkte hat. Es gewinnt, wer genug Punkte hat und es zuerst sagt. Das heisst Bedanken.\n\n## Was man sagt\n\n«Wir bedanken uns», «Wir haben genug», «Mir sind dusse»: Es gilt jeder Satz, den alle als Bedanken verstehen. Er gilt sofort und auch für den Partner. Zurücknehmen lässt er sich nicht.\n\n## Wann man es darf\n\nJederzeit, auch wenn man nicht an der Reihe ist und egal, wer gerade schreibt. Mitten im Stich geht es ebenfalls. Wer einen Bock (siehe Begriff \"expressions_bock\") spielt, darf sich bedanken, wenn die Punkte bis und mit dieser Karte genügen. Was die anderen noch spielen werden, zählt nicht mit.\n\n## Wer zu früh dran ist\n\nFehlt auch nur ein Punkt, ist das Spiel verloren. Ein Rechenfehler ist keine Entschuldigung.\n\nEin Sonderfall: Die Punkte reichten nur dank einer Karte, die der Gegner aus Versehen falsch gespielt hat. Fehlen nach der Korrektur Punkte, ist das Bedanken ungültig.\n\n## Bedanken oder Matsch?\n\nWer genug hat, darf schweigen und auf einen Matsch (siehe Begriff \"expressions_matsch\") spielen. Das ist mutig. Bedankt sich der Gegner in der Zwischenzeit zuerst, ist das Spiel weg.\n\nUmgekehrt darf man dem Gegner einen Matsch nicht mit einem schnellen Bedanken verderben. Er darf die Runde zu Ende spielen und sich danach bedanken.",
+    "text": "Beim Jassen gewinnt nicht, wer genug Punkte hat. Es gewinnt, wer genug Punkte hat und es zuerst sagt. Das heisst Bedanken.\n\n## Was man sagt\n\n«Wir bedanken uns», «Wir haben genug», «Mir sind dusse»: Es gilt jeder Satz, den alle als Bedanken verstehen. Er gilt sofort und auch für den Partner. Zurücknehmen lässt er sich nicht.\n\n## Wann man es darf\n\nJederzeit, auch wenn man nicht an der Reihe ist und egal, wer gerade schreibt. Mitten im Stich geht es ebenfalls. Wer einen Bock (siehe Begriff \"expressions_bock\") spielt, darf sich bedanken, wenn die Punkte bis und mit dieser Karte genügen. Was die anderen noch spielen werden, zählt nicht mit.\n\n## Wer zu früh dran ist\n\nFehlt auch nur ein Punkt, ist das Spiel verloren. Ein Rechenfehler ist keine Entschuldigung.\n\nEin Sonderfall: Die Punkte reichten nur dank einer Karte, die der Gegner aus Versehen falsch gespielt hat. Fehlen nach der Korrektur Punkte, ist das Bedanken ungültig.\n\n## Bedanken oder Matsch?\n\nWer genug hat, darf schweigen und auf einen Matsch (siehe Begriff \"expressions_matsch\") spielen. Das ist mutig. Bedankt sich der Gegner in der Zwischenzeit zuerst, ist das Spiel weg.\n\nBedankt sich ein Team mit zu wenig Punkten, während die Gegner auf Matschkurs sind, hat es das Spiel verloren. Die Gegner dürfen die Runde trotzdem zu Ende spielen und den Matsch noch holen. Sonst könnte man sich taktisch bedanken, um ihnen den Matsch zu vermiesen.",
     "metadata": {
       "id": "bedanken_meta",
       "category": {
@@ -6283,7 +6283,7 @@
     "faqs": [
       {
         "question": "Kann man eine Ansage beim Jassen korrigieren?",
-        "answer": "Es gilt, was zuerst gesagt ist. Einen Versprecher, den man im selben Atemzug verbessert, lassen faire Gegner gelten."
+        "answer": "Es gilt, was zuerst gesagt ist. Verbessert man sich im selben Atemzug, lassen faire Gegner die Verbesserung gelten."
       },
       {
         "question": "Was gilt, wenn man beim Schieber die Ansage vergisst?",
