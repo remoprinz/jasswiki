@@ -21,6 +21,8 @@ interface Eintrag {
   /** Festes Lehrblatt (Datum), gesetzt in generate-uebungen.mjs (Karte SCHIRI
    *  «wiki-huelle» Teil C): dann steht allein dieses Blatt mit seinem Film da. */
   fest?: string;
+  /** Eigener Satz beim Film des festen Lehrblatts, sonst der allgemeine von JdtVideo. */
+  satz?: string;
   /** Lehrfilm des Wikis (Kennung, KELLE 24.11.2026): allein der Film und der
    *  Verweis aufs Archiv; `blaetter` bleibt leer. Ohne Film entfällt der Block. */
   lehrfilm?: string;
@@ -95,7 +97,7 @@ export const UebenBlock: React.FC<{ articleId: string }> = ({ articleId }) => {
           Üben
         </h3>
         {video ? (
-          <JdtVideo daten={video} mitTuer={false} />
+          <JdtVideo daten={video} mitTuer={false} satz={eintrag.satz} />
         ) : (
           <p className="font-inter text-[15px] leading-[1.6] mb-[12px]">
             <a href={blatt.url} className="text-[#ff0000] underline">
