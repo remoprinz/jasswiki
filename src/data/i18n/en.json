@@ -1013,17 +1013,17 @@
   "expressions_partie": {
     "faqs": [
       {
-        "question": "What is the difference between a round (Runde) and a game (Spiel) in Jass?",
-        "answer": "A round lasts nine tricks. A game runs over several rounds until a team has reached the target, in Schieber often 1000 or 2500 points."
+        "question": "What is the difference between a round (Runde), a game (Spiel) and a session (Partie) in Jass?",
+        "answer": "A round lasts nine tricks. A game runs over several rounds until a team has reached the target, in Schieber often 1000 or 2500 points. Several games make up a session."
       }
     ],
     "id": "expressions_partie",
     "metadata": {
-      "seoDescription": "A round (Spiel) is over after nine tricks, a game (Partie) only once a team has reached the target and gone out. The difference in brief.",
+      "seoDescription": "A round (Runde) is over after nine tricks, a game (Spiel) only once a team has reached the target and gone out. The difference in brief.",
       "seoTitle": "Game and round in Jass: the difference | JassWiki",
-      "titel": "Game (Partie)"
+      "titel": "Game (Spiel) and session (Partie)"
     },
-    "text": "A game (Swiss German: Spiel) is made up of several rounds and runs until a team has reached the agreed target. In Schieber, that is often 1000 or 2500 points. A single round (Swiss German: Runde) lasts nine tricks.\n\nThe only thing you can win is the game. A team that loses three rounds and then makes a match (siehe Begriff \"expressions_matsch\") (Swiss German: Matsch), all nine tricks, is back in it. A team that has reached the target still has to \"go out\" (siehe Begriff \"bedanken\"), that is, say so (Swiss German: sich bedanken). Only then is it over."
+    "text": "A game (Swiss German: Spiel) is made up of several rounds and runs until a team has reached the agreed target. In Schieber, that is often 1000 or 2500 points. A single round (Swiss German: Runde) lasts nine tricks. Several games make up a session (Swiss German: Partie).\n\nWinning a single round is not enough to win the game. A team that loses three rounds and then makes a match (siehe Begriff \"expressions_matsch\") (Swiss German: Matsch), all nine tricks, is back in it. A team that has reached the target still has to \"go out\" (siehe Begriff \"bedanken\"), that is, say so (Swiss German: sich bedanken). Only then is it over."
   },
   "expressions_passe": {
     "faqs": [
@@ -1773,7 +1773,7 @@
       },
       {
         "question": "When may you change seats in Jass?",
-        "answer": "Between two games."
+        "answer": "Between two sessions. A session is made up of several games."
       }
     ],
     "id": "general_game_end",
@@ -1782,7 +1782,7 @@
       "seoTitle": "When does a game of Jass end? | JassWiki",
       "titel": "End of play: rules"
     },
-    "text": "A game (siehe Begriff \"expressions_partie\") can be over in the middle of a round: as soon as a team has reached the target and \"goes out\" (siehe Begriff \"bedanken\"), in Swiss German “sich bedanken”. Otherwise all nine tricks are played. Then come counting, scoring and the next deal.\n\n## When a round ends early\n\n- **Throwing in** (siehe Begriff \"zusammenwerfen\"): Both teams agree to forget this round. The cards are dealt again.\n- **Cancelling** (siehe Begriff \"spiel_annullieren\"): After a serious breach of the rules, the round is scrapped.\n\n## Changing seats\n\nSeats are changed between two games. A player who gets up before then to escape a bad seat has to sit back down."
+    "text": "A game (siehe Begriff \"expressions_partie\") can be over in the middle of a round: as soon as a team has reached the target and \"goes out\" (siehe Begriff \"bedanken\"), in Swiss German “sich bedanken”. Otherwise all nine tricks are played. Then come counting, scoring and the next deal.\n\n## When a round ends early\n\n- **Throwing in** (siehe Begriff \"zusammenwerfen\"): Both teams agree to forget this round. The cards are dealt again.\n- **Cancelling** (siehe Begriff \"spiel_annullieren\"): After a serious breach of the rules, the round is scrapped.\n\n## Changing seats\n\nSeats are changed between two sessions, in German “Partie” (siehe Begriff \"expressions_partie\"). A session is made up of several games. Everyone stays in their seat until it is over. A player who gets up before then to escape a bad seat has to sit back down."
   },
   "general_geography_regions": {
     "faqs": [
@@ -3264,6 +3264,10 @@
         "answer": "It can no longer win a trick. It keeps its points."
       },
       {
+        "question": "Do you have to follow suit with a card without trick-winning power?",
+        "answer": "Yes, as with any other card. It simply does not win the trick."
+      },
+      {
         "question": "Are you allowed to lead a card without trick-winning power?",
         "answer": "Only to the last trick. The player to your right then sets the suit with their card."
       },
@@ -3278,7 +3282,7 @@
       "seoTitle": "Jass rules: a card without trick-winning power | JassWiki",
       "titel": "Losing trick-winning power"
     },
-    "text": "It can even happen to the Puur: after some mistakes, a card can no longer win a trick. It has lost its trick-winning power, Stechwert in Swiss German. It keeps its points.\n\n## When this happens\n\nFor example, after these mistakes:\n\n- \"The wrong player leads\" (siehe Begriff \"falscher_spieler\")\n- \"Wrong suit played\" (siehe Begriff \"nichtfarben\")\n- \"Two cards at once\" (siehe Begriff \"zwei_karten_spielen\")\n- \"Card dropped\" (siehe Begriff \"karte_faellt_runter\")\n\n## What you may still do with it\n\n- **Smearing** (siehe Begriff \"expressions_schmieren\"): If you no longer have the suit led, you may play the card into your partner's trick.\n- **Opening the last trick:** You may lead it only to the last trick. Then the player to your right sets the suit with their card. Your partner can still win the trick, with trump or with a higher card of that suit.\n\n## Puur without trick-winning power\n\nThe Puur (siehe Begriff \"expressions_trumpf_bauer\") can lose its trick-winning power too, for example like this:\n\n- You lead it by mistake.\n- You play it together with a second card.\n- You show it in an unneeded meld (siehe Begriff \"expressions_weis\"), Wys in Swiss German.\n\nIt keeps its 20 points. You may smear it like any other card without trick-winning power."
+    "text": "It can even happen to the Puur: after some mistakes, a card can no longer win a trick. It has lost its trick-winning power, Stechwert in Swiss German. It keeps its points.\n\n## When this happens\n\nFor example, after these mistakes:\n\n- \"The wrong player leads\" (siehe Begriff \"falscher_spieler\")\n- \"Wrong suit played\" (siehe Begriff \"nichtfarben\")\n- \"Two cards at once\" (siehe Begriff \"zwei_karten_spielen\")\n- \"Card dropped\" (siehe Begriff \"karte_faellt_runter\")\n\n## What you may still do with it\n\n- **Following suit** (siehe Begriff \"nichtfarben\"): If its suit is led, the card is treated like any other card of that suit. If it is your only one, you must play it or trump. It does not win the trick.\n- **Smearing** (siehe Begriff \"expressions_schmieren\"): If you no longer have the suit led, you may play the card into your partner's trick.\n- **Opening the last trick:** You may lead it only to the last trick. Then the player to your right sets the suit with their card. Your partner can still win the trick, with trump or with a higher card of that suit.\n\n## Puur without trick-winning power\n\nThe Puur (siehe Begriff \"expressions_trumpf_bauer\") can lose its trick-winning power too, for example like this:\n\n- You lead it by mistake.\n- You play it together with a second card.\n- You show it in an unneeded meld (siehe Begriff \"expressions_weis\"), Wys in Swiss German.\n\nIt keeps its 20 points. You may smear it like any other card without trick-winning power."
   },
   "trumpfansage": {
     "faqs": [

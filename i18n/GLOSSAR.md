@@ -28,8 +28,9 @@ Quelle «Haus» = bereits so auf jassverband.ch (News, Wörterbücher).
 | Spielart | sorte de jeu | modalità di gioco | Vorschlag | |
 | Obenabe, Undenufe | obenabe, undenufe | obenabe, undenufe | Vorschlag | Namen bleiben |
 | Stich | pli | presa | Vorschlag | |
-| Spiel (eine Verteilung) | donne | smazzata | Vorschlag | IT «mano» ist durch Vorhand besetzt |
-| Partie | partie | partita | Vorschlag | |
+| Runde (neun Stiche) | donne | mano | gesetzt | Glossar der App. Früher hier «Spiel» = donne / smazzata, abgelöst 29.12.26 |
+| Spiel (mehrere Runden, bis zum Bedanken) | partie | partita | gesetzt | Glossar der App. Achtung: das französische «partie» ist das deutsche «Spiel» |
+| Partie (mehrere Spiele) | séance | sessione | gesetzt | Glossar der App und Schule, 29.12.26. Beim ersten Vorkommen im Fliesstext «Partie» danebenstellen |
 | Partei | équipe | squadra | Vorschlag | |
 | Vorhand | la main | chi è di mano | Vorschlag | |
 | schreiben (Punkte) | marquer | segnare | Vorschlag | |
@@ -101,7 +102,7 @@ Grundlage: Glossar der App (`abnahme/glossar-i18n.md`). Die App-Zeile «Nachschm
 
 ## Jassarten (angelegt 20.12.26 mit den 31 Jassarten von Paket 7 und dem Satz «Untertrumpfen»)
 
-Grundlage: Glossar der App (`abnahme/glossar-i18n.md` in jasstafel). Spiel (eine Verteilung) = donne / mano, Partie = partie / partita, Trumpf = atout / briscola, Weis = annonce / saggio, Stöck = Stöck / mazza, Strich = trait / segno, Schneider = rubicon / «Schneider». Kartennamen des Deutschschweizer Blatts bleiben (Under, Ober, Banner, Eicheln, Rosen, Schellen, Schilten), weil mehrere Artikel die beiden Blätter nebeneinander stellen. Wörter vom Tisch, die eine Jassart als Namen führt, bleiben deutsch in Guillemets.
+Grundlage: Glossar der App (`abnahme/glossar-i18n.md` in jasstafel). Runde (neun Stiche) = donne / mano, Spiel (bis zum Bedanken) = partie / partita, Partie (mehrere Spiele) = séance / sessione, Trumpf = atout / briscola, Weis = annonce / saggio, Stöck = Stöck / mazza, Strich = trait / segno, Schneider = rubicon / «Schneider». Kartennamen des Deutschschweizer Blatts bleiben (Under, Ober, Banner, Eicheln, Rosen, Schellen, Schilten), weil mehrere Artikel die beiden Blätter nebeneinander stellen. Wörter vom Tisch, die eine Jassart als Namen führt, bleiben deutsch in Guillemets.
 
 | DE | FR | IT | Status | Quelle, Begründung |
 |---|---|---|---|---|

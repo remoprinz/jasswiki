@@ -76,8 +76,9 @@ Englisch prüfen wir selbst (Remo 22.12.2026), darum steht hier zu jedem Wort de
 | Tischregel | house rule (Tischregel) | (nicht geführt) | | FEILE 22.12.: «house rule» ist das englische Wort für eine Regel, die eine Runde für sich abmacht. «table rule» versteht man, sagt aber niemand | Whatever the table agrees before the game is a house rule. |
 | Abmachung, abmachen | agreement, agree | Custom agreement | agree | App | The table sets the agreement, as at any Jass. |
 | Runde (die Leute am Tisch) | the table, the players | | | Im Wiki meint «Runde» oft die Spielrunde der Leute. Englisch «the table», damit «round» dem Spiel aus neun Stichen bleibt | Whatever the table agrees otherwise is a house rule. |
-| Spiel (neun Stiche) | round | round (Glossar Runde) | deal, hand | App: Runde = round. Das Wiki sagt «Spiel», wo die App «Runde» sagt | After nine tricks the round is over. |
-| Partie (bis zum Bedanken) | game | game (Glossar Spiel bis zum Bedanken) | game | App. «Partie» der App (ein Jassabend) = session kommt im Wiki selten vor | A game runs until a team reaches the target and goes out. |
+| Runde (neun Stiche) | round | round (Glossar Runde) | deal, hand | App. Das Wiki sagt seit Dezember 2026 ebenfalls «Runde» | After nine tricks the round is over. |
+| Spiel (mehrere Runden, bis zum Bedanken) | game | game (Glossar Spiel bis zum Bedanken) | game | App | A game runs until a team reaches the target and goes out. |
+| Partie (mehrere Spiele) | session (Swiss German: Partie) | session | | App und Schule, 29.12.2026 | Several games make up a session. |
 | Team, Partei | team | team | team, partnership | App | 2 teams of 2 players. |
 | Gegner | opponents | opponents | opponents | gleich | |
 | Spielverrat | “Spielverrat” (table talk: giving away information about the cards by words or signs) | (nicht geführt) | | FEILE 22.12.: Name deutsch, erklärt mit dem englischen Begriff «table talk» | Any further word about your own cards is Spielverrat. |
@@ -203,7 +204,7 @@ Hier geht die App vor. pagat bleibt die verbreitete englische Fachsprache, darum
 | Undenufe | Undenufe | Undenuffe (auch Undenufe) |
 | Nell | Nell | Näll |
 | Coiffeur | Coiffeur | Coiffeur-Schieber |
-| Spiel (neun Stiche) | round | deal, hand |
+| Runde (neun Stiche) | round | deal, hand |
 
 ## App gegen Auftrag
 

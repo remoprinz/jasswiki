@@ -1013,8 +1013,8 @@
   "expressions_partie": {
     "faqs": [
       {
-        "answer": "Una mano dura nove prese. Una partita si gioca su più mani, finché una squadra non ha raggiunto l'obiettivo, nello Schieber spesso 1000 o 2500 punti.",
-        "question": "Qual è la differenza tra mano e partita?"
+        "answer": "Una mano dura nove prese. Una partita si gioca su più mani, finché una squadra non ha raggiunto l'obiettivo, nello Schieber spesso 1000 o 2500 punti. Più partite formano una sessione.",
+        "question": "Qual è la differenza tra mano, partita e sessione?"
       }
     ],
     "id": "expressions_partie",
@@ -1023,7 +1023,7 @@
       "seoTitle": "Partita e mano nel jass: la differenza | JassWiki",
       "titel": "Partita"
     },
-    "text": "Una mano dura nove prese. Una partita è fatta di più mani e dura finché una squadra non ha raggiunto l'obiettivo concordato. Nello Schieber sono spesso 1000 o 2500 punti.\n\nSi vince solo la partita. Chi perde tre mani e poi fa un match (siehe Begriff \"expressions_matsch\") è di nuovo in corsa. Una volta raggiunto l'obiettivo, bisogna ancora dichiararlo, «sich bedanken» (siehe Begriff \"bedanken\"). Solo allora è finita."
+    "text": "Una mano dura nove prese. Una partita è fatta di più mani e dura finché una squadra non ha raggiunto l'obiettivo concordato. Nello Schieber sono spesso 1000 o 2500 punti. Più partite formano una sessione, in tedesco «Partie».\n\nVincere una sola mano non basta per vincere la partita. Chi perde tre mani e poi fa un match (siehe Begriff \"expressions_matsch\") è di nuovo in corsa. Una volta raggiunto l'obiettivo, bisogna ancora dichiararlo, «sich bedanken» (siehe Begriff \"bedanken\"). Solo allora è finita."
   },
   "expressions_passe": {
     "faqs": [
@@ -1772,7 +1772,7 @@
         "question": "Quando finisce una partita di jass?"
       },
       {
-        "answer": "Tra due partite.",
+        "answer": "Tra due sessioni. Una sessione è fatta di più partite.",
         "question": "Quando si può cambiare posto nel jass?"
       }
     ],
@@ -1782,7 +1782,7 @@
       "seoTitle": "Fine della partita nel jass: quando si chiude? | JassWiki",
       "titel": "Fine della partita: regole"
     },
-    "text": "Una partita (siehe Begriff \"expressions_partie\") può finire nel mezzo di una mano: appena una squadra ha raggiunto l'obiettivo e lo dichiara, in tedesco «sich bedanken» (siehe Begriff \"bedanken\"). Altrimenti si giocano tutte e nove le prese. Poi si conta, si segna e si ridanno le carte.\n\n## Quando una mano finisce prima\n\n- **«Zusammenwerfen»** (siehe Begriff \"zusammenwerfen\"): le due squadre decidono insieme di dimenticare questa mano. Si ridanno le carte.\n- **Annullare** (siehe Begriff \"spiel_annullieren\"): dopo una grave infrazione alle regole la mano viene cancellata.\n\n## Cambiare posto\n\nSi cambia posto tra due partite. Chi si alza prima per sfuggire a un posto sfortunato deve risedersi."
+    "text": "Una partita (siehe Begriff \"expressions_partie\") può finire nel mezzo di una mano: appena una squadra ha raggiunto l'obiettivo e lo dichiara, in tedesco «sich bedanken» (siehe Begriff \"bedanken\"). Altrimenti si giocano tutte e nove le prese. Poi si conta, si segna e si ridanno le carte.\n\n## Quando una mano finisce prima\n\n- **«Zusammenwerfen»** (siehe Begriff \"zusammenwerfen\"): le due squadre decidono insieme di dimenticare questa mano. Si ridanno le carte.\n- **Annullare** (siehe Begriff \"spiel_annullieren\"): dopo una grave infrazione alle regole la mano viene cancellata.\n\n## Cambiare posto\n\nSi cambia posto tra due sessioni, in tedesco «Partie» (siehe Begriff \"expressions_partie\"). Una sessione è fatta di più partite. Per tutto questo tempo ognuno resta al proprio posto. Chi si alza prima per sfuggire a un posto sfortunato deve risedersi."
   },
   "general_geography_regions": {
     "faqs": [
@@ -3264,6 +3264,10 @@
         "question": "Che cosa significa quando una carta perde il valore di presa?"
       },
       {
+        "answer": "Sì, come con qualsiasi altra carta. Semplicemente, non fa la presa.",
+        "question": "Bisogna rispondere al seme con una carta senza valore di presa?"
+      },
+      {
         "answer": "Solo all'ultima presa. Allora è il giocatore di destra a fissare il seme con la sua carta.",
         "question": "Si può uscire con una carta senza valore di presa?"
       },
@@ -3278,7 +3282,7 @@
       "seoTitle": "Carta senza valore di presa: quale regola vale? | JassWiki",
       "titel": "Perdere il valore di presa"
     },
-    "text": "Può capitare perfino al Puur: dopo certi errori una carta non prende più. Mantiene i suoi punti.\n\n## Quando succede\n\nPer esempio dopo questi errori:\n\n- «Esce il giocatore sbagliato» (siehe Begriff \"falscher_spieler\")\n- «Seme sbagliato» (siehe Begriff \"nichtfarben\")\n- «Due carte insieme» (siehe Begriff \"zwei_karten_spielen\")\n- «Carta caduta di mano» (siehe Begriff \"karte_faellt_runter\")\n\n## Che cosa se ne può ancora fare\n\n- **Caricare** (siehe Begriff \"expressions_schmieren\"): se non si ha più il seme giocato, si può mettere la carta nella presa del partner.\n- **Aprire l'ultima presa:** con questa carta si può uscire solo all'ultima presa. Allora è il giocatore di destra a fissare il seme con la sua carta. Il partner può comunque fare la presa, con una briscola o con una carta più alta di quel seme.\n\n## Il Puur senza valore di presa\n\nAnche il Puur (siehe Begriff \"expressions_trumpf_bauer\") perde il valore di presa, per esempio in questi casi:\n\n- Si esce con il Puur per sbaglio.\n- Lo si gioca insieme a una seconda carta.\n- Lo si mostra in un saggio (siehe Begriff \"expressions_weis\") inutile.\n\nMantiene i suoi 20 punti. Si può usare per caricare, come qualsiasi altra carta senza valore di presa."
+    "text": "Può capitare perfino al Puur: dopo certi errori una carta non prende più. Mantiene i suoi punti.\n\n## Quando succede\n\nPer esempio dopo questi errori:\n\n- «Esce il giocatore sbagliato» (siehe Begriff \"falscher_spieler\")\n- «Seme sbagliato» (siehe Begriff \"nichtfarben\")\n- «Due carte insieme» (siehe Begriff \"zwei_karten_spielen\")\n- «Carta caduta di mano» (siehe Begriff \"karte_faellt_runter\")\n\n## Che cosa se ne può ancora fare\n\n- **Rispondere al seme** (siehe Begriff \"nichtfarben\"): se si gioca il suo seme, la carta si usa come qualsiasi altra carta di quel seme. Se non se ne ha un'altra, bisogna giocarla o tagliare. Non fa la presa.\n- **Caricare** (siehe Begriff \"expressions_schmieren\"): se non si ha più il seme giocato, si può mettere la carta nella presa del partner.\n- **Aprire l'ultima presa:** con questa carta si può uscire solo all'ultima presa. Allora è il giocatore di destra a fissare il seme con la sua carta. Il partner può comunque fare la presa, con una briscola o con una carta più alta di quel seme.\n\n## Il Puur senza valore di presa\n\nAnche il Puur (siehe Begriff \"expressions_trumpf_bauer\") perde il valore di presa, per esempio in questi casi:\n\n- Si esce con il Puur per sbaglio.\n- Lo si gioca insieme a una seconda carta.\n- Lo si mostra in un saggio (siehe Begriff \"expressions_weis\") inutile.\n\nMantiene i suoi 20 punti. Si può usare per caricare, come qualsiasi altra carta senza valore di presa."
   },
   "trumpfansage": {
     "faqs": [

@@ -1827,8 +1827,8 @@
       "difficulty": 2,
       "taxonomy_tier": 3,
       "datePublished": "2025-11-22",
-      "dateModified": "2026-12-27",
-      "seoDescription": "Ein Spiel ist nach neun Stichen vorbei, eine Partie erst, wenn ein Team das Ziel erreicht und sich bedankt hat. Der Unterschied kurz erklärt.",
+      "dateModified": "2026-12-29",
+      "seoDescription": "Eine Runde ist nach neun Stichen vorbei, ein Spiel erst, wenn ein Team das Ziel erreicht und sich bedankt hat. Mehrere Spiele ergeben eine Partie.",
       "seoTitle": "Partie und Spiel beim Jassen: der Unterschied | JassWiki"
     },
     "faqs": [
@@ -3370,7 +3370,7 @@
   },
   "general_game_end": {
     "id": "general_game_end",
-    "text": "Ein Spiel (siehe Begriff \"expressions_partie\") kann mitten in einer Runde zu Ende sein: sobald ein Team das Ziel erreicht hat und sich bedankt (siehe Begriff \"bedanken\"). Sonst spielt man alle neun Stiche. Dann wird gezählt, geschrieben und neu gegeben.\n\n## Wenn eine Runde früher endet\n\n- **Zusammenwerfen** (siehe Begriff \"zusammenwerfen\"): Beide Teams sind sich einig, dass man diese Runde vergisst. Es wird neu gegeben.\n- **Annullieren** (siehe Begriff \"spiel_annullieren\"): Nach einem schweren Regelverstoss wird die Runde gestrichen.\n\n## Plätze tauschen\n\nGetauscht wird zwischen zwei Spielen. Wer vorher aufsteht, um dem schlechten Platz zu entkommen, muss sich wieder hinsetzen.",
+    "text": "Ein Spiel (siehe Begriff \"expressions_partie\") kann mitten in einer Runde zu Ende sein: sobald ein Team das Ziel erreicht hat und sich bedankt (siehe Begriff \"bedanken\"). Sonst spielt man alle neun Stiche. Dann wird gezählt, geschrieben und neu gegeben.\n\n## Wenn eine Runde früher endet\n\n- **Zusammenwerfen** (siehe Begriff \"zusammenwerfen\"): Beide Teams sind sich einig, dass man diese Runde vergisst. Es wird neu gegeben.\n- **Annullieren** (siehe Begriff \"spiel_annullieren\"): Nach einem schweren Regelverstoss wird die Runde gestrichen.\n\n## Plätze tauschen\n\nGetauscht wird zwischen zwei Partien (siehe Begriff \"expressions_partie\"). Eine Partie besteht aus mehreren Spielen. So lange bleiben alle sitzen. Wer vorher aufsteht, um dem schlechten Platz zu entkommen, muss sich wieder hinsetzen.",
     "metadata": {
       "id": "general_game_end_meta",
       "category": {
@@ -3396,9 +3396,9 @@
       "difficulty": 2,
       "taxonomy_tier": 3,
       "datePublished": "2025-11-22",
-      "dateModified": "2026-12-27",
+      "dateModified": "2026-12-29",
       "seoTitle": "Spielende beim Jassen: Wann ist Schluss? | JassWiki",
-      "seoDescription": "Eine Partie endet, wenn sich ein Team mit genug Punkten bedankt. Wie ein Spiel früher endet und wann man die Plätze tauscht."
+      "seoDescription": "Ein Spiel endet, wenn sich ein Team mit genug Punkten bedankt. Hier steht, wie eine Runde früher endet und wann man die Plätze tauscht."
     },
     "faqs": [
       {
@@ -3407,7 +3407,7 @@
       },
       {
         "question": "Wann darf man beim Jassen die Plätze tauschen?",
-        "answer": "Zwischen zwei Spielen."
+        "answer": "Zwischen zwei Partien. Eine Partie besteht aus mehreren Spielen."
       }
     ],
     "see_also": [
@@ -6191,7 +6191,7 @@
   },
   "stechwert_verlieren": {
     "id": "stechwert_verlieren",
-    "text": "Es kann sogar den Puur treffen: Nach manchen Fehlern sticht eine Karte nicht mehr. Ihre Punkte behält sie.\n\n## Wann das passiert\n\nZum Beispiel bei diesen Fehlern:\n\n- «Der Falsche spielt aus» (siehe Begriff \"falscher_spieler\")\n- «Falsche Farbe gespielt» (siehe Begriff \"nichtfarben\")\n- «Zwei Karten aufs Mal» (siehe Begriff \"zwei_karten_spielen\")\n- «Karte aus der Hand gefallen» (siehe Begriff \"karte_faellt_runter\")\n\n## Was man mit ihr noch darf\n\n- **Schmieren** (siehe Begriff \"expressions_schmieren\"): Hat man die ausgespielte Farbe nicht mehr, darf man die Karte dem Partner in den Stich legen.\n- **Den letzten Stich eröffnen:** Ausspielen darf man sie erst zum letzten Stich. Dann bestimmt der Spieler rechts mit seiner Karte die Farbe. Der Partner kann den Stich trotzdem holen, mit Trumpf oder mit einer höheren Karte dieser Farbe.\n\n## Puur ohne Stechwert\n\nAuch der Puur (siehe Begriff \"expressions_trumpf_bauer\") verliert den Stechwert, zum Beispiel so:\n\n- Man spielt ihn aus Versehen aus.\n- Man spielt ihn zusammen mit einer zweiten Karte.\n- Man zeigt ihn in einem unnötigen Wys (siehe Begriff \"expressions_weis\") vor.\n\nSeine 20 Punkte bleiben ihm. Schmieren darf man ihn wie jede andere Karte ohne Stechwert.",
+    "text": "Es kann sogar den Puur treffen: Nach manchen Fehlern sticht eine Karte nicht mehr. Ihre Punkte behält sie.\n\n## Wann das passiert\n\nZum Beispiel bei diesen Fehlern:\n\n- «Der Falsche spielt aus» (siehe Begriff \"falscher_spieler\")\n- «Falsche Farbe gespielt» (siehe Begriff \"nichtfarben\")\n- «Zwei Karten aufs Mal» (siehe Begriff \"zwei_karten_spielen\")\n- «Karte aus der Hand gefallen» (siehe Begriff \"karte_faellt_runter\")\n\n## Was man mit ihr noch darf\n\n- **Farbe angeben** (siehe Begriff \"nichtfarben\"): Kommt ihre Farbe, gilt die Karte wie jede andere dieser Farbe. Ist sie die einzige, muss man sie legen oder trumpfen. Den Stich gewinnt sie nicht.\n- **Schmieren** (siehe Begriff \"expressions_schmieren\"): Hat man die ausgespielte Farbe nicht mehr, darf man die Karte dem Partner in den Stich legen.\n- **Den letzten Stich eröffnen:** Eröffnen darf man mit ihr nur den letzten Stich. Dann bestimmt der Spieler rechts mit seiner Karte die Farbe. Der Partner kann den Stich trotzdem holen, mit Trumpf oder mit einer höheren Karte dieser Farbe.\n\n## Puur ohne Stechwert\n\nAuch der Puur (siehe Begriff \"expressions_trumpf_bauer\") verliert den Stechwert, zum Beispiel so:\n\n- Man spielt ihn aus Versehen aus.\n- Man spielt ihn zusammen mit einer zweiten Karte.\n- Man zeigt ihn in einem unnötigen Wys (siehe Begriff \"expressions_weis\") vor.\n\nSeine 20 Punkte bleiben ihm. Schmieren darf man ihn wie jede andere Karte ohne Stechwert.",
     "metadata": {
       "id": "stechwert_verlieren_meta",
       "category": {
@@ -6220,7 +6220,7 @@
       "difficulty": 2,
       "taxonomy_tier": 3,
       "datePublished": "2025-11-22",
-      "dateModified": "2026-12-22",
+      "dateModified": "2026-12-29",
       "seoTitle": "Karte ohne Stechwert beim Jassen: was gilt? | JassWiki",
       "seoDescription": "Nach manchen Fehlern verliert eine Karte den Stechwert. Ihre Punkte behält sie. Was man mit ihr noch darf und was für den Puur gilt."
     },
@@ -6230,8 +6230,12 @@
         "answer": "Sie kann keinen Stich mehr machen. Ihre Punkte behält sie."
       },
       {
-        "question": "Darf man mit einer Karte ohne Stechwert ausspielen?",
-        "answer": "Nur zum letzten Stich. Die Farbe bestimmt dann der Spieler rechts mit seiner Karte."
+        "question": "Muss man mit einer Karte ohne Stechwert Farbe angeben?",
+        "answer": "Ja, wie mit jeder anderen Karte. Sie gewinnt den Stich einfach nicht."
+      },
+      {
+        "question": "Darf man mit einer Karte ohne Stechwert einen Stich eröffnen?",
+        "answer": "Nur den letzten. Die Farbe bestimmt dann der Spieler rechts mit seiner Karte."
       },
       {
         "question": "Kann auch der Puur den Stechwert verlieren?",
