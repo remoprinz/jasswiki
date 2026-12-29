@@ -33,7 +33,7 @@ const FAQS = [
   // 1c. Lernen (Remo 27.12.2026)
   {
     question: 'Wo kann man jassen lernen?',
-    answer: 'Online in der Jassschule von JassGuru, der App des Jassverbands Schweiz: elf Lektionen von den Karten bis zum ersten ganzen Spiel. Der Weg in sechs Schritten steht hier im JassWiki unter «Jassen lernen».',
+    answer: 'Online in der Jassschule von JassGuru, der App des Jassverbands Schweiz: zwölf Lektionen von den Karten bis zum ersten Matsch. Der Weg in sechs Schritten steht hier im JassWiki unter «Jassen lernen».',
   },
   // 2. Wie funktioniert die beliebteste Variante?
   {
