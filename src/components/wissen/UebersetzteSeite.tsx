@@ -6,6 +6,7 @@ import { InternalLinker } from '@/components/layout/InternalLinker';
 import { SeoHead } from '@/components/layout/SeoHead';
 import { FaqJsonLdSchema } from '@/components/seo/FaqJsonLdSchema';
 import { FaqSection } from '@/components/wissen/FaqSection';
+import { TitelText } from '@/components/wissen/TitelText';
 import { verweiseZuLinks } from '@/components/wissen/verweise';
 import allContent from '@/data/jass-content-v2.json';
 import { JassContentRecord } from '@/types/jass-lexikon';
@@ -99,7 +100,7 @@ export const UebersetzteSeite: React.FC<SeiteProps> = ({ sprache, titel, seoTite
       <LexikonLayout breadcrumbItems={[{ name: 'Jass-Wiki', href: '/' }, { name: titel, href: hier }]}>
         <div className="space-y-6 sm:space-y-8" data-uebersetzung={sprache}>
           <header className="text-left pb-6 border-b border-[#f0eee7]">
-            <h1 className="text-3xl sm:text-4xl lg:text-5xl font-bold text-[#ff0000] mb-4 leading-tight">{titel}</h1>
+            <h1 className="text-3xl sm:text-4xl lg:text-5xl font-bold text-[#ff0000] mb-4 leading-tight"><TitelText titel={titel} /></h1>
           </header>
           <article className="content-formatting max-w-none">
             <div className="content-formatting text-black">

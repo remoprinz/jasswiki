@@ -9,6 +9,7 @@ import { LeitartikelVideo, jdtFuer } from '@/components/wissen/LeitartikelVideo'
 import { UebenBlock, hatUeben } from '@/components/wissen/UebenBlock';
 import { ArtikelFilm, filmFuer } from '@/components/wissen/ArtikelFilm';
 import { FaqSection } from '@/components/wissen/FaqSection';
+import { TitelText } from '@/components/wissen/TitelText';
 import { SeeAlsoSection } from '@/components/wissen/SeeAlsoSection';
 import { RelatedTopics } from '@/components/wissen/RelatedTopics';
 import { RueckmeldungZeile } from '@/components/wissen/RueckmeldungZeile';
@@ -117,7 +118,7 @@ export const ArtikelHuelle: React.FC<ArtikelHuelleProps> = ({
     // Ohne Zeile steht die Trennlinie so weit unter dem Titel wie der Text unter ihr
     // (24, ab sm 32, wie der Abstand im LexikonLayout).
     <header className={`text-left border-b border-[#f0eee7] ${mitZeile ? 'pb-6' : 'pb-6 sm:pb-8'}`}>
-      <h1 className={`text-3xl sm:text-4xl lg:text-5xl font-bold text-[#ff0000] leading-tight ${mitZeile ? 'mb-4' : '!mb-0'}`}>{titel}</h1>
+      <h1 className={`text-3xl sm:text-4xl lg:text-5xl font-bold text-[#ff0000] leading-tight ${mitZeile ? 'mb-4' : '!mb-0'}`}><TitelText titel={titel} /></h1>
       {mitZeile && <JassenZeile schluessel={kennung} kategorie={kategorie} />}
     </header>
   );
