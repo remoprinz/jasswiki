@@ -748,6 +748,10 @@
       {
         "answer": "Che nessuno esca più in quel seme. Allora la carta forte finisce in una presa degli avversari.",
         "question": "Qual è il rischio del «klemmen»?"
+      },
+      {
+        "answer": "Sì. Entrambe le parole significano che si potrebbe fare la presa e la si cede.",
+        "question": "«Klemmen» e «Unterzug» sono la stessa cosa?"
       }
     ],
     "id": "expressions_klemmen",
@@ -756,7 +760,7 @@
       "seoTitle": "Klemmen nel jass: tenere in mano il Bock | JassWiki",
       "titel": "Klemmen"
     },
-    "text": "«Klemmen» significa poter fare la presa e non farla. La carta forte, di solito un «Bock» (siehe Begriff \"expressions_bock\"), resta in mano per un momento migliore. Chi tiene così l'asso di Eichel spera in una presa con più punti oppure vuole lasciare più tardi l'uscita al partner.\n\nL'attesa ha il suo prezzo. Se nessuno gioca più Eichel, l'asso non ha mai la sua occasione e finisce in una presa altrui. La pazienza costa allora undici punti."
+    "text": "«Klemmen» significa poter fare la presa e non farla. La parola «Unterzug» (siehe Begriff \"expressions_unterzug\") significa la stessa cosa. La carta forte, di solito un «Bock» (siehe Begriff \"expressions_bock\"), resta in mano per un momento migliore. Chi tiene così l'asso di Eichel spera in una presa con più punti oppure vuole lasciare più tardi l'uscita al partner.\n\nL'attesa ha il suo prezzo. Se nessuno gioca più Eichel, l'asso non ha mai la sua occasione e finisce in una presa altrui. La pazienza costa allora undici punti."
   },
   "expressions_koenigspartei": {
     "faqs": [
@@ -1015,6 +1019,10 @@
       {
         "answer": "Una mano dura nove prese. Una partita si gioca su più mani, finché una squadra non ha raggiunto l'obiettivo, nello Schieber spesso 1000 o 2500 punti. Più partite formano una sessione.",
         "question": "Qual è la differenza tra mano, partita e sessione?"
+      },
+      {
+        "answer": "È un'altra parola tedesca per la mano, cioè nove prese.",
+        "question": "Che cosa significa «Umgang» nel jass?"
       }
     ],
     "id": "expressions_partie",
@@ -1023,7 +1031,7 @@
       "seoTitle": "Partita e mano nel jass: la differenza | JassWiki",
       "titel": "Partita"
     },
-    "text": "Una mano dura nove prese. Una partita è fatta di più mani e dura finché una squadra non ha raggiunto l'obiettivo concordato. Nello Schieber sono spesso 1000 o 2500 punti. Più partite formano una sessione, in tedesco «Partie».\n\nVincere una sola mano non basta per vincere la partita. Chi perde tre mani e poi fa un match (siehe Begriff \"expressions_matsch\") è di nuovo in corsa. Una volta raggiunto l'obiettivo, bisogna ancora dichiararlo, «sich bedanken» (siehe Begriff \"bedanken\"). Solo allora è finita."
+    "text": "Una mano dura nove prese. In tedesco si dice «Runde» o «Umgang». Una partita è fatta di più mani e dura finché una squadra non ha raggiunto l'obiettivo concordato. Nello Schieber sono spesso 1000 o 2500 punti. Più partite formano una sessione, in tedesco «Partie».\n\nVincere una sola mano non basta per vincere la partita. Chi perde tre mani e poi fa un match (siehe Begriff \"expressions_matsch\") è di nuovo in corsa. Una volta raggiunto l'obiettivo, bisogna ancora dichiararlo, «sich bedanken» (siehe Begriff \"bedanken\"). Solo allora è finita."
   },
   "expressions_passe": {
     "faqs": [
@@ -1457,7 +1465,7 @@
   "expressions_unterzug": {
     "faqs": [
       {
-        "answer": "Si gioca di proposito una carta bassa da un seme forte e lungo e si cede la presa.",
+        "answer": "Si cede una presa anche se la si potrebbe fare. Spesso lo si fa giocando una carta bassa da un seme forte e lungo. La parola «Klemmen» significa la stessa cosa.",
         "question": "Che cos'è un «Unterzug» nel jass?"
       },
       {
@@ -1471,7 +1479,7 @@
       "seoTitle": "«Unterzug»: giocare basso da un seme forte | JassWiki",
       "titel": "Unterzug"
     },
-    "text": "Nell'«Unterzug» si cede una presa anche se la si potrebbe fare. Si tiene un seme forte e lungo e se ne gioca una carta bassa.\n\nNon è una svista. La presa deve andare al partner, oppure l'avversario deve cedere la sua carta alta di quel seme. Dopo si fanno le prese con le proprie carte alte.\n\nAl partner lo si può spiegare solo dopo la mano."
+    "text": "Nell'«Unterzug» si cede una presa anche se la si potrebbe fare. La parola «Klemmen» (siehe Begriff \"expressions_klemmen\") significa la stessa cosa. Spesso si tiene un seme forte e lungo e se ne gioca una carta bassa.\n\nNon è una svista. La presa deve andare al partner, oppure l'avversario deve cedere la sua carta alta di quel seme. Dopo si fanno le prese con le proprie carte alte.\n\nAl partner lo si può spiegare solo dopo la mano."
   },
   "expressions_verdeckte_ansage": {
     "faqs": [

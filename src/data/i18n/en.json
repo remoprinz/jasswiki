@@ -748,6 +748,10 @@
       {
         "question": "What is the risk of holding up a strong card?",
         "answer": "That the suit is not led again. Then the strong card ends up in one of the opponents' tricks."
+      },
+      {
+        "question": "Are Klemmen and Unterzug the same thing?",
+        "answer": "Yes. Both words mean that you could win the trick but give it away."
       }
     ],
     "id": "expressions_klemmen",
@@ -756,7 +760,7 @@
       "seoTitle": "Klemmen in Jass: holding up a strong card | JassWiki",
       "titel": "Holding up (Klemmen)"
     },
-    "text": "Holding up (Swiss German: klemmen) means that you could win the trick but choose not to. You hold back the strong card, usually a Bock (siehe Begriff \"expressions_bock\"), the highest card left in its suit, for a better moment. If you hold up the Eichel ace, you are hoping for a trick worth more points, or you want to give your partner the lead later.\n\nWaiting has its price. If nobody leads Eichel again, the ace never gets its chance and ends up in someone else's trick. Patience has then cost you eleven points."
+    "text": "Holding up (Swiss German: klemmen) means that you could win the trick but choose not to. The word Unterzug (siehe Begriff \"expressions_unterzug\") means the same thing. You hold back the strong card, usually a Bock (siehe Begriff \"expressions_bock\"), the highest card left in its suit, for a better moment. If you hold up the Eichel ace, you are hoping for a trick worth more points, or you want to give your partner the lead later.\n\nWaiting has its price. If nobody leads Eichel again, the ace never gets its chance and ends up in someone else's trick. Patience has then cost you eleven points."
   },
   "expressions_koenigspartei": {
     "faqs": [
@@ -1015,6 +1019,10 @@
       {
         "question": "What is the difference between a round (Runde), a game (Spiel) and a session (Partie) in Jass?",
         "answer": "A round lasts nine tricks. A game runs over several rounds until a team has reached the target, in Schieber often 1000 or 2500 points. Several games make up a session."
+      },
+      {
+        "question": "What is an Umgang in Jass?",
+        "answer": "Umgang is another Swiss German word for a round, that is, nine tricks."
       }
     ],
     "id": "expressions_partie",
@@ -1023,7 +1031,7 @@
       "seoTitle": "Game and round in Jass: the difference | JassWiki",
       "titel": "Game (Spiel) and session (Partie)"
     },
-    "text": "A game (Swiss German: Spiel) is made up of several rounds and runs until a team has reached the agreed target. In Schieber, that is often 1000 or 2500 points. A single round (Swiss German: Runde) lasts nine tricks. Several games make up a session (Swiss German: Partie).\n\nWinning a single round is not enough to win the game. A team that loses three rounds and then makes a match (siehe Begriff \"expressions_matsch\") (Swiss German: Matsch), all nine tricks, is back in it. A team that has reached the target still has to \"go out\" (siehe Begriff \"bedanken\"), that is, say so (Swiss German: sich bedanken). Only then is it over."
+    "text": "A game (Swiss German: Spiel) is made up of several rounds and runs until a team has reached the agreed target. In Schieber, that is often 1000 or 2500 points. A single round (Swiss German: Runde or Umgang) lasts nine tricks. Several games make up a session (Swiss German: Partie).\n\nWinning a single round is not enough to win the game. A team that loses three rounds and then makes a match (siehe Begriff \"expressions_matsch\") (Swiss German: Matsch), all nine tricks, is back in it. A team that has reached the target still has to \"go out\" (siehe Begriff \"bedanken\"), that is, say so (Swiss German: sich bedanken). Only then is it over."
   },
   "expressions_passe": {
     "faqs": [
@@ -1458,7 +1466,7 @@
     "faqs": [
       {
         "question": "What does underleading (Unterzug) mean in Jass?",
-        "answer": "You deliberately lead a low card from a strong, long suit and give the trick away."
+        "answer": "You give away a trick although you could have had it. Often you do this by leading a low card from a strong, long suit. The word Klemmen means the same thing."
       },
       {
         "question": "What is underleading good for?",
@@ -1471,7 +1479,7 @@
       "seoTitle": "Unterzug in Jass: leading low from strength | JassWiki",
       "titel": "Underleading (Unterzug)"
     },
-    "text": "Underleading (Swiss German: Unterzug) means deliberately leading a low card from a strong, long suit. You give away a trick although you could have had it.\n\nThis is no accident. The trick is meant to go to your partner, or an opponent is meant to give up their high card in this suit. After that, your own high cards take the tricks.\n\nYou may explain it to your partner only after the round."
+    "text": "Unterzug means giving away a trick although you could have had it. The word Klemmen (siehe Begriff \"expressions_klemmen\") means the same thing. Often you hold a strong, long suit and lead a low card from it (underleading).\n\nThis is no accident. The trick is meant to go to your partner, or an opponent is meant to give up their high card in this suit. After that, your own high cards take the tricks.\n\nYou may explain it to your partner only after the round."
   },
   "expressions_verdeckte_ansage": {
     "faqs": [

@@ -505,7 +505,7 @@
     }
   },
   "variants_specialty_hindersi_drei": {
-    "deHash": "67dde5df735cb4f744cbf1d6398fcbc15595a0352c52a4b231378796c5ea5dbe",
+    "deHash": "df25c51da59e41695dba5775fd9bccdbacdc310eb6f2d77f0cbc0a3ec85b3089",
     "deStand": "259cd77",
     "fr": {
       "uebersetzt": "2026-12-20",
@@ -522,7 +522,7 @@
     }
   },
   "variants_specialty_hindersi_vier": {
-    "deHash": "6baced1dcf7a7628b6d9a425b76f5d759bf5599c1355639c8360d8bbcf6c8b22",
+    "deHash": "8ffa5727070e4c91b728232bc8e6ba5a9cd1e88782802a3cee1669466121b809",
     "deStand": "6c8509e",
     "fr": {
       "uebersetzt": "2026-12-22",
@@ -727,7 +727,7 @@
     }
   },
   "variants_strategic_handjass": {
-    "deHash": "82205c932e6063f4bc8283c758d286431f6ca0ce9a287162e2a7e909cccfff6c",
+    "deHash": "337141a1920a4c237637b381ccab217fc34b833cfd86baa322333879abd97c7c",
     "deStand": "259cd77",
     "fr": {
       "uebersetzt": "2026-12-20",
@@ -2651,7 +2651,7 @@
     }
   },
   "expressions_klemmen": {
-    "deHash": "bd854bf998b37dd947ec3518b4d9ecf73ce4905313001f2ca1caf7a80544896e",
+    "deHash": "14372ae1f5684f1654e32c04174a42177850145c69aee47178f151cba1ffab98",
     "deStand": "1eee344",
     "fr": {
       "uebersetzt": "2026-12-22",
@@ -2721,7 +2721,7 @@
     }
   },
   "expressions_partie": {
-    "deHash": "8c509cd86942459281b0e9b491ba07c905224f02e2883af72282cd693cc7bbaa",
+    "deHash": "03356c1d0b213e1ace870a1a023a2ee838713b35e24b71c1c08b018090212883",
     "deStand": "1eee344",
     "fr": {
       "uebersetzt": "2026-12-22",
@@ -2995,7 +2995,7 @@
     }
   },
   "expressions_unterzug": {
-    "deHash": "a7eca9d594fa8451838c9fdeaa7a9f5d84bd039ccaa9797095b085b48b4406bb",
+    "deHash": "86f292f9de68269a1e293b929153d5cc34edf7e12179716892c63e5fae9d6d8f",
     "deStand": "1eee344",
     "fr": {
       "uebersetzt": "2026-12-22",

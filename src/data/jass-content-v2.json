@@ -1259,7 +1259,7 @@
   },
   "expressions_klemmen": {
     "id": "expressions_klemmen",
-    "text": "Klemmen heisst: Man könnte den Stich machen und tut es nicht. Die starke Karte, meist ein Bock (siehe Begriff \"expressions_bock\"), bleibt für einen besseren Moment in der Hand. Wer das Eichel-Ass klemmt, hofft auf einen Stich mit mehr Punkten oder will später den Partner ans Ausspielen bringen.\n\nDas Warten hat seinen Preis. Spielt niemand mehr Eichel, kommt das Ass nie zum Zug und landet am Ende in einem fremden Stich. Elf Punkte gehen dann an die Geduld.",
+    "text": "Klemmen heisst: Man könnte den Stich machen und tut es nicht. Dasselbe meint das Wort Unterzug (siehe Begriff \"expressions_unterzug\"). Die starke Karte, meist ein Bock (siehe Begriff \"expressions_bock\"), bleibt für einen besseren Moment in der Hand. Wer das Eichel-Ass klemmt, hofft auf einen Stich mit mehr Punkten oder will später den Partner ans Ausspielen bringen.\n\nDas Warten hat seinen Preis. Spielt niemand mehr Eichel, kommt das Ass nie zum Zug und landet am Ende in einem fremden Stich. Elf Punkte gehen dann an die Geduld.",
     "metadata": {
       "id": "expressions_klemmen_meta",
       "category": {
@@ -1282,7 +1282,7 @@
       "difficulty": 2,
       "taxonomy_tier": 3,
       "datePublished": "2025-11-22",
-      "dateModified": "2026-12-22",
+      "dateModified": "2026-12-31",
       "seoDescription": "Klemmen heisst: eine starke Karte zurückhalten, obwohl sie den Stich machen würde. Wozu das gut ist und was es kosten kann.",
       "seoTitle": "Klemmen beim Jassen: den Bock zurückhalten | JassWiki"
     },
@@ -1294,9 +1294,14 @@
       {
         "question": "Was ist das Risiko beim Klemmen?",
         "answer": "Dass die Farbe nicht mehr ausgespielt wird. Dann landet die starke Karte in einem Stich der Gegner."
+      },
+      {
+        "question": "Ist Klemmen dasselbe wie Unterzug?",
+        "answer": "Ja. Beide Wörter bedeuten: Man könnte den Stich machen und gibt ihn her."
       }
     ],
     "see_also": [
+      "expressions_unterzug",
       "expressions_bock",
       "expressions_schlecken",
       "schieber_taktiken_anziehen"
@@ -1808,7 +1813,7 @@
   },
   "expressions_partie": {
     "id": "expressions_partie",
-    "text": "Eine Runde dauert neun Stiche. Ein Spiel läuft über mehrere Runden, bis ein Team das abgemachte Ziel erreicht hat. Beim Schieber sind das oft 1000 oder 2500 Punkte. Mehrere Spiele ergeben eine Partie.\n\nEine einzelne Runde gewinnt noch kein Spiel. Wer drei Runden verliert und danach einen Matsch (siehe Begriff \"expressions_matsch\") macht, ist wieder dabei. Wer das Ziel erreicht hat, muss sich noch bedanken (siehe Begriff \"bedanken\"). Erst dann ist Schluss.",
+    "text": "Eine Runde dauert neun Stiche. Man sagt dafür auch Umgang. Ein Spiel läuft über mehrere Runden, bis ein Team das abgemachte Ziel erreicht hat. Beim Schieber sind das oft 1000 oder 2500 Punkte. Mehrere Spiele ergeben eine Partie.\n\nEine einzelne Runde gewinnt noch kein Spiel. Wer drei Runden verliert und danach einen Matsch (siehe Begriff \"expressions_matsch\") macht, ist wieder dabei. Wer das Ziel erreicht hat, muss sich noch bedanken (siehe Begriff \"bedanken\"). Erst dann ist Schluss.",
     "metadata": {
       "id": "expressions_partie_meta",
       "category": {
@@ -1818,7 +1823,9 @@
       },
       "adresse": "/begriffe/grundbegriffe/partie/",
       "keywords": [
-        "partie"
+        "partie",
+        "runde",
+        "umgang"
       ],
       "situations": [
         "LEARNING"
@@ -1827,7 +1834,7 @@
       "difficulty": 2,
       "taxonomy_tier": 3,
       "datePublished": "2025-11-22",
-      "dateModified": "2026-12-29",
+      "dateModified": "2026-12-31",
       "seoDescription": "Eine Runde ist nach neun Stichen vorbei, ein Spiel erst, wenn ein Team das Ziel erreicht und sich bedankt hat. Mehrere Spiele ergeben eine Partie.",
       "seoTitle": "Partie und Spiel beim Jassen: der Unterschied | JassWiki"
     },
@@ -1835,6 +1842,10 @@
       {
         "question": "Was ist der Unterschied zwischen Runde, Spiel und Partie?",
         "answer": "Eine Runde dauert neun Stiche. Ein Spiel läuft über mehrere Runden, bis ein Team das Ziel erreicht hat, beim Schieber oft 1000 oder 2500 Punkte. Mehrere Spiele ergeben eine Partie."
+      },
+      {
+        "question": "Was ist ein Umgang beim Jassen?",
+        "answer": "Ein Umgang ist eine Runde, also neun Stiche."
       }
     ],
     "see_also": [
@@ -2711,7 +2722,7 @@
   },
   "expressions_unterzug": {
     "id": "expressions_unterzug",
-    "text": "Beim Unterzug gibt man einen Stich her, obwohl man ihn haben könnte. Man hält eine starke, lange Farbe und spielt daraus eine tiefe Karte.\n\nDas ist kein Versehen. Der Stich soll an den Partner gehen oder der Gegner soll seine hohe Karte dieser Farbe hergeben. Danach macht man mit den eigenen hohen Karten die Stiche.\n\nErklären darf man es dem Partner erst nach der Runde.",
+    "text": "Beim Unterzug gibt man einen Stich her, obwohl man ihn haben könnte. Dasselbe meint das Wort Klemmen (siehe Begriff \"expressions_klemmen\"). Oft hält man dabei eine starke, lange Farbe und spielt daraus eine tiefe Karte.\n\nDas ist kein Versehen. Der Stich soll an den Partner gehen oder der Gegner soll seine hohe Karte dieser Farbe hergeben. Danach macht man mit den eigenen hohen Karten die Stiche.\n\nErklären darf man es dem Partner erst nach der Runde.",
     "metadata": {
       "id": "expressions_unterzug_meta",
       "category": {
@@ -2730,14 +2741,14 @@
       "difficulty": 2,
       "taxonomy_tier": 3,
       "datePublished": "2025-11-22",
-      "dateModified": "2026-12-27",
+      "dateModified": "2026-12-31",
       "seoTitle": "Unterzug beim Jassen: tief spielen trotz starker Farbe | JassWiki",
       "seoDescription": "Beim Unterzug spielt man aus einer starken Farbe absichtlich eine tiefe Karte und gibt den Stich ab. Wann sich das lohnt."
     },
     "faqs": [
       {
         "question": "Was ist ein Unterzug beim Jassen?",
-        "answer": "Man spielt aus einer starken, langen Farbe absichtlich eine tiefe Karte und gibt den Stich ab."
+        "answer": "Man gibt einen Stich her, obwohl man ihn haben könnte. Oft spielt man dabei aus einer starken, langen Farbe eine tiefe Karte. Das Wort Klemmen bedeutet dasselbe."
       },
       {
         "question": "Wozu dient ein Unterzug?",
@@ -2745,6 +2756,7 @@
       }
     ],
     "see_also": [
+      "expressions_klemmen",
       "ausmachregel"
     ]
   },
@@ -7110,7 +7122,7 @@
   },
   "variants_specialty_hindersi_drei": {
     "id": "variants_specialty_hindersi_drei",
-    "text": "Im Hindersi zu dritt ist das Ass eine Last: Es macht den Stich und bringt die Punkte gleich mit. Den Strich bekommt, wer die wenigsten Kartenpunkte sammelt.\n\nAuf einen Blick:\n• Spieler: 3, jeder für sich\n• Karten: 12 je Spieler, dreimal vier\n• Trumpf: die unterste Karte des Stapels\n• Ziel: möglichst wenige Kartenpunkte, am Schluss die meisten Striche\n• Besonderes: Ein Spiel dauert drei Runden\n\nEs gelten die Regeln des «Hindersi zu viert» (siehe Begriff \"variants_specialty_hindersi_vier\"). Was beide verbindet, steht unter Hindersi (siehe Begriff \"expressions_hindersi\").\n\n## Geben\n\n• Zur ersten Runde gibt ein beliebiger Spieler jedem dreimal vier Karten\n• Danach gibt jeweils der nächste Spieler in Spielrichtung\n\n## So läuft eine Runde\n\n• Die unterste Karte des Stapels bestimmt den Trumpf (siehe Begriff \"bodentrumpf\"). Rauben (siehe Begriff \"expressions_rauben\") entfällt\n• Wird eine Runde vergeben, bleibt die Trumpffarbe für die nächste Runde\n• Vorhand (siehe Begriff \"expressions_vorhand\") spielt zum ersten Stich aus\n• Wyse (siehe Begriff \"expressions_weis\") und Stöck (siehe Begriff \"weis_rules_stock\") entfallen\n• Untertrumpfen (siehe Begriff \"untertrumpfen\") ist erlaubt, sobald einem die ausgespielte Farbe fehlt\n• Wer absichtlich die Farbe verleugnet, um einem teuren Stich auszuweichen, erhält 100 Strafpunkte\n• Macht ein Spieler alle Stiche, schreiben die beiden anderen je 157 Punkte\n\n## Schreiben\n\n• Nach jeder Runde schreibt der Schreiber jedem seine Kartenpunkte in die eigene Spalte\n• Ein Umgang, also drei Runden, ist ein Spiel (siehe Begriff \"expressions_partie\")\n• Wer das tiefste Total hat, erhält einen Strich (siehe Begriff \"schreiben\"). Wer das höchste hat, erhält einen Nuller (siehe Begriff \"expressions_nuller\")\n• Der Spieler in der Mitte geht leer aus\n\n## Spielende\n\n• Wie viele Spiele gespielt werden, macht der Tisch als Tischregel (siehe Begriff \"regeln_tischregel\") vorher ab. Meist sind es vier oder acht\n• Es gewinnt, wer die meisten Striche hat. Jeder Nuller hebt einen Strich auf",
+    "text": "Im Hindersi zu dritt ist das Ass eine Last: Es macht den Stich und bringt die Punkte gleich mit. Den Strich bekommt, wer die wenigsten Kartenpunkte sammelt.\n\nAuf einen Blick:\n• Spieler: 3, jeder für sich\n• Karten: 12 je Spieler, dreimal vier\n• Trumpf: die unterste Karte des Stapels\n• Ziel: möglichst wenige Kartenpunkte, am Schluss die meisten Striche\n• Besonderes: Ein Spiel dauert drei Runden\n\nEs gelten die Regeln des «Hindersi zu viert» (siehe Begriff \"variants_specialty_hindersi_vier\"). Was beide verbindet, steht unter Hindersi (siehe Begriff \"expressions_hindersi\").\n\n## Geben\n\n• Zur ersten Runde gibt ein beliebiger Spieler jedem dreimal vier Karten\n• Danach gibt jeweils der nächste Spieler in Spielrichtung\n\n## So läuft eine Runde\n\n• Die unterste Karte des Stapels bestimmt den Trumpf (siehe Begriff \"bodentrumpf\"). Rauben (siehe Begriff \"expressions_rauben\") entfällt\n• Wird eine Runde vergeben, bleibt die Trumpffarbe für die nächste Runde\n• Vorhand (siehe Begriff \"expressions_vorhand\") spielt zum ersten Stich aus\n• Wyse (siehe Begriff \"expressions_weis\") und Stöck (siehe Begriff \"weis_rules_stock\") entfallen\n• Untertrumpfen (siehe Begriff \"untertrumpfen\") ist erlaubt, sobald einem die ausgespielte Farbe fehlt\n• Wer absichtlich die Farbe verleugnet, um einem teuren Stich auszuweichen, erhält 100 Strafpunkte\n• Macht ein Spieler alle Stiche, schreiben die beiden anderen je 157 Punkte\n\n## Schreiben\n\n• Nach jeder Runde schreibt der Schreiber jedem seine Kartenpunkte in die eigene Spalte\n• Drei Runden sind ein Spiel (siehe Begriff \"expressions_partie\")\n• Wer das tiefste Total hat, erhält einen Strich (siehe Begriff \"schreiben\"). Wer das höchste hat, erhält einen Nuller (siehe Begriff \"expressions_nuller\")\n• Der Spieler in der Mitte geht leer aus\n\n## Spielende\n\n• Wie viele Spiele gespielt werden, macht der Tisch als Tischregel (siehe Begriff \"regeln_tischregel\") vorher ab. Meist sind es vier oder acht\n• Es gewinnt, wer die meisten Striche hat. Jeder Nuller hebt einen Strich auf",
     "metadata": {
       "id": "variants_specialty_hindersi_drei_meta",
       "category": {
@@ -7137,7 +7149,7 @@
       "difficulty": 4,
       "taxonomy_tier": 2,
       "datePublished": "2025-11-22",
-      "dateModified": "2026-12-27",
+      "dateModified": "2026-12-31",
       "seoTitle": "Hindersi zu dritt: Regeln, Ablauf und Wertung | JassWiki",
       "seoDescription": "Hindersi zu dritt: 12 Karten je Spieler, möglichst wenige Punkte holen. Der Tiefste schreibt einen Strich, der Höchste einen Nuller. So läuft die Partie."
     },
@@ -7148,7 +7160,7 @@
       },
       {
         "question": "Wie viele Runden hat ein Spiel Hindersi zu dritt?",
-        "answer": "Drei, also einen Umgang."
+        "answer": "Drei. Jeder gibt einmal."
       },
       {
         "question": "Was passiert beim Hindersi, wenn einer alle Stiche macht?",
@@ -7169,7 +7181,7 @@
   },
   "variants_specialty_hindersi_vier": {
     "id": "variants_specialty_hindersi_vier",
-    "text": "Im Hindersi zählt es umgekehrt: Die Striche bekommen die beiden mit den wenigsten Kartenpunkten. Ganz falsch ist auch wieder richtig. Holt einer alle Stiche, schreiben die drei anderen je 157 Punkte.\n\nWas alle Hindersi-Spiele verbindet, steht unter Hindersi (siehe Begriff \"expressions_hindersi\"). Zu dritt gilt der «Hindersi zu dritt» (siehe Begriff \"variants_specialty_hindersi_drei\").\n\nAuf einen Blick:\n• Spieler: 4, jeder für sich\n• Karten: 36 Jasskarten, 9 je Spieler, dreimal drei\n• Trumpf: die unterste Karte des Stapels\n• Ziel: möglichst wenige Kartenpunkte, am Schluss die meisten Striche\n• Besonderes: Ein Spiel dauert 4 Runden\n\n## Geben\n\n• Zur ersten Runde gibt ein beliebiger Spieler jedem dreimal drei Karten\n• Danach gibt jeweils der nächste Spieler in Spielrichtung\n\n## So läuft eine Runde\n\n• Die unterste Karte des Stapels (siehe Begriff \"expressions_stapel\") bestimmt den Trumpf (siehe Begriff \"bodentrumpf\"). Rauben (siehe Begriff \"expressions_rauben\") entfällt\n• Wird eine Runde vergeben, bleibt die Trumpffarbe für die nächste Runde\n• Vorhand (siehe Begriff \"expressions_vorhand\") «spielt zum ersten Stich aus» (siehe Begriff \"ausspiel\")\n• Wyse (siehe Begriff \"expressions_weis\") und Stöck (siehe Begriff \"weis_rules_stock\") entfallen. Gezählt werden allein die Kartenpunkte\n• Untertrumpfen (siehe Begriff \"untertrumpfen\") ist erlaubt, sobald einem die ausgespielte Farbe fehlt\n• Wer absichtlich die Farbe verleugnet, um einem teuren Stich auszuweichen, erhält 100 Strafpunkte\n• Macht ein Spieler alle Stiche, schreiben die drei anderen je 157 Punkte\n\n## Schreiben\n\n• Nach jeder Runde schreibt der Schreiber jedem seine Kartenpunkte in die eigene Spalte\n• Ein Umgang, also 4 Runden, ist ein Spiel (siehe Begriff \"expressions_partie\"). Am Ende zählt der Schreiber für jeden das Total\n• Wer eines der beiden tiefsten Totale hat, erhält einen Strich (siehe Begriff \"schreiben\")\n• Wer eines der beiden höchsten Totale hat, erhält einen Nuller (siehe Begriff \"expressions_nuller\")\n\n## Spielende\n\n• Wie viele Spiele gespielt werden, macht der Tisch als Tischregel (siehe Begriff \"regeln_tischregel\") vorher ab. Meist sind es 4 oder 8\n• Es gewinnt, wer die meisten Striche hat. Jeder Nuller hebt einen Strich auf",
+    "text": "Im Hindersi zählt es umgekehrt: Die Striche bekommen die beiden mit den wenigsten Kartenpunkten. Ganz falsch ist auch wieder richtig. Holt einer alle Stiche, schreiben die drei anderen je 157 Punkte.\n\nWas alle Hindersi-Spiele verbindet, steht unter Hindersi (siehe Begriff \"expressions_hindersi\"). Zu dritt gilt der «Hindersi zu dritt» (siehe Begriff \"variants_specialty_hindersi_drei\").\n\nAuf einen Blick:\n• Spieler: 4, jeder für sich\n• Karten: 36 Jasskarten, 9 je Spieler, dreimal drei\n• Trumpf: die unterste Karte des Stapels\n• Ziel: möglichst wenige Kartenpunkte, am Schluss die meisten Striche\n• Besonderes: Ein Spiel dauert 4 Runden\n\n## Geben\n\n• Zur ersten Runde gibt ein beliebiger Spieler jedem dreimal drei Karten\n• Danach gibt jeweils der nächste Spieler in Spielrichtung\n\n## So läuft eine Runde\n\n• Die unterste Karte des Stapels (siehe Begriff \"expressions_stapel\") bestimmt den Trumpf (siehe Begriff \"bodentrumpf\"). Rauben (siehe Begriff \"expressions_rauben\") entfällt\n• Wird eine Runde vergeben, bleibt die Trumpffarbe für die nächste Runde\n• Vorhand (siehe Begriff \"expressions_vorhand\") «spielt zum ersten Stich aus» (siehe Begriff \"ausspiel\")\n• Wyse (siehe Begriff \"expressions_weis\") und Stöck (siehe Begriff \"weis_rules_stock\") entfallen. Gezählt werden allein die Kartenpunkte\n• Untertrumpfen (siehe Begriff \"untertrumpfen\") ist erlaubt, sobald einem die ausgespielte Farbe fehlt\n• Wer absichtlich die Farbe verleugnet, um einem teuren Stich auszuweichen, erhält 100 Strafpunkte\n• Macht ein Spieler alle Stiche, schreiben die drei anderen je 157 Punkte\n\n## Schreiben\n\n• Nach jeder Runde schreibt der Schreiber jedem seine Kartenpunkte in die eigene Spalte\n• Vier Runden sind ein Spiel (siehe Begriff \"expressions_partie\"). Am Ende zählt der Schreiber für jeden das Total\n• Wer eines der beiden tiefsten Totale hat, erhält einen Strich (siehe Begriff \"schreiben\")\n• Wer eines der beiden höchsten Totale hat, erhält einen Nuller (siehe Begriff \"expressions_nuller\")\n\n## Spielende\n\n• Wie viele Spiele gespielt werden, macht der Tisch als Tischregel (siehe Begriff \"regeln_tischregel\") vorher ab. Meist sind es 4 oder 8\n• Es gewinnt, wer die meisten Striche hat. Jeder Nuller hebt einen Strich auf",
     "metadata": {
       "id": "variants_specialty_hindersi_vier_meta",
       "category": {
@@ -7196,7 +7208,7 @@
       "difficulty": 4,
       "taxonomy_tier": 2,
       "datePublished": "2025-11-22",
-      "dateModified": "2026-12-27",
+      "dateModified": "2026-12-31",
       "seoTitle": "Hindersi zu viert: Regeln, Ablauf und Wertung | JassWiki",
       "seoDescription": "Hindersi zu viert: 9 Karten je Spieler, möglichst wenige Punkte holen. Die beiden Tiefsten schreiben je einen Strich, die beiden Höchsten je einen Nuller."
     },
@@ -7977,7 +7989,7 @@
   },
   "variants_strategic_handjass": {
     "id": "variants_strategic_handjass",
-    "text": "Beim Handjass entscheidet jeder selbst, ob er mitspielt. Wer seinen Karten nichts zutraut, sagt «fort» und schaut zu. Wer bleibt und zu wenig holt, bekommt einen Sack.\n\nDer Handjass heisst auch Butzer oder Sackjass. Als Schläger hat er eine eigene Wertung. Gespielt wird er zu viert, jeder für sich. Für drei und für zwei Spieler gibt es eigene Fassungen, sie stehen unten.\n\nAuf einen Blick:\n• Spieler: 4, jeder für sich, auch zu dritt oder zu zweit\n• Karten: 36 Jasskarten, 9 je Spieler\n• Ziel: als Erster 7 Striche\n• Besonderes: Wer aussteigen will, sagt es vor der Runde\n\n## So läuft eine Runde\n\n• Der Kartengeber gibt jedem neun Karten, dreimal drei\n• Die unterste Karte des Stapels (siehe Begriff \"expressions_stapel\") bestimmt den Trumpf (siehe Begriff \"bodentrumpf\"). Sie bleibt beim Geber, auch gegen den Trumpf-Sechser (siehe Begriff \"expressions_rauben\")\n• Vorhand (siehe Begriff \"expressions_vorhand\") entscheidet als Erster, ob er mitspielt, danach der Reihe nach die anderen\n• Wer aussteigt, sagt «fort» (siehe Begriff \"expressions_fort\") oder «ich passe»\n• Wer noch unsicher ist, sagt «eventuell» oder «i lose» (ich höre) und entscheidet sich im zweiten Umgang endgültig\n• Mindestens zwei Spieler müssen mit ihren Handkarten (siehe Begriff \"expressions_handkarten\") «kommen». Kommen weniger als zwei, gibt der nächste Spieler neu\n\n## Zählen und Schreiben\n\nGezählt werden die Kartenpunkte und die Wys (siehe Begriff \"expressions_weis\").\n\n| | Handjass, Butzer, Sackjass | Schläger |\n|---|---|---|\n| Striche je Runde zu viert | 2, für die beiden Spieler mit den meisten Punkten | 3 |\n| Mindestens | 21 Punkte | 26 Punkte |\n| Wer darunter bleibt | einen Sack (siehe Begriff \"expressions_sack\") | einen Härdöpfel (siehe Begriff \"expressions_haerdoepfel\") |\n\nSack und Härdöpfel sind Nuller (siehe Begriff \"expressions_nuller\"). Wer einen trägt, verdient ihn mit dem nächsten Strich (siehe Begriff \"schreiben\") ab. Verbreitet ist auch die Grenze von 26 Punkten für alle Fassungen. So beschreibt es [pagat.com](https://www.pagat.com/jass/handjass.html), mit 21 als ursprünglicher Zahl.\n\n## Spielende\n\nGespielt wird auf sieben Striche. Wer sie erreicht, hat gewonnen und scheidet aus. Die anderen spielen weiter.\n\n## Zu dritt und zu zweit\n\n| Fassung | Was sie ausmacht |\n|---|---|\n| «Handjass mit Blindem» (siehe Begriff \"variants_strategic_handjass_blinder\") | Drei Spieler, neun Karten liegen als Blinder zum Tausch bereit |\n| «Handjass zu dritt mit Bessern» (siehe Begriff \"variants_strategic_handjass_bessern_drei\") | Drei Spieler, jeder darf drei Karten gegen drei verdeckte tauschen |\n| «Handjass zu zweit» (siehe Begriff \"variants_two_player_handjass_bessern\") | Zwei Spieler, mit oder ohne Bessern |",
+    "text": "Beim Handjass entscheidet jeder selbst, ob er mitspielt. Wer seinen Karten nichts zutraut, sagt «fort» und schaut zu. Wer bleibt und zu wenig holt, bekommt einen Sack.\n\nDer Handjass heisst auch Butzer oder Sackjass. Als Schläger hat er eine eigene Wertung. Gespielt wird er zu viert, jeder für sich. Für drei und für zwei Spieler gibt es eigene Fassungen, sie stehen unten.\n\nAuf einen Blick:\n• Spieler: 4, jeder für sich, auch zu dritt oder zu zweit\n• Karten: 36 Jasskarten, 9 je Spieler\n• Ziel: als Erster 7 Striche\n• Besonderes: Wer aussteigen will, sagt es vor der Runde\n\n## So läuft eine Runde\n\n• Der Kartengeber gibt jedem neun Karten, dreimal drei\n• Die unterste Karte des Stapels (siehe Begriff \"expressions_stapel\") bestimmt den Trumpf (siehe Begriff \"bodentrumpf\"). Sie bleibt beim Geber, auch gegen den Trumpf-Sechser (siehe Begriff \"expressions_rauben\")\n• Vorhand (siehe Begriff \"expressions_vorhand\") entscheidet als Erster, ob er mitspielt, danach der Reihe nach die anderen\n• Wer aussteigt, sagt «fort» (siehe Begriff \"expressions_fort\") oder «ich passe»\n• Wer noch unsicher ist, sagt «eventuell» oder «i lose» (ich höre) und entscheidet sich endgültig, wenn er wieder an der Reihe ist\n• Mindestens zwei Spieler müssen mit ihren Handkarten (siehe Begriff \"expressions_handkarten\") «kommen». Kommen weniger als zwei, gibt der nächste Spieler neu\n\n## Zählen und Schreiben\n\nGezählt werden die Kartenpunkte und die Wys (siehe Begriff \"expressions_weis\").\n\n| | Handjass, Butzer, Sackjass | Schläger |\n|---|---|---|\n| Striche je Runde zu viert | 2, für die beiden Spieler mit den meisten Punkten | 3 |\n| Mindestens | 21 Punkte | 26 Punkte |\n| Wer darunter bleibt | einen Sack (siehe Begriff \"expressions_sack\") | einen Härdöpfel (siehe Begriff \"expressions_haerdoepfel\") |\n\nSack und Härdöpfel sind Nuller (siehe Begriff \"expressions_nuller\"). Wer einen trägt, verdient ihn mit dem nächsten Strich (siehe Begriff \"schreiben\") ab. Verbreitet ist auch die Grenze von 26 Punkten für alle Fassungen. So beschreibt es [pagat.com](https://www.pagat.com/jass/handjass.html), mit 21 als ursprünglicher Zahl.\n\n## Spielende\n\nGespielt wird auf sieben Striche. Wer sie erreicht, hat gewonnen und scheidet aus. Die anderen spielen weiter.\n\n## Zu dritt und zu zweit\n\n| Fassung | Was sie ausmacht |\n|---|---|\n| «Handjass mit Blindem» (siehe Begriff \"variants_strategic_handjass_blinder\") | Drei Spieler, neun Karten liegen als Blinder zum Tausch bereit |\n| «Handjass zu dritt mit Bessern» (siehe Begriff \"variants_strategic_handjass_bessern_drei\") | Drei Spieler, jeder darf drei Karten gegen drei verdeckte tauschen |\n| «Handjass zu zweit» (siehe Begriff \"variants_two_player_handjass_bessern\") | Zwei Spieler, mit oder ohne Bessern |",
     "metadata": {
       "id": "variants_strategic_handjass_meta",
       "category": {
@@ -8013,7 +8025,7 @@
       "difficulty": 1,
       "taxonomy_tier": 2,
       "datePublished": "2025-11-22",
-      "dateModified": "2026-12-27",
+      "dateModified": "2026-12-31",
       "seoTitle": "Handjass: Regeln, Ablauf und Wertung | JassWiki",
       "seoDescription": "Handjass, auch Butzer, Sackjass oder Schläger: Jeder spielt für sich. Wer mitkommt, braucht 21 Punkte, beim Schläger 26. So wird gespielt und geschrieben."
     },
@@ -8028,7 +8040,7 @@
       },
       {
         "question": "Was heisst «i lose» beim Handjass?",
-        "answer": "«Ich höre». Wer unsicher ist, sagt «i lose» oder «eventuell» und entscheidet sich im zweiten Umgang."
+        "answer": "«Ich höre». Wer unsicher ist, sagt «i lose» oder «eventuell» und entscheidet sich, wenn er wieder an der Reihe ist."
       },
       {
         "question": "Wie viele Punkte braucht man beim Handjass?",

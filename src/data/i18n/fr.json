@@ -748,6 +748,10 @@
       {
         "answer": "Que plus personne n'entame dans cette couleur. La carte forte finit alors dans un pli des adversaires.",
         "question": "Quel est le risque du « klemmen » ?"
+      },
+      {
+        "answer": "Oui. Les deux mots veulent dire qu'on pourrait faire le pli et qu'on le cède.",
+        "question": "« Klemmen » et « Unterzug », est-ce la même chose ?"
       }
     ],
     "id": "expressions_klemmen",
@@ -756,7 +760,7 @@
       "seoTitle": "Klemmen au jass : garder son Bock en main | JassWiki",
       "titel": "Klemmen"
     },
-    "text": "« Klemmen », c'est pouvoir faire le pli et ne pas le faire. La carte forte, le plus souvent un «Bock» (siehe Begriff \"expressions_bock\"), reste en main pour un meilleur moment. Qui garde ainsi l'as d'Eichel espère un pli avec plus de points ou veut laisser plus tard l'entame à son partenaire.\n\nL'attente a son prix. Si plus personne ne joue Eichel, l'as n'a jamais sa chance et finit dans le pli d'un autre. La patience coûte alors onze points."
+    "text": "« Klemmen », c'est pouvoir faire le pli et ne pas le faire. Le mot « Unterzug » (siehe Begriff \"expressions_unterzug\") veut dire la même chose. La carte forte, le plus souvent un «Bock» (siehe Begriff \"expressions_bock\"), reste en main pour un meilleur moment. Qui garde ainsi l'as d'Eichel espère un pli avec plus de points ou veut laisser plus tard l'entame à son partenaire.\n\nL'attente a son prix. Si plus personne ne joue Eichel, l'as n'a jamais sa chance et finit dans le pli d'un autre. La patience coûte alors onze points."
   },
   "expressions_koenigspartei": {
     "faqs": [
@@ -1015,6 +1019,10 @@
       {
         "answer": "Une donne dure neuf plis. Une partie s'étend sur plusieurs donnes, jusqu'à ce qu'une équipe ait atteint le but, souvent 1000 ou 2500 points au Chibre. Plusieurs parties forment une séance.",
         "question": "Quelle est la différence entre une donne, une partie et une séance ?"
+      },
+      {
+        "answer": "C'est un autre mot allemand pour la donne, soit neuf plis.",
+        "question": "Que veut dire «Umgang» au jass ?"
       }
     ],
     "id": "expressions_partie",
@@ -1023,7 +1031,7 @@
       "seoTitle": "Partie et donne au jass : la différence | JassWiki",
       "titel": "Partie"
     },
-    "text": "Une donne dure neuf plis. Une partie se compose de plusieurs donnes et dure jusqu'à ce qu'une équipe ait atteint le but convenu. Au Chibre, c'est souvent 1000 ou 2500 points. Plusieurs parties forment une séance, en allemand «Partie».\n\nGagner une seule donne ne suffit pas pour gagner la partie. On peut perdre trois donnes, faire ensuite un match (siehe Begriff \"expressions_matsch\") et être de nouveau dans la course. Une fois le but atteint, il faut encore le déclarer, «sich bedanken» (siehe Begriff \"bedanken\"). Alors seulement, la partie est terminée."
+    "text": "Une donne dure neuf plis. En allemand, on dit «Runde» ou «Umgang». Une partie se compose de plusieurs donnes et dure jusqu'à ce qu'une équipe ait atteint le but convenu. Au Chibre, c'est souvent 1000 ou 2500 points. Plusieurs parties forment une séance, en allemand «Partie».\n\nGagner une seule donne ne suffit pas pour gagner la partie. On peut perdre trois donnes, faire ensuite un match (siehe Begriff \"expressions_matsch\") et être de nouveau dans la course. Une fois le but atteint, il faut encore le déclarer, «sich bedanken» (siehe Begriff \"bedanken\"). Alors seulement, la partie est terminée."
   },
   "expressions_passe": {
     "faqs": [
@@ -1457,7 +1465,7 @@
   "expressions_unterzug": {
     "faqs": [
       {
-        "answer": "On joue exprès une carte basse d'une couleur forte et longue et on cède le pli.",
+        "answer": "On cède un pli alors qu'on pourrait le faire. Souvent, on le fait en jouant une carte basse d'une couleur forte et longue. Le mot « Klemmen » veut dire la même chose.",
         "question": "Qu'est-ce qu'un « Unterzug » au jass ?"
       },
       {
@@ -1471,7 +1479,7 @@
       "seoTitle": "« Unterzug » : jouer bas dans une couleur forte | JassWiki",
       "titel": "Unterzug"
     },
-    "text": "Lors de l'« Unterzug », on cède un pli alors qu'on pourrait le faire. On tient une couleur forte et longue et on en joue une carte basse.\n\nCe n'est pas une étourderie. Le pli doit aller au partenaire, ou l'adversaire doit lâcher sa carte haute dans cette couleur. Ensuite, on fait les plis avec ses propres cartes hautes.\n\nOn ne peut l'expliquer au partenaire qu'après la donne."
+    "text": "Lors de l'« Unterzug », on cède un pli alors qu'on pourrait le faire. Le mot « Klemmen » (siehe Begriff \"expressions_klemmen\") veut dire la même chose. Souvent, on tient une couleur forte et longue et on en joue une carte basse.\n\nCe n'est pas une étourderie. Le pli doit aller au partenaire, ou l'adversaire doit lâcher sa carte haute dans cette couleur. Ensuite, on fait les plis avec ses propres cartes hautes.\n\nOn ne peut l'expliquer au partenaire qu'après la donne."
   },
   "expressions_verdeckte_ansage": {
     "faqs": [
