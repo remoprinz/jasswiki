@@ -57,7 +57,8 @@
       "Kommunikation und Signale": "Kommunikation und Signale",
       "Chronik": "Chronik",
       "Sprache": "Sprache",
-      "Kultur": "Kultur"
+      "Kultur": "Kultur",
+      "Stiche und Böcke": "Stiche und Böcke"
     }
   },
   "fr": {
@@ -118,7 +119,8 @@
       "Kommunikation und Signale": "Communication et signaux",
       "Chronik": "Chronologie",
       "Sprache": "Langue",
-      "Kultur": "Culture"
+      "Kultur": "Culture",
+      "Stiche und Böcke": "Plis et « Böcke »"
     }
   },
   "it": {
@@ -179,7 +181,8 @@
       "Kommunikation und Signale": "Comunicazione e segnali",
       "Chronik": "Cronistoria",
       "Sprache": "Lingua",
-      "Kultur": "Cultura"
+      "Kultur": "Cultura",
+      "Stiche und Böcke": "Prese e «Böcke»"
     }
   },
   "en": {
@@ -240,7 +243,8 @@
       "Kommunikation und Signale": "Communication and signals",
       "Chronik": "Timeline",
       "Sprache": "Language",
-      "Kultur": "Culture"
+      "Kultur": "Culture",
+      "Stiche und Böcke": "Tricks and winners"
     }
   }
 }

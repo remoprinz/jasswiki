@@ -1,5 +1,9 @@
 {
-  "einstieg": { "name": "Jassen lernen", "adresse": "/jassen-lernen/", "artikel": "jassen_lernen" },
+  "einstieg": {
+    "name": "Jassen lernen",
+    "adresse": "/jassen-lernen/",
+    "artikel": "jassen_lernen"
+  },
   "rubriken": [
     {
       "name": "Regeln",
@@ -51,7 +55,11 @@
           "kapitel": "Wys und Stöck",
           "adresse": "/weis-regeln/",
           "frage": "Was darf ich weisen?",
-          "artikel": ["expressions_weis", "weis_rules_stock", "weis_rules_kreuzweis"]
+          "artikel": [
+            "expressions_weis",
+            "weis_rules_stock",
+            "weis_rules_kreuzweis"
+          ]
         },
         {
           "kapitel": "Punktezählung",
@@ -70,7 +78,12 @@
           "kapitel": "Schreiben",
           "adresse": "/regeln/schreiben/",
           "frage": "Wie schreibe ich auf?",
-          "artikel": ["schreiben", "weis_rules_notation_basics", "weis_rules_notation_numbers", "weis_rules_notation_correction"]
+          "artikel": [
+            "schreiben",
+            "weis_rules_notation_basics",
+            "weis_rules_notation_numbers",
+            "weis_rules_notation_correction"
+          ]
         },
         {
           "kapitel": "Ausmachen",
@@ -101,7 +114,9 @@
           "frage": "Was gilt nach einem Fehler?",
           "artikel": [
             "general_playing_errors",
-            { "verweis": "nichtfarben" },
+            {
+              "verweis": "nichtfarben"
+            },
             "stechwert_verlieren",
             "vorspielen",
             "falscher_spieler",
@@ -141,7 +156,11 @@
       "eintraege": [
         {
           "kapitel": "Schieber und Coiffeur",
-          "artikel": ["general_schieber", "variants_family_coiffeur_schieber", "variants_family_einzel_coiffeur"]
+          "artikel": [
+            "general_schieber",
+            "variants_family_coiffeur_schieber",
+            "variants_family_einzel_coiffeur"
+          ]
         },
         {
           "kapitel": "Differenzler",
@@ -231,7 +250,25 @@
           "kapitel": "Austrumpfen",
           "adresse": "/taktiken-und-strategien/austrumpfen/",
           "frage": "Wann spiele ich Trumpf aus?",
-          "artikel": ["schieber_taktiken_austrumpfen", "schieber_taktiken_hoch_tief", "schieber_taktiken_nell_vor_puur", "schieber_studie_schieben_ansagen_austrumpfen"]
+          "artikel": [
+            "schieber_taktiken_austrumpfen",
+            "schieber_taktiken_hoch_tief",
+            "schieber_taktiken_nell_vor_puur",
+            "schieber_studie_schieben_ansagen_austrumpfen"
+          ]
+        },
+        {
+          "kapitel": "Stiche und Böcke",
+          "adresse": "/taktiken-und-strategien/stiche-und-boecke/",
+          "frage": "Wie komme ich zu meinen Stichen?",
+          "artikel": [
+            "taktik_stechen",
+            "taktik_anbinden",
+            "taktik_laden",
+            "taktik_bock_aufbauen",
+            "taktik_bock_spielen",
+            "taktik_endspiel"
+          ]
         },
         {
           "kapitel": "Kommunikation und Signale",
@@ -244,7 +281,11 @@
             "schieber_taktiken_querverwerfen",
             "schieber_taktiken_verwerfen_slalom",
             "schieber_taktiken_verwerfen_quer",
-            "expressions_nachschmeissen"
+            "expressions_nachschmeissen",
+            "taktik_partner_ins_spiel",
+            "taktik_info_erhalten",
+            "taktik_spekulieren",
+            "taktik_list"
           ]
         },
         "schieber_taktiken_scoring",
@@ -315,12 +356,24 @@
         "expressions_vogel",
         "expressions_vorhand",
         "expressions_wand",
-        { "verweis": "schneider" },
-        { "verweis": "bergpreis" },
-        { "verweis": "expressions_weis" },
-        { "verweis": "weis_rules_stock" },
-        { "verweis": "expressions_obenabe" },
-        { "verweis": "expressions_matsch" }
+        {
+          "verweis": "schneider"
+        },
+        {
+          "verweis": "bergpreis"
+        },
+        {
+          "verweis": "expressions_weis"
+        },
+        {
+          "verweis": "weis_rules_stock"
+        },
+        {
+          "verweis": "expressions_obenabe"
+        },
+        {
+          "verweis": "expressions_matsch"
+        }
       ]
     },
     {
@@ -343,7 +396,11 @@
         },
         {
           "kapitel": "Sprache",
-          "artikel": ["history_etymology", "history_etymology_matsch", "history_linguistics"]
+          "artikel": [
+            "history_etymology",
+            "history_etymology_matsch",
+            "history_linguistics"
+          ]
         },
         {
           "kapitel": "Kultur",
