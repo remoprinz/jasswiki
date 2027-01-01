@@ -215,3 +215,14 @@ Offen für den Tessiner Lektor: «passo» für «ich schiebe», «ottengono un s
 | Knopfnamen der App | wörtlich aus jasstafel src/texte/fr und it | ebenso | gesetzt | KELLE 1 22.12. |
 
 Für den Tessiner Lektor zusätzlich offen: «serie» für die Passe im Turnier. Die App nennt Schilten «Pique» / «Picche» (Vorlage «Pique double» / «Picche doppie»), das Wiki sagt «Schilten».
+
+## Gleichstand mit dem deutschen Bestand (01.01.27, Lesung aller Regeln und Jassarten)
+
+| DE | FR | IT | Status | Quelle, Begründung |
+|---|---|---|---|---|
+| verlangen dürfen (eine Strafe, einen Annullierungsentscheid) | pouvoir exiger | poter pretendere | gesetzt | Ein Recht, keine Bitte. IT «chiedere» bleibt für «um etwas bitten», etwa den Kehr |
+| vor dem Spiel (abmachen) | avant la partie | prima della partita | gesetzt | Spiel heisst bis zum Ziel. «donne» / «mano» ist die Runde |
+| das Spiel übernehmen im Bieter | prendre la partie | prendere il gioco | gesetzt | Der König spielt sein Gebot über das ganze Spiel. In Jassarten mit einer Übernahme je Runde bleibt «prendre la donne» |
+| für dieses Spiel draussen (Bieter) | hors course pour cette partie | fuori per questa partita | gesetzt | wie oben |
+| Faktor, Multiplikator im Schieber | multiplicateur | fattore | gesetzt | «coefficient» bleibt dem Coiffeur |
+| das Team, das angesagt hat (auch ohne Trumpf) | l'équipe qui a fait le choix | la squadra che ha fatto la scelta | gesetzt | «l'atout» / «la briscola» allein, wo Deutsch Trumpf sagt |

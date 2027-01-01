@@ -398,3 +398,11 @@ Neu als Grundsatz: «in» vor Ansagen und Jassarten, «earns» für Striche. Elf
 | Stand: (Apps) | Information as of … | |
 | Titel mit englischem Kartenwort | English word (Schweizer Wort) | zum Beispiel Undertrumping (Untertrumpfen), Laid-down match (hingelegter Matsch), Open prediction (offene Ansage), Scoring (Schreiben) |
 | Anführungszeichen | “ ”, innen ‘ ’ | auch bei deutschen Buchtiteln; gerade Zeichen allein als Linktext vor der Marke |
+
+## Nachtrag 4: Gleichstand (DOLMETSCHER, 01.01.2027, bei FEILE)
+
+| DE | EN | Bemerkung |
+|---|---|---|
+| verlangen dürfen | may demand | ein Recht, «ask» ist die Bitte |
+| für dieses Spiel draussen (Bieter) | out for this game | round ist die Runde mit neun Stichen |
+| Drei (vier) Runden sind ein Spiel | Three (four) rounds make up a game | |
