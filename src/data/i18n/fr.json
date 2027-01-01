@@ -742,25 +742,25 @@
   "expressions_klemmen": {
     "faqs": [
       {
-        "answer": "Garder en main une carte forte alors qu'elle ferait le pli, pour mieux l'utiliser plus tard.",
+        "answer": "On garde le « Bock » en main et on joue une carte plus basse de la même couleur.",
         "question": "Que signifie « klemmen » au jass ?"
       },
       {
-        "answer": "Que plus personne n'entame dans cette couleur. La carte forte finit alors dans un pli des adversaires.",
+        "answer": "Que la couleur ne soit plus jouée. La carte forte finit alors dans un pli des adversaires.",
         "question": "Quel est le risque du « klemmen » ?"
       },
       {
-        "answer": "Oui. Les deux mots veulent dire qu'on pourrait faire le pli et qu'on le cède.",
-        "question": "« Klemmen » et « Unterzug », est-ce la même chose ?"
+        "answer": "Oui. Les deux mots veulent dire : on garde le « Bock » en main et on joue une carte plus basse de la même couleur.",
+        "question": "« Klemmen » et « Unterzug », est-ce la même chose ?"
       }
     ],
     "id": "expressions_klemmen",
     "metadata": {
-      "seoDescription": "« Klemmen », c'est garder en main une carte forte alors qu'elle ferait le pli. À quoi cela sert et ce que cela peut coûter.",
-      "seoTitle": "Klemmen au jass : garder son Bock en main | JassWiki",
-      "titel": "Klemmen"
+      "seoDescription": "Retenir, en allemand « klemmen », c'est garder le Bock en main et jouer une carte plus basse de la même couleur. À quoi cela sert, ce que cela coûte.",
+      "seoTitle": "Retenir son Bock au jass (Klemmen) | JassWiki",
+      "titel": "Retenir le Bock (Klemmen)"
     },
-    "text": "« Klemmen », c'est pouvoir faire le pli et ne pas le faire. Le mot « Unterzug » (siehe Begriff \"expressions_unterzug\") veut dire la même chose. La carte forte, le plus souvent un «Bock» (siehe Begriff \"expressions_bock\"), reste en main pour un meilleur moment. Qui garde ainsi l'as d'Eichel espère un pli avec plus de points ou veut laisser plus tard l'entame à son partenaire.\n\nL'attente a son prix. Si plus personne ne joue Eichel, l'as n'a jamais sa chance et finit dans le pli d'un autre. La patience coûte alors onze points."
+    "text": "Retenir, en allemand « klemmen », veut dire : on garde le «Bock» (siehe Begriff \"expressions_bock\") en main et on joue une carte plus basse de cette couleur. Le mot «Unterzug» (siehe Begriff \"expressions_unterzug\"), l'impasse, veut dire la même chose. L'article sur l'« Unterzug » donne un exemple.\n\nQui retient l'as d'Eichel veut s'en servir plus tard pour battre le roi de l'adversaire.\n\nL'attente a son prix. Si plus personne ne joue Eichel, l'as n'a jamais sa chance et finit dans le pli d'un autre. La patience coûte alors onze points."
   },
   "expressions_koenigspartei": {
     "faqs": [
@@ -1465,21 +1465,21 @@
   "expressions_unterzug": {
     "faqs": [
       {
-        "answer": "On cède un pli alors qu'on pourrait le faire. Souvent, on le fait en jouant une carte basse d'une couleur forte et longue. Le mot « Klemmen » veut dire la même chose.",
-        "question": "Qu'est-ce qu'un « Unterzug » au jass ?"
+        "answer": "On garde en main la plus haute carte d'une couleur et on en donne une plus basse. Le mot « Klemmen » veut dire la même chose.",
+        "question": "Qu'est-ce qu'une impasse (« Unterzug ») au jass ?"
       },
       {
-        "answer": "Le partenaire fait le pli, ou l'adversaire lâche sa carte haute dans cette couleur. On garde ses propres cartes hautes pour plus tard.",
-        "question": "À quoi sert un « Unterzug » ?"
+        "answer": "On suppose que l'adversaire a la deuxième carte la plus haute et on veut la battre plus tard avec la plus haute.",
+        "question": "À quoi sert une impasse (« Unterzug ») ?"
       }
     ],
     "id": "expressions_unterzug",
     "metadata": {
-      "seoDescription": "Lors de l'« Unterzug », on joue exprès une carte basse d'une couleur forte et on cède le pli. Quand cela vaut la peine.",
-      "seoTitle": "« Unterzug » : jouer bas dans une couleur forte | JassWiki",
-      "titel": "Unterzug"
+      "seoDescription": "L'impasse au jass, en allemand « Unterzug » : on garde la plus haute carte d'une couleur et on en donne une plus basse. À quoi cela sert, où est le risque.",
+      "seoTitle": "L'impasse au jass (Unterzug) : garder son Bock | JassWiki",
+      "titel": "Impasse (Unterzug)"
     },
-    "text": "Lors de l'« Unterzug », on cède un pli alors qu'on pourrait le faire. Le mot « Klemmen » (siehe Begriff \"expressions_klemmen\") veut dire la même chose. Souvent, on tient une couleur forte et longue et on en joue une carte basse.\n\nCe n'est pas une étourderie. Le pli doit aller au partenaire, ou l'adversaire doit lâcher sa carte haute dans cette couleur. Ensuite, on fait les plis avec ses propres cartes hautes.\n\nOn ne peut l'expliquer au partenaire qu'après la donne."
+    "text": "Lors d'une impasse, en allemand « Unterzug », on garde le «Bock» (siehe Begriff \"expressions_bock\") en main et on donne une carte plus basse de la même couleur. Le plus souvent, on veut faire soi-même le pli avec elle. Le mot «Klemmen» (siehe Begriff \"expressions_klemmen\") veut dire la même chose.\n\n**Un exemple en obenabe :** l'adversaire de gauche entame avec le Banner d'Eichel. Tu as l'as et l'Ober et tu supposes que le roi est chez lui. Si tu mets l'as, son roi est ensuite « Bock ». Tu mets donc l'Ober. Si cela réussit, tu fais le pli et, plus tard, ton as bat son roi.\n\n[[karten: eichel-ober!, eichel-ass | Sur le Banner d'Eichel, tu mets l'Ober. L'as reste en main | Mon jeu]]\n\nLe risque est à droite. Si l'adversaire de droite a le roi, c'est lui qui fait le pli.\n\nSi tu joues en dernier et que le roi n'est pas dans le pli, l'Ober te donne le pli à coup sûr. Ce n'est alors plus une impasse.\n\nL'impasse vaut aussi la peine quand le pli appartient au partenaire : il entame avec le roi, tu donnes le neuf et tu gardes l'as.\n\nOn ne peut expliquer l'impasse au partenaire qu'après la donne."
   },
   "expressions_verdeckte_ansage": {
     "faqs": [
@@ -2871,7 +2871,7 @@
       "seoTitle": "Signaux au Chibre : conventions entre partenaires | JassWiki",
       "titel": "Communication et signaux"
     },
-    "text": "Dans une équipe de jass bien rodée, les partenaires communiquent par les cartes. Un joueur avancé renseigne son partenaire sur ce qu'il tient, par le choix et l'ordre de ses cartes. À l'inverse, il lit dans les cartes du partenaire ce que celui-ci tient.\n\nChez les joueurs avancés, les conventions suivantes s'appliquent :\n\n## Nell vor Puur\n\nSi le joueur en main tient à la fois le bour et le nell, il joue d'abord le nell au premier pli. Le partenaire en déduit : qui ouvre avec le nell a aussi le bour. Sans le bour, on n'ouvre jamais avec le nell.\n\nPour en savoir plus : «Nell vor Puur» (siehe Begriff \"schieber_taktiken_nell_vor_puur\").\n\n## Montrer combien d'atouts on tient\n\nLe partenaire du preneur montre par l'ordre de ses atouts combien il en tient. Cette convention s'appelle «Hoch-Tief» (siehe Begriff \"schieber_taktiken_hoch_tief\").\n\n- **Avec exactement deux atouts**, il joue d'abord le **plus haut** au premier pli.\n- **Avec trois atouts ou plus**, il joue d'abord le **plus bas**.\n\nLe nell et le bour font exception.\n\n**Pourquoi est-ce important ?**\n\nLa plupart des matchs échouent parce qu'on fait trop tomber les atouts. Si le partenaire joue d'abord la carte la plus basse, on peut parier qu'il tient trois atouts ou plus.\n\nUne erreur fréquente : jouer d'abord le Banner au lieu de l'atout le plus bas détruit ce signal. Le preneur ne peut renoncer en toute sûreté à faire tomber les atouts une deuxième fois que s'il a vu la carte la plus basse.\n\nImportant : la convention « Hoch-Tief » / « Tief-höher » s'applique aussi quand on a chibré. Dans ce cas, le joueur en main joue l'atout le plus bas s'il en tient trois ou plus, et le plus haut s'il en tient deux.\n\n**Exceptions :** le nell et le bour font exception. Si le joueur en main joue par exemple le bour, le partenaire garde le nell. Si l'on a chibré, le joueur en main joue le nell dans tous les cas. S'il tient le bour second, il joue d'abord l'autre atout. C'est ce que montre l'étude «Chibrer, choisir, faire tomber les atouts» (siehe Begriff \"schieber_studie_schieben_ansagen_austrumpfen\").\n\n## Le bour sec\n\nEn règle générale, on ne joue pas le bour sec. Il faut cependant l'indiquer à son partenaire. Pour cela, on joue un «Brättli» (siehe Begriff \"expressions_braettli\"), c'est-à-dire un six, un sept, un huit ou un neuf. Si l'on n'a pas le bour (ni aucun autre atout), on ne doit pas jouer de « Brättli ».\n\n**Pourquoi est-ce important ?**\n\nComme l'obligation de fournir ne s'applique pas au bour, on peut le jouer plus tard dans la donne. Mais ce n'est un avantage que si le preneur a vu le « Brättli ».\n\n## Nachschmeissen\n\nEn obenabe, undenufe, Quer, Slalom et Trio, la convention suivante s'applique, **mais seulement au premier pli** et seulement quand le joueur en main (siehe Begriff \"expressions_vorhand\") fait lui-même le choix : si le preneur entame avec un as, le partenaire donne le roi de la même couleur. En undenufe, c'est la même chose avec le six : le partenaire donne alors le sept. Si le joueur en main chibre, il n'y a pas de « Nachschmeissen » : celui qui a chibré joue la première carte et le preneur joue sa carte comme à n'importe quel autre pli.\n\n**Pourquoi est-ce important ?**\n\nAu premier pli, le preneur cherche chez son partenaire le roi ou le sept et peut jouer sa «Wand» (siehe Begriff \"expressions_wand\") jusqu'au bout. Si la carte attendue ne vient pas, c'est aussi une information : le partenaire ne l'a pas et le preneur sait à quoi s'en tenir.\n\nPour en savoir plus : «Nachschmeissen» (siehe Begriff \"expressions_nachschmeissen\").\n\n## La défausse au Slalom\n\nAu Slalom, la première carte dont le partenaire se défausse indique comment passer la main. Une carte basse veut dire : passer la main en bas. Une carte haute : passer la main en haut.\n\n**Pourquoi est-ce important ?**\n\nAu Slalom, c'est souvent la seule façon de dire au partenaire s'il faut passer la main en haut ou en bas. La carte montre ce qu'elle veut dire : basse veut dire en bas, haute veut dire en haut. Avec la couleur défaussée, on ne fait de toute façon aucun pli.\n\nLes détails se trouvent dans l'article «Défausse au Slalom» (siehe Begriff \"schieber_taktiken_verwerfen_slalom\")."
+    "text": "Dans une équipe de jass bien rodée, les partenaires communiquent par les cartes. Un joueur avancé renseigne son partenaire sur ce qu'il tient, par le choix et l'ordre de ses cartes. À l'inverse, il lit dans les cartes du partenaire ce que celui-ci tient.\n\nChez les joueurs avancés, les conventions suivantes s'appliquent :\n\n## Nell vor Puur\n\nSi le joueur en main tient à la fois le bour et le nell, il joue d'abord le nell au premier pli. Le partenaire en déduit : qui ouvre avec le nell a aussi le bour. Sans le bour, on n'ouvre jamais avec le nell.\n\nPour en savoir plus : «Nell vor Puur» (siehe Begriff \"schieber_taktiken_nell_vor_puur\").\n\n## Montrer combien d'atouts on tient\n\nLe partenaire du preneur montre par l'ordre de ses atouts combien il en tient. Cette convention s'appelle «Hoch-Tief» (siehe Begriff \"schieber_taktiken_hoch_tief\").\n\n- **Avec exactement deux atouts**, il joue d'abord le **plus haut** au premier pli.\n- **Avec trois atouts ou plus**, il joue d'abord le **plus bas**.\n\nLe nell et le bour font exception.\n\n**Pourquoi est-ce important ?**\n\nLa plupart des matchs échouent parce qu'on fait trop tomber les atouts. Si le partenaire joue d'abord la carte la plus basse, on peut parier qu'il tient trois atouts ou plus.\n\nUne erreur fréquente : jouer d'abord le Banner au lieu de l'atout le plus bas détruit ce signal. Le preneur ne peut renoncer en toute sûreté à faire tomber les atouts une deuxième fois que s'il a vu la carte la plus basse.\n\nImportant : la convention « Hoch-Tief » / « Tief-höher » s'applique aussi quand on a chibré. Dans ce cas, le joueur en main joue l'atout le plus bas s'il en tient trois ou plus, et le plus haut s'il en tient deux.\n\n**Exceptions :** le nell et le bour font exception. Si le joueur en main joue par exemple le bour, le partenaire garde le nell. Si l'on a chibré, le joueur en main joue le nell dans tous les cas. S'il tient le bour second, il joue d'abord l'autre atout. C'est ce que montre l'étude «Chibrer, choisir, faire tomber les atouts» (siehe Begriff \"schieber_studie_schieben_ansagen_austrumpfen\").\n\n## Le bour sec\n\nEn règle générale, on ne joue pas le bour sec. Il faut cependant l'indiquer à son partenaire. Pour cela, on joue un «Brättli» (siehe Begriff \"expressions_braettli\"), c'est-à-dire un six, un sept, un huit ou un neuf. Si l'on n'a pas le bour (ni aucun autre atout), on ne doit pas jouer de « Brättli ».\n\n**Pourquoi est-ce important ?**\n\nComme l'obligation de fournir ne s'applique pas au bour, on peut le jouer plus tard dans la donne. Mais ce n'est un avantage que si le preneur a vu le « Brättli ».\n\n## Nachschmeissen\n\nEn obenabe, undenufe, Quer, Slalom et Trio, la convention suivante s'applique, **mais seulement au premier pli** et seulement quand le joueur en main (siehe Begriff \"expressions_vorhand\") fait lui-même le choix : si le preneur entame avec un as, le partenaire donne le roi de la même couleur. En undenufe, c'est la même chose avec le six : le partenaire donne alors le sept. Si le joueur en main chibre, il n'y a pas de « Nachschmeissen » : celui qui a chibré joue la première carte et le preneur joue sa carte comme à n'importe quel autre pli.\n\n**Pourquoi est-ce important ?**\n\nAu premier pli, le preneur cherche chez son partenaire le roi ou le sept et peut jouer sa «Wand» (siehe Begriff \"expressions_wand\") jusqu'au bout. Si la carte attendue ne vient pas, c'est aussi une information : le partenaire ne l'a pas et le preneur sait à quoi s'en tenir.\n\nPour en savoir plus : «Nachschmeissen» (siehe Begriff \"expressions_nachschmeissen\").\n\n## La défausse au Slalom\n\nAu Slalom, la première carte dont le partenaire se défausse indique comment passer la main. Une carte basse veut dire : passer la main en bas. Une carte haute : passer la main en haut.\n\n**Pourquoi est-ce important ?**\n\nAu Slalom, c'est souvent la seule façon de dire au partenaire s'il faut passer la main en haut ou en bas. La carte montre ce qu'elle veut dire : basse veut dire en bas, haute veut dire en haut. Avec la couleur défaussée, on ne fait de toute façon aucun pli.\n\nLes détails se trouvent dans l'article «Défausse au Slalom» (siehe Begriff \"schieber_taktiken_verwerfen_slalom\").\n\n## Se défausser de l'as\n\nD'habitude, on garde un as en main, car c'est un « Bock ». Si le partenaire s'en défausse quand même, c'est un signal : il tient aussi le roi de cette couleur.\n\nCe signal s'applique en obenabe et, quand on joue avec un atout, dès que tous les atouts sont joués. En undenufe, c'est la même chose : qui se défausse du six tient aussi le sept.\n\nVers la fin de la donne, l'as en dit moins. Le partenaire n'a alors peut-être plus rien d'autre."
   },
   "schieber_taktiken_anziehen": {
     "faqs": [
@@ -3088,7 +3088,7 @@
       "seoTitle": "Défausse au jass : la couleur la plus faible | JassWiki",
       "titel": "Défausse"
     },
-    "text": "La défausse est la première tactique que tout jasseur apprend et la plus importante : celui qui n'a plus la couleur entamée joue une carte de la couleur dans laquelle il est le plus faible. Comme en règle générale toute la table suit cette convention, on voit au fil de la donne dans quelle couleur chacun est fort.\n\n## La convention en cinq points\n\n1. Celui qui n'a plus la couleur entamée se défausse de la couleur dans laquelle il est le plus faible.\n2. S'il se défausse ensuite aussi de la deuxième couleur la plus faible, le partenaire connaît la couleur forte.\n3. On garde le «Bock» (siehe Begriff \"expressions_bock\") en main.\n4. De la couleur forte du partenaire, on garde une carte. On en aura probablement besoin pour donner la main au partenaire.\n5. En défense, les partenaires veillent à garder des couleurs différentes.\n\n## Se défausser en défense\n\nSi l'adversaire choisit l'atout, l'objectif prioritaire est toujours d'empêcher le [match](/begriffe/punktebegriffe/matsch/). Le plus important est d'observer précisément dans quel ordre le partenaire se défausse des couleurs.\n\n**Exemple :** Schellen est atout. Le joueur A a l'as de [Rosen](/begriffe/kartenbezeichnungen/rosen/) ainsi que le roi et d'autres cartes de [Schilten](/begriffe/kartenbezeichnungen/schilten/). Son partenaire B se défausse d'abord de Schilten, puis d'[Eichel](/begriffe/kartenbezeichnungen/eichel/). À ce moment-là au plus tard, il est clair que Rosen est la couleur la plus forte de B. A mise désormais sur Schilten et sacrifiera probablement, vers la fin de la donne, son as de Rosen au profit du roi de Schilten.\n\n## D'autres façons de se défausser\n\n- **Slalom et Quer :** avec les choix [Slalom](/ansagen/slalom-zickzack/) et [Quer](/ansagen/quer/), la défausse est plus exigeante. Les articles [Défausse au Slalom](/taktiken-und-strategien/kommunikation-signale/verwerfen-beim-slalom/) et [Défausse au Quer](/taktiken-und-strategien/kommunikation-signale/verwerfen-bei-quer/) montrent comment elle fonctionne.\n- **Querverwerfen :** certains jasseurs se défaussent « en travers » quand ils sont [« am Drücker »](/begriffe/grundbegriffe/am-druecker/). Ils se défaussent alors d'abord de la couleur « en travers » de la couleur forte. Plus de détails dans l'article [Querverwerfen](/taktiken-und-strategien/kommunikation-signale/querverwerfen/)."
+    "text": "La défausse est la première tactique que tout jasseur apprend et la plus importante : celui qui n'a plus la couleur entamée joue une carte de la couleur dans laquelle il est le plus faible. Comme en règle générale toute la table suit cette convention, on voit au fil de la donne dans quelle couleur chacun est fort.\n\n## La convention en cinq points\n\n1. Celui qui n'a plus la couleur entamée se défausse de la couleur dans laquelle il est le plus faible.\n2. S'il se défausse ensuite aussi de la deuxième couleur la plus faible, le partenaire connaît la couleur forte.\n3. On garde le «Bock» (siehe Begriff \"expressions_bock\") en main.\n4. De la couleur forte du partenaire, on garde une carte. On en aura probablement besoin pour donner la main au partenaire.\n5. En défense, les partenaires veillent à garder des couleurs différentes.\n\n## Se défausser en défense\n\nSi l'adversaire choisit l'atout, l'objectif prioritaire est toujours d'empêcher le [match](/begriffe/punktebegriffe/matsch/). Le plus important est d'observer précisément dans quel ordre le partenaire se défausse des couleurs.\n\n**Exemple :** Schellen est atout. Le joueur A a l'as de [Rosen](/begriffe/kartenbezeichnungen/rosen/) ainsi que le roi et d'autres cartes de [Schilten](/begriffe/kartenbezeichnungen/schilten/). Son partenaire B se défausse d'abord de Schilten, puis d'[Eichel](/begriffe/kartenbezeichnungen/eichel/). À ce moment-là au plus tard, il est clair que Rosen est la couleur la plus forte de B. A mise désormais sur Schilten et sacrifiera probablement, vers la fin de la donne, son as de Rosen au profit du roi de Schilten.\n\n## D'autres façons de se défausser\n\n- **Slalom et Quer :** avec les choix [Slalom](/ansagen/slalom-zickzack/) et [Quer](/ansagen/quer/), la défausse est plus exigeante. Les articles [Défausse au Slalom](/taktiken-und-strategien/kommunikation-signale/verwerfen-beim-slalom/) et [Défausse au Quer](/taktiken-und-strategien/kommunikation-signale/verwerfen-bei-quer/) montrent comment elle fonctionne.\n- **Querverwerfen :** certains jasseurs se défaussent « en travers » quand ils sont [« am Drücker »](/begriffe/grundbegriffe/am-druecker/). Ils se défaussent alors d'abord de la couleur « en travers » de la couleur forte. Plus de détails dans l'article [Querverwerfen](/taktiken-und-strategien/kommunikation-signale/querverwerfen/).\n\n## Un Banner chargé donne aussi une indication\n\nQuand le partenaire charge avec un Banner, c'est le moment qui compte. Si le Banner vient tôt, le partenaire est faible dans cette couleur. S'il ne vient que tard, après d'autres couleurs déjà lâchées, le partenaire y est fort."
   },
   "schieber_taktiken_verwerfen_quer": {
     "faqs": [
@@ -4702,5 +4702,187 @@
       "titel": "Jouer deux cartes"
     },
     "text": "Parfois, deux cartes restent collées. Si les deux sont sur la table face visible, les adversaires choisissent celle qui compte dans le pli. L'autre revient en main.\n\nLes deux cartes perdent leur valeur de prise (siehe Begriff \"stechwert_verlieren\"), mais gardent leurs points."
+  },
+  "taktik_stechen": {
+    "faqs": [
+      {
+        "answer": "Faire le pli. Pour cela, il faut une carte qui bat toutes les autres du pli.",
+        "question": "Que veut dire prendre (« stechen ») au jass ?"
+      },
+      {
+        "answer": "En règle générale, on garde son propre « Bock » en main quand le pli appartient déjà au partenaire. Le pli compte de toute façon pour l'équipe.",
+        "question": "Faut-il prendre le pli à son partenaire ?"
+      }
+    ],
+    "id": "taktik_stechen",
+    "metadata": {
+      "seoDescription": "Prendre, en allemand « stechen », c'est faire le pli. Quand prendre, quand laisser le pli au partenaire et à quoi réserver le bour.",
+      "seoTitle": "Prendre le pli au jass : quand cela vaut la peine | JassWiki",
+      "titel": "Prendre le pli (Stechen)"
+    },
+    "text": "Prendre, en allemand « stechen », veut dire : faire le pli. Pour cela, il faut une carte qui bat toutes les autres du pli. S'il y a déjà une carte plus haute, on ne fait qu'ajouter la sienne.\n\nSi le pli appartient déjà au partenaire, on garde en règle générale son propre «Bock» (siehe Begriff \"expressions_bock\") en main. Le pli compte de toute façon pour l'équipe.\n\n**L'exception :** l'as est déjà tombé. Dans cette couleur, il ne te reste que le roi et le neuf, et le partenaire a mis l'Ober. Tu prends avec le roi, puis tu entames avec le neuf. Si tu donnes le neuf à la place, ton roi prendra le pli suivant au partenaire. Tu n'auras alors plus de carte de cette couleur pour lui.\n\nLe bour (siehe Begriff \"expressions_trumpf_bauer\") est trop précieux pour un pli maigre. S'il y a beaucoup de points sur la table, il en vaut la peine."
+  },
+  "taktik_anbinden": {
+    "faqs": [
+      {
+        "answer": "On donne une carte moyenne au lieu de la plus basse. On prive ainsi l'adversaire de droite d'un pli facile.",
+        "question": "Que veut dire accrocher (« anbinden ») au jass ?"
+      },
+      {
+        "answer": "Lors d'une impasse, on garde le « Bock » en main. Quand on accroche, on ne l'a pas.",
+        "question": "Quelle est la différence entre accrocher et faire une impasse (« Unterzug ») ?"
+      }
+    ],
+    "id": "taktik_anbinden",
+    "metadata": {
+      "seoDescription": "Accrocher, en allemand « anbinden », c'est donner une carte moyenne au lieu de la plus basse. On prive l'adversaire de droite d'un pli facile. Exemple.",
+      "seoTitle": "Accrocher au jass (Anbinden) : barrer la route | JassWiki",
+      "titel": "Accrocher (Anbinden)"
+    },
+    "text": "Accrocher, en allemand « anbinden », c'est donner une carte moyenne au lieu de la plus basse. On prive ainsi l'adversaire de droite d'un pli facile, par exemple avec le Banner (siehe Begriff \"expressions_banner\") et ses dix points.\n\n**Un exemple en obenabe :** à gauche, on entame avec le huit d'Eichel. Tu as le roi, l'Under et le sept. Avec le sept, tu laisserais à l'adversaire de droite la voie libre pour son Banner. Tu mets l'Under. Il lui faut maintenant une carte plus haute.\n\n[[karten: eichel-7, eichel-under!, eichel-koenig | Sur le huit d'Eichel, tu mets l'Under. Le roi et le sept restent en main | Mon jeu]]\n\nOn ne peut accrocher qu'en deuxième ou en troisième position, car quelqu'un doit encore jouer après. Qui garde alors le « Bock » en main fait une impasse (siehe Begriff \"expressions_unterzug\")."
+  },
+  "taktik_laden": {
+    "faqs": [
+      {
+        "answer": "On met des points, le plus souvent le Banner, dans un pli encore ouvert. On espère que le partenaire fera le pli.",
+        "question": "Que veut dire charger d'avance (« laden ») au jass ?"
+      },
+      {
+        "answer": "Quand on charge (« schmieren »), le pli appartient déjà sûrement au partenaire. Quand on charge d'avance (« laden »), on l'espère.",
+        "question": "Quelle est la différence entre charger d'avance et charger ?"
+      }
+    ],
+    "id": "taktik_laden",
+    "metadata": {
+      "seoDescription": "Charger d'avance (« laden »), c'est mettre des points dans un pli ouvert. Le partenaire doit les prendre ou l'adversaire y sacrifier un atout.",
+      "seoTitle": "Charger d'avance (Laden) au jass : pli ouvert | JassWiki",
+      "titel": "Charger d'avance (Laden)"
+    },
+    "text": "Charger d'avance, en allemand « laden », c'est mettre des points dans un pli encore ouvert. Le plus souvent, on prend pour cela le Banner (siehe Begriff \"expressions_banner\") avec ses dix points. On le fait surtout en deuxième position, quand l'adversaire de droite et le partenaire doivent encore jouer.\n\nCela a deux buts :\n\n- Le partenaire prend les points, avec un « Bock » ou avec un atout.\n- L'adversaire de droite sacrifie un atout pour les obtenir.\n\nQuand on charge, en allemand «schmieren» (siehe Begriff \"expressions_schmieren\"), le pli appartient déjà sûrement au partenaire. Quand on charge d'avance, on l'espère."
+  },
+  "taktik_bock_aufbauen": {
+    "faqs": [
+      {
+        "answer": "On garde une carte haute jusqu'à ce que toutes les cartes plus hautes de sa couleur soient jouées. Pour chaque carte plus haute, il faut une carte basse à côté.",
+        "question": "Comment monte-t-on un « Bock » ?"
+      },
+      {
+        "answer": "Une autre carte de la même couleur. L'Ober en demande deux.",
+        "question": "Combien de cartes faut-il à côté du roi ?"
+      }
+    ],
+    "id": "taktik_bock_aufbauen",
+    "metadata": {
+      "seoDescription": "Le roi, l'Ober ou le nell devient un Bock quand il y a assez de cartes basses à côté. Voici combien il en faut.",
+      "seoTitle": "Monter un Bock au jass : garder la carte haute | JassWiki",
+      "titel": "Monter un Bock"
+    },
+    "text": "Monter un « Bock », c'est garder une carte haute jusqu'à ce que toutes les cartes plus hautes de cette couleur soient jouées. Elle est alors le «Bock» (siehe Begriff \"expressions_bock\").\n\nPour cela, la carte haute doit être accompagnée. Pour chaque carte plus haute encore en jeu, il faut une carte basse à côté :\n\n- le roi avec une autre carte\n- l'Ober avec deux autres cartes\n- en undenufe : le sept avec une autre carte, le huit avec deux autres\n\nÀ l'atout, c'est pareil. Si le partenaire entame avec le bour, on garde le nell (siehe Begriff \"expressions_nell\") et on donne un autre atout. Une fois le bour parti, le nell est le « Bock »."
+  },
+  "taktik_bock_spielen": {
+    "faqs": [
+      {
+        "answer": "De préférence quand les adversaires n'ont plus d'atout. Tant qu'un adversaire tient de l'atout, il peut couper le « Bock ».",
+        "question": "Quand joue-t-on un « Bock » ?"
+      },
+      {
+        "answer": "Oui. Qui est seul à avoir encore des cartes d'une couleur n'a que des « Böcke ». Même le six est alors « Bock ».",
+        "question": "Un six peut-il être un « Bock » ?"
+      }
+    ],
+    "id": "taktik_bock_spielen",
+    "metadata": {
+      "seoDescription": "Jouer un Bock, c'est prendre le pli qui nous appartient déjà. Pourquoi on fait d'abord tomber les atouts et à quel moment même un six est Bock.",
+      "seoTitle": "Jouer un Bock au jass : prendre le pli sûr | JassWiki",
+      "titel": "Jouer un Bock"
+    },
+    "text": "Jouer un « Bock », c'est prendre le pli qui nous appartient déjà. Le «Bock» (siehe Begriff \"expressions_bock\") est la plus haute carte encore en jeu dans une couleur.\n\nTant qu'un adversaire tient de l'atout, il peut couper le « Bock ». C'est pourquoi l'équipe du preneur fait d'abord tomber les atouts.\n\nQui est seul à avoir encore des cartes d'une couleur n'a lui aussi que des « Böcke », le six compris. S'il les joue et qu'aucun adversaire n'a plus d'atout, chacune d'elles fait le pli."
+  },
+  "taktik_endspiel": {
+    "faqs": [
+      {
+        "answer": "Compter les cartes. Avant le huitième pli, chacun tient encore deux cartes. Qui sait quelles sont les six cartes des autres peut passer les possibilités en revue.",
+        "question": "Qu'est-ce qui est important en fin de donne au jass ?"
+      },
+      {
+        "answer": "Quand sa propre équipe n'a ensuite plus que des « Böcke ». Il vaut déjà la peine avant si le pli rapporte 20 points ou plus, ou davantage que tout ce qui vient encore.",
+        "question": "Quand joue-t-on le dernier atout ?"
+      }
+    ],
+    "id": "taktik_endspiel",
+    "metadata": {
+      "seoDescription": "Dans les derniers plis, compter les cartes est payant : quand jouer le dernier atout et quand jouer une couleur jusqu'au bout.",
+      "seoTitle": "Fin de donne au jass : bien jouer les derniers plis | JassWiki",
+      "titel": "Fin de donne (Endspiel)"
+    },
+    "text": "Dans les derniers plis, compter les cartes est payant. Avant le huitième pli, chacun tient encore deux cartes. Qui sait quelles sont les six cartes des autres peut passer les possibilités en revue.\n\nQuand les neuf atouts sont joués, plus personne ne coupe. Qui tient le « Bock » et d'autres cartes hautes d'une couleur les joue maintenant jusqu'au bout.\n\nQui est seul à avoir encore un atout le garde. Il coupe avec cet atout quand son équipe n'a ensuite plus que des « Böcke ». Il coupe plus tôt si le pli rapporte 20 points ou plus, ou davantage que tout ce qui vient encore.\n\nLe dernier pli compte cinq points de plus. Si le match (siehe Begriff \"expressions_matsch\") est en vue, chaque pli compte : qui fait les neuf reçoit cent points de plus, 257 en tout."
+  },
+  "taktik_partner_ins_spiel": {
+    "faqs": [
+      {
+        "answer": "On joue la couleur dans laquelle il est fort. Il fait le pli et continue à jouer.",
+        "question": "Comment donne-t-on la main au partenaire ?"
+      },
+      {
+        "answer": "Il l'a appelée ou il s'est défaussé d'autres couleurs. S'il s'est défaussé de chaque couleur, c'est la dernière qui compte.",
+        "question": "À quoi reconnaît-on la couleur forte du partenaire ?"
+      }
+    ],
+    "id": "taktik_partner_ins_spiel",
+    "metadata": {
+      "seoDescription": "On joue la couleur dans laquelle le partenaire est fort. À quoi on la reconnaît : à son appel et à sa défausse.",
+      "seoTitle": "Donner la main à son partenaire au jass | JassWiki",
+      "titel": "Donner la main au partenaire"
+    },
+    "text": "On donne la main au partenaire en entamant la couleur dans laquelle il est fort. Il fait le pli et continue à jouer.\n\nLe plus souvent, il a déjà montré de quelle couleur il s'agit :\n\n- **Il l'a appelée.** Alors on la rejoue.\n- **Il s'est défaussé d'autres couleurs.** C'est alors la couleur qui reste.\n- **Il s'est défaussé de chaque couleur.** C'est alors la dernière qui compte. C'est elle qu'il a gardée le plus longtemps.\n\nC'est pourquoi on garde une carte de la couleur forte du partenaire."
+  },
+  "taktik_info_erhalten": {
+    "faqs": [
+      {
+        "answer": "On est seul à avoir encore deux ou trois atouts et on en joue un. Les autres doivent se défausser. Ce que le partenaire lâche montre quelle couleur il veut garder.",
+        "question": "Comment découvrir quelle couleur veut le partenaire ?"
+      }
+    ],
+    "id": "taktik_info_erhalten",
+    "metadata": {
+      "seoDescription": "Qui est seul à avoir encore de l'atout en joue un et regarde les défausses des autres. Il apprend ainsi la couleur du partenaire.",
+      "seoTitle": "S'informer au jass : lire les cartes des autres | JassWiki",
+      "titel": "S'informer (Info erhalten)"
+    },
+    "text": "Parfois, on joue une carte pour voir ce que font les autres.\n\nLe cas classique : tu as choisi l'atout et tu es seul à tenir encore deux ou trois atouts. Tu en joues un. Les autres doivent alors se défausser (siehe Begriff \"schieber_taktiken_verwerfen\"). Ce que le partenaire lâche te dit quelle couleur il veut garder. Les adversaires aussi trahissent quelque chose.\n\nTu gardes au moins un atout en main."
+  },
+  "taktik_spekulieren": {
+    "faqs": [
+      {
+        "answer": "Miser sur une situation bien possible, mais pas sûre. Cela arrive le plus souvent quand on fait tomber les atouts.",
+        "question": "Que veut dire spéculer au jass ?"
+      }
+    ],
+    "id": "taktik_spekulieren",
+    "metadata": {
+      "seoDescription": "Spéculer au jass, c'est miser sur une situation bien possible. Le cas le plus fréquent : le partenaire donne un atout bas.",
+      "seoTitle": "Spéculer au jass : miser sur une situation | JassWiki",
+      "titel": "Spéculer"
+    },
+    "text": "Spéculer, c'est miser sur une situation bien possible, mais pas sûre.\n\nCela arrive le plus souvent quand on fait tomber les atouts (siehe Begriff \"schieber_taktiken_austrumpfen\"). Tu as choisi l'atout et tu joues atout. Les quatre joueurs donnent un atout, le partenaire un atout bas. Tu connais tes propres atouts et tu vois ce que les adversaires ont mis. Si l'atout du partenaire peut avoir été son plus bas, tu mises sur le fait qu'il en a encore deux. Tu arrêtes donc de faire tomber les atouts.\n\nUn deuxième exemple : tu entames avec un roi sec et tu espères que l'as est chez l'adversaire de droite. S'il le met, ton partenaire peut encore couper."
+  },
+  "taktik_list": {
+    "faqs": [
+      {
+        "answer": "On met les adversaires sur une fausse piste en se défaussant d'une couleur dans laquelle on est fort.",
+        "question": "Qu'est-ce qu'une ruse au jass ?"
+      },
+      {
+        "answer": "Quand les adversaires ont choisi l'atout ou le jeu et qu'on domine soi-même la couleur, par exemple avec l'as, le roi et deux autres cartes.",
+        "question": "Quand une ruse vaut-elle la peine ?"
+      }
+    ],
+    "id": "taktik_list",
+    "metadata": {
+      "seoDescription": "Par une ruse, on se défausse de sa couleur forte et on trompe les adversaires. Quand elle vaut la peine et le classique avec l'as d'atout.",
+      "seoTitle": "La ruse au jass : mettre sur une fausse piste | JassWiki",
+      "titel": "Ruse (List)"
+    },
+    "text": "Par une ruse, on met les adversaires sur une fausse piste : on se défausse d'une couleur dans laquelle on est fort.\n\nC'est l'exception. Le partenaire aussi lit chaque carte défaussée. Lui, on ne doit jamais l'induire en erreur. Il faut donc deux choses :\n\n- Les adversaires ont choisi l'atout ou le jeu.\n- On domine soi-même la couleur, par exemple avec l'as, le roi et deux autres cartes. Le partenaire ne jouera alors guère cette couleur.\n\nOn se défausse d'une carte basse, par exemple du huit. L'as et le roi restent en main. Quand on n'a plus que trois cartes de la couleur en main, la ruse est terminée. En undenufe, c'est la même chose avec le six et le sept.\n\n[[karten: schilten-8!, schilten-9, schilten-koenig, schilten-ass | Tu te défausses du huit. L'as et le roi restent en main | Mon jeu]]\n\nSi l'on a fait une annonce dans cette couleur, chacun connaît ces cartes. La ruse est alors éventée.\n\n## Le classique avec l'as d'atout\n\nAu premier pli, l'adversaire de droite entame avec le nell (siehe Begriff \"expressions_nell\"). Il trahit ainsi qu'il a aussi le bour. Ton partenaire donne le roi d'atout, l'adversaire de gauche le six d'atout. Tu joues en dernier et tu tiens l'as d'atout et un atout bas.\n\nSi tu donnes l'atout bas, il ne te reste que l'as. Si l'adversaire joue ensuite le bour, l'as est perdu. Tu donnes donc l'as tout de suite. On dirait maintenant que tu n'as plus d'atout. L'adversaire de droite espère que les atouts restants sont chez son partenaire et arrête de faire tomber les atouts. Il te reste ton atout bas pour couper."
   }
 }

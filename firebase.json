@@ -1446,7 +1446,17 @@
           "type": 301
         },
         {
+          "source": "/varianten/koenigsspiel/pandur-3-spieler",
+          "destination": "/varianten/pandur/#pandur-zu-dritt",
+          "type": 301
+        },
+        {
           "source": "/varianten/koenigsspiel/schafhauser-3-spieler/",
+          "destination": "/varianten/schafhauser-3-spieler/",
+          "type": 301
+        },
+        {
+          "source": "/varianten/koenigsspiel/schafhauser-3-spieler",
           "destination": "/varianten/schafhauser-3-spieler/",
           "type": 301
         },
@@ -1456,7 +1466,17 @@
           "type": 301
         },
         {
+          "source": "/varianten/koenigsspiel/pandur-2-spieler",
+          "destination": "/varianten/pandur/#pandur-zu-zweit",
+          "type": 301
+        },
+        {
           "source": "/varianten/schaetzspiel/differenzler-offen/",
+          "destination": "/varianten/differenzler-offen/",
+          "type": 301
+        },
+        {
+          "source": "/varianten/schaetzspiel/differenzler-offen",
           "destination": "/varianten/differenzler-offen/",
           "type": 301
         },
@@ -1466,7 +1486,17 @@
           "type": 301
         },
         {
+          "source": "/varianten/schaetzspiel/differenzler-taktiken",
+          "destination": "/varianten/differenzler/",
+          "type": 301
+        },
+        {
           "source": "/varianten/schaetzspiel/varianten-taktiken/",
+          "destination": "/varianten/differenzler/",
+          "type": 301
+        },
+        {
+          "source": "/varianten/schaetzspiel/varianten-taktiken",
           "destination": "/varianten/differenzler/",
           "type": 301
         },
@@ -1476,7 +1506,17 @@
           "type": 301
         },
         {
+          "source": "/varianten/bietspiel/bieter-5-spieler",
+          "destination": "/varianten/bieter/#bieter-zu-fuenft",
+          "type": 301
+        },
+        {
           "source": "/varianten/bietspiel/bieter-3-spieler/",
+          "destination": "/varianten/bieter/",
+          "type": 301
+        },
+        {
+          "source": "/varianten/bietspiel/bieter-3-spieler",
           "destination": "/varianten/bieter/",
           "type": 301
         },
@@ -1486,7 +1526,17 @@
           "type": 301
         },
         {
+          "source": "/varianten/bietspiel/bieter-4-spieler",
+          "destination": "/varianten/bieter/#bieter-zu-viert",
+          "type": 301
+        },
+        {
           "source": "/varianten/bietspiel/sidi/",
+          "destination": "/varianten/sidi-barrani/",
+          "type": 301
+        },
+        {
+          "source": "/varianten/bietspiel/sidi",
           "destination": "/varianten/sidi-barrani/",
           "type": 301
         },
@@ -1496,7 +1546,17 @@
           "type": 301
         },
         {
+          "source": "/varianten/einzelspiel/handjass",
+          "destination": "/varianten/handjass/",
+          "type": 301
+        },
+        {
           "source": "/varianten/einzelspiel/mittlere/",
+          "destination": "/varianten/mittlere/",
+          "type": 301
+        },
+        {
+          "source": "/varianten/einzelspiel/mittlere",
           "destination": "/varianten/mittlere/",
           "type": 301
         },
@@ -1506,7 +1566,17 @@
           "type": 301
         },
         {
+          "source": "/varianten/einzelspiel/einzel",
+          "destination": "/varianten/einzel/",
+          "type": 301
+        },
+        {
           "source": "/varianten/weis-spiel/molotow/",
+          "destination": "/varianten/molotow/",
+          "type": 301
+        },
+        {
+          "source": "/varianten/weis-spiel/molotow",
           "destination": "/varianten/molotow/",
           "type": 301
         },
@@ -1516,7 +1586,17 @@
           "type": 301
         },
         {
+          "source": "/varianten/weis-spiel/molotow-5-6-spieler",
+          "destination": "/varianten/molotow/",
+          "type": 301
+        },
+        {
           "source": "/varianten/vermeidungsspiel/hindersi/",
+          "destination": "/varianten/hindersi-4-spieler/",
+          "type": 301
+        },
+        {
+          "source": "/varianten/vermeidungsspiel/hindersi",
           "destination": "/varianten/hindersi-4-spieler/",
           "type": 301
         },
@@ -1526,7 +1606,17 @@
           "type": 301
         },
         {
+          "source": "/varianten/gesellschaftsspiel/zwick",
+          "destination": "/varianten/zwick/",
+          "type": 301
+        },
+        {
           "source": "/varianten/bessern-spiel/schaggi/",
+          "destination": "/varianten/schaggi-haas/",
+          "type": 301
+        },
+        {
+          "source": "/varianten/bessern-spiel/schaggi",
           "destination": "/varianten/schaggi-haas/",
           "type": 301
         },
@@ -1536,7 +1626,17 @@
           "type": 301
         },
         {
+          "source": "/varianten/einsatz-spiel/ufgleit-2-3-spieler",
+          "destination": "/varianten/",
+          "type": 301
+        },
+        {
           "source": "/varianten/stichspiel/ramset/",
+          "destination": "/varianten/ramset/",
+          "type": 301
+        },
+        {
+          "source": "/varianten/stichspiel/ramset",
           "destination": "/varianten/ramset/",
           "type": 301
         },
@@ -1546,7 +1646,17 @@
           "type": 301
         },
         {
+          "source": "/varianten/stichzahl-spiel/stich",
+          "destination": "/varianten/stich/",
+          "type": 301
+        },
+        {
           "source": "/varianten/serienjass/serienjass-taktiken/",
+          "destination": "/taktiken-und-strategien/",
+          "type": 301
+        },
+        {
+          "source": "/varianten/serienjass/serienjass-taktiken",
           "destination": "/taktiken-und-strategien/",
           "type": 301
         },
@@ -1556,7 +1666,17 @@
           "type": 301
         },
         {
+          "source": "/varianten/serienjass/varianten-taktiken",
+          "destination": "/taktiken-und-strategien/",
+          "type": 301
+        },
+        {
           "source": "/varianten/handjass/handjass-taktiken/",
+          "destination": "/varianten/handjass-taktiken-2-spieler/",
+          "type": 301
+        },
+        {
+          "source": "/varianten/handjass/handjass-taktiken",
           "destination": "/varianten/handjass-taktiken-2-spieler/",
           "type": 301
         },
@@ -1566,7 +1686,17 @@
           "type": 301
         },
         {
+          "source": "/varianten/handjass/varianten-taktiken",
+          "destination": "/varianten/handjass/",
+          "type": 301
+        },
+        {
           "source": "/varianten/feste-trumpffarbe/feste-trumpffarbe-taktiken/",
+          "destination": "/taktiken-und-strategien/",
+          "type": 301
+        },
+        {
+          "source": "/varianten/feste-trumpffarbe/feste-trumpffarbe-taktiken",
           "destination": "/taktiken-und-strategien/",
           "type": 301
         },
@@ -1576,7 +1706,17 @@
           "type": 301
         },
         {
+          "source": "/varianten/feste-trumpffarbe/varianten-taktiken",
+          "destination": "/taktiken-und-strategien/",
+          "type": 301
+        },
+        {
           "source": "/varianten/einfacher-jass/varianten-taktiken/",
+          "destination": "/taktiken-und-strategien/",
+          "type": 301
+        },
+        {
+          "source": "/varianten/einfacher-jass/varianten-taktiken",
           "destination": "/taktiken-und-strategien/",
           "type": 301
         },
@@ -1586,7 +1726,17 @@
           "type": 301
         },
         {
+          "source": "/varianten/fortgeschrittener-bieter/palette",
+          "destination": "/varianten/palette/",
+          "type": 301
+        },
+        {
           "source": "/varianten/ablupf-spiel/kreuzjass/",
+          "destination": "/varianten/",
+          "type": 301
+        },
+        {
+          "source": "/varianten/ablupf-spiel/kreuzjass",
           "destination": "/varianten/",
           "type": 301
         },
@@ -1596,7 +1746,17 @@
           "type": 301
         },
         {
+          "source": "/varianten/schreibspiel/zuger-3-spieler",
+          "destination": "/varianten/zuger/",
+          "type": 301
+        },
+        {
           "source": "/varianten/stock-spiel/",
+          "destination": "/varianten/",
+          "type": 301
+        },
+        {
+          "source": "/varianten/stock-spiel",
           "destination": "/varianten/",
           "type": 301
         },
@@ -1606,7 +1766,17 @@
           "type": 301
         },
         {
+          "source": "/regeln/spielverlauf/bodentrumpf",
+          "destination": "/regeln/spielablauf/bodentrumpf/",
+          "type": 301
+        },
+        {
           "source": "/regeln/spielverlauf/falscher-spieler/",
+          "destination": "/regeln/fehler-verstoesse/falscher-spieler/",
+          "type": 301
+        },
+        {
+          "source": "/regeln/spielverlauf/falscher-spieler",
           "destination": "/regeln/fehler-verstoesse/falscher-spieler/",
           "type": 301
         },
@@ -1616,7 +1786,17 @@
           "type": 301
         },
         {
+          "source": "/regeln/spielverlauf/rest-machen",
+          "destination": "/regeln/spielende/rest-machen/",
+          "type": 301
+        },
+        {
           "source": "/regeln/spielverlauf/bemerkungen-schnorren/",
+          "destination": "/regeln/sonderregeln/spielverrat/",
+          "type": 301
+        },
+        {
+          "source": "/regeln/spielverlauf/bemerkungen-schnorren",
           "destination": "/regeln/sonderregeln/spielverrat/",
           "type": 301
         },
@@ -1626,7 +1806,17 @@
           "type": 301
         },
         {
+          "source": "/regeln/spielverlauf/fragen-waehrend-spiel",
+          "destination": "/regeln/sonderregeln/fragen-waehrend-spiel/",
+          "type": 301
+        },
+        {
           "source": "/regeln/spielverlauf/liegengelassene-stiche/",
+          "destination": "/regeln/sonderregeln/liegengelassene-stiche/",
+          "type": 301
+        },
+        {
+          "source": "/regeln/spielverlauf/liegengelassene-stiche",
           "destination": "/regeln/sonderregeln/liegengelassene-stiche/",
           "type": 301
         },
@@ -1636,7 +1826,17 @@
           "type": 301
         },
         {
+          "source": "/regeln/spielverlauf/zusammenwerfen",
+          "destination": "/regeln/spielende/zusammenwerfen/",
+          "type": 301
+        },
+        {
           "source": "/regeln/spielverlauf/verschlagen/",
+          "destination": "/regeln/fehler-verstoesse/verschlagen/",
+          "type": 301
+        },
+        {
+          "source": "/regeln/spielverlauf/verschlagen",
           "destination": "/regeln/fehler-verstoesse/verschlagen/",
           "type": 301
         },
@@ -1646,7 +1846,17 @@
           "type": 301
         },
         {
+          "source": "/regeln/spielverlauf/nachschauen-gekehrter-stiche",
+          "destination": "/regeln/sonderregeln/nachschauen-gekehrter-stiche/",
+          "type": 301
+        },
+        {
           "source": "/regeln/spielverlauf/spielverrat/",
+          "destination": "/regeln/sonderregeln/spielverrat/",
+          "type": 301
+        },
+        {
+          "source": "/regeln/spielverlauf/spielverrat",
           "destination": "/regeln/sonderregeln/spielverrat/",
           "type": 301
         },
@@ -1656,7 +1866,17 @@
           "type": 301
         },
         {
+          "source": "/regeln/spielverlauf/plaetze-tauschen",
+          "destination": "/regeln/spielende/spielende-regeln/",
+          "type": 301
+        },
+        {
           "source": "/regeln/spielverlauf/trumpf-bauer-angabe/",
+          "destination": "/regeln/spielablauf/trumpfansage/",
+          "type": 301
+        },
+        {
+          "source": "/regeln/spielverlauf/trumpf-bauer-angabe",
           "destination": "/regeln/spielablauf/trumpfansage/",
           "type": 301
         },
@@ -1666,7 +1886,17 @@
           "type": 301
         },
         {
+          "source": "/regeln/spielverlauf/spiel-annullieren",
+          "destination": "/regeln/spielende/spiel-annullieren/",
+          "type": 301
+        },
+        {
           "source": "/regeln/kartenverteilen/abheben/",
+          "destination": "/regeln/kartenverteilung/abheben-der-karten/",
+          "type": 301
+        },
+        {
+          "source": "/regeln/kartenverteilen/abheben",
           "destination": "/regeln/kartenverteilung/abheben-der-karten/",
           "type": 301
         },
@@ -1676,7 +1906,17 @@
           "type": 301
         },
         {
+          "source": "/regeln/kartenverteilen/mischen",
+          "destination": "/regeln/kartenverteilung/mischen/",
+          "type": 301
+        },
+        {
           "source": "/regeln/spielziele/bergpreis/",
+          "destination": "/regeln/bergpreis/",
+          "type": 301
+        },
+        {
+          "source": "/regeln/spielziele/bergpreis",
           "destination": "/regeln/bergpreis/",
           "type": 301
         },
@@ -1686,7 +1926,17 @@
           "type": 301
         },
         {
+          "source": "/regeln/punktezaehlung/bergpreis",
+          "destination": "/regeln/bergpreis/",
+          "type": 301
+        },
+        {
           "source": "/regeln/punktezaehlung/grundlegender-spielablauf/",
+          "destination": "/regeln/punktezaehlung/",
+          "type": 301
+        },
+        {
+          "source": "/regeln/punktezaehlung/grundlegender-spielablauf",
           "destination": "/regeln/punktezaehlung/",
           "type": 301
         },
@@ -1696,7 +1946,17 @@
           "type": 301
         },
         {
+          "source": "/regeln/punktezaehlung/bedanken-und-spielende",
+          "destination": "/begriffe/spielaktionen/bedanken/",
+          "type": 301
+        },
+        {
           "source": "/regeln/offizielles-regelwerk/offizielles-regelwerk/",
+          "destination": "/regeln/offizielle-jassregeln/",
+          "type": 301
+        },
+        {
+          "source": "/regeln/offizielles-regelwerk/offizielles-regelwerk",
           "destination": "/regeln/offizielle-jassregeln/",
           "type": 301
         },
@@ -1706,7 +1966,17 @@
           "type": 301
         },
         {
+          "source": "/regeln/tischregel/tischregel",
+          "destination": "/regeln/tischregel/",
+          "type": 301
+        },
+        {
           "source": "/schieber/schieber-taktiken/trumpfansagen/",
+          "destination": "/ansagen/",
+          "type": 301
+        },
+        {
+          "source": "/schieber/schieber-taktiken/trumpfansagen",
           "destination": "/ansagen/",
           "type": 301
         },
@@ -1716,7 +1986,17 @@
           "type": 301
         },
         {
+          "source": "/schieber/schieber-taktiken/konventionen",
+          "destination": "/taktiken-und-strategien/kommunikation-signale/",
+          "type": 301
+        },
+        {
           "source": "/schieber/schieber-taktiken/anziehen/",
+          "destination": "/taktiken-und-strategien/kommunikation-signale/anziehen/",
+          "type": 301
+        },
+        {
+          "source": "/schieber/schieber-taktiken/anziehen",
           "destination": "/taktiken-und-strategien/kommunikation-signale/anziehen/",
           "type": 301
         },
@@ -1726,7 +2006,17 @@
           "type": 301
         },
         {
+          "source": "/schieber/schieber-taktiken/punktetaktiken",
+          "destination": "/taktiken-und-strategien/punktetaktiken/",
+          "type": 301
+        },
+        {
           "source": "/schieber/schieber-taktiken/querverwerfen/",
+          "destination": "/taktiken-und-strategien/kommunikation-signale/querverwerfen/",
+          "type": 301
+        },
+        {
+          "source": "/schieber/schieber-taktiken/querverwerfen",
           "destination": "/taktiken-und-strategien/kommunikation-signale/querverwerfen/",
           "type": 301
         },
@@ -1736,7 +2026,17 @@
           "type": 301
         },
         {
+          "source": "/schieber/schieber-taktiken/grundlegende-taktiken",
+          "destination": "/taktiken-und-strategien/kommunikation-signale/",
+          "type": 301
+        },
+        {
           "source": "/geschichte/terminologie/geschichte-matsch/",
+          "destination": "/geschichte/wortherkunft/etymologie-des-begriffs-matsch/",
+          "type": 301
+        },
+        {
+          "source": "/geschichte/terminologie/geschichte-matsch",
           "destination": "/geschichte/wortherkunft/etymologie-des-begriffs-matsch/",
           "type": 301
         },
@@ -1746,7 +2046,17 @@
           "type": 301
         },
         {
+          "source": "/geschichte/schweizer-kartenherstellung/schweizer-kartenmacher",
+          "destination": "/geschichte/schweizer-kartenmacher/",
+          "type": 301
+        },
+        {
           "source": "/geschichte/schweizer-kartenherstellung/jasskarten-36-karten/",
+          "destination": "/grundlagen-kultur/jasskarten/",
+          "type": 301
+        },
+        {
+          "source": "/geschichte/schweizer-kartenherstellung/jasskarten-36-karten",
           "destination": "/grundlagen-kultur/jasskarten/",
           "type": 301
         },
@@ -1756,7 +2066,17 @@
           "type": 301
         },
         {
+          "source": "/geschichte/urspruenge/die-erste-urkundliche-erwaehnung",
+          "destination": "/geschichte/die-erste-urkundliche-erwaehnung/",
+          "type": 301
+        },
+        {
           "source": "/geschichte/industrialisierung/vom-luxusgut-zur-massenware/",
+          "destination": "/geschichte/vom-luxusgut-zur-massenware/",
+          "type": 301
+        },
+        {
+          "source": "/geschichte/industrialisierung/vom-luxusgut-zur-massenware",
           "destination": "/geschichte/vom-luxusgut-zur-massenware/",
           "type": 301
         },
@@ -1766,7 +2086,17 @@
           "type": 301
         },
         {
+          "source": "/geschichte/kulturelle-bedeutung/kulturelle-bedeutung-des-jass",
+          "destination": "/geschichte/kulturelle-bedeutung/verbreitung-und-gesellschaftliche-bedeutung/",
+          "type": 301
+        },
+        {
           "source": "/geschichte/herkunft/woher-kommen-spielkarten/",
+          "destination": "/geschichte/woher-kommen-spielkarten/",
+          "type": 301
+        },
+        {
+          "source": "/geschichte/herkunft/woher-kommen-spielkarten",
           "destination": "/geschichte/woher-kommen-spielkarten/",
           "type": 301
         },
@@ -1776,7 +2106,17 @@
           "type": 301
         },
         {
+          "source": "/geschichte/mittelalter/fruehe-spielkarten-in-europa",
+          "destination": "/geschichte/fruehe-spielkarten-in-europa/",
+          "type": 301
+        },
+        {
           "source": "/geschichte/sprachentwicklung/die-sprache-rund-um-den-jasstisch/",
+          "destination": "/geschichte/die-sprache-rund-um-den-jasstisch/",
+          "type": 301
+        },
+        {
+          "source": "/geschichte/sprachentwicklung/die-sprache-rund-um-den-jasstisch",
           "destination": "/geschichte/die-sprache-rund-um-den-jasstisch/",
           "type": 301
         },
@@ -1786,7 +2126,17 @@
           "type": 301
         },
         {
+          "source": "/geschichte/sprachentwicklung/sprache-des-jassens",
+          "destination": "/geschichte/die-sprache-rund-um-den-jasstisch/",
+          "type": 301
+        },
+        {
           "source": "/geschichte/schweizer-kartenmacher/jasskarten-36-karten/",
+          "destination": "/grundlagen-kultur/jasskarten/",
+          "type": 301
+        },
+        {
+          "source": "/geschichte/schweizer-kartenmacher/jasskarten-36-karten",
           "destination": "/grundlagen-kultur/jasskarten/",
           "type": 301
         },
@@ -1796,7 +2146,17 @@
           "type": 301
         },
         {
+          "source": "/grundlagen-kultur/kulturelle-bedeutung/jassen-als-kulturgut",
+          "destination": "/geschichte/kulturelle-bedeutung/verbreitung-und-gesellschaftliche-bedeutung/",
+          "type": 301
+        },
+        {
           "source": "/grundlagen-kultur/kulturelle-bedeutung/kulturelle-bedeutung-des-jass/",
+          "destination": "/geschichte/kulturelle-bedeutung/verbreitung-und-gesellschaftliche-bedeutung/",
+          "type": 301
+        },
+        {
+          "source": "/grundlagen-kultur/kulturelle-bedeutung/kulturelle-bedeutung-des-jass",
           "destination": "/geschichte/kulturelle-bedeutung/verbreitung-und-gesellschaftliche-bedeutung/",
           "type": 301
         },
@@ -1806,7 +2166,17 @@
           "type": 301
         },
         {
+          "source": "/grundlagen-kultur/kartensysteme/verschiedene-kartensysteme",
+          "destination": "/grundlagen-kultur/jasskarten/",
+          "type": 301
+        },
+        {
           "source": "/grundlagen-kultur/grundbegriffe/zentrale-begriffe/",
+          "destination": "/begriffe/",
+          "type": 301
+        },
+        {
+          "source": "/grundlagen-kultur/grundbegriffe/zentrale-begriffe",
           "destination": "/begriffe/",
           "type": 301
         },
@@ -1816,7 +2186,17 @@
           "type": 301
         },
         {
+          "source": "/grundlagen-kultur/spielmaterial/das-kartenset",
+          "destination": "/grundlagen-kultur/jasskarten/",
+          "type": 301
+        },
+        {
           "source": "/grundlagen-kultur/kartenwerte/jasskarten-36-karten/",
+          "destination": "/grundlagen-kultur/jasskarten/",
+          "type": 301
+        },
+        {
+          "source": "/grundlagen-kultur/kartenwerte/jasskarten-36-karten",
           "destination": "/grundlagen-kultur/jasskarten/",
           "type": 301
         },
@@ -1826,7 +2206,17 @@
           "type": 301
         },
         {
+          "source": "/grundlagen-kultur/kartenverteilen/der-jass",
+          "destination": "/jassen/",
+          "type": 301
+        },
+        {
           "source": "/grundlagen-kultur/punkteregeln/wichtige-punkteregeln/",
+          "destination": "/regeln/punktezaehlung/wichtige-punkteregeln/",
+          "type": 301
+        },
+        {
+          "source": "/grundlagen-kultur/punkteregeln/wichtige-punkteregeln",
           "destination": "/regeln/punktezaehlung/wichtige-punkteregeln/",
           "type": 301
         },
@@ -1836,7 +2226,17 @@
           "type": 301
         },
         {
+          "source": "/grundlagen-kultur/spezialspiele/grundregeln",
+          "destination": "/regeln/punktezaehlung/schieber-varianten/",
+          "type": 301
+        },
+        {
           "source": "/grundlagen-kultur/spezialregeln/sonderregeln-beim-verteilen/",
+          "destination": "/regeln/kartenverteilung/sonderregeln-beim-verteilen/",
+          "type": 301
+        },
+        {
+          "source": "/grundlagen-kultur/spezialregeln/sonderregeln-beim-verteilen",
           "destination": "/regeln/kartenverteilung/sonderregeln-beim-verteilen/",
           "type": 301
         },
@@ -1846,7 +2246,17 @@
           "type": 301
         },
         {
+          "source": "/grundlagen-kultur/grundregeln-verteilen/grundlegender-spielablauf",
+          "destination": "/jassen/",
+          "type": 301
+        },
+        {
           "source": "/grundlagen-kultur/fehlerregeln/fehlerhafte-kartenverteilung/",
+          "destination": "/regeln/kartenverteilung/spiel-vergeben/",
+          "type": 301
+        },
+        {
+          "source": "/grundlagen-kultur/fehlerregeln/fehlerhafte-kartenverteilung",
           "destination": "/regeln/kartenverteilung/spiel-vergeben/",
           "type": 301
         },
@@ -1856,7 +2266,17 @@
           "type": 301
         },
         {
+          "source": "/grundlagen-kultur/regionale-unterschiede/regionale-eigenheiten",
+          "destination": "/regeln/kartenverteilung/jass-regionen/",
+          "type": 301
+        },
+        {
           "source": "/grundlagen-kultur/ueberblick/jassen-lernen-und-verstehen/",
+          "destination": "/jassen/",
+          "type": 301
+        },
+        {
+          "source": "/grundlagen-kultur/ueberblick/jassen-lernen-und-verstehen",
           "destination": "/jassen/",
           "type": 301
         },
@@ -1866,7 +2286,17 @@
           "type": 301
         },
         {
+          "source": "/grundlagen-kultur/spielvarianten/vielfalt-der-spielvarianten",
+          "destination": "/varianten/",
+          "type": 301
+        },
+        {
           "source": "/wissen/grundlagen-kultur/regionale-unterschiede/",
+          "destination": "/regeln/kartenverteilung/jass-regionen/",
+          "type": 301
+        },
+        {
+          "source": "/wissen/grundlagen-kultur/regionale-unterschiede",
           "destination": "/regeln/kartenverteilung/jass-regionen/",
           "type": 301
         },
@@ -1876,7 +2306,17 @@
           "type": 301
         },
         {
+          "source": "/weis-regeln/weis-arten/allgemeine-weis",
+          "destination": "/weis-regeln/weispunkte/",
+          "type": 301
+        },
+        {
           "source": "/weis-regeln/weis-arten/rechte-tafelseite/",
+          "destination": "/regeln/schreiben/rechte-tafelseite/",
+          "type": 301
+        },
+        {
+          "source": "/weis-regeln/weis-arten/rechte-tafelseite",
           "destination": "/regeln/schreiben/rechte-tafelseite/",
           "type": 301
         },
@@ -1886,7 +2326,17 @@
           "type": 301
         },
         {
+          "source": "/referenzen/experten",
+          "destination": "/referenzen/",
+          "type": 301
+        },
+        {
           "source": "/referenzen/quellen/buecher-zum-schweizer-jass/",
+          "destination": "/quellenverzeichnis/",
+          "type": 301
+        },
+        {
+          "source": "/referenzen/quellen/buecher-zum-schweizer-jass",
           "destination": "/quellenverzeichnis/",
           "type": 301
         },
@@ -1951,6 +2401,11 @@
           "type": 301
         },
         {
+          "source": "/varianten/differenzler-taktiken",
+          "destination": "/varianten/differenzler/",
+          "type": 301
+        },
+        {
           "source": "/varianten/zuger-3-spieler/",
           "destination": "/varianten/zuger/",
           "type": 301
@@ -1966,7 +2421,17 @@
           "type": 301
         },
         {
+          "source": "/geschichte/urspruenge",
+          "destination": "/geschichte/die-erste-urkundliche-erwaehnung/",
+          "type": 301
+        },
+        {
           "source": "/wissen/varianten/doppelkart-schieber/bolschewik-4-spieler/",
+          "destination": "/varianten/bolschewik-4-spieler/",
+          "type": 301
+        },
+        {
+          "source": "/wissen/varianten/doppelkart-schieber/bolschewik-4-spieler",
           "destination": "/varianten/bolschewik-4-spieler/",
           "type": 301
         },
@@ -1976,7 +2441,17 @@
           "type": 301
         },
         {
+          "source": "/geschichte/die-sprache-rund-um-den-jasstisch/die-sprache-rund-um-den-jasstisch",
+          "destination": "/geschichte/die-sprache-rund-um-den-jasstisch/",
+          "type": 301
+        },
+        {
           "source": "/varianten/zweiersspiel/cinq-cents/",
+          "destination": "/varianten/cinq-cents/",
+          "type": 301
+        },
+        {
+          "source": "/varianten/zweiersspiel/cinq-cents",
           "destination": "/varianten/cinq-cents/",
           "type": 301
         },
@@ -1986,7 +2461,17 @@
           "type": 301
         },
         {
+          "source": "/varianten/gluecksspiel/rumba",
+          "destination": "/varianten/rumba/",
+          "type": 301
+        },
+        {
           "source": "/varianten/strategiespiel/schmaus/",
+          "destination": "/varianten/schmaus/",
+          "type": 301
+        },
+        {
+          "source": "/varianten/strategiespiel/schmaus",
           "destination": "/varianten/schmaus/",
           "type": 301
         },
@@ -1997,6 +2482,11 @@
         },
         {
           "source": "/weis-regeln/stoecke/stoecke/",
+          "destination": "/weis-regeln/stoeck/",
+          "type": 301
+        },
+        {
+          "source": "/weis-regeln/stoecke/stoecke",
           "destination": "/weis-regeln/stoeck/",
           "type": 301
         },
@@ -2101,6 +2591,11 @@
           "type": 301
         },
         {
+          "source": "/grundlagen-kultur/kartenfarben",
+          "destination": "/grundlagen-kultur/jasskarten/",
+          "type": 301
+        },
+        {
           "source": "/grundlagen-kultur/spielende/",
           "destination": "/regeln/spielende/",
           "type": 301
@@ -2121,12 +2616,22 @@
           "type": 301
         },
         {
+          "source": "/grundlagen-kultur/grundregeln-verteilen",
+          "destination": "/regeln/kartenverteilung/spiel-geben/",
+          "type": 301
+        },
+        {
           "source": "/geschichte/sprachentwicklung/",
           "destination": "/geschichte/die-sprache-rund-um-den-jasstisch/",
           "type": 301
         },
         {
           "source": "/jassapps/generelles/jassapps-generelles/",
+          "destination": "/jassapps/",
+          "type": 301
+        },
+        {
+          "source": "/jassapps/generelles/jassapps-generelles",
           "destination": "/jassapps/",
           "type": 301
         },
@@ -2181,12 +2686,22 @@
           "type": 301
         },
         {
+          "source": "/grundlagen-kultur/spezialspiele",
+          "destination": "/varianten/",
+          "type": 301
+        },
+        {
           "source": "/geschichte/wortherkunft/herkunft-des-wortes-jass/",
           "destination": "/geschichte/wortherkunft/woher-kommt-das-wort-jass/",
           "type": 301
         },
         {
           "source": "/grundlagen-kultur/verteilmethoden/jasskarten-36-karten/",
+          "destination": "/regeln/kartenverteilung/spiel-geben/",
+          "type": 301
+        },
+        {
+          "source": "/grundlagen-kultur/verteilmethoden/jasskarten-36-karten",
           "destination": "/regeln/kartenverteilung/spiel-geben/",
           "type": 301
         },
@@ -2202,6 +2717,11 @@
         },
         {
           "source": "/grundlagen-kultur/kartenfarben/jasskarten-36-karten/",
+          "destination": "/grundlagen-kultur/jasskarten/",
+          "type": 301
+        },
+        {
+          "source": "/grundlagen-kultur/kartenfarben/jasskarten-36-karten",
           "destination": "/grundlagen-kultur/jasskarten/",
           "type": 301
         },
@@ -2226,7 +2746,17 @@
           "type": 301
         },
         {
+          "source": "/geschichte/industrialisierung/jasskarten-36-karten",
+          "destination": "/geschichte/vom-luxusgut-zur-massenware/",
+          "type": 301
+        },
+        {
           "source": "/begriffe/kartenbezeichnungen/schilte/",
+          "destination": "/begriffe/kartenbezeichnungen/schilten/",
+          "type": 301
+        },
+        {
+          "source": "/begriffe/kartenbezeichnungen/schilte",
           "destination": "/begriffe/kartenbezeichnungen/schilten/",
           "type": 301
         },
@@ -2236,7 +2766,17 @@
           "type": 301
         },
         {
+          "source": "/regeln/bergpreis/bergpreis",
+          "destination": "/regeln/bergpreis/",
+          "type": 301
+        },
+        {
           "source": "/varianten/koenigsspiel/bieter/",
+          "destination": "/varianten/bieter/",
+          "type": 301
+        },
+        {
+          "source": "/varianten/koenigsspiel/bieter",
           "destination": "/varianten/bieter/",
           "type": 301
         },
@@ -2246,7 +2786,17 @@
           "type": 301
         },
         {
+          "source": "/regeln/kartenverteilung/abheben",
+          "destination": "/regeln/kartenverteilung/abheben-der-karten/",
+          "type": 301
+        },
+        {
           "source": "/grundlagen-kultur/europaeischer-kontext/jassen-im-europaeischen-vergleich/",
+          "destination": "/grundlagen-kultur/jassen-im-europaeischen-vergleich/",
+          "type": 301
+        },
+        {
+          "source": "/grundlagen-kultur/europaeischer-kontext/jassen-im-europaeischen-vergleich",
           "destination": "/grundlagen-kultur/jassen-im-europaeischen-vergleich/",
           "type": 301
         },
@@ -2256,12 +2806,27 @@
           "type": 301
         },
         {
+          "source": "/regeln/kartenverteilung/der-jass",
+          "destination": "/regeln/kartenverteilung/",
+          "type": 301
+        },
+        {
           "source": "/regeln/sonderregeln/trumpf-bauer-angabe/",
           "destination": "/regeln/spielablauf/trumpfansage/",
           "type": 301
         },
         {
+          "source": "/regeln/sonderregeln/trumpf-bauer-angabe",
+          "destination": "/regeln/spielablauf/trumpfansage/",
+          "type": 301
+        },
+        {
           "source": "/regeln/fehler-verstoesse/kartenspiel-nicht-komplett/",
+          "destination": "/regeln/fehler-verstoesse/fehlende-karte/",
+          "type": 301
+        },
+        {
+          "source": "/regeln/fehler-verstoesse/kartenspiel-nicht-komplett",
           "destination": "/regeln/fehler-verstoesse/fehlende-karte/",
           "type": 301
         },
@@ -2711,7 +3276,17 @@
           "type": 301
         },
         {
+          "source": "/varianten/bieter-3-spieler",
+          "destination": "/varianten/bieter/",
+          "type": 301
+        },
+        {
           "source": "/varianten/bieter-4-spieler/",
+          "destination": "/varianten/bieter/#bieter-zu-viert",
+          "type": 301
+        },
+        {
+          "source": "/varianten/bieter-4-spieler",
           "destination": "/varianten/bieter/#bieter-zu-viert",
           "type": 301
         },
@@ -2721,12 +3296,27 @@
           "type": 301
         },
         {
+          "source": "/varianten/bieter-5-spieler",
+          "destination": "/varianten/bieter/#bieter-zu-fuenft",
+          "type": 301
+        },
+        {
           "source": "/varianten/pandur-3-spieler/",
           "destination": "/varianten/pandur/#pandur-zu-dritt",
           "type": 301
         },
         {
+          "source": "/varianten/pandur-3-spieler",
+          "destination": "/varianten/pandur/#pandur-zu-dritt",
+          "type": 301
+        },
+        {
           "source": "/varianten/pandur-2-spieler/",
+          "destination": "/varianten/pandur/#pandur-zu-zweit",
+          "type": 301
+        },
+        {
+          "source": "/varianten/pandur-2-spieler",
           "destination": "/varianten/pandur/#pandur-zu-zweit",
           "type": 301
         },
@@ -2981,7 +3571,17 @@
           "type": 301
         },
         {
+          "source": "/schieber/kultur-geschichte",
+          "destination": "/geschichte/",
+          "type": 301
+        },
+        {
           "source": "/regeln/fehler-verstoesse/spielverrat-bemerkungen/",
+          "destination": "/regeln/sonderregeln/spielverrat/",
+          "type": 301
+        },
+        {
+          "source": "/regeln/fehler-verstoesse/spielverrat-bemerkungen",
           "destination": "/regeln/sonderregeln/spielverrat/",
           "type": 301
         },
@@ -2991,7 +3591,17 @@
           "type": 301
         },
         {
+          "source": "/regeln/fehler-verstoesse/spielverrat-bock-erwaehnen",
+          "destination": "/regeln/sonderregeln/spielverrat/",
+          "type": 301
+        },
+        {
           "source": "/regeln/sonderregeln/klopfen/",
+          "destination": "/regeln/sonderregeln/spielverrat/",
+          "type": 301
+        },
+        {
+          "source": "/regeln/sonderregeln/klopfen",
           "destination": "/regeln/sonderregeln/spielverrat/",
           "type": 301
         },
@@ -3001,7 +3611,17 @@
           "type": 301
         },
         {
+          "source": "/regeln/punktezaehlung/letzter-stich",
+          "destination": "/regeln/punktezaehlung/wichtige-punkteregeln/",
+          "type": 301
+        },
+        {
           "source": "/regeln/sonderregeln/plaetze-tauschen/",
+          "destination": "/regeln/spielende/spielende-regeln/",
+          "type": 301
+        },
+        {
+          "source": "/regeln/sonderregeln/plaetze-tauschen",
           "destination": "/regeln/spielende/spielende-regeln/",
           "type": 301
         },
@@ -3011,7 +3631,17 @@
           "type": 301
         },
         {
+          "source": "/begriffe/spielaktionen/farben-leih-halten",
+          "destination": "/regeln/fehler-verstoesse/nichtfarben/",
+          "type": 301
+        },
+        {
           "source": "/begriffe/kartenbezeichnungen/trumpf/",
+          "destination": "/ansagen/trumpffarbe/",
+          "type": 301
+        },
+        {
+          "source": "/begriffe/kartenbezeichnungen/trumpf",
           "destination": "/ansagen/trumpffarbe/",
           "type": 301
         },
@@ -3021,7 +3651,17 @@
           "type": 301
         },
         {
+          "source": "/regeln/kartenwerte/trumpfwerte-grundlagen",
+          "destination": "/regeln/kartenwerte/",
+          "type": 301
+        },
+        {
           "source": "/begriffe/grundbegriffe/knecht/",
+          "destination": "/begriffe/grundbegriffe/joker-knecht/",
+          "type": 301
+        },
+        {
+          "source": "/begriffe/grundbegriffe/knecht",
           "destination": "/begriffe/grundbegriffe/joker-knecht/",
           "type": 301
         },
@@ -3031,7 +3671,17 @@
           "type": 301
         },
         {
+          "source": "/begriffe/punktebegriffe/kontermatsch",
+          "destination": "/regeln/punktezaehlung/kontermatsch/",
+          "type": 301
+        },
+        {
           "source": "/regeln/kartenverteilung/jasskarten-verteilung/",
+          "destination": "/regeln/kartenverteilung/spiel-geben/",
+          "type": 301
+        },
+        {
+          "source": "/regeln/kartenverteilung/jasskarten-verteilung",
           "destination": "/regeln/kartenverteilung/spiel-geben/",
           "type": 301
         },
@@ -3041,7 +3691,17 @@
           "type": 301
         },
         {
+          "source": "/regeln/kartenverteilung/kartenverteilen-grundregeln",
+          "destination": "/regeln/kartenverteilung/spiel-geben/",
+          "type": 301
+        },
+        {
           "source": "/regeln/kartenverteilung/fehlerhafte-kartenverteilung/",
+          "destination": "/regeln/kartenverteilung/spiel-vergeben/",
+          "type": 301
+        },
+        {
+          "source": "/regeln/kartenverteilung/fehlerhafte-kartenverteilung",
           "destination": "/regeln/kartenverteilung/spiel-vergeben/",
           "type": 301
         },
@@ -3051,7 +3711,17 @@
           "type": 301
         },
         {
+          "source": "/begriffe/kartenbezeichnungen/bodentrumpf",
+          "destination": "/regeln/spielablauf/bodentrumpf/",
+          "type": 301
+        },
+        {
           "source": "/begriffe/kartenbezeichnungen/trumpf-puur/",
+          "destination": "/begriffe/kartenbezeichnungen/trumpf-bauer/",
+          "type": 301
+        },
+        {
+          "source": "/begriffe/kartenbezeichnungen/trumpf-puur",
           "destination": "/begriffe/kartenbezeichnungen/trumpf-bauer/",
           "type": 301
         },
@@ -3061,7 +3731,17 @@
           "type": 301
         },
         {
+          "source": "/begriffe/kartenbezeichnungen/bockkarte",
+          "destination": "/begriffe/kartenbezeichnungen/bock/",
+          "type": 301
+        },
+        {
           "source": "/varianten/aucho/",
+          "destination": "/varianten/aucho-4-spieler/",
+          "type": 301
+        },
+        {
+          "source": "/varianten/aucho",
           "destination": "/varianten/aucho-4-spieler/",
           "type": 301
         },
@@ -3071,7 +3751,17 @@
           "type": 301
         },
         {
+          "source": "/varianten/hindersi-allgemein",
+          "destination": "/varianten/hindersi-4-spieler/",
+          "type": 301
+        },
+        {
           "source": "/regeln/spielablauf/spielverlauf-grundlagen/",
+          "destination": "/regeln/regelgrundlagen/",
+          "type": 301
+        },
+        {
+          "source": "/regeln/spielablauf/spielverlauf-grundlagen",
           "destination": "/regeln/regelgrundlagen/",
           "type": 301
         },
@@ -3081,7 +3771,17 @@
           "type": 301
         },
         {
+          "source": "/regeln/kartenwerte/grundregeln",
+          "destination": "/regeln/punktezaehlung/schieber-varianten/",
+          "type": 301
+        },
+        {
           "source": "/begriffe/punktebegriffe/matschpraemie/",
+          "destination": "/begriffe/punktebegriffe/matsch/",
+          "type": 301
+        },
+        {
+          "source": "/begriffe/punktebegriffe/matschpraemie",
           "destination": "/begriffe/punktebegriffe/matsch/",
           "type": 301
         },
@@ -3091,7 +3791,17 @@
           "type": 301
         },
         {
+          "source": "/regeln/ausmachen/fruehzeitiges-bedanken",
+          "destination": "/begriffe/spielaktionen/bedanken/",
+          "type": 301
+        },
+        {
           "source": "/regeln/ausmachen/ausmachregel-beim-schneider/",
+          "destination": "/regeln/punktezaehlung/schneider/",
+          "type": 301
+        },
+        {
+          "source": "/regeln/ausmachen/ausmachregel-beim-schneider",
           "destination": "/regeln/punktezaehlung/schneider/",
           "type": 301
         },
@@ -3101,7 +3811,17 @@
           "type": 301
         },
         {
+          "source": "/regeln/sonderregeln/bemerkungen-schnorren",
+          "destination": "/regeln/sonderregeln/spielverrat/",
+          "type": 301
+        },
+        {
           "source": "/regeln/fehler-verstoesse/karten-nicht-komplett/",
+          "destination": "/regeln/fehler-verstoesse/fehlende-karte/",
+          "type": 301
+        },
+        {
+          "source": "/regeln/fehler-verstoesse/karten-nicht-komplett",
           "destination": "/regeln/fehler-verstoesse/fehlende-karte/",
           "type": 301
         },
@@ -3111,7 +3831,17 @@
           "type": 301
         },
         {
+          "source": "/begriffe/punktebegriffe/tisch-weis",
+          "destination": "/varianten/molotow/",
+          "type": 301
+        },
+        {
           "source": "/begriffe/grundbegriffe/grundlagen/",
+          "destination": "/begriffe/",
+          "type": 301
+        },
+        {
+          "source": "/begriffe/grundbegriffe/grundlagen",
           "destination": "/begriffe/",
           "type": 301
         },
@@ -3121,7 +3851,17 @@
           "type": 301
         },
         {
+          "source": "/grundlagen-kultur/jassen-als-kulturgut",
+          "destination": "/geschichte/kulturelle-bedeutung/verbreitung-und-gesellschaftliche-bedeutung/",
+          "type": 301
+        },
+        {
           "source": "/grundlagen-kultur/regionale-eigenheiten/",
+          "destination": "/regeln/kartenverteilung/jass-regionen/",
+          "type": 301
+        },
+        {
+          "source": "/grundlagen-kultur/regionale-eigenheiten",
           "destination": "/regeln/kartenverteilung/jass-regionen/",
           "type": 301
         },
@@ -3131,7 +3871,17 @@
           "type": 301
         },
         {
+          "source": "/grundlagen-kultur",
+          "destination": "/jassen-lernen/",
+          "type": 301
+        },
+        {
           "source": "/jassapps/online-jass/jass-fuer-windows/",
+          "destination": "/jassapps/online-jass/jass-app-ch/",
+          "type": 301
+        },
+        {
+          "source": "/jassapps/online-jass/jass-fuer-windows",
           "destination": "/jassapps/online-jass/jass-app-ch/",
           "type": 301
         }

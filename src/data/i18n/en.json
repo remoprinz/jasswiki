@@ -742,25 +742,25 @@
   "expressions_klemmen": {
     "faqs": [
       {
-        "question": "What does holding up (Klemmen) mean in Jass?",
-        "answer": "Holding back a strong card although it would win the trick, in order to make better use of it later."
+        "answer": "Keeping the Bock, the highest card left in its suit, in your hand and playing a lower card of the same suit.",
+        "question": "What does Klemmen (holding back) mean in Jass?"
       },
       {
-        "question": "What is the risk of holding up a strong card?",
-        "answer": "That the suit is not led again. Then the strong card ends up in one of the opponents' tricks."
+        "answer": "That the suit is not led again. Then the strong card ends up in one of the opponents' tricks.",
+        "question": "What is the risk of Klemmen?"
       },
       {
-        "question": "Are Klemmen and Unterzug the same thing?",
-        "answer": "Yes. Both words mean that you could win the trick but give it away."
+        "answer": "Yes. Both words mean keeping the Bock in your hand and playing a lower card of the same suit.",
+        "question": "Are Klemmen and Unterzug the same thing?"
       }
     ],
     "id": "expressions_klemmen",
     "metadata": {
-      "seoDescription": "Klemmen (holding up) means holding back a strong card although it would win the trick. What it is good for and what it can cost.",
-      "seoTitle": "Klemmen in Jass: holding up a strong card | JassWiki",
-      "titel": "Holding up (Klemmen)"
+      "seoDescription": "Klemmen means keeping the Bock, the highest card left in its suit, and playing a lower card of that suit. What it is good for and what it can cost.",
+      "seoTitle": "Klemmen in Jass: holding back your top card | JassWiki",
+      "titel": "Holding back the Bock (Klemmen)"
     },
-    "text": "Holding up (Swiss German: klemmen) means that you could win the trick but choose not to. The word Unterzug (siehe Begriff \"expressions_unterzug\") means the same thing. You hold back the strong card, usually a Bock (siehe Begriff \"expressions_bock\"), the highest card left in its suit, for a better moment. If you hold up the Eichel ace, you are hoping for a trick worth more points, or you want to give your partner the lead later.\n\nWaiting has its price. If nobody leads Eichel again, the ace never gets its chance and ends up in someone else's trick. Patience has then cost you eleven points."
+    "text": "Klemmen (Swiss German: to hold back) means keeping the Bock (siehe Begriff \"expressions_bock\"), the highest card left in its suit, in your hand and playing a lower card of that suit. The word Unterzug (siehe Begriff \"expressions_unterzug\") means the same thing. You will find an example in that article.\n\nA player who holds back the Eichel ace wants to use it later to beat the opponent's king.\n\nWaiting has its price. If nobody leads Eichel again, the ace never gets its chance and ends up in someone else's trick. Patience has then cost you eleven points."
   },
   "expressions_koenigspartei": {
     "faqs": [
@@ -1465,21 +1465,21 @@
   "expressions_unterzug": {
     "faqs": [
       {
-        "question": "What does underleading (Unterzug) mean in Jass?",
-        "answer": "You give away a trick although you could have had it. Often you do this by leading a low card from a strong, long suit. The word Klemmen means the same thing."
+        "answer": "You keep the highest card of a suit in your hand and play a lower one. The word Klemmen means the same thing.",
+        "question": "What is a finesse (Unterzug) in Jass?"
       },
       {
-        "question": "What is underleading good for?",
-        "answer": "Your partner wins the trick, or an opponent gives up their high card in this suit. Your own high cards are saved for later."
+        "answer": "You suspect that an opponent has the second-highest card and want to beat it later with the highest.",
+        "question": "What is an Unterzug good for?"
       }
     ],
     "id": "expressions_unterzug",
     "metadata": {
-      "seoDescription": "In an Unterzug (underlead), you deliberately play a low card from a strong suit and give the trick away. When that pays off.",
-      "seoTitle": "Unterzug in Jass: leading low from strength | JassWiki",
-      "titel": "Underleading (Unterzug)"
+      "seoDescription": "In an Unterzug, the Jass finesse, you keep the highest card of a suit in your hand and play a lower one. What it is good for and where the risk lies.",
+      "seoTitle": "Finesse in Jass (Unterzug): keeping the top card | JassWiki",
+      "titel": "Finesse (Unterzug)"
     },
-    "text": "Unterzug means giving away a trick although you could have had it. The word Klemmen (siehe Begriff \"expressions_klemmen\") means the same thing. Often you hold a strong, long suit and lead a low card from it (underleading).\n\nThis is no accident. The trick is meant to go to your partner, or an opponent is meant to give up their high card in this suit. After that, your own high cards take the tricks.\n\nYou may explain it to your partner only after the round."
+    "text": "In an Unterzug, the finesse of Jass, you keep the Bock (siehe Begriff \"expressions_bock\"), the highest card left in its suit, in your hand and play a lower card of the same suit. Usually you want to win the trick yourself with that lower card. The word Klemmen (siehe Begriff \"expressions_klemmen\") means the same thing.\n\n**An example in Obenabe (tops-down):** The opponent on your left leads the Eichel Banner. You hold the ace and the Ober and suspect that they have the king. If you play the ace, their king is the Bock afterwards. So you play the Ober. If it works, you win the trick and later beat their king with the ace.\n\n[[karten: eichel-ober!, eichel-ass | You play the Ober on the Eichel Banner. The ace stays in your hand | My hand]]\n\nThe risk is on your right. If the opponent on your right has the king, they win the trick.\n\nIf you are the last to play and the king is not in the trick, the trick is certain to be yours with the Ober. Then it is no longer an Unterzug.\n\nAn Unterzug is also worthwhile when the trick belongs to your partner: they lead the king, you play the nine and keep the ace.\n\nYou may explain an Unterzug to your partner only after the round."
   },
   "expressions_verdeckte_ansage": {
     "faqs": [
@@ -2845,24 +2845,24 @@
   "schieber_taktiken_advanced": {
     "faqs": [
       {
-        "question": "What does Nell before Puur mean?",
-        "answer": "If you hold both the Puur (the Under of trumps) and the Nell (the nine of trumps), you play the Nell first, in the first trick. Your partner then knows that you have the Puur too."
+        "answer": "If you hold both the Puur (the Under of trumps) and the Nell (the nine of trumps), you play the Nell first, in the first trick. Your partner then knows that you have the Puur too.",
+        "question": "What does Nell before Puur mean?"
       },
       {
-        "question": "How do you show your partner how many trumps you hold?",
-        "answer": "By the order in which you play them: with exactly two trumps, you play the higher one first, with three or more the lowest one. The Nell and the Puur are exempt from this."
+        "answer": "By the order in which you play them: with exactly two trumps, you play the higher one first, with three or more the lowest one. The Nell and the Puur are exempt from this.",
+        "question": "How do you show your partner how many trumps you hold?"
       },
       {
-        "question": "What is Nachschmeissen?",
-        "answer": "A convention for the first trick: if forehand chooses Obenabe, Undenufe, Quer, Slalom or Trio themselves and leads an ace, their partner throws the king of the same suit after it (in Undenufe, the seven after the six), so that the player who chose can run their Wand, their long suit. If forehand passes, Nachschmeissen does not apply."
+        "answer": "A convention for the first trick: if forehand chooses Obenabe, Undenufe, Quer, Slalom or Trio themselves and leads an ace, their partner throws the king of the same suit after it (in Undenufe, the seven after the six), so that the player who chose can run their Wand, their long suit. If forehand passes, Nachschmeissen does not apply.",
+        "question": "What is Nachschmeissen?"
       },
       {
-        "question": "How do you discard in Slalom?",
-        "answer": "Your first discard shows your partner how to hand over the lead: a low card means at the bottom (in an Undenufe trick), a high card means at the top (in an Obenabe trick)."
+        "answer": "Your first discard shows your partner how to hand over the lead: a low card means at the bottom (in an Undenufe trick), a high card means at the top (in an Obenabe trick).",
+        "question": "How do you discard in Slalom?"
       },
       {
-        "question": "How do you signal the bare Puur?",
-        "answer": "With a Brättli, any card from six to nine. You usually do not play the bare Puur itself, your only trump. Without a trump, you do not play a Brättli."
+        "answer": "With a Brättli, any card from six to nine. You usually do not play the bare Puur itself, your only trump. Without a trump, you do not play a Brättli.",
+        "question": "How do you signal the bare Puur?"
       }
     ],
     "id": "schieber_taktiken_advanced",
@@ -2871,7 +2871,7 @@
       "seoTitle": "Signals in Schieber: conventions for partners | JassWiki",
       "titel": "Communication and signals"
     },
-    "text": "In a well-practised Jass team, the partners communicate through their cards. By the choice and order of the cards they play, advanced players tell their partner what they hold. In turn, they read from their partner's cards what their partner holds.\n\nAmong advanced players, the following conventions apply:\n\n## Nell before Puur\n\nThe Puur is the Under (jack) of trumps and the highest trump, the Nell is the nine of trumps and the second highest. If forehand (Swiss German: Vorhand), the player to the dealer's right, holds both, they play the Nell first, in the first trick. This tells their partner: a player who opens with the Nell has the Puur too. A player who does not hold the Puur never opens with the Nell.\n\nMore on this under \"Nell before Puur\" (siehe Begriff \"schieber_taktiken_nell_vor_puur\").\n\n## Showing how many trumps you hold\n\nThe partner of the player who chose trump shows how many trumps they hold by the order in which they play them. This convention is called \"high-low\" (siehe Begriff \"schieber_taktiken_hoch_tief\") (Swiss German: Hoch-tief).\n\n- **With exactly two trumps**, they play the **higher** one first, in the first trick.\n- **With three or more trumps**, they play their **lowest trump** first.\n\nThe Nell and the Puur are exempt from this.\n\n**Why does it matter?**\n\nDrawing trumps too often costs more matches (Swiss German: Matsch, all nine tricks) than anything else. If your partner plays their lowest card first, you may speculate that they hold three or more trumps.\n\nA common mistake: playing the Banner (the ten) first instead of the lowest trump destroys this signal. The player who chose trump can only safely decide against drawing trumps a second time if they have seen the lowest card.\n\nImportant: the high-low / low-higher convention also applies after a pass. In that case, forehand leads their lowest trump if they hold three or more, and the higher one if they hold two.\n\n**Exceptions:** The Nell and the Puur are the exception. If forehand leads the Puur, for example, their partner holds back the Nell. After a pass, forehand always leads the Nell if they hold it. If they hold the Puur second, with one other trump, they play the other trump first. The study \"Passing, choosing, drawing trumps\" (siehe Begriff \"schieber_studie_schieben_ansagen_austrumpfen\") shows this.\n\n## The bare Puur\n\nA player who holds the bare Puur, with no other trump, generally does not play it. But they must show it to their partner. They do this by playing a Brättli (siehe Begriff \"expressions_braettli\"), that is, any card from six to nine. A player who has neither the Puur nor any other trump may not play a Brättli.\n\n**Why does it matter?**\n\nSince the Puur does not have to follow suit, it can be used later in the round. But this is only an advantage if the player who chose trump has seen the Brättli.\n\n## Nachschmeissen\n\nNachschmeissen (throwing after) applies in Obenabe (tops-down: the ace is highest), Undenufe (bottoms-up: the six is highest), Quer, Slalom and Trio, **but only in the first trick** and only if \"forehand\" (siehe Begriff \"expressions_vorhand\") chooses the contract themselves. If the player who chose leads an ace, their partner throws the king of the same suit after it. In Undenufe, the same applies to the six: the partner throws the seven after it. If forehand passes, Nachschmeissen does not apply: the player who passed leads the first card, and the player who chose plays their card as in any other trick.\n\n**Why does it matter?**\n\nIn the first trick, the player who chose is looking for their partner's king or seven. They can then run their Wand (siehe Begriff \"expressions_wand\"), their long suit. If the expected card does not appear, that is information too: the partner does not have it, and the player who chose knows where they stand.\n\nMore on this under Nachschmeissen (siehe Begriff \"expressions_nachschmeissen\").\n\n## Discarding in Slalom\n\nIn Slalom, the tricks alternate between Obenabe and Undenufe. The first card the partner discards shows how they want the lead handed over. A low card means: hand over at the bottom, in an Undenufe trick. A high card means: hand over at the top, in an Obenabe trick.\n\n**Why does it matter?**\n\nIn Slalom, this is often the only way to tell your partner whether to hand over high or low. The card shows what it means: low means at the bottom, high means at the top. You will not win a trick with the discarded suit anyway.\n\nThe details are under \"Discarding in Slalom\" (siehe Begriff \"schieber_taktiken_verwerfen_slalom\")."
+    "text": "In a well-practised Jass team, the partners communicate through their cards. By the choice and order of the cards they play, advanced players tell their partner what they hold. In turn, they read from their partner's cards what their partner holds.\n\nAmong advanced players, the following conventions apply:\n\n## Nell before Puur\n\nThe Puur is the Under (jack) of trumps and the highest trump, the Nell is the nine of trumps and the second highest. If forehand (Swiss German: Vorhand), the player to the dealer's right, holds both, they play the Nell first, in the first trick. This tells their partner: a player who opens with the Nell has the Puur too. A player who does not hold the Puur never opens with the Nell.\n\nMore on this under \"Nell before Puur\" (siehe Begriff \"schieber_taktiken_nell_vor_puur\").\n\n## Showing how many trumps you hold\n\nThe partner of the player who chose trump shows how many trumps they hold by the order in which they play them. This convention is called \"high-low\" (siehe Begriff \"schieber_taktiken_hoch_tief\") (Swiss German: Hoch-tief).\n\n- **With exactly two trumps**, they play the **higher** one first, in the first trick.\n- **With three or more trumps**, they play their **lowest trump** first.\n\nThe Nell and the Puur are exempt from this.\n\n**Why does it matter?**\n\nDrawing trumps too often costs more matches (Swiss German: Matsch, all nine tricks) than anything else. If your partner plays their lowest card first, you may speculate that they hold three or more trumps.\n\nA common mistake: playing the Banner (the ten) first instead of the lowest trump destroys this signal. The player who chose trump can only safely decide against drawing trumps a second time if they have seen the lowest card.\n\nImportant: the high-low / low-higher convention also applies after a pass. In that case, forehand leads their lowest trump if they hold three or more, and the higher one if they hold two.\n\n**Exceptions:** The Nell and the Puur are the exception. If forehand leads the Puur, for example, their partner holds back the Nell. After a pass, forehand always leads the Nell if they hold it. If they hold the Puur second, with one other trump, they play the other trump first. The study \"Passing, choosing, drawing trumps\" (siehe Begriff \"schieber_studie_schieben_ansagen_austrumpfen\") shows this.\n\n## The bare Puur\n\nA player who holds the bare Puur, with no other trump, generally does not play it. But they must show it to their partner. They do this by playing a Brättli (siehe Begriff \"expressions_braettli\"), that is, any card from six to nine. A player who has neither the Puur nor any other trump may not play a Brättli.\n\n**Why does it matter?**\n\nSince the Puur does not have to follow suit, it can be used later in the round. But this is only an advantage if the player who chose trump has seen the Brättli.\n\n## Nachschmeissen\n\nNachschmeissen (throwing after) applies in Obenabe (tops-down: the ace is highest), Undenufe (bottoms-up: the six is highest), Quer, Slalom and Trio, **but only in the first trick** and only if \"forehand\" (siehe Begriff \"expressions_vorhand\") chooses the contract themselves. If the player who chose leads an ace, their partner throws the king of the same suit after it. In Undenufe, the same applies to the six: the partner throws the seven after it. If forehand passes, Nachschmeissen does not apply: the player who passed leads the first card, and the player who chose plays their card as in any other trick.\n\n**Why does it matter?**\n\nIn the first trick, the player who chose is looking for their partner's king or seven. They can then run their Wand (siehe Begriff \"expressions_wand\"), their long suit. If the expected card does not appear, that is information too: the partner does not have it, and the player who chose knows where they stand.\n\nMore on this under Nachschmeissen (siehe Begriff \"expressions_nachschmeissen\").\n\n## Discarding in Slalom\n\nIn Slalom, the tricks alternate between Obenabe and Undenufe. The first card the partner discards shows how they want the lead handed over. A low card means: hand over at the bottom, in an Undenufe trick. A high card means: hand over at the top, in an Obenabe trick.\n\n**Why does it matter?**\n\nIn Slalom, this is often the only way to tell your partner whether to hand over high or low. The card shows what it means: low means at the bottom, high means at the top. You will not win a trick with the discarded suit anyway.\n\nThe details are under \"Discarding in Slalom\" (siehe Begriff \"schieber_taktiken_verwerfen_slalom\").\n\n## Discarding the ace\n\nNormally you keep an ace in your hand, because it is a Bock, the highest card left in its suit. If your partner discards it all the same, that is a signal: they also hold the king of that suit.\n\nThis signal applies in Obenabe, and in a trump contract once all the trumps have been played. The same applies in Undenufe: a player who discards the six also holds the seven.\n\nTowards the end of the round, the ace says less. By then your partner may have nothing else left."
   },
   "schieber_taktiken_anziehen": {
     "faqs": [
@@ -3070,16 +3070,16 @@
   "schieber_taktiken_verwerfen": {
     "faqs": [
       {
-        "question": "How do you show your partner your strong suit?",
-        "answer": "By discarding your weakest suit first and then your second-weakest. What is left is your strong suit."
+        "answer": "By discarding your weakest suit first and then your second-weakest. What is left is your strong suit.",
+        "question": "How do you show your partner your strong suit?"
       },
       {
-        "question": "What is the most common mistake when discarding?",
-        "answer": "Throwing away all the cards of your partner's strong suit. You should keep one so that you can give your partner the lead later."
+        "answer": "Throwing away all the cards of your partner's strong suit. You should keep one so that you can give your partner the lead later.",
+        "question": "What is the most common mistake when discarding?"
       },
       {
-        "question": "What do you look out for when discarding in defence?",
-        "answer": "Prevent the match, all nine tricks for the opponents, and watch closely which suits your partner discards, so that the two of you do not hold the same suit."
+        "answer": "Prevent the match, all nine tricks for the opponents, and watch closely which suits your partner discards, so that the two of you do not hold the same suit.",
+        "question": "What do you look out for when discarding in defence?"
       }
     ],
     "id": "schieber_taktiken_verwerfen",
@@ -3088,7 +3088,7 @@
       "seoTitle": "Discarding in Jass: your weakest suit first | JassWiki",
       "titel": "Discarding (Verwerfen)"
     },
-    "text": "Discarding (Swiss German: Verwerfen) is the first and most important tactic every Jass player learns: if you have run out of the suit led, you play a card of the suit in which you are weakest. As a rule, everyone at the table follows this convention, so as the round goes on you can see who is strong in which suit.\n\n## The convention in five points\n\n1. A player who has run out of the suit led discards the suit in which they are weakest.\n2. If they then also discard their second-weakest suit, their partner knows their strong suit.\n3. You keep a Bock (siehe Begriff \"expressions_bock\"), the highest card left in its suit, in your hand.\n4. You keep one card of your partner's strong suit. You will probably need it to give your partner the lead.\n5. In defence, the partners take care to hold different suits.\n\n## Discarding in defence\n\nIf the opponents choose trump, the first aim is always to prevent the [match](/begriffe/punktebegriffe/matsch/) (Matsch), all nine tricks for them. The most important thing is to watch closely the order in which your partner discards the suits.\n\n**Example:** Schellen is trump. Player A has the [Rosen](/begriffe/kartenbezeichnungen/rosen/) ace as well as the king and other cards in [Schilten](/begriffe/kartenbezeichnungen/schilten/). Their partner B discards Schilten first, then [Eichel](/begriffe/kartenbezeichnungen/eichel/). Now, if not before, it is clear that B is strongest in Rosen. A now concentrates on Schilten and, towards the end of the round, will probably sacrifice their Rosen ace in favour of the Schilten king.\n\n## Other ways of discarding\n\n- **Slalom and Quer:** in the contracts [Slalom](/ansagen/slalom-zickzack/) and [Quer](/ansagen/quer/), discarding is more demanding. The articles [Discarding in Slalom](/taktiken-und-strategien/kommunikation-signale/verwerfen-beim-slalom/) and [Discarding in Quer](/taktiken-und-strategien/kommunikation-signale/verwerfen-bei-quer/) show how it works there.\n- **Cross-discarding:** some Jass players cross-discard when they are [am Drücker](/begriffe/grundbegriffe/am-druecker/), that is, when their team chose the contract. They then first discard the suit “across” from their strong suit. More on this in the article [Cross-discarding](/taktiken-und-strategien/kommunikation-signale/querverwerfen/)."
+    "text": "Discarding (Swiss German: Verwerfen) is the first and most important tactic every Jass player learns: if you have run out of the suit led, you play a card of the suit in which you are weakest. As a rule, everyone at the table follows this convention, so as the round goes on you can see who is strong in which suit.\n\n## The convention in five points\n\n1. A player who has run out of the suit led discards the suit in which they are weakest.\n2. If they then also discard their second-weakest suit, their partner knows their strong suit.\n3. You keep a Bock (siehe Begriff \"expressions_bock\"), the highest card left in its suit, in your hand.\n4. You keep one card of your partner's strong suit. You will probably need it to give your partner the lead.\n5. In defence, the partners take care to hold different suits.\n\n## Discarding in defence\n\nIf the opponents choose trump, the first aim is always to prevent the [match](/begriffe/punktebegriffe/matsch/) (Matsch), all nine tricks for them. The most important thing is to watch closely the order in which your partner discards the suits.\n\n**Example:** Schellen is trump. Player A has the [Rosen](/begriffe/kartenbezeichnungen/rosen/) ace as well as the king and other cards in [Schilten](/begriffe/kartenbezeichnungen/schilten/). Their partner B discards Schilten first, then [Eichel](/begriffe/kartenbezeichnungen/eichel/). Now, if not before, it is clear that B is strongest in Rosen. A now concentrates on Schilten and, towards the end of the round, will probably sacrifice their Rosen ace in favour of the Schilten king.\n\n## Other ways of discarding\n\n- **Slalom and Quer:** in the contracts [Slalom](/ansagen/slalom-zickzack/) and [Quer](/ansagen/quer/), discarding is more demanding. The articles [Discarding in Slalom](/taktiken-und-strategien/kommunikation-signale/verwerfen-beim-slalom/) and [Discarding in Quer](/taktiken-und-strategien/kommunikation-signale/verwerfen-bei-quer/) show how it works there.\n- **Cross-discarding:** some Jass players cross-discard when they are [am Drücker](/begriffe/grundbegriffe/am-druecker/), that is, when their team chose the contract. They then first discard the suit “across” from their strong suit. More on this in the article [Cross-discarding](/taktiken-und-strategien/kommunikation-signale/querverwerfen/).\n\n## A smeared Banner says something too\n\nIf your partner smears a Banner, that is, puts the ten on a trick your team is winning, the timing matters. If it comes early, they are weak in that suit. If it comes only late, after they have already given up other suits, they are strong there."
   },
   "schieber_taktiken_verwerfen_quer": {
     "faqs": [
@@ -4702,5 +4702,187 @@
       "titel": "Playing two cards"
     },
     "text": "Sometimes two cards stick together. If both lie face up on the table, the opponents pick which one counts in the trick. The other goes back into the hand.\n\nBoth cards lose their \"trick-winning power\" (siehe Begriff \"stechwert_verlieren\"), but they keep their points."
+  },
+  "taktik_stechen": {
+    "faqs": [
+      {
+        "answer": "Winning the trick. For that you need a card that beats all the others in the trick.",
+        "question": "What does Stechen mean in Jass?"
+      },
+      {
+        "answer": "You generally keep your own Bock, the highest card left in its suit, in your hand if the trick already belongs to your partner. The trick counts for your team anyway.",
+        "question": "Should you take a trick from your partner?"
+      }
+    ],
+    "id": "taktik_stechen",
+    "metadata": {
+      "seoDescription": "Stechen means winning the trick. When to take it, when to leave it to your partner and what to save the Puur for.",
+      "seoTitle": "Taking tricks in Jass (Stechen): when it pays off | JassWiki",
+      "titel": "Taking the trick (Stechen)"
+    },
+    "text": "Stechen (Swiss German) means winning the trick. For that you need a card that beats all the others in the trick. If a higher one is already there, you just add your card.\n\nIf the trick already belongs to your partner, you generally keep your own Bock (siehe Begriff \"expressions_bock\"), the highest card left in its suit, in your hand. The trick counts for your team anyway.\n\n**The exception:** The ace is gone. All you have left in that suit is the king and the nine, and your partner has played the Ober. You take the trick with the king and then lead the nine. If you play the nine instead, your king will take the next trick away from your partner. Then you have no card of that suit left for them.\n\nThe Puur (siehe Begriff \"expressions_trumpf_bauer\"), the Under of trumps, is too good for a meagre trick. If there are a lot of points on the table, it is worth it."
+  },
+  "taktik_anbinden": {
+    "faqs": [
+      {
+        "answer": "You play a middle card instead of your lowest. This denies the opponent on your right a cheap trick.",
+        "question": "What does Anbinden mean in Jass?"
+      },
+      {
+        "answer": "In an Unterzug you keep the Bock, the highest card left in the suit, in your hand. In Anbinden you do not have it.",
+        "question": "What is the difference between Anbinden and a finesse (Unterzug)?"
+      }
+    ],
+    "id": "taktik_anbinden",
+    "metadata": {
+      "seoDescription": "Anbinden means playing a middle card instead of your lowest. It stops the opponent on your right from winning a cheap trick. With an example.",
+      "seoTitle": "Anbinden in Jass: blocking the cheap trick | JassWiki",
+      "titel": "Blocking with a middle card (Anbinden)"
+    },
+    "text": "Anbinden (Swiss German: to tie up) means playing a middle card instead of your lowest. This denies the opponent on your right a cheap trick, for example with the Banner (siehe Begriff \"expressions_banner\"), the ten, worth ten points.\n\n**An example in Obenabe (tops-down):** The Eichel eight is led on your left. You hold the king, Under and seven. If you played the seven, the opponent on your right would have a clear path for their Banner. You play the Under. Now they need a higher card.\n\n[[karten: eichel-7, eichel-under!, eichel-koenig | You play the Under on the Eichel eight. The king and seven stay in your hand | My hand]]\n\nAnbinden is possible only as the second or third player, because someone must still play after you. If you keep the Bock, the highest card left in the suit, in your hand as you do so, that is an Unterzug (siehe Begriff \"expressions_unterzug\"), a finesse."
+  },
+  "taktik_laden": {
+    "faqs": [
+      {
+        "answer": "You put points, usually the Banner, into a trick that is still open. You hope that your partner wins the trick.",
+        "question": "What does loading (Laden) mean in Jass?"
+      },
+      {
+        "answer": "In smearing, the trick is already certain to be your partner's. In loading, you hope it will be.",
+        "question": "What is the difference between loading and smearing?"
+      }
+    ],
+    "id": "taktik_laden",
+    "metadata": {
+      "seoDescription": "Loading means putting points, usually the Banner, into an open trick. Your partner should collect them, or an opponent should give up a trump for them.",
+      "seoTitle": "Loading in Jass (Laden): points into an open trick | JassWiki",
+      "titel": "Loading (Laden)"
+    },
+    "text": "Loading (Swiss German: laden) means putting points into a trick that is still open. Usually you use the Banner (siehe Begriff \"expressions_banner\"), the ten, with its ten points. Most often you load as the second player, when the opponent on your right and your partner have yet to play.\n\nThis has two aims:\n\n- Your partner collects the points, with a Bock (the highest card left in its suit) or with a trump.\n- The opponent on your right gives up a trump to get them.\n\nIn smearing (siehe Begriff \"expressions_schmieren\"), the trick is already certain to be your partner's. In loading, you hope it will be."
+  },
+  "taktik_bock_aufbauen": {
+    "faqs": [
+      {
+        "answer": "You hold a high card until all the higher ones in its suit have been played. For every higher card, you need one low card alongside it.",
+        "question": "How do you build up a winner (Bock)?"
+      },
+      {
+        "answer": "One other card of the same suit. The Ober needs two.",
+        "question": "How many cards do you need alongside the king?"
+      }
+    ],
+    "id": "taktik_bock_aufbauen",
+    "metadata": {
+      "seoDescription": "A king, an Ober or the Nell becomes a winner (Bock) if you have enough low cards alongside it. This is how many you need.",
+      "seoTitle": "Jass: building up a winner (Bock aufbauen) | JassWiki",
+      "titel": "Building up a winner (Bock aufbauen)"
+    },
+    "text": "Building up a winner, in Swiss German a Bock, means holding a high card until all the higher ones in its suit have been played. Then it is the Bock (siehe Begriff \"expressions_bock\"), the highest card left in its suit.\n\nFor this, the high card needs company. For every higher card still in play, you need one low card alongside it:\n\n- King with one other card\n- Ober with two other cards\n- in Undenufe (bottoms-up): seven with one other card, eight with two others\n\nIt works the same way in trumps. If your partner leads the Puur, the Under of trumps, you keep the Nell (siehe Begriff \"expressions_nell\"), the nine of trumps, and play another trump. Once the Puur is gone, the Nell is the Bock."
+  },
+  "taktik_bock_spielen": {
+    "faqs": [
+      {
+        "answer": "Ideally when the opponents have no trumps left. As long as an opponent holds a trump, they can trump the Bock.",
+        "question": "When do you play a winner (Bock)?"
+      },
+      {
+        "answer": "Yes. A player who is the only one left with cards of a suit holds nothing but Böcke. Then even the six is a Bock.",
+        "question": "Can a six be a winner (Bock)?"
+      }
+    ],
+    "id": "taktik_bock_spielen",
+    "metadata": {
+      "seoDescription": "When you play a winner (Bock), you collect the trick that is already yours. Why you draw trumps first and when even a six is a winner.",
+      "seoTitle": "Jass: playing a winner (Bock spielen) | JassWiki",
+      "titel": "Playing a winner (Bock spielen)"
+    },
+    "text": "When you play a winner, in Swiss German a Bock, you collect the trick that is already yours. The Bock (siehe Begriff \"expressions_bock\") is the highest card of a suit still in play.\n\nAs long as an opponent holds a trump, they can trump the Bock. That is why the team of the player who chose trump draws trumps first.\n\nA player who is the only one left with cards of a suit also holds nothing but Böcke, even a six. If they lead them and no opponent has a trump left, each one wins the trick."
+  },
+  "taktik_endspiel": {
+    "faqs": [
+      {
+        "answer": "Keeping count. Before the eighth trick, each player still holds two cards. If you know which six the others hold, you can go through the possibilities.",
+        "question": "What matters in the endgame in Jass?"
+      },
+      {
+        "answer": "When your own team then has nothing but Böcke left, the highest cards in their suits. It pays off earlier if the trick brings 20 points or more, or more than everything still to come.",
+        "question": "When do you play your last trump?"
+      }
+    ],
+    "id": "taktik_endspiel",
+    "metadata": {
+      "seoDescription": "In the last tricks, keeping count pays off: when to play your last trump and when to run a suit.",
+      "seoTitle": "Jass endgame: how to play the last tricks | JassWiki",
+      "titel": "Endgame (Endspiel)"
+    },
+    "text": "In the last tricks, keeping count pays off. Before the eighth trick, each player still holds two cards. If you know which six the others hold, you can go through the possibilities.\n\nOnce all nine trumps have been played, nobody can trump any more. A player who holds the Bock, the highest card left in its suit, and other high cards in that suit now runs them.\n\nA player who is the only one left with a trump saves it. They trump with it if their team then has nothing but Böcke left. They trump earlier if the trick brings 20 points or more, or more than everything still to come.\n\nThe last trick counts five extra points. If a match (siehe Begriff \"expressions_matsch\") (Swiss German: Matsch) is in sight, every trick counts: a team that takes all nine gets a hundred extra points, 257 in total."
+  },
+  "taktik_partner_ins_spiel": {
+    "faqs": [
+      {
+        "answer": "You lead the suit they are strong in. They win the trick and lead to the next one.",
+        "question": "How do you give your partner the lead?"
+      },
+      {
+        "answer": "They have called it, or they have discarded other suits. If they have discarded from every suit, the last one counts.",
+        "question": "How do you recognise your partner's strong suit?"
+      }
+    ],
+    "id": "taktik_partner_ins_spiel",
+    "metadata": {
+      "seoDescription": "You lead the suit your partner is strong in. How to recognise it: by what they call and what they discard.",
+      "seoTitle": "Jass tactics: giving your partner the lead | JassWiki",
+      "titel": "Giving your partner the lead"
+    },
+    "text": "You give your partner the lead by leading the suit they are strong in. They win the trick and lead to the next one.\n\nThey have usually already shown which suit that is:\n\n- **They have called it (Swiss German: anziehen), that is, led it themselves.** Then you lead it back.\n- **They have discarded other suits.** Then it is the suit that is left.\n- **They have discarded from every suit.** Then the last one counts. It is the one they held on to longest.\n\nThat is why you keep back one card of your partner's strong suit."
+  },
+  "taktik_info_erhalten": {
+    "faqs": [
+      {
+        "answer": "You are the only one who still has two or three trumps, and you lead one of them. The others have to discard. What your partner gives up shows which suit they want to keep.",
+        "question": "How do you find out which suit your partner wants?"
+      }
+    ],
+    "id": "taktik_info_erhalten",
+    "metadata": {
+      "seoDescription": "If only you have trumps left, you lead one of them and watch what the others discard. That tells you your partner's suit.",
+      "seoTitle": "Jass tactics: gaining information from discards | JassWiki",
+      "titel": "Gaining information"
+    },
+    "text": "Sometimes you play a card to see what the others do.\n\nThe classic case: you chose trump and are the only one who still holds two or three trumps. You lead one of them. The others now have to discard (siehe Begriff \"schieber_taktiken_verwerfen\"). What your partner gives up tells you which suit they want to keep. The opponents give something away too.\n\nYou keep at least one trump in your hand."
+  },
+  "taktik_spekulieren": {
+    "faqs": [
+      {
+        "answer": "Betting on a situation that is quite possible but not certain. It happens most often when drawing trumps.",
+        "question": "What does speculating mean in Jass?"
+      }
+    ],
+    "id": "taktik_spekulieren",
+    "metadata": {
+      "seoDescription": "Speculating means betting on a situation that is quite possible. The most common case: your partner plays a low trump.",
+      "seoTitle": "Speculating in Jass: betting on a likely layout | JassWiki",
+      "titel": "Speculating"
+    },
+    "text": "Speculating means betting on a situation that is quite possible but not certain.\n\nIt happens most often when \"drawing trumps\" (siehe Begriff \"schieber_taktiken_austrumpfen\"). You chose trump and lead trumps. All four players play a trump, your partner a low one. You know your own trumps and see what the opponents have played. If your partner's trump could have been their lowest, you bet that they have two more. So you stop drawing trumps.\n\nA second example: you lead a bare king, your only card of that suit, and hope that the ace is with the opponent on your right. If they play it, your partner can still take the trick with a trump."
+  },
+  "taktik_list": {
+    "faqs": [
+      {
+        "answer": "You lay a false trail for the opponents and discard from a suit in which you are strong.",
+        "question": "What is a ruse (List) in Jass?"
+      },
+      {
+        "answer": "When the opponents chose the contract and you control the suit yourself, for example with the ace, king and two other cards.",
+        "question": "When does a ruse pay off?"
+      }
+    ],
+    "id": "taktik_list",
+    "metadata": {
+      "seoDescription": "In a ruse, you discard from your strong suit and deceive the opponents. When it pays off and how the classic with the ace of trumps works.",
+      "seoTitle": "Ruse in Jass (List): laying a false trail | JassWiki",
+      "titel": "Ruse (List)"
+    },
+    "text": "With a ruse (Swiss German: List), you lay a false trail for the opponents: you discard from a suit in which you are strong.\n\nThis is the exception. Your partner reads every discard too. You must never mislead them. So it takes two things:\n\n- The opponents chose the contract.\n- You control the suit yourself, for example with the ace, king and two other cards. Then your partner is unlikely to go for that suit.\n\nYou discard a low card, such as the eight. The ace and king stay in your hand. Once you have only three cards of the suit left in your hand, the ruse is over. In Undenufe (bottoms-up), the same applies with the six and seven.\n\n[[karten: schilten-8!, schilten-9, schilten-koenig, schilten-ass | You discard the eight. The ace and king stay in your hand | My hand]]\n\nIf you have declared a meld in the suit, everyone knows these cards. Then the ruse is given away.\n\n## The classic with the ace of trumps\n\nIn the first trick, the opponent on your right leads the Nell (siehe Begriff \"expressions_nell\"), the nine of trumps. This gives away that they also have the Puur, the Under of trumps. Your partner plays the king of trumps, the opponent on your left the six of trumps. You are the last to play and hold the ace of trumps and one low trump.\n\nIf you play the low trump, you are left with only the ace. If the opponent then leads the Puur, your ace is lost. So you play the ace at once. Now it looks as if you had no trumps left. The opponent on your right hopes that their partner has the remaining trumps and stops drawing trumps. You keep your low trump for trumping."
   }
 }

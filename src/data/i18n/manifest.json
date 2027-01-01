@@ -2651,20 +2651,20 @@
     }
   },
   "expressions_klemmen": {
-    "deHash": "14372ae1f5684f1654e32c04174a42177850145c69aee47178f151cba1ffab98",
-    "deStand": "1eee344",
+    "deHash": "168d07efb1ea64935065a85c15d635c54ee8256451bea32bae36cc08ca460b56",
+    "deStand": "c0dec5a",
     "fr": {
-      "uebersetzt": "2026-12-22",
+      "uebersetzt": "2027-01-01",
       "lektorat": "offen"
     },
     "it": {
-      "uebersetzt": "2026-12-22",
+      "uebersetzt": "2027-01-01",
       "lektorat": "offen"
     },
     "en": {
-      "uebersetzt": "2026-12-22",
+      "uebersetzt": "2027-01-01",
       "lektorat": "freigegeben",
-      "freigabe": "FEILE-Siegel 2026-12-22, ohne Lektor von aussen"
+      "freigabe": "FEILE-Siegel 2027-01-01, ohne Lektor von aussen"
     }
   },
   "expressions_koenigspartei": {
@@ -2995,20 +2995,20 @@
     }
   },
   "expressions_unterzug": {
-    "deHash": "86f292f9de68269a1e293b929153d5cc34edf7e12179716892c63e5fae9d6d8f",
-    "deStand": "1eee344",
+    "deHash": "c590307b93a27b3e1727adca5e32496a6bc3ea20acafe735bf49f006bc1084f7",
+    "deStand": "c0dec5a",
     "fr": {
-      "uebersetzt": "2026-12-22",
+      "uebersetzt": "2027-01-01",
       "lektorat": "offen"
     },
     "it": {
-      "uebersetzt": "2026-12-22",
+      "uebersetzt": "2027-01-01",
       "lektorat": "offen"
     },
     "en": {
-      "uebersetzt": "2026-12-22",
+      "uebersetzt": "2027-01-01",
       "lektorat": "freigegeben",
-      "freigabe": "FEILE-Siegel 2026-12-22, ohne Lektor von aussen"
+      "freigabe": "FEILE-Siegel 2027-01-01, ohne Lektor von aussen"
     }
   },
   "expressions_vorhand": {
@@ -3200,20 +3200,20 @@
     }
   },
   "schieber_taktiken_advanced": {
-    "deHash": "b6eaa7b1c6739621c39484dd20c049f59af51637915a30c950fe30aedd5e325f",
-    "deStand": "f3135e6",
+    "deHash": "82b1e9c87d7a579bbdd467e923e59debcfbee864187a6743012af67e36eb72ed",
+    "deStand": "c0dec5a",
     "fr": {
-      "uebersetzt": "2026-12-22",
+      "uebersetzt": "2027-01-01",
       "lektorat": "offen"
     },
     "it": {
-      "uebersetzt": "2026-12-22",
+      "uebersetzt": "2027-01-01",
       "lektorat": "offen"
     },
     "en": {
-      "uebersetzt": "2026-12-22",
+      "uebersetzt": "2027-01-01",
       "lektorat": "freigegeben",
-      "freigabe": "FEILE-Siegel 2026-12-22, ohne Lektor von aussen"
+      "freigabe": "FEILE-Siegel 2027-01-01, ohne Lektor von aussen"
     }
   },
   "schieber_taktiken_anziehen": {
@@ -3287,21 +3287,21 @@
     }
   },
   "schieber_taktiken_verwerfen": {
-    "deHash": "4cdc7da6fdb145436dcd91e5543d9816c0cd9fa7234b974555c93040ece55a6c",
-    "deStand": "703b2c2",
+    "deHash": "724a5fc74c2a611e4b92b95e378ea39d5d7dfcf9118687fdf5f458019b1c75e8",
+    "deStand": "c0dec5a",
     "fr": {
-      "uebersetzt": "2026-12-22",
+      "uebersetzt": "2027-01-01",
       "lektorat": "offen"
     },
     "it": {
-      "uebersetzt": "2026-12-22",
+      "uebersetzt": "2027-01-01",
       "lektorat": "offen"
     },
     "en": {
-      "uebersetzt": "2026-12-22",
+      "uebersetzt": "2027-01-01",
       "lektorat": "freigegeben",
-      "freigabe": "FEILE-Siegel 2026-12-22, ohne Lektor von aussen",
-      "deHash": "4cdc7da6fdb145436dcd91e5543d9816c0cd9fa7234b974555c93040ece55a6c"
+      "freigabe": "FEILE-Siegel 2027-01-01, ohne Lektor von aussen",
+      "deHash": "724a5fc74c2a611e4b92b95e378ea39d5d7dfcf9118687fdf5f458019b1c75e8"
     }
   },
   "schieber_taktiken_verwerfen_quer": {
@@ -3493,6 +3493,176 @@
       "uebersetzt": "2026-12-22",
       "lektorat": "freigegeben",
       "freigabe": "FEILE-Siegel 2026-12-22, ohne Lektor von aussen"
+    }
+  },
+  "taktik_stechen": {
+    "deHash": "02ad3fd8be881dc8f0fc67dc2c391bbfedbd7041f71a2d69c96f28451e1135e7",
+    "deStand": "c0dec5a",
+    "fr": {
+      "uebersetzt": "2027-01-01",
+      "lektorat": "offen"
+    },
+    "it": {
+      "uebersetzt": "2027-01-01",
+      "lektorat": "offen"
+    },
+    "en": {
+      "uebersetzt": "2027-01-01",
+      "lektorat": "freigegeben",
+      "freigabe": "FEILE-Siegel 2027-01-01, ohne Lektor von aussen"
+    }
+  },
+  "taktik_anbinden": {
+    "deHash": "d7ab6f0ed459071af469c2eb1253598c0a6949699f4d4b48eb1d8e055052ba84",
+    "deStand": "c0dec5a",
+    "fr": {
+      "uebersetzt": "2027-01-01",
+      "lektorat": "offen"
+    },
+    "it": {
+      "uebersetzt": "2027-01-01",
+      "lektorat": "offen"
+    },
+    "en": {
+      "uebersetzt": "2027-01-01",
+      "lektorat": "freigegeben",
+      "freigabe": "FEILE-Siegel 2027-01-01, ohne Lektor von aussen"
+    }
+  },
+  "taktik_laden": {
+    "deHash": "8772c5020fa191f294099f7eb292000154a057518b3b14ca92a26826936321e0",
+    "deStand": "c0dec5a",
+    "fr": {
+      "uebersetzt": "2027-01-01",
+      "lektorat": "offen"
+    },
+    "it": {
+      "uebersetzt": "2027-01-01",
+      "lektorat": "offen"
+    },
+    "en": {
+      "uebersetzt": "2027-01-01",
+      "lektorat": "freigegeben",
+      "freigabe": "FEILE-Siegel 2027-01-01, ohne Lektor von aussen"
+    }
+  },
+  "taktik_bock_aufbauen": {
+    "deHash": "aa0ff97e4dddbc1cae61949648a979e282cf7905433df7883a5ce06ce1fd4684",
+    "deStand": "c0dec5a",
+    "fr": {
+      "uebersetzt": "2027-01-01",
+      "lektorat": "offen"
+    },
+    "it": {
+      "uebersetzt": "2027-01-01",
+      "lektorat": "offen"
+    },
+    "en": {
+      "uebersetzt": "2027-01-01",
+      "lektorat": "freigegeben",
+      "freigabe": "FEILE-Siegel 2027-01-01, ohne Lektor von aussen"
+    }
+  },
+  "taktik_bock_spielen": {
+    "deHash": "4bf423768cfa0c1f75db0b4866cdb9af226cb9cbee3e252f5542902bc1949c90",
+    "deStand": "c0dec5a",
+    "fr": {
+      "uebersetzt": "2027-01-01",
+      "lektorat": "offen"
+    },
+    "it": {
+      "uebersetzt": "2027-01-01",
+      "lektorat": "offen"
+    },
+    "en": {
+      "uebersetzt": "2027-01-01",
+      "lektorat": "freigegeben",
+      "freigabe": "FEILE-Siegel 2027-01-01, ohne Lektor von aussen"
+    }
+  },
+  "taktik_endspiel": {
+    "deHash": "923d7c1d476309850f1fbef150ef59b35d4fa69f5e920dad010366acf2577357",
+    "deStand": "c0dec5a",
+    "fr": {
+      "uebersetzt": "2027-01-01",
+      "lektorat": "offen"
+    },
+    "it": {
+      "uebersetzt": "2027-01-01",
+      "lektorat": "offen"
+    },
+    "en": {
+      "uebersetzt": "2027-01-01",
+      "lektorat": "freigegeben",
+      "freigabe": "FEILE-Siegel 2027-01-01, ohne Lektor von aussen"
+    }
+  },
+  "taktik_partner_ins_spiel": {
+    "deHash": "f8b23778b5b3f092ed6b6835b81570121a058e1bac73f51613fe8ee5b95b9e18",
+    "deStand": "c0dec5a",
+    "fr": {
+      "uebersetzt": "2027-01-01",
+      "lektorat": "offen"
+    },
+    "it": {
+      "uebersetzt": "2027-01-01",
+      "lektorat": "offen"
+    },
+    "en": {
+      "uebersetzt": "2027-01-01",
+      "lektorat": "freigegeben",
+      "freigabe": "FEILE-Siegel 2027-01-01, ohne Lektor von aussen"
+    }
+  },
+  "taktik_info_erhalten": {
+    "deHash": "70915dd670c9a3ab7972ecd3a74272b70a711cf3465b0d64bcee0938786bd230",
+    "deStand": "c0dec5a",
+    "fr": {
+      "uebersetzt": "2027-01-01",
+      "lektorat": "offen"
+    },
+    "it": {
+      "uebersetzt": "2027-01-01",
+      "lektorat": "offen"
+    },
+    "en": {
+      "uebersetzt": "2027-01-01",
+      "lektorat": "freigegeben",
+      "freigabe": "FEILE-Siegel 2027-01-01, ohne Lektor von aussen"
+    }
+  },
+  "taktik_spekulieren": {
+    "deHash": "ec89eec09decf495fddb899654c269aa1e102bed37a7f0b68cf53c3043630b18",
+    "deStand": "c0dec5a",
+    "fr": {
+      "uebersetzt": "2027-01-01",
+      "lektorat": "offen"
+    },
+    "it": {
+      "uebersetzt": "2027-01-01",
+      "lektorat": "offen"
+    },
+    "en": {
+      "uebersetzt": "2027-01-01",
+      "lektorat": "freigegeben",
+      "freigabe": "FEILE-Siegel 2027-01-01, ohne Lektor von aussen"
+    }
+  },
+  "taktik_list": {
+    "deHash": "ab2ef4dca5baef86f2881b58ec8766f0d1a27751dde8f61c199d0e8ce4258d6e",
+    "deStand": "c0dec5a",
+    "fr": {
+      "uebersetzt": "2027-01-01",
+      "lektorat": "offen"
+    },
+    "it": {
+      "uebersetzt": "2027-01-01",
+      "lektorat": "offen"
+    },
+    "en": {
+      "uebersetzt": "2027-01-01",
+      "lektorat": "freigegeben",
+      "freigabe": "FEILE-Siegel 2027-01-01, ohne Lektor von aussen"
     }
   }
 }

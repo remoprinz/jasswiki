@@ -742,7 +742,7 @@
   "expressions_klemmen": {
     "faqs": [
       {
-        "answer": "Tenere in mano una carta forte anche se farebbe la presa, per usarla meglio più tardi.",
+        "answer": "Si tiene in mano il «Bock» e si gioca una carta più bassa dello stesso seme. In italiano si dice impasse.",
         "question": "Che cosa significa «klemmen» nel jass?"
       },
       {
@@ -750,17 +750,17 @@
         "question": "Qual è il rischio del «klemmen»?"
       },
       {
-        "answer": "Sì. Entrambe le parole significano che si potrebbe fare la presa e la si cede.",
+        "answer": "Sì. Entrambe le parole significano: si tiene in mano il «Bock» e si gioca una carta più bassa dello stesso seme.",
         "question": "«Klemmen» e «Unterzug» sono la stessa cosa?"
       }
     ],
     "id": "expressions_klemmen",
     "metadata": {
-      "seoDescription": "«Klemmen» significa tenere in mano una carta forte anche se farebbe la presa. A che cosa serve e che cosa può costare.",
-      "seoTitle": "Klemmen nel jass: tenere in mano il Bock | JassWiki",
-      "titel": "Klemmen"
+      "seoDescription": "Trattenere il Bock e giocare una carta più bassa dello stesso seme: è l'impasse, in tedesco «Klemmen». A che cosa serve e che cosa può costare.",
+      "seoTitle": "Impasse nel jass («Klemmen»): trattenere il Bock | JassWiki",
+      "titel": "Klemmen (impasse)"
     },
-    "text": "«Klemmen» significa poter fare la presa e non farla. La parola «Unterzug» (siehe Begriff \"expressions_unterzug\") significa la stessa cosa. La carta forte, di solito un «Bock» (siehe Begriff \"expressions_bock\"), resta in mano per un momento migliore. Chi tiene così l'asso di Eichel spera in una presa con più punti oppure vuole lasciare più tardi l'uscita al partner.\n\nL'attesa ha il suo prezzo. Se nessuno gioca più Eichel, l'asso non ha mai la sua occasione e finisce in una presa altrui. La pazienza costa allora undici punti."
+    "text": "«Klemmen», in italiano impasse, significa: si tiene in mano il «Bock» (siehe Begriff \"expressions_bock\") e si gioca una carta più bassa di quel seme. La parola «Unterzug» (siehe Begriff \"expressions_unterzug\") significa la stessa cosa. Un esempio si trova alla voce «Unterzug».\n\nChi trattiene così l'asso di Eichel vuole battere più tardi il re dell'avversario.\n\nL'attesa ha il suo prezzo. Se nessuno gioca più Eichel, l'asso non ha mai la sua occasione e va a finire in una presa altrui. La pazienza costa allora undici punti."
   },
   "expressions_koenigspartei": {
     "faqs": [
@@ -1465,21 +1465,21 @@
   "expressions_unterzug": {
     "faqs": [
       {
-        "answer": "Si cede una presa anche se la si potrebbe fare. Spesso lo si fa giocando una carta bassa da un seme forte e lungo. La parola «Klemmen» significa la stessa cosa.",
+        "answer": "Si tiene in mano la carta più alta di un seme e se ne gioca una più bassa. In italiano si dice impasse. La parola «Klemmen» significa la stessa cosa.",
         "question": "Che cos'è un «Unterzug» nel jass?"
       },
       {
-        "answer": "Il partner fa la presa, oppure l'avversario cede la sua carta alta di quel seme. Le proprie carte alte si tengono per dopo.",
+        "answer": "Si suppone che la seconda carta più alta sia in mano all'avversario e la si vuole battere più tardi con la più alta.",
         "question": "A che cosa serve un «Unterzug»?"
       }
     ],
     "id": "expressions_unterzug",
     "metadata": {
-      "seoDescription": "Nell'«Unterzug» si gioca di proposito una carta bassa da un seme forte e si cede la presa. Quando conviene.",
-      "seoTitle": "«Unterzug»: giocare basso da un seme forte | JassWiki",
-      "titel": "Unterzug"
+      "seoDescription": "Nell'impasse, in tedesco «Unterzug», si tiene in mano la carta più alta di un seme e se ne gioca una più bassa. A che cosa serve e dov'è il rischio.",
+      "seoTitle": "Impasse nel jass («Unterzug»): tenere il Bock | JassWiki",
+      "titel": "Unterzug (impasse)"
     },
-    "text": "Nell'«Unterzug» si cede una presa anche se la si potrebbe fare. La parola «Klemmen» (siehe Begriff \"expressions_klemmen\") significa la stessa cosa. Spesso si tiene un seme forte e lungo e se ne gioca una carta bassa.\n\nNon è una svista. La presa deve andare al partner, oppure l'avversario deve cedere la sua carta alta di quel seme. Dopo si fanno le prese con le proprie carte alte.\n\nAl partner lo si può spiegare solo dopo la mano."
+    "text": "Nell'«Unterzug», in italiano impasse, si tiene in mano il «Bock» (siehe Begriff \"expressions_bock\") e si gioca una carta più bassa dello stesso seme. Di solito si vuole fare la presa proprio con quella carta. La parola «Klemmen» (siehe Begriff \"expressions_klemmen\") significa la stessa cosa.\n\n**Un esempio in Obenabe:** l'avversario a sinistra esce con il Banner di Eichel. Tu hai l'asso e l'Ober e supponi che il re sia in mano sua. Se metti l'asso, dopo il suo re è «Bock». Perciò metti l'Ober. Se riesce, fai la presa e più tardi con l'asso batti il suo re.\n\n[[karten: eichel-ober!, eichel-ass | Sul Banner di Eichel metti l'Ober. L'asso resta in mano | Le mie carte]]\n\nIl rischio sta a destra. Se il re ce l'ha l'avversario a destra, la presa la fa lui.\n\nSe giochi per ultimo e il re non è nella presa, con l'Ober la presa è tua di sicuro. Allora non è più un «Unterzug».\n\nL'«Unterzug» conviene anche quando la presa è del partner: lui esce con il re, tu giochi il nove e tieni l'asso.\n\nAl partner l'«Unterzug» lo si può spiegare solo dopo la mano."
   },
   "expressions_verdeckte_ansage": {
     "faqs": [
@@ -2871,7 +2871,7 @@
       "seoTitle": "Segnali nello Schieber: convenzioni tra partner | JassWiki",
       "titel": "Comunicazione e segnali"
     },
-    "text": "In una squadra di jass ben affiatata i partner comunicano attraverso le carte. Un giocatore avanzato fa capire al partner che cosa ha in mano con la scelta e l'ordine delle sue carte e, viceversa, legge nelle carte del partner che cosa ha in mano lui.\n\nTra i giocatori avanzati valgono le convenzioni seguenti:\n\n## Nell vor Puur\n\nSe chi è di mano tiene sia il Puur sia il Nell, alla prima presa gioca prima il Nell. Il partner ne deduce: chi apre con il Nell ha anche il Puur. Chi non tiene il Puur non apre mai con il Nell.\n\nPer saperne di più: «Nell vor Puur» (siehe Begriff \"schieber_taktiken_nell_vor_puur\").\n\n## Mostrare quante briscole si tengono\n\nIl partner di chi ha scelto la briscola mostra con l'ordine delle sue briscole quante ne tiene. Questa convenzione si chiama «Hoch-Tief» (siehe Begriff \"schieber_taktiken_hoch_tief\").\n\n- **Con esattamente due briscole** alla prima presa comincia dalla **più alta**.\n- **Con tre o più briscole** comincia dalla **più bassa**.\n\nIl Nell e il Puur fanno eccezione.\n\n**Perché è importante?**\n\nLa maggior parte dei match sfuma perché si tira troppo briscola. Se il partner gioca prima la carta più bassa, si può scommettere che tenga tre o più briscole.\n\nUn errore frequente: giocare prima il Banner invece della briscola più bassa distrugge questo segnale. Chi ha scelto la briscola può rinunciare con sicurezza a tirare briscola una seconda volta solo se ha visto la carta più bassa.\n\nImportante: la convenzione «Hoch-Tief» / «Tief-höher» vale anche quando si è passato. In questo caso chi è di mano gioca la briscola più bassa se ne tiene tre o più, e quella alta se ne tiene due.\n\n**Eccezioni:** il Nell e il Puur fanno eccezione. Se chi è di mano gioca per esempio il Puur, il partner trattiene il Nell. Se si è passato, chi è di mano gioca in ogni caso il Nell. Se tiene il Puur secondo, gioca prima l'altra briscola. Lo mostra lo studio «Passare, scegliere, tirare briscola» (siehe Begriff \"schieber_studie_schieben_ansagen_austrumpfen\").\n\n## Il Puur singolo\n\nDi norma il Puur singolo non si gioca. Bisogna però indicarlo al partner. Lo si fa giocando un «Brättli» (siehe Begriff \"expressions_braettli\"), cioè un sei, un sette, un otto o un nove. Se non si ha il Puur (né un'altra briscola), non si deve giocare un «Brättli».\n\n**Perché è importante?**\n\nPoiché l'obbligo di rispondere al seme non vale per il Puur, lo si può giocare più tardi nella mano. Ma è un vantaggio solo se chi ha scelto la briscola ha visto il «Brättli».\n\n## Nachschmeissen\n\nIn Obenabe, Undenufe, Quer, Slalom e Trio vale la convenzione seguente, **ma solo nella prima presa** e solo quando chi è di mano (siehe Begriff \"expressions_vorhand\") sceglie da sé: se chi ha scelto esce con un asso, il partner dà il re dello stesso seme. In Undenufe vale lo stesso con il sei: il partner dà allora il sette. Se chi è di mano passa, il «Nachschmeissen» non si fa: chi ha passato gioca la prima carta e chi ha scelto gioca la sua carta come in ogni altra presa.\n\n**Perché è importante?**\n\nNella prima presa chi ha scelto cerca il re o il sette nelle carte del partner e può giocare fino in fondo la sua «Wand» (siehe Begriff \"expressions_wand\"). Se la carta attesa non arriva, anche questa è un'informazione: il partner non ce l'ha e chi ha scelto sa come stanno le cose.\n\nPer saperne di più: «Nachschmeissen» (siehe Begriff \"expressions_nachschmeissen\").\n\n## Lo scarto nello Slalom\n\nNello Slalom la prima carta che il partner scarta dice come cedere la mano. Una carta bassa significa: cedere la mano in basso. Una carta alta: cedere la mano in alto.\n\n**Perché è importante?**\n\nNello Slalom questa è spesso l'unica possibilità di dire al partner se cedere la mano in alto o in basso. La carta mostra che cosa intende: bassa vuol dire in basso, alta vuol dire in alto. Con il seme scartato non si fa comunque nessuna presa.\n\nI dettagli sono alla voce «Scarto nello Slalom» (siehe Begriff \"schieber_taktiken_verwerfen_slalom\")."
+    "text": "In una squadra di jass ben affiatata i partner comunicano attraverso le carte. Un giocatore avanzato fa capire al partner che cosa ha in mano con la scelta e l'ordine delle sue carte e, viceversa, legge nelle carte del partner che cosa ha in mano lui.\n\nTra i giocatori avanzati valgono le convenzioni seguenti:\n\n## Nell vor Puur\n\nSe chi è di mano tiene sia il Puur sia il Nell, alla prima presa gioca prima il Nell. Il partner ne deduce: chi apre con il Nell ha anche il Puur. Chi non tiene il Puur non apre mai con il Nell.\n\nPer saperne di più: «Nell vor Puur» (siehe Begriff \"schieber_taktiken_nell_vor_puur\").\n\n## Mostrare quante briscole si tengono\n\nIl partner di chi ha scelto la briscola mostra con l'ordine delle sue briscole quante ne tiene. Questa convenzione si chiama «Hoch-Tief» (siehe Begriff \"schieber_taktiken_hoch_tief\").\n\n- **Con esattamente due briscole** alla prima presa comincia dalla **più alta**.\n- **Con tre o più briscole** comincia dalla **più bassa**.\n\nIl Nell e il Puur fanno eccezione.\n\n**Perché è importante?**\n\nLa maggior parte dei match sfuma perché si tira troppo briscola. Se il partner gioca prima la carta più bassa, si può scommettere che tenga tre o più briscole.\n\nUn errore frequente: giocare prima il Banner invece della briscola più bassa distrugge questo segnale. Chi ha scelto la briscola può rinunciare con sicurezza a tirare briscola una seconda volta solo se ha visto la carta più bassa.\n\nImportante: la convenzione «Hoch-Tief» / «Tief-höher» vale anche quando si è passato. In questo caso chi è di mano gioca la briscola più bassa se ne tiene tre o più, e quella alta se ne tiene due.\n\n**Eccezioni:** il Nell e il Puur fanno eccezione. Se chi è di mano gioca per esempio il Puur, il partner trattiene il Nell. Se si è passato, chi è di mano gioca in ogni caso il Nell. Se tiene il Puur secondo, gioca prima l'altra briscola. Lo mostra lo studio «Passare, scegliere, tirare briscola» (siehe Begriff \"schieber_studie_schieben_ansagen_austrumpfen\").\n\n## Il Puur singolo\n\nDi norma il Puur singolo non si gioca. Bisogna però indicarlo al partner. Lo si fa giocando un «Brättli» (siehe Begriff \"expressions_braettli\"), cioè un sei, un sette, un otto o un nove. Se non si ha il Puur (né un'altra briscola), non si deve giocare un «Brättli».\n\n**Perché è importante?**\n\nPoiché l'obbligo di rispondere al seme non vale per il Puur, lo si può giocare più tardi nella mano. Ma è un vantaggio solo se chi ha scelto la briscola ha visto il «Brättli».\n\n## Nachschmeissen\n\nIn Obenabe, Undenufe, Quer, Slalom e Trio vale la convenzione seguente, **ma solo nella prima presa** e solo quando chi è di mano (siehe Begriff \"expressions_vorhand\") sceglie da sé: se chi ha scelto esce con un asso, il partner dà il re dello stesso seme. In Undenufe vale lo stesso con il sei: il partner dà allora il sette. Se chi è di mano passa, il «Nachschmeissen» non si fa: chi ha passato gioca la prima carta e chi ha scelto gioca la sua carta come in ogni altra presa.\n\n**Perché è importante?**\n\nNella prima presa chi ha scelto cerca il re o il sette nelle carte del partner e può giocare fino in fondo la sua «Wand» (siehe Begriff \"expressions_wand\"). Se la carta attesa non arriva, anche questa è un'informazione: il partner non ce l'ha e chi ha scelto sa come stanno le cose.\n\nPer saperne di più: «Nachschmeissen» (siehe Begriff \"expressions_nachschmeissen\").\n\n## Lo scarto nello Slalom\n\nNello Slalom la prima carta che il partner scarta dice come cedere la mano. Una carta bassa significa: cedere la mano in basso. Una carta alta: cedere la mano in alto.\n\n**Perché è importante?**\n\nNello Slalom questa è spesso l'unica possibilità di dire al partner se cedere la mano in alto o in basso. La carta mostra che cosa intende: bassa vuol dire in basso, alta vuol dire in alto. Con il seme scartato non si fa comunque nessuna presa.\n\nI dettagli sono alla voce «Scarto nello Slalom» (siehe Begriff \"schieber_taktiken_verwerfen_slalom\").\n\n## Scartare l'asso\n\nDi solito un asso si tiene in mano, perché è un «Bock». Se il partner lo scarta lo stesso, è un segnale: ha anche il re di quel seme.\n\nQuesto segnale vale in Obenabe e, quando si gioca con una briscola, appena tutte le briscole sono state giocate. In Undenufe vale lo stesso: chi scarta il sei ha anche il sette.\n\nVerso la fine della mano l'asso dice meno. Forse allora il partner non ha più nient'altro."
   },
   "schieber_taktiken_anziehen": {
     "faqs": [
@@ -3088,7 +3088,7 @@
       "seoTitle": "Scarto nel jass: il seme più debole | JassWiki",
       "titel": "Scarto"
     },
-    "text": "Lo scarto è la prima e più importante tattica che ogni giocatore di jass impara: chi non ha più il seme di uscita gioca una carta del seme in cui è più debole. Poiché di regola tutti al tavolo seguono questa convenzione, nel corso della mano si vede in quale seme è forte ciascuno.\n\n## La convenzione in cinque punti\n\n1. Chi non ha più il seme di uscita scarta il seme in cui è più debole.\n2. Se poi scarta anche il secondo seme più debole, il partner conosce il seme forte.\n3. Il «Bock» (siehe Begriff \"expressions_bock\") si tiene in mano.\n4. Del seme forte del partner si tiene una carta. Probabilmente servirà per cedere la mano al partner.\n5. In difesa i partner fanno attenzione a tenere semi diversi.\n\n## Scartare in difesa\n\nSe l'avversario sceglie la briscola, l'obiettivo prioritario è sempre impedire il [match](/begriffe/punktebegriffe/matsch/). La cosa più importante è osservare con precisione in quale ordine il partner scarta i semi.\n\n**Esempio:** la briscola è Schellen. Il giocatore A ha l'asso di [Rosen](/begriffe/kartenbezeichnungen/rosen/), più il re e altre carte di [Schilten](/begriffe/kartenbezeichnungen/schilten/). Il suo partner B scarta prima Schilten, poi [Eichel](/begriffe/kartenbezeichnungen/eichel/). A questo punto, al più tardi, è chiaro che Rosen è il seme più forte di B. A punta ora su Schilten e verso la fine della mano sacrificherà probabilmente il suo asso di Rosen a favore del re di Schilten.\n\n## Altri modi di scartare\n\n- **Slalom e Quer:** nelle scelte [Slalom](/ansagen/slalom-zickzack/) e [Quer](/ansagen/quer/) lo scarto è più impegnativo. Le voci [Scarto nello Slalom](/taktiken-und-strategien/kommunikation-signale/verwerfen-beim-slalom/) e [Scarto nel Quer](/taktiken-und-strategien/kommunikation-signale/verwerfen-bei-quer/) mostrano come funziona.\n- **Querverwerfen:** alcuni giocatori scartano «di traverso» quando sono [«am Drücker»](/begriffe/grundbegriffe/am-druecker/). Scartano allora prima il seme «trasversale» rispetto al seme forte. Più dettagli nella voce [Querverwerfen](/taktiken-und-strategien/kommunikation-signale/querverwerfen/)."
+    "text": "Lo scarto è la prima e più importante tattica che ogni giocatore di jass impara: chi non ha più il seme di uscita gioca una carta del seme in cui è più debole. Poiché di regola tutti al tavolo seguono questa convenzione, nel corso della mano si vede in quale seme è forte ciascuno.\n\n## La convenzione in cinque punti\n\n1. Chi non ha più il seme di uscita scarta il seme in cui è più debole.\n2. Se poi scarta anche il secondo seme più debole, il partner conosce il seme forte.\n3. Il «Bock» (siehe Begriff \"expressions_bock\") si tiene in mano.\n4. Del seme forte del partner si tiene una carta. Probabilmente servirà per cedere la mano al partner.\n5. In difesa i partner fanno attenzione a tenere semi diversi.\n\n## Scartare in difesa\n\nSe l'avversario sceglie la briscola, l'obiettivo prioritario è sempre impedire il [match](/begriffe/punktebegriffe/matsch/). La cosa più importante è osservare con precisione in quale ordine il partner scarta i semi.\n\n**Esempio:** la briscola è Schellen. Il giocatore A ha l'asso di [Rosen](/begriffe/kartenbezeichnungen/rosen/), più il re e altre carte di [Schilten](/begriffe/kartenbezeichnungen/schilten/). Il suo partner B scarta prima Schilten, poi [Eichel](/begriffe/kartenbezeichnungen/eichel/). A questo punto, al più tardi, è chiaro che Rosen è il seme più forte di B. A punta ora su Schilten e verso la fine della mano sacrificherà probabilmente il suo asso di Rosen a favore del re di Schilten.\n\n## Altri modi di scartare\n\n- **Slalom e Quer:** nelle scelte [Slalom](/ansagen/slalom-zickzack/) e [Quer](/ansagen/quer/) lo scarto è più impegnativo. Le voci [Scarto nello Slalom](/taktiken-und-strategien/kommunikation-signale/verwerfen-beim-slalom/) e [Scarto nel Quer](/taktiken-und-strategien/kommunikation-signale/verwerfen-bei-quer/) mostrano come funziona.\n- **Querverwerfen:** alcuni giocatori scartano «di traverso» quando sono [«am Drücker»](/begriffe/grundbegriffe/am-druecker/). Scartano allora prima il seme «trasversale» rispetto al seme forte. Più dettagli nella voce [Querverwerfen](/taktiken-und-strategien/kommunikation-signale/querverwerfen/).\n\n## Anche un Banner caricato dice qualcosa\n\nSe il partner carica un Banner, in tedesco «schmieren», conta il momento. Se il Banner arriva presto, in quel seme il partner è debole. Se arriva solo tardi, dopo che ha già ceduto altri semi, lì è forte."
   },
   "schieber_taktiken_verwerfen_quer": {
     "faqs": [
@@ -4702,5 +4702,187 @@
       "titel": "Giocare due carte"
     },
     "text": "A volte due carte restano attaccate. Se sono entrambe scoperte sul tavolo, gli avversari scelgono quale vale nella presa. L'altra torna in mano.\n\nEntrambe le carte perdono il valore di presa (siehe Begriff \"stechwert_verlieren\"), ma mantengono i loro punti."
+  },
+  "taktik_stechen": {
+    "faqs": [
+      {
+        "answer": "Fare la presa. Ci vuole una carta che batta tutte le altre nella presa.",
+        "question": "Che cosa significa «stechen» nel jass?"
+      },
+      {
+        "answer": "Di regola si tiene in mano il proprio «Bock» se la presa è già del partner. La presa conta comunque per la squadra.",
+        "question": "Conviene prendere sopra il partner?"
+      }
+    ],
+    "id": "taktik_stechen",
+    "metadata": {
+      "seoDescription": "Prendere, in tedesco «stechen», significa fare la presa. Quando si prende, quando si lascia la presa al partner e per che cosa si risparmia il Puur.",
+      "seoTitle": "Fare la presa nel jass: quando conviene prendere | JassWiki",
+      "titel": "Prendere (Stechen)"
+    },
+    "text": "Prendere, in tedesco «stechen», significa fare la presa. Ci vuole una carta che batta tutte le altre nella presa. Se nella presa ce n'è già una più alta, ci si limita a dare una carta.\n\nSe la presa è già del partner, di regola si tiene in mano il proprio «Bock» (siehe Begriff \"expressions_bock\"). La presa conta comunque per la squadra.\n\n**L'eccezione:** l'asso è già uscito. Di quel seme ti restano solo il re e il nove, il partner ha messo l'Ober. Prendi con il re e poi esci con il nove. Se invece dai il nove, il tuo re toglie al partner la presa successiva. Allora non hai più una carta di quel seme per lui.\n\nIl Puur (siehe Begriff \"expressions_trumpf_bauer\") è sprecato per una presa magra. Se sul tavolo ci sono molti punti, conviene."
+  },
+  "taktik_anbinden": {
+    "faqs": [
+      {
+        "answer": "Si gioca una carta media invece della più bassa. Così si nega all'avversario a destra la presa a buon mercato.",
+        "question": "Che cosa significa «Anbinden» nel jass?"
+      },
+      {
+        "answer": "Nell'«Unterzug» si tiene in mano il «Bock». Nell'«Anbinden» non lo si ha.",
+        "question": "Qual è la differenza tra «Anbinden» e «Unterzug»?"
+      }
+    ],
+    "id": "taktik_anbinden",
+    "metadata": {
+      "seoDescription": "Nell'«Anbinden» si gioca una carta media invece della più bassa. Così si nega all'avversario a destra la presa a buon mercato. Con un esempio.",
+      "seoTitle": "«Anbinden» nel jass: negare la presa facile | JassWiki",
+      "titel": "Anbinden"
+    },
+    "text": "«Anbinden», letteralmente «legare», significa giocare una carta media invece della più bassa. Così si nega all'avversario a destra la presa a buon mercato, per esempio con il Banner (siehe Begriff \"expressions_banner\") e i suoi dieci punti.\n\n**Un esempio in Obenabe:** da sinistra si esce con l'otto di Eichel. Tu hai il re, l'Under e il sette. Con il sette l'avversario a destra avrebbe via libera per il suo Banner. Tu metti l'Under. Ora gli serve una carta più alta.\n\n[[karten: eichel-7, eichel-under!, eichel-koenig | Sull'otto di Eichel metti l'Under. Il re e il sette restano in mano | Le mie carte]]\n\nL'«Anbinden» è possibile solo quando si gioca per secondi o per terzi, perché dopo deve giocare ancora qualcuno. Chi così facendo tiene in mano il «Bock» fa un «Unterzug» (siehe Begriff \"expressions_unterzug\")."
+  },
+  "taktik_laden": {
+    "faqs": [
+      {
+        "answer": "Si mettono punti, di solito il Banner, in una presa ancora aperta. Si spera che la presa la faccia il partner.",
+        "question": "Che cosa significa «laden» nel jass?"
+      },
+      {
+        "answer": "Nello «schmieren» la presa è già sicura per il partner. Nel «laden» lo si spera soltanto.",
+        "question": "Qual è la differenza tra «laden» e «schmieren»?"
+      }
+    ],
+    "id": "taktik_laden",
+    "metadata": {
+      "seoDescription": "Si mettono punti, di solito il Banner, in una presa ancora aperta. Il partner deve prenderli o l'avversario deve sacrificare una briscola.",
+      "seoTitle": "Caricare in anticipo nel jass: la presa aperta | JassWiki",
+      "titel": "Caricare in anticipo (Laden)"
+    },
+    "text": "Caricare in anticipo, in tedesco «laden», significa mettere punti in una presa ancora aperta. Di solito si usa il Banner (siehe Begriff \"expressions_banner\") con i suoi dieci punti. Il più delle volte lo si fa quando si gioca per secondi e devono ancora giocare l'avversario a destra e il partner.\n\nGli scopi sono due:\n\n- Il partner prende i punti, con un «Bock» o con una briscola.\n- L'avversario a destra sacrifica una briscola per averli.\n\nQuando si carica, in tedesco «schmieren» (siehe Begriff \"expressions_schmieren\"), la presa è già sicura per il partner. Quando si carica in anticipo, lo si spera soltanto."
+  },
+  "taktik_bock_aufbauen": {
+    "faqs": [
+      {
+        "answer": "Si tiene una carta alta finché tutte le più alte del suo seme sono state giocate. Per ogni carta più alta serve accanto una carta bassa.",
+        "question": "Come si costruisce un «Bock»?"
+      },
+      {
+        "answer": "Un'altra carta dello stesso seme. All'Ober ne servono due.",
+        "question": "Quante carte servono accanto al re?"
+      }
+    ],
+    "id": "taktik_bock_aufbauen",
+    "metadata": {
+      "seoDescription": "Il re, l'Ober o il Nell diventano «Bock», cioè la carta più alta ancora in gioco, se accanto ci sono abbastanza carte basse. Ecco quante ne servono.",
+      "seoTitle": "Costruire un Bock nel jass: tenere la carta alta | JassWiki",
+      "titel": "Costruire un Bock"
+    },
+    "text": "Costruire un «Bock» significa tenere una carta alta finché tutte le più alte di quel seme sono state giocate. Allora è lei il «Bock» (siehe Begriff \"expressions_bock\").\n\nPer questo la carta alta ha bisogno di compagnia. Per ogni carta più alta ancora in gioco serve accanto una carta bassa:\n\n- il re con un'altra carta\n- l'Ober con altre due carte\n- in Undenufe: il sette con un'altra carta, l'otto con altre due\n\nCon le briscole funziona allo stesso modo. Se il partner esce con il Puur, si tiene il Nell (siehe Begriff \"expressions_nell\") e si gioca un'altra briscola. Quando il Puur è andato, il «Bock» è il Nell."
+  },
+  "taktik_bock_spielen": {
+    "faqs": [
+      {
+        "answer": "Meglio quando gli avversari non hanno più briscole. Finché un avversario ha briscole, può tagliare il «Bock».",
+        "question": "Quando si gioca un «Bock»?"
+      },
+      {
+        "answer": "Sì. Chi è l'unico ad avere ancora carte di un seme ha in mano solo «Böcke». Allora perfino il sei è un «Bock».",
+        "question": "Un sei può essere un «Bock»?"
+      }
+    ],
+    "id": "taktik_bock_spielen",
+    "metadata": {
+      "seoDescription": "Chi gioca un «Bock» si prende la presa che è già sua. Perché prima si tira briscola e quando perfino un sei è un «Bock».",
+      "seoTitle": "Giocare il Bock nel jass: la presa sicura | JassWiki",
+      "titel": "Giocare il Bock"
+    },
+    "text": "Chi gioca un «Bock» si prende la presa che è già sua. Il «Bock» (siehe Begriff \"expressions_bock\") è la carta più alta di un seme ancora in gioco.\n\nFinché un avversario ha briscole, può tagliare il «Bock». Per questo la squadra di chi ha scelto prima tira briscola.\n\nAnche chi è l'unico ad avere ancora carte di un seme ha in mano solo «Böcke», perfino il sei. Se le gioca e nessun avversario ha più briscole, ognuna fa la presa."
+  },
+  "taktik_endspiel": {
+    "faqs": [
+      {
+        "answer": "Contare le carte. Prima dell'ottava presa ognuno ha ancora due carte. Chi sa quali sei carte hanno gli altri può passare in rassegna le possibilità.",
+        "question": "Che cosa è importante nel finale di una mano di jass?"
+      },
+      {
+        "answer": "Quando poi alla propria squadra restano solo «Böcke». Conviene già prima se la presa porta 20 punti o più, oppure più di tutto ciò che deve ancora venire.",
+        "question": "Quando si gioca l'ultima briscola?"
+      }
+    ],
+    "id": "taktik_endspiel",
+    "metadata": {
+      "seoDescription": "Nelle ultime prese contare le carte ripaga: quando si gioca l'ultima briscola e quando si gioca un seme fino in fondo.",
+      "seoTitle": "Il finale nel jass: le ultime prese | JassWiki",
+      "titel": "Finale"
+    },
+    "text": "Nelle ultime prese contare le carte ripaga. Prima dell'ottava presa ognuno ha ancora due carte. Chi sa quali sei carte hanno gli altri può passare in rassegna le possibilità.\n\nQuando tutte e nove le briscole sono state giocate, nessuno taglia più. Chi in un seme ha il «Bock» e altre carte alte adesso le gioca fino in fondo.\n\nChi è l'unico ad avere ancora una briscola la risparmia. Taglia quando poi alla sua squadra restano solo «Böcke». Taglia prima se la presa porta 20 punti o più, oppure più di tutto ciò che deve ancora venire.\n\nL'ultima presa conta cinque punti in più. Se il match (siehe Begriff \"expressions_matsch\") è in vista, conta ogni presa: chi le fa tutte e nove riceve cento punti in più, in tutto 257."
+  },
+  "taktik_partner_ins_spiel": {
+    "faqs": [
+      {
+        "answer": "Si esce nel seme in cui è forte. Lui fa la presa e continua a giocare.",
+        "question": "Come si mette in gioco il partner?"
+      },
+      {
+        "answer": "Lo ha chiamato oppure ha scartato altri semi. Se ha scartato da ogni seme, vale l'ultimo.",
+        "question": "Da che cosa si riconosce il seme forte del partner?"
+      }
+    ],
+    "id": "taktik_partner_ins_spiel",
+    "metadata": {
+      "seoDescription": "Si esce nel seme in cui il partner è forte. Da che cosa lo si riconosce: dal seme che ha chiamato e da quelli che ha scartato.",
+      "seoTitle": "Mettere in gioco il partner nel jass | JassWiki",
+      "titel": "Mettere in gioco il partner"
+    },
+    "text": "Si mette in gioco il partner uscendo nel seme in cui è forte. Lui fa la presa e continua a giocare.\n\nDi solito ha già mostrato qual è quel seme:\n\n- **Lo ha chiamato,** in tedesco «anziehen». Allora si torna in quel seme.\n- **Ha scartato altri semi.** Allora è il seme che resta.\n- **Ha scartato da ogni seme.** Allora vale l'ultimo. È quello che ha tenuto più a lungo.\n\nPer questo si conserva una carta del seme forte del partner."
+  },
+  "taktik_info_erhalten": {
+    "faqs": [
+      {
+        "answer": "Chi è l'unico ad avere ancora due o tre briscole ne gioca una. Gli altri devono scartare. Ciò che il partner cede mostra quale seme vuole tenere.",
+        "question": "Come si scopre quale seme vuole il partner?"
+      }
+    ],
+    "id": "taktik_info_erhalten",
+    "metadata": {
+      "seoDescription": "Chi è l'unico ad avere ancora briscole ne gioca una e guarda che cosa scartano gli altri. Così scopre il seme del partner.",
+      "seoTitle": "Ottenere informazioni nel jass: leggere le carte | JassWiki",
+      "titel": "Ottenere informazioni"
+    },
+    "text": "A volte si gioca una carta per vedere che cosa fanno gli altri.\n\nIl caso classico: hai scelto la briscola e sei l'unico ad averne ancora due o tre. Ne giochi una. Ora gli altri devono scartare (siehe Begriff \"schieber_taktiken_verwerfen\"). Ciò che il partner cede ti dice quale seme vuole tenere. Anche gli avversari rivelano qualcosa.\n\nAlmeno una briscola la tieni in mano."
+  },
+  "taktik_spekulieren": {
+    "faqs": [
+      {
+        "answer": "Puntare su una situazione ben possibile, ma non sicura. Il più delle volte succede quando si tira briscola.",
+        "question": "Che cosa significa speculare nel jass?"
+      }
+    ],
+    "id": "taktik_spekulieren",
+    "metadata": {
+      "seoDescription": "Speculare significa puntare su una situazione ben possibile. Il caso più frequente: il partner gioca una briscola bassa.",
+      "seoTitle": "Speculare nel jass: puntare su una situazione | JassWiki",
+      "titel": "Speculare"
+    },
+    "text": "Speculare significa puntare su una situazione ben possibile, ma non sicura.\n\nIl più delle volte succede quando si tira briscola (siehe Begriff \"schieber_taktiken_austrumpfen\"). Hai scelto tu ed esci a briscola. Tutti e quattro giocano una briscola, il partner una bassa. Conosci le tue briscole e vedi che cosa hanno messo gli avversari. Se la briscola del partner potrebbe essere stata la sua più bassa, punti sul fatto che ne abbia ancora due. Per questo smetti di tirare briscola.\n\nUn secondo esempio: esci con il re singolo e speri che l'asso sia in mano all'avversario a destra. Se lo mette, il tuo partner può ancora tagliare."
+  },
+  "taktik_list": {
+    "faqs": [
+      {
+        "answer": "Si mettono gli avversari su una falsa pista e si scarta da un seme in cui si è forti.",
+        "question": "Che cos'è un'astuzia nel jass?"
+      },
+      {
+        "answer": "Quando gli avversari hanno scelto e si domina il seme da soli, per esempio con l'asso, il re e altre due carte.",
+        "question": "Quando conviene un'astuzia?"
+      }
+    ],
+    "id": "taktik_list",
+    "metadata": {
+      "seoDescription": "Con un'astuzia si scarta dal seme forte e si ingannano gli avversari. Quando conviene e come funziona il classico con l'asso di briscola.",
+      "seoTitle": "Astuzia nel jass: la falsa pista | JassWiki",
+      "titel": "Astuzia (List)"
+    },
+    "text": "Con un'astuzia, in tedesco «List», si mettono gli avversari su una falsa pista: si scarta da un seme in cui si è forti.\n\nÈ l'eccezione. Anche il partner legge ogni carta scartata. Non lo si deve mai trarre in inganno. Per questo servono due cose:\n\n- Gli avversari hanno scelto.\n- Si domina quel seme da soli, per esempio con l'asso, il re e altre due carte. Allora è difficile che il partner punti su quel seme.\n\nSi scarta una carta bassa, per esempio l'otto. L'asso e il re restano in mano. Quando in mano restano solo tre carte del seme, l'astuzia è finita. In Undenufe vale lo stesso con il sei e il sette.\n\n[[karten: schilten-8!, schilten-9, schilten-koenig, schilten-ass | Scarti l'otto. L'asso e il re restano in mano | Le mie carte]]\n\nSe in quel seme si è dichiarato un saggio, tutti conoscono queste carte. Allora l'astuzia è svelata.\n\n## Il classico con l'asso di briscola\n\nNella prima presa l'avversario a destra esce con il Nell (siehe Begriff \"expressions_nell\"). Così rivela di avere anche il Puur. Il tuo partner gioca il re di briscola, l'avversario a sinistra il sei di briscola. Tu giochi per ultimo e hai l'asso di briscola e una briscola bassa.\n\nSe giochi la briscola bassa, ti resta solo l'asso. Se poi l'avversario esce con il Puur, l'asso è perso. Perciò giochi subito l'asso. Ora sembra che tu non abbia più briscole. L'avversario a destra spera che le briscole restanti siano in mano al suo partner e smette di tirare briscola. La tua briscola bassa ti resta per tagliare."
   }
 }

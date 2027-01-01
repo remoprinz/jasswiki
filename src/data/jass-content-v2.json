@@ -1259,7 +1259,7 @@
   },
   "expressions_klemmen": {
     "id": "expressions_klemmen",
-    "text": "Klemmen heisst: Man behält den Bock (siehe Begriff \"expressions_bock\") in der Hand und spielt eine tiefere Karte dieser Farbe. Dasselbe meint das Wort Unterzug (siehe Begriff \"expressions_unterzug\"). Ein Beispiel steht beim Unterzug.\n\nWer das Eichel-Ass klemmt, will damit später den König des Gegners schlagen.\n\nDas Warten hat seinen Preis. Spielt niemand mehr Eichel, kommt das Ass nie zum Zug und landet am Ende in einem fremden Stich. Elf Punkte gehen dann an die Geduld.",
+    "text": "Klemmen heisst: Man behält den Bock (siehe Begriff \"expressions_bock\") in der Hand und spielt eine tiefere Karte derselben Farbe. Dasselbe meint das Wort Unterzug (siehe Begriff \"expressions_unterzug\"). Ein Beispiel steht beim Unterzug.\n\nWer das Eichel-Ass klemmt, will damit später den König des Gegners schlagen.\n\nDas Warten hat seinen Preis. Spielt niemand mehr Eichel, kommt das Ass nie zum Zug und landet am Ende in einem fremden Stich. Elf Punkte gehen dann an die Geduld.",
     "metadata": {
       "id": "expressions_klemmen_meta",
       "category": {
@@ -11111,7 +11111,7 @@
   },
   "taktik_stechen": {
     "id": "taktik_stechen",
-    "text": "Stechen heisst: den Stich machen. Dazu braucht es eine Karte, die alle anderen im Stich schlägt. Liegt schon eine höhere da, gibt man nur zu.\n\nGehört der Stich bereits dem Partner, behält man den eigenen Bock (siehe Begriff \"expressions_bock\") in der Regel in der Hand. Der Stich zählt ohnehin für das Team.\n\n**Die Ausnahme:** Du hältst von einer Farbe nur König und Neun, der Partner hat den Ober gelegt. Du stichst mit dem König und spielst danach die Neun aus. So kommt der Partner wieder ins Spiel.\n\nDer Puur (siehe Begriff \"expressions_trumpf_bauer\") ist für einen mageren Stich zu schade. Liegen viele Punkte auf dem Tisch, lohnt er sich.",
+    "text": "Stechen heisst: den Stich machen. Dazu braucht es eine Karte, die alle anderen im Stich schlägt. Liegt schon eine höhere da, gibt man nur zu.\n\nGehört der Stich bereits dem Partner, behält man den eigenen Bock (siehe Begriff \"expressions_bock\") in der Regel in der Hand. Der Stich zählt ohnehin für das Team.\n\n**Die Ausnahme:** Das Ass ist weg. Du hältst von dieser Farbe nur noch König und Neuner, der Partner hat den Ober gelegt. Du stichst mit dem König und spielst danach den Neuner aus. Gibst du stattdessen den Neuner, nimmt dein König dem Partner den nächsten Stich ab. Dann hast du keine Karte dieser Farbe mehr für ihn.\n\nDer Puur (siehe Begriff \"expressions_trumpf_bauer\") ist für einen mageren Stich zu schade. Liegen viele Punkte auf dem Tisch, lohnt er sich.",
     "metadata": {
       "id": "taktik_stechen_meta",
       "category": {
@@ -11320,7 +11320,7 @@
   },
   "taktik_endspiel": {
     "id": "taktik_endspiel",
-    "text": "In den letzten Stichen zahlt sich das Mitzählen aus. Vor dem achten Stich hält jeder noch zwei Karten. Wer weiss, welche sechs die anderen halten, kann die Möglichkeiten durchgehen.\n\nSind alle neun Trümpfe gespielt, sticht niemand mehr ab. Wer in einer Farbe den Bock und weitere hohe Karten hält, spielt sie jetzt durch.\n\nWer als Einziger noch einen Trumpf hat, spart ihn auf. Er sticht damit, wenn sein Team danach nur noch Böcke hat. Früher sticht er, wenn der Stich 20 Punkte oder mehr bringt oder mehr als alles, was noch kommt.\n\nDer letzte Stich zählt fünf Punkte extra. Steht der Matsch (siehe Begriff \"expressions_matsch\") in Aussicht, zählt jeder Stich: Wer alle neun macht, erhält hundert Punkte dazu, zusammen 257.",
+    "text": "In den letzten Stichen zahlt sich das Mitzählen aus. Vor dem achten Stich hält jeder noch zwei Karten. Wer weiss, welche sechs die anderen halten, kann die Möglichkeiten durchgehen.\n\nSind alle neun Trümpfe gespielt, sticht niemand mehr ab. Wer in einer Farbe den Bock und weitere hohe Karten hält, spielt sie jetzt durch.\n\nWer als Einziger noch einen Trumpf hat, spart ihn auf. Er sticht damit, wenn sein Team danach nur noch Böcke hat. Schon vorher sticht er, wenn der Stich 20 Punkte oder mehr bringt oder mehr als alles, was noch kommt.\n\nDer letzte Stich zählt fünf Punkte extra. Steht der Matsch (siehe Begriff \"expressions_matsch\") in Aussicht, zählt jeder Stich: Wer alle neun macht, erhält hundert Punkte dazu, zusammen 257.",
     "metadata": {
       "id": "taktik_endspiel_meta",
       "category": {
@@ -11442,7 +11442,7 @@
   },
   "taktik_spekulieren": {
     "id": "taktik_spekulieren",
-    "text": "Spekulieren heisst: auf eine Lage setzen, die gut möglich ist, aber nicht sicher.\n\nAm häufigsten geschieht das beim Austrumpfen (siehe Begriff \"schieber_taktiken_austrumpfen\"). Du hast angesagt und spielst Trumpf. Alle vier geben einen Trumpf, der Partner einen tiefen. Du kennst deine eigenen Trümpfe und siehst, was die Gegner gelegt haben. Könnte der Trumpf des Partners sein tiefster gewesen sein, setzt du darauf, dass er noch zwei hat. Darum hörst du mit dem Austrumpfen auf.\n\nEin zweites Beispiel: Du spielst den blutten König aus und hoffst, dass das Ass beim Gegner rechts sitzt. Legt er es, kann dein Partner noch stechen.",
+    "text": "Spekulieren heisst: auf eine Lage setzen, die gut möglich ist, aber nicht sicher.\n\nAm häufigsten geschieht das beim Austrumpfen (siehe Begriff \"schieber_taktiken_austrumpfen\"). Du hast angesagt und spielst Trumpf. Alle vier geben einen Trumpf, der Partner einen tiefen. Du kennst deine eigenen Trümpfe und siehst, was die Gegner gelegt haben. Könnte der Trumpf des Partners sein tiefster gewesen sein, setzt du darauf, dass er noch zwei hat. Darum hörst du mit dem Austrumpfen auf.\n\nEin zweites Beispiel: Du spielst den blutten König aus und hoffst, dass das Ass beim Gegner rechts sitzt. Legt er es, kann dein Partner noch mit einem Trumpf stechen.",
     "metadata": {
       "id": "taktik_spekulieren_meta",
       "category": {
