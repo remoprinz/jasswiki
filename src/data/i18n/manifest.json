@@ -124,7 +124,7 @@
     }
   },
   "general_most_important_rules": {
-    "deHash": "79011a127d08d1c756ab38ce236b9670c6e24fb43f539ba06af64c3eebf13ec7",
+    "deHash": "5dee7b74cc4a0da7b62a579a155e3450ae3eaf99f4d6fc2603f99247013dd777",
     "deStand": "57e5abc",
     "fr": {
       "uebersetzt": "2026-12-22",
@@ -590,7 +590,7 @@
     }
   },
   "variants_strategic_aucho_drei": {
-    "deHash": "c0be9881dff7d6324537504acce4e55cdee1edf13c5cf660317c17742042d492",
+    "deHash": "c28c13ac277a7bd9c9950d4bb033ee2cc615fdf760bd2c71738c668612b885c6",
     "deStand": "6c8509e",
     "fr": {
       "uebersetzt": "2026-12-22",
@@ -624,7 +624,7 @@
     }
   },
   "variants_strategic_aucho_zwei": {
-    "deHash": "67d940665691dda79c675c1c6d54d7378e2768b8c7c17fe99d74aed624381598",
+    "deHash": "a5292c0333a0263f5d267eed61ec8c83cf6c664d0131085eb9a4032ccd55795c",
     "deStand": "703b2c2",
     "fr": {
       "uebersetzt": "2026-12-22",
@@ -638,11 +638,11 @@
       "uebersetzt": "2026-12-23",
       "lektorat": "freigegeben",
       "freigabe": "FEILE-Siegel 2026-12-23, ohne Lektor von aussen",
-      "deHash": "67d940665691dda79c675c1c6d54d7378e2768b8c7c17fe99d74aed624381598"
+      "deHash": "a5292c0333a0263f5d267eed61ec8c83cf6c664d0131085eb9a4032ccd55795c"
     }
   },
   "variants_strategic_bieder": {
-    "deHash": "0d8f10c44dd74c2fd9220ac0410e23077244eb3c3bb92829fd7411b716fa062b",
+    "deHash": "caa0511d22c8e7cee089b5820018021f6a4d827b04dab79f97bf170cd7dde38a",
     "deStand": "6c8509e",
     "fr": {
       "uebersetzt": "2026-12-22",
@@ -693,7 +693,7 @@
     }
   },
   "variants_strategic_differenzler_offen": {
-    "deHash": "660acd00cde6dd6f6ec3f22ec5f97b8f88225df2e870a50bc00079cadf1c6767",
+    "deHash": "14f64c10dd12f4baf08c9be60b9801fb9c693aa6debc1de3900f4e257a52c2d2",
     "deStand": "6c8509e",
     "fr": {
       "uebersetzt": "2026-12-22",
@@ -812,7 +812,7 @@
     }
   },
   "variants_strategic_schafhauser": {
-    "deHash": "df49c28e8755aaefb3d73f17492fa7a6f276efa3906cbd51748535a9f509c6c1",
+    "deHash": "17ac47862626293e5c63d5d6d20ef5f35a03b1d89b278e56bf5343d03e5f5fcb",
     "deStand": "703b2c2",
     "fr": {
       "uebersetzt": "2026-12-22",
@@ -826,7 +826,7 @@
       "uebersetzt": "2026-12-23",
       "lektorat": "freigegeben",
       "freigabe": "FEILE-Siegel 2026-12-23, ohne Lektor von aussen",
-      "deHash": "df49c28e8755aaefb3d73f17492fa7a6f276efa3906cbd51748535a9f509c6c1"
+      "deHash": "17ac47862626293e5c63d5d6d20ef5f35a03b1d89b278e56bf5343d03e5f5fcb"
     }
   },
   "variants_strategic_schellenjass": {
@@ -2117,7 +2117,7 @@
     }
   },
   "expressions_kartenfarben": {
-    "deHash": "4b80f597dc1d66d157de70c765e28a931a49e61252e764b8f353e0a93058871f",
+    "deHash": "753d33f8e1b72d57e879c1ae2d4eeef7ae5e3c307bcf3d9970090ab85edcbe7c",
     "deStand": "66dd1ae",
     "fr": {
       "uebersetzt": "2026-12-22",
@@ -3410,7 +3410,7 @@
     }
   },
   "variants_strategic_differenzler": {
-    "deHash": "977bb1dbfdb21ad6bab453a3ce06fc3c8d460b97f72a8c09abbd1bfc23f6aa5f",
+    "deHash": "ad4aae0787cc3a95329995286536781795c66e003735729695467663838e6f9e",
     "deStand": "1eee344",
     "fr": {
       "uebersetzt": "2026-12-22",
