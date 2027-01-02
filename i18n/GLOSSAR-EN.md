@@ -340,7 +340,7 @@ Neu als Grundsatz: «in» vor Ansagen und Jassarten, «earns» für Striche. Elf
 | Zusammenwerfen | throwing in (“Zusammenwerfen”) | englische Kartensprache |
 | Rest machen | claim the rest, Ruf “Rest” | wie Bridge «claim» |
 | hingelegter Matsch | laid-down match | App |
-| klemmen, geklemmt | hold up, held back | FEILE: Bridge-Begriff, statt «trapped» |
+| klemmen, geklemmt | hold back, held back | FEILE: Bridge-Begriff, statt «trapped»  SCHIRI 02.01.2027: Der Bock bleibt in der Hand, der Stich wird mit einer tieferen Karte versucht. «Hold up» heisst im Bridge den Stich abgeben, darum «hold back» |
 | Verschlagen | Verschlagen (deliberate revoke) | Name bleibt |
 | sich für den Berg bedanken | claim the Berg with “sich bedanken” | «go out» würde das Partieende behaupten |
 | Kartengrenze | card divide | FEILE: «border» liest sich als Rand der Karte |
@@ -371,7 +371,7 @@ Neu als Grundsatz: «in» vor Ansagen und Jassarten, «earns» für Striche. Elf
 | einstechen | trump in | |
 | laufen lassen (das Nell, das Trumpf-Ass) | let it win, let them win | |
 | Unterzug | underleading, underlead | Name in Klammern |
-| klemmen, geklemmt | hold up, held back | FEILE: gilt auch hier, statt «trapped» |
+| klemmen, geklemmt | hold back, held back | FEILE: gilt auch hier, statt «trapped»  SCHIRI 02.01.2027: Der Bock bleibt in der Hand, der Stich wird mit einer tieferen Karte versucht. «Hold up» heisst im Bridge den Stich abgeben, darum «hold back» |
 | tauchen (Differenzler) | duck | «lose tricks on purpose» |
 | leerer Stich | empty trick | «worth no card points» |
 | schlanker Stich | keep the trick lean | |
