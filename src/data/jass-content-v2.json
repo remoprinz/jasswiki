@@ -10540,7 +10540,7 @@
       },
       {
         "question": "Wie gut ist die Jass-KI?",
-        "answer": "Beim Schieber haben die drei KI der Arena feste Werte in Jass-Elo: Der Prototyp steht bei 0, Albis 001 bei 125 und Uetliberg 002 bei 140. Die Abstände stammen aus 8000 Spielen KI gegen KI auf 1000 Punkte, in denen alles einfach zählt, auf rund zehn Punkte genau. Wer neu auf JassGuru jasst, beginnt bei 100. Wie stark die KI gegen die besten Jasser jasst, ist noch offen. Schon der Prototyp holte in der Messung vom 11. August 2026 gegen einen einfachen Bot des Verbands 56,7 Punkte mehr pro Runde."
+        "answer": "Beim Schieber haben die drei KI der Arena feste Werte in Jass-Elo: Der Prototyp steht bei 0, Albis 001 bei 125 und Uetliberg 002 bei 140. Die Abstände stammen aus 8000 Spielen KI gegen KI auf 1000 Punkte, in denen alles einfach zählt. Sie sind auf rund zehn Punkte genau. Wer neu auf JassGuru jasst, beginnt bei 100. Wie stark die KI gegen die besten Jasser jasst, ist noch offen. Schon der Prototyp holte in der Messung vom 11. August 2026 gegen einen einfachen Bot des Verbands 56,7 Punkte mehr pro Runde."
       },
       {
         "question": "Betrügt die KI, sieht sie meine Karten?",
