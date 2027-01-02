@@ -11154,7 +11154,7 @@
   },
   "taktik_anbinden": {
     "id": "taktik_anbinden",
-    "text": "Wer anbindet, gibt statt der tiefsten eine mittlere Karte. So verbaut man dem Gegner rechts den billigen Stich, zum Beispiel mit dem Banner (siehe Begriff \"expressions_banner\") und seinen zehn Punkten.\n\n**Ein Beispiel beim Obenabe:** Links wird der Eichel-Achter ausgespielt. Du hältst König, Under und Siebner. Mit dem Siebner hätte der Gegner rechts freie Bahn für sein Banner. Du legst den Under. Jetzt braucht er eine höhere Karte.\n\n[[karten: eichel-7, eichel-under!, eichel-koenig | Auf den Eichel-Achter legst du den Under. König und Siebner bleiben in der Hand | Mein Blatt]]\n\nAnbinden kann man nur als Zweiter oder Dritter, denn dahinter muss noch jemand legen. Wer dabei den Bock in der Hand zurückbehält, macht einen Unterzug (siehe Begriff \"expressions_unterzug\").",
+    "text": "Wer anbindet, gibt statt der tiefsten eine mittlere Karte. So verbaut man dem Gegner rechts den leichten Stich, zum Beispiel mit dem Banner (siehe Begriff \"expressions_banner\") und seinen zehn Punkten.\n\n**Ein Beispiel beim Obenabe:** Links wird der Eichel-Achter ausgespielt. Du hältst König, Under und Siebner. Mit dem Siebner hätte der Gegner rechts freie Bahn für sein Banner. Du legst den Under. Jetzt braucht er eine höhere Karte.\n\n[[karten: eichel-7, eichel-under!, eichel-koenig | Auf den Eichel-Achter legst du den Under. König und Siebner bleiben in der Hand | Mein Blatt]]\n\nAnbinden kann man nur als Zweiter oder Dritter, denn dahinter muss noch jemand legen. Wer dabei den Bock in der Hand zurückbehält, macht einen Unterzug (siehe Begriff \"expressions_unterzug\").",
     "metadata": {
       "id": "taktik_anbinden_meta",
       "category": {
@@ -11175,12 +11175,12 @@
       "datePublished": "2027-01-01",
       "dateModified": "2027-01-01",
       "seoTitle": "Anbinden beim Jassen: dem Gegner den Stich verbauen | JassWiki",
-      "seoDescription": "Wer anbindet, gibt statt der tiefsten eine mittlere Karte. So verbaut man dem Gegner rechts den billigen Stich. Mit Beispiel."
+      "seoDescription": "Wer anbindet, gibt statt der tiefsten eine mittlere Karte. So verbaut man dem Gegner rechts den leichten Stich. Mit Beispiel."
     },
     "faqs": [
       {
         "question": "Was heisst Anbinden beim Jassen?",
-        "answer": "Man gibt statt der tiefsten eine mittlere Karte. So verbaut man dem Gegner rechts den billigen Stich."
+        "answer": "Man gibt statt der tiefsten eine mittlere Karte. So verbaut man dem Gegner rechts den leichten Stich."
       },
       {
         "question": "Was ist der Unterschied zwischen Anbinden und Unterzug?",

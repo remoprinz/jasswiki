@@ -4725,7 +4725,7 @@
   "taktik_anbinden": {
     "faqs": [
       {
-        "answer": "Si gioca una carta media invece della più bassa. Così si nega all'avversario a destra la presa a buon mercato.",
+        "answer": "Si gioca una carta media invece della più bassa. Così si nega all'avversario a destra la presa facile.",
         "question": "Che cosa significa «Anbinden» nel jass?"
       },
       {
@@ -4735,11 +4735,11 @@
     ],
     "id": "taktik_anbinden",
     "metadata": {
-      "seoDescription": "Nell'«Anbinden» si gioca una carta media invece della più bassa. Così si nega all'avversario a destra la presa a buon mercato. Con un esempio.",
+      "seoDescription": "Nell'«Anbinden» si gioca una carta media invece della più bassa. Così si nega all'avversario a destra la presa facile. Con un esempio.",
       "seoTitle": "«Anbinden» nel jass: negare la presa facile | JassWiki",
       "titel": "Anbinden"
     },
-    "text": "«Anbinden», letteralmente «legare», significa giocare una carta media invece della più bassa. Così si nega all'avversario a destra la presa a buon mercato, per esempio con il Banner (siehe Begriff \"expressions_banner\") e i suoi dieci punti.\n\n**Un esempio in Obenabe:** da sinistra si esce con l'otto di Eichel. Tu hai il re, l'Under e il sette. Con il sette l'avversario a destra avrebbe via libera per il suo Banner. Tu metti l'Under. Ora gli serve una carta più alta.\n\n[[karten: eichel-7, eichel-under!, eichel-koenig | Sull'otto di Eichel metti l'Under. Il re e il sette restano in mano | Le mie carte]]\n\nL'«Anbinden» è possibile solo quando si gioca per secondi o per terzi, perché dopo deve giocare ancora qualcuno. Chi così facendo tiene in mano il «Bock» fa un «Unterzug» (siehe Begriff \"expressions_unterzug\")."
+    "text": "«Anbinden», letteralmente «legare», significa giocare una carta media invece della più bassa. Così si nega all'avversario a destra la presa facile, per esempio con il Banner (siehe Begriff \"expressions_banner\") e i suoi dieci punti.\n\n**Un esempio in Obenabe:** da sinistra si esce con l'otto di Eichel. Tu hai il re, l'Under e il sette. Con il sette l'avversario a destra avrebbe via libera per il suo Banner. Tu metti l'Under. Ora gli serve una carta più alta.\n\n[[karten: eichel-7, eichel-under!, eichel-koenig | Sull'otto di Eichel metti l'Under. Il re e il sette restano in mano | Le mie carte]]\n\nL'«Anbinden» è possibile solo quando si gioca per secondi o per terzi, perché dopo deve giocare ancora qualcuno. Chi così facendo tiene in mano il «Bock» fa un «Unterzug» (siehe Begriff \"expressions_unterzug\")."
   },
   "taktik_laden": {
     "faqs": [

@@ -4725,7 +4725,7 @@
   "taktik_anbinden": {
     "faqs": [
       {
-        "answer": "You play a middle card instead of your lowest. This denies the opponent on your right a cheap trick.",
+        "answer": "You play a middle card instead of your lowest. This denies the opponent on your right an easy trick.",
         "question": "What does Anbinden mean in Jass?"
       },
       {
@@ -4735,11 +4735,11 @@
     ],
     "id": "taktik_anbinden",
     "metadata": {
-      "seoDescription": "Anbinden means playing a middle card instead of your lowest. It stops the opponent on your right from winning a cheap trick. With an example.",
-      "seoTitle": "Anbinden in Jass: blocking the cheap trick | JassWiki",
+      "seoDescription": "Anbinden means playing a middle card instead of your lowest. It stops the opponent on your right from winning an easy trick. With an example.",
+      "seoTitle": "Anbinden in Jass: blocking the easy trick | JassWiki",
       "titel": "Blocking with a middle card (Anbinden)"
     },
-    "text": "Anbinden (Swiss German: to tie up) means playing a middle card instead of your lowest. This denies the opponent on your right a cheap trick, for example with the Banner (siehe Begriff \"expressions_banner\"), the ten, worth ten points.\n\n**An example in Obenabe (tops-down):** The Eichel eight is led on your left. You hold the king, Under and seven. If you played the seven, the opponent on your right would have a clear path for their Banner. You play the Under. Now they need a higher card.\n\n[[karten: eichel-7, eichel-under!, eichel-koenig | You play the Under on the Eichel eight. The king and seven stay in your hand | My hand]]\n\nAnbinden is possible only as the second or third player, because someone must still play after you. If you keep the Bock, the highest card left in the suit, in your hand as you do so, that is an Unterzug (siehe Begriff \"expressions_unterzug\"), a finesse."
+    "text": "Anbinden (Swiss German: to tie up) means playing a middle card instead of your lowest. This denies the opponent on your right an easy trick, for example with the Banner (siehe Begriff \"expressions_banner\"), the ten, worth ten points.\n\n**An example in Obenabe (tops-down):** The Eichel eight is led on your left. You hold the king, Under and seven. If you played the seven, the opponent on your right would have a clear path for their Banner. You play the Under. Now they need a higher card.\n\n[[karten: eichel-7, eichel-under!, eichel-koenig | You play the Under on the Eichel eight. The king and seven stay in your hand | My hand]]\n\nAnbinden is possible only as the second or third player, because someone must still play after you. If you keep the Bock, the highest card left in the suit, in your hand as you do so, that is an Unterzug (siehe Begriff \"expressions_unterzug\"), a finesse."
   },
   "taktik_laden": {
     "faqs": [
